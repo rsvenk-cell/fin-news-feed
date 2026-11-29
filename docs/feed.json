@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:50:21Z",
+ "generated": "2026-11-29T16:52:30Z",
  "daily": [
   {
    "id": "4234d410362ecbaf",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-11-29T15:50:21Z",
+   "published": "2026-11-29T16:52:30Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-11-29T15:50:21Z",
+   "published": "2026-11-29T16:52:30Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
    "source": "SEBI",
    "category": "Markets",
-   "published": "2026-11-29T15:50:21Z",
+   "published": "2026-11-29T16:52:30Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,17 +34,53 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7169-of-2026_105981.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-11-29T15:50:21Z",
+   "published": "2026-11-29T16:52:30Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "ef05f958cba3a828",
-   "title": "AO Cannot Arbitrarily Multiply Excel Sheet Entries by 100: ITAT Delhi",
-   "link": "https://taxguru.in/income-tax/ao-cannot-arbitrarily-multiply-excel-sheet-entries-100-itat-delhi.html",
+   "id": "40e48e94f9e0e610",
+   "title": "Delhi HC Orders ₹3 Crore GST Refund To Dell Over Failure To Operationalise Transitional Credit Mechanism",
+   "link": "https://taxguru.in/goods-and-service-tax/delhi-hc-orders-rs-3-crore-gst-refund-dell-failure-operationalise-transitional-credit-mechanism.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-11-29T16:39:10Z",
+   "summary": "Delhi HC directs refund of Rs. 3.0046 crore GST paid in cash due to TRAN-1 issues, subject to adjustment against available transitional input tax credit. Summary: The Delhi High Court, comprising Justice Prateek Jalan and Justice Bharat Parashar, directed the GST authorities to refund Rs. 3,00,46,015 to Dell International Services India Private Limited, representing the amount deposited in cash in July 2017 owing to difficulties in availing transitional input tax credit during the migration from the erstwhile service tax regime to GST."
+  },
+  {
+   "id": "c8d74873863a2f3a",
+   "title": "No GST Penalty for E-Way Bill Lapse Without Intention to Evade Tax: GSTAT Ernakulam",
+   "link": "https://taxguru.in/goods-and-service-tax/no-gst-penalty-bill-lapse-without-intention-evade-tax-gstat-ernakulam.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-11-29T16:37:48Z",
+   "summary": "GSTAT Ernakulam quashes Section 129 proceedings over missing e-way bill for IGST-paid imported goods and directs release of bank guarantee within two weeks. Summary: The Goods and Services Tax Appellate Tribunal (GSTAT), Ernakulam Bench, comprising Subramanya Rayaprol, Vice-President, and Ramamoorthi Sriram, Member (Technical), held that non-generation of an e-way bill for imported goods on which IGST had already been paid constituted a procedural lapse in the circumstances of the case, particularly when there was no intention to evade tax or suppression of facts."
+  },
+  {
+   "id": "9caa98fa69208b49",
+   "title": "GST ITC Cannot Be Denied Under Section 16(4) Where Section 16(5) Applies: Kerala HC",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-itc-cannot-denied-section-16-4-section-16-5-applies-kerala-hc.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-11-29T16:36:14Z",
+   "summary": "Kerala HC sets aside Rs. 19.15 lakh ITC disallowance, holding that Section 16(5) overrides Section 16(4) for returns filed within the revised cut-off. Summary: The Kerala High Court, in the case of Sree Narayana Printing Works Vs Assistant Commissioner, held that the time limit prescribed under Section 16(4) of the Central Goods and Services Tax Act, 2017 loses its significance where the taxpayer has furnished the relevant returns within the cut-off date prescribed under Section 16(5) ."
+  },
+  {
+   "id": "26bdac979d76ca4a",
+   "title": "Earlier Year’s Advance Cannot Be Taxed as Fresh Investment: ITAT Chandigarh",
+   "link": "https://taxguru.in/income-tax/earlier-years-advance-cannot-taxed-fresh-investment-itat-chandigarh.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-11-29T15:49:08Z",
-   "summary": "ITAT Delhi deletes Rs. 20 lakh addition under Section 69 based on third-party Excel entries multiplied by 100 without corroborative evidence. Summary: The Income Tax Appellate Tribunal (ITAT), Delhi SMC Bench, presided over by Judicial Member C.N. Prasad, deleted an addition of Rs. 20 lakh made under Section 69 of the Income Tax Act, 1961, towards alleged unexplained investment in property purchased from the Omaxe Group. The Tribunal held that an addition based on entries in a third-party Excel sheet , without concrete corroborative evidence establishing actual cash payment, could not be sustained merely on presumptions and assumptions."
+   "published": "2026-11-29T16:35:23Z",
+   "summary": "ITAT deletes Rs.21.10 lakh addition over an earlier year's advance and restricts school building fund addition to 50%, while rejecting depreciation claim. Summary: The Chandigarh ITAT condoned a delay of 466 days in filing an appeal by an educational society registered under Section 12A of the Income-tax Act, 1961. Relying on the Supreme Court’s judgment concerning condonation of delay , the Tribunal observed that sufficient cause must receive a liberal and justice-oriented interpretation to advance substantial justice where the delay was not deliberate or attributable to mala fide reasons."
+  },
+  {
+   "id": "b2316dde46b8aab7",
+   "title": "Something has changed in India-US relations: Former Foreign Secretary Shyam Saran",
+   "link": "https://www.thehindubusinessline.com/economy/indias-diminishing-strategic-value-to-the-us-reflected-in-trade-deal-impasse-shyam-saran/article71757367.ece",
+   "source": "BusinessLine Economy",
+   "category": "Economy",
+   "published": "2026-11-29T16:07:07Z",
+   "summary": "India’s economic growth trajectory in the early 2000s was an indication of it narrowing its gap with China, but since the global financial crisis, this changed"
   },
   {
    "id": "2dfc458026605228",
@@ -54,33 +90,6 @@
    "category": "Accounting",
    "published": "2026-11-29T15:48:55Z",
    "summary": "Seeking an Accounts Executive for Articleship in Mumbai. Develop skills in GST, TDS, Tally, and reconciliation. Apply now for this on-site role! Quick Summary Ajay S. Yadav & Associates is looking for an Accounts Executive to join their team in Mumbai for an Articleship. This on-site role offers practical experience in GST, TDS, Tally, bank reconciliation, and ledger maintenance. Ideal for graduates with 0-2 years of experience seeking to build their accounting career. Job Description - Practical knowledge of GST, TDS and Tally. - Handling Bank, Sales, Purchase, Payment, Receipt and Journal Entries."
-  },
-  {
-   "id": "198e390b0f897d2b",
-   "title": "Leave Encashment Exemption Can Be Claimed Through Section 154 Rectification: ITAT Delhi",
-   "link": "https://taxguru.in/income-tax/leave-encashment-exemption-claimed-section-154-rectification-itat-delhi.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-11-29T15:48:12Z",
-   "summary": "ITAT Delhi allows full leave encashment exemption to a retired Haryana Agricultural University employee through rectification under Section 154. Summary: The Income Tax Appellate Tribunal (ITAT), Delhi Bench ‘A’, comprising Vice President Mahavir Singh and Accountant Member S. Rifaur Rahman, held that a retired employee of Chaudhary Charan Singh Haryana Agricultural University (CCSHAU), Hisar, was entitled to claim full exemption of leave encashment under Section 10(10AA)(i) of the Income Tax Act, 1961, through a rectification application under Section 154 , even though the amount had originally been offered to tax and no revised return had been filed ."
-  },
-  {
-   "id": "49c59029fe424c49",
-   "title": "NFRA Barred From Passing Final Order Against EQCR Pending Hearing: Delhi HC",
-   "link": "https://taxguru.in/company-law/nfra-barred-passing-final-order-against-eqcr-pending-hearing-delhi-hc.html",
-   "source": "TaxGuru",
-   "category": "Accounting",
-   "published": "2026-11-29T15:43:51Z",
-   "summary": "Delhi HC permits NFRA proceedings against an EQCR to continue but restrains passing of a final order pending hearing of the jurisdictional challenge. Summary: The Delhi High Court, presided over by Justice Anish Dayal, granted interim protection to Chartered Accountant Charmi M. Shah by directing the National Financial Reporting Authority (NFRA) not to pass a final order against her until the next date of hearing, while permitting the disciplinary proceedings to continue. The petitioner challenged NFRA’s order dated 9 September 2025 rejecting her objection to its jurisdiction over an Engagement Quality Control Reviewer (EQCR) ."
-  },
-  {
-   "id": "a610202b25f3ed65",
-   "title": "NFRA Cannot Take Coercive Action Against EQCR Before Deciding Jurisdictional Objections: Delhi HC",
-   "link": "https://taxguru.in/company-law/nfra-cannot-coercive-action-against-eqcr-deciding-jurisdictional-objections-delhi-hc.html",
-   "source": "TaxGuru",
-   "category": "Accounting",
-   "published": "2026-11-29T15:42:34Z",
-   "summary": "Delhi HC directs NFRA to decide jurisdictional objections of an EQCR through a speaking order and bars coercive action until such decision. Summary: The Delhi High Court, presided over by Justice Prateek Jalan, disposed of a writ petition filed by CA Sharad Vasant challenging the National Financial Reporting Authority (NFRA) circular dated 26 June 2023 and a show cause notice dated 30 December 2024. The proceedings concerned the petitioner’s role as Engagement Quality Control Reviewer (EQCR) in the audit of the financial statements of Religare Finvest Limited for FY 2016-17."
   },
   {
    "id": "c4c76b0631cb0b48",
@@ -110,6 +119,15 @@
    "summary": "Bank of India has raised its overnight and one-month MCLR rates from 1 December, 2026. Borrowers with loans linked to these rates may face higher interest costs when their loans are reset. Other MCLR rates remain unchanged."
   },
   {
+   "id": "0010b58583814b2a",
+   "title": "TDS on Prepaid Distributor Discounts and Year-End Provisions: ITAT Chennai Rules in Favour of Vodafone Mobile Services Ltd.",
+   "link": "https://thetaxcorp.in/article/tds-on-prepaid-distributor-discounts-and-year-end-provisions-itat-chennai-rules",
+   "source": "TaxCorp AI",
+   "category": "Direct Tax",
+   "published": "2026-11-29T14:38:24Z",
+   "summary": ""
+  },
+  {
    "id": "ab1f7e55f8ccefd8",
    "title": "SC applies CBDT low-tax-effect circular in Addl. CIT Vs Tulip Star Hotels Ltd.: interest on subsidiary investment left to Delhi HC ruling",
    "link": "https://thetaxcorp.in/article/sc-applies-cbdt-low-tax-effect-circular-in-addl-cit-vs-tulip-star-hotels-ltd",
@@ -128,6 +146,15 @@
    "summary": ""
   },
   {
+   "id": "38d7bfe986c04e74",
+   "title": "Anti-Dumping Duty on PU-Laminated Fabrics: CESTAT Delhi Rules Coating and Lamination Are Distinct — Gee Tee Textiles Gets Full Relief",
+   "link": "https://thetaxcorp.in/article/anti-dumping-duty-on-pu-laminated-fabrics-cestat-delhi-rules-coating-and",
+   "source": "TaxCorp AI",
+   "category": "Indirect Tax",
+   "published": "2026-11-29T14:38:18Z",
+   "summary": ""
+  },
+  {
    "id": "228f1cbab165527f",
    "title": "Gold prices in Chandigarh today: 24K gold at ₹12,801 per gram, 22K at ₹11,734; check 18k price",
    "link": "https://www.livemint.com/money/gold-prices-in-chandigarh-today-24k-gold-at-12-801-per-gram-22k-at-11-734-check-18k-price-11795961178820.html",
@@ -135,33 +162,6 @@
    "category": "Business",
    "published": "2026-11-29T14:34:46Z",
    "summary": "Gold prices in Chandigarh remain unchanged on November 29 compared with the previous day, as the bullion market was closed for its weekly holiday. Gold prices in Punjab's capital, Chandigarh , on November 29, 2026, stand at ₹ 12,801.00 per gram for 24 karat gold (99.9% purity), ₹ 11,734.00 per gram for 22 karat gold (91.6% purity), and ₹ 9,601.00 per gram for 18 karat gold (75% purity). - 24-karat gold: With 99.9% purity, it is the purest form of gold but is relatively soft and less commonly used for making everyday jewellery."
-  },
-  {
-   "id": "36b6fd27c5461051",
-   "title": "UPI users subsidising credit card customers by up to Rs 29,400 crore: Study",
-   "link": "https://economictimes.indiatimes.com/news/economy/policy/upi-users-subsidising-credit-card-customers-by-up-to-rs-29400-crore-study/articleshow/136268862.cms",
-   "source": "Economic Times Economy",
-   "category": "Regulatory",
-   "published": "2026-11-29T14:08:06Z",
-   "summary": "A study by two researchers has questioned NPCI's authority to set merchant discount rates on UPI transactions, arguing that the RBI should regulate merchant-facing charges. It estimates that UPI and other non-credit-card users may have subsidised credit card customers by Rs 23,100-29,400 crore in FY26 through embedded merchant costs."
-  },
-  {
-   "id": "e79c96f67eba12b7",
-   "title": "RBI likely to hike repo rate by 50 bps in December, followed by extended pause: SBI Research",
-   "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-likely-to-hike-repo-rate-by-50-bps-in-december-followed-by-extended-pause-sbi-research/articleshow/136268531.cms",
-   "source": "Economic Times Economy",
-   "category": "Regulatory",
-   "published": "2026-11-29T13:37:25Z",
-   "summary": "SBI Research revised its earlier projection of a 25 bps rate hike to 50 bps ahead of the Monetary Policy Committee (MPC) meeting scheduled for December 2-4, 2026."
-  },
-  {
-   "id": "502bf488f2b8d520",
-   "title": "Assam, Chhattisgarh, Haryana, Gujarat weigh listing their power utilities",
-   "link": "https://www.business-standard.com/markets/ipo/assam-chhattisgarh-haryana-gujarat-weigh-listing-their-power-utilities-126112900600_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-11-29T13:32:43Z",
-   "summary": "The proposed listings come amid the Centre's push to improve the financial health of power utilities and reduce losses; Maharashtra's MSEDCL is eyeing a ₹9,500 crore IPO"
   },
   {
    "id": "65996279b42feb27",
@@ -274,6 +274,69 @@
  ],
  "breaking": [
   {
+   "id": "4c3fa09cdd16e329",
+   "title": "Building responsible credit markets: Balancing access and accountability",
+   "link": "https://www.business-standard.com/opinion/columns/building-responsible-credit-markets-balancing-access-and-accountability-126112900736_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-11-29T16:31:55Z",
+   "summary": "RBI's evolving conduct rules push NBFCs to look beyond compliance and assess product suitability, digital lending practices and customer outcomes"
+  },
+  {
+   "id": "194d9e558350a424",
+   "title": "Finance world resets for data privacy rules, faces DPDP compliance test",
+   "link": "https://www.business-standard.com/finance/news/finance-world-resets-for-data-privacy-rules-faces-dpdp-compliance-test-126112900760_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-11-29T16:16:52Z",
+   "summary": "The sector faces one of its toughest compliance tests as it gears up for the DPDP Act and related issues, reports Raghu Mohan"
+  },
+  {
+   "id": "2d444055171cd117",
+   "title": "Tata Steel board to meet on December 1 amid concerns over APL Apollo deal",
+   "link": "https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-11-29T16:09:34Z",
+   "summary": "Tata Steel's board will consider stakeholder feedback and evaluate measures to address concerns over corporate governance, valuations and the interests of minority shareholders"
+  },
+  {
+   "id": "324a963bd54f328b",
+   "title": "Tata Steel calls December 1 board meet to review APL Apollo deal feedback; SEBI extends deadline",
+   "link": "https://www.businesstoday.in/latest/corporate/story/tata-steel-calls-december-1-board-meet-to-review-apl-apollo-deal-feedback-sebi-extends-deadline-570165-2026-11-29",
+   "source": "Business Today",
+   "category": "Regulatory",
+   "published": "2026-11-29T16:05:15Z",
+   "summary": "In an exchange filing on November 29, Tata Steel said its management was evaluating ways to address feedback received from various stakeholders. “As a responsible corporate, we have been taking note of feedback that is coming our way from diverse set of stakeholders regarding the proposed transactions. Management of the Company is studying the feedback and evaluating ways to address the feedback received in a responsible manner,” Tata Steel said. The company added that further updates would be provided in accordance with regulatory disclosure requirements."
+  },
+  {
+   "id": "f913b990ce7186e3",
+   "title": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/article71754303.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-11-29T16:00:00Z",
+   "summary": "Poll: RBI likely to raise repo rate by 25 bps to 5.75% on Dec 4, with some favoring 50 bps amid inflation risks and data-driven tightening. A businessline poll of 11 bank economists found that nine expect a 25 bps increase, which would take the repo rate to 5.75 per cent, while two respondents see a more aggressive 50 bps hike. All economists surveyed also expect the MPC to retain its “calibrated tightening” stance, signalling that further policy action will remain data-dependent."
+  },
+  {
+   "id": "bf2f436d077d3883",
+   "title": "Big Change For Gold, Silver Traders: What SEBI’s Dec 1 Rule Means For Your Wallet",
+   "link": "https://www.ndtvprofit.com/markets/big-change-for-gold-silver-traders-what-sebi-s-dec-1-rule-means-for-your-wallet-12393383",
+   "source": "NDTV Profit",
+   "category": "Regulatory",
+   "published": "2026-11-29T15:56:42Z",
+   "summary": ""
+  },
+  {
+   "id": "d13c18d01d99cd66",
+   "title": "Not if, but by how much: Reserve Bank of India's rate-hike dilemma",
+   "link": "https://www.business-standard.com/opinion/columns/not-if-but-by-how-much-reserve-bank-of-india-s-rate-hike-dilemma-126112900742_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-11-29T15:42:47Z",
+   "summary": "Does the central bank need to get to the goalpost fast with a 50 bps rise? It probably will, even though the stance is calibrated tightening. The vote may not be unanimous"
+  },
+  {
    "id": "f642273ca3048120",
    "title": "RBI Likely To Raise Repo Rate By 50 BPS To 6% In December, Pause Through FY28: SBI Research",
    "link": "https://odishabytes.com/rbi-likely-to-raise-repo-rate-by-50-bps-to-6-in-december-pause-through-fy28-sbi-research/",
@@ -301,6 +364,24 @@
    "summary": ""
   },
   {
+   "id": "80bf52bd8cee0e0f",
+   "title": "RBI Mandates Uniform SOP for Urban Co-operative Banks to Handle Suspicious Accounts and Money Mule Activity",
+   "link": "https://thetaxcorp.in/article/rbi-mandates-uniform-sop-for-urban-co-operative-banks-to-handle-suspicious",
+   "source": "TaxCorp AI",
+   "category": "Regulatory",
+   "published": "2026-11-29T14:38:24Z",
+   "summary": ""
+  },
+  {
+   "id": "4a84b118307ed4b6",
+   "title": "Mastering the RBI 2026 KYC Amendment: Complete Guide to Debit Holds, Money Mule Accounts, and Payment Bank SOPs",
+   "link": "https://thetaxcorp.in/article/mastering-the-rbi-2026-kyc-amendment-complete-guide-to-debit-holds-money-mule",
+   "source": "TaxCorp AI",
+   "category": "Regulatory",
+   "published": "2026-11-29T14:38:23Z",
+   "summary": ""
+  },
+  {
    "id": "60f2d29437543adb",
    "title": "RBI issues uniform SOP for debit holds on highly suspicious Local Area Bank accounts from July 1, 2027",
    "link": "https://thetaxcorp.in/article/rbi-issues-uniform-sop-for-debit-holds-on-highly-suspicious-local-area-bank",
@@ -316,6 +397,24 @@
    "source": "TaxCorp AI",
    "category": "Regulatory",
    "published": "2026-11-29T14:38:16Z",
+   "summary": ""
+  },
+  {
+   "id": "915317332bd30825",
+   "title": "Comprehensive Analysis of RBI’s 2026 KYC Amendment: The New Standard Operating Procedure for Debit Holds in Small Finance Banks",
+   "link": "https://thetaxcorp.in/article/comprehensive-analysis-of-rbis-2026-kyc-amendment-the-new-standard-operating",
+   "source": "TaxCorp AI",
+   "category": "Regulatory",
+   "published": "2026-11-29T14:38:16Z",
+   "summary": ""
+  },
+  {
+   "id": "2deeb491ed746b6b",
+   "title": "RBI Overhauls KYC Framework for Regional Rural Banks: Comprehensive Guide to the New Debit Hold SOP and Anti-Money Mule Regulations",
+   "link": "https://thetaxcorp.in/article/rbi-overhauls-kyc-framework-for-regional-rural-banks-comprehensive-guide-to-the",
+   "source": "TaxCorp AI",
+   "category": "Regulatory",
+   "published": "2026-11-29T14:38:15Z",
    "summary": ""
   },
   {
@@ -337,6 +436,15 @@
    "summary": "British American Tobacco is set to fully exit the Indian hotel major through a block deal, with the offer floor price of ₹175 at a 5.2 per cent discount to Friday's close"
   },
   {
+   "id": "7fd8622f77a5dbc4",
+   "title": "RBI likely to hike repo rate by 50 bps in Dec, followed by extended pause: SBI Research",
+   "link": "https://www.rediff.com/news/commentary/2026/nov/29/rbi-likely-to-hike-repo-rate-by-50-bps-in-dec-followed-by-extended-pause-sbi-research/701757ce50125956fdf35558c1ba7434",
+   "source": "Rediff.com",
+   "category": "Regulatory",
+   "published": "2026-11-29T14:17:51Z",
+   "summary": "The Reserve Bank of India (RBI) is likely to raise the repo rate by 50 basis points (bps) in its upcoming December monetary policy meeting, followed by an extended pause throughout DMK President M K Stalin announced his party's support for the Centre's Delimitation Bill, stating there was \"no other option\" and prioritising Tamil Nadu's interests. This decision came after a meeting with INDIA bloc leaders who..."
+  },
+  {
    "id": "8eb2633c42b772c3",
    "title": "Agilent bets on India's shift to biologics to drive next phase of growth",
    "link": "https://www.business-standard.com/companies/news/agilent-bets-on-india-s-shift-to-biologics-to-drive-next-phase-of-growth-126112900619_1.html",
@@ -344,114 +452,6 @@
    "category": "Economy",
    "published": "2026-11-29T13:47:39Z",
    "summary": "The analytical technology major expects rising demand for advanced testing and quality-control systems as Indian drugmakers scale up biologics and biosimilars operations"
-  },
-  {
-   "id": "8261d5eb2d0fd684",
-   "title": "Undeclared foreign assets and income: Come clean by Dec 31 under FAST-DS",
-   "link": "https://www.business-standard.com/finance/personal-finance/undeclared-foreign-assets-and-income-come-clean-by-dec-31-under-fast-ds-126112900611_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-11-29T13:40:59Z",
-   "summary": "Check tax residency for relevant year, document fund source, and calculate what you owe before filing"
-  },
-  {
-   "id": "73e696859013e26c",
-   "title": "India aims to more than double installed power capacity to 1,297 GW by 2036",
-   "link": "https://www.business-standard.com/industry/news/india-aims-to-more-than-double-installed-power-capacity-to-1-297-gw-by-2036-126112900595_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-11-29T13:28:32Z",
-   "summary": "States will submit transmission capacity requirements and demand growth projections to the Centre within a month, with a 15-fold expansion in energy storage also envisaged"
-  },
-  {
-   "id": "e46ecc3695b14234",
-   "title": "RBI may go for 50 bps rate hike in December, says SBI Research",
-   "link": "https://www.moneycontrol.com/banking/rbi-may-go-for-50-bps-rate-hike-in-december-says-sbi-research-article-14091259.html",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-11-29T13:26:41Z",
-   "summary": "The report expects the RBI to raise its inflation forecasts for subsequent quarters in 2027. The Reserve Bank of India (RBI) is likely to raise the repo rate by 50 basis points (bps) at its upcoming December monetary policy meeting, followed by an extended pause throughout FY28, as inflation is expected to gradually move towards the central bank's target of 4 per cent, according to a report by SBI Research. SBI Research has revised its earlier projection of a 25 bps rate hike to 50 bps ahead of the Monetary Policy Committee (MPC) meeting scheduled for December 2-4, 2026."
-  },
-  {
-   "id": "98c37c3f25b29503",
-   "title": "Why RBI Should Set UPI Merchant Discount Rates, Says New Study",
-   "link": "https://www.rediff.com/money/report/rbi-should-determine-upi-mdr-study-questions-npci-authority/20261129.htm",
-   "source": "Rediff.com",
-   "category": "Regulatory",
-   "published": "2026-11-29T13:22:18Z",
-   "summary": "A new academic study by two researchers questions the National Payments Corporation of India's (NPCI) statutory authority to unilaterally determine merchant discount rates (MDR) on UPI transactions, advocating for the Reserve Bank of India (RBI) to take on this role. The study highlights how current MDR practices lead to cross-subsidisation, where UPI users effectively subsidise credit card users, and points out regulatory inconsistencies in surcharges and convenience fees. It recommends harmonising rules and allowing transparent, cost-capped surcharges on high-cost payment modes while protecting UPI and debit card users."
-  },
-  {
-   "id": "9caf59e7b0a97edd",
-   "title": "RBI December policy: Economists see up to 50 bps rate hike as inflation crosses 6%",
-   "link": "https://www.cnbctv18.com/economy/rbi-december-monetary-policy-repo-rate-hike-expectations-inflation-2026-20043827.htm/amp",
-   "source": "CNBC TV18",
-   "category": "Regulatory",
-   "published": "2026-11-29T13:20:24Z",
-   "summary": "The RBI may raise the repo rate by 25-50 basis points in December as retail inflation crosses 6%. SBI economists and Nomura expect a bigger hike, according to a PTI poll. The rate hike is expected to contain inflationary pressures and prevent spillover into broader price expectations, according to a PTI poll of 17 economists, treasury heads and fund managers. The RBI’s monetary policy committee is scheduled to meet from December 2 to December 4 to decide on the policy interest rate."
-  },
-  {
-   "id": "487eb1bb64747847",
-   "title": "Trading gold and silver? SEBI’s December 1 rule could change how much money you need",
-   "link": "https://www.livemint.com/money/trading-gold-and-silver-sebi-s-december-1-rule-could-change-how-much-money-you-need-11795953986469.html",
-   "source": "Livemint",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:43:49Z",
-   "summary": "SEBI’s revised commodity derivatives margin rules take effect on December 1, introducing minimum initial margins of 6%, 8% and 10% based on volatility. The Securities and Exchange Board of India (SEBI) is revising the margin framework for commodity derivatives trading from December 1, 2026, introducing different minimum initial margin requirements based on the volatility of commodities. Under the revised framework, the minimum initial margin will be 6% for low-volatility commodities, 8% for medium-volatility commodities and 10% for high-volatility commodities."
-  },
-  {
-   "id": "a5366f0d3b0ce500",
-   "title": "Jumbo rate hike of 50 basis points likely in December: SBI Research",
-   "link": "https://www.fortuneindia.com/amp/story/economy/jumbo-rate-hike-of-50-basis-points-likely-in-december-sbi-research/172895",
-   "source": "Fortune India",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:38:38Z",
-   "summary": "SBI Research expects repo rate to peak at 6%, followed by an extended pause SBI Research expects the Reserve Bank of India (RBI) to raise the benchmark policy rate, or repo rate, by 50 basis points in its upcoming December monetary policy review, taking it to 6%. “A jumbo 50 bps rate hike call for December policy by RBI now looks certain and a 25 bps rate hike is an outlier,” SBI Research said in a report dated November 29."
-  },
-  {
-   "id": "fab0f7a8251cf30c",
-   "title": "Odisha Secretariat Outplay RBI in 22nd Sachivalaya Cup League Clash",
-   "link": "https://pragativadi.com/odisha-secretariat-beat-rbi-in-22nd-sachivalaya-cup-cricket-tournament-2026/",
-   "source": "Pragativadi",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:37:31Z",
-   "summary": "Odisha Secretariat defeat RBI in the 22nd Sachivalaya Cup Cricket Tournament 2026 in Bhubaneswar behind Soumya Ranjan Samal’s 3/15 and Binod Mallik’s 50. by Yajati Rout November 29, 2026 in Twin City Reading Time: 1 min read ' data-icon-active-html=' '> 0 ' data-icon-active-html=' '> 0 0 14 VIEWS Odisha Secretariat registered a composed victory against the Reserve Bank of India (RBI) in a league encounter of the 22nd Sachivalaya Cup Cricket Tournament 2026, organised by the Odisha Secretariat Cricket Association."
-  },
-  {
-   "id": "c8f1f648cec624f6",
-   "title": "Week ahead: US jobs report, RBI decision, Huang hearing, Marvell earnings",
-   "link": "https://mlq.ai/news/week-ahead-us-jobs-report-rbi-decision-huang-hearing-marvell-earnings/",
-   "source": "MLQ.ai",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:36:36Z",
-   "summary": ""
-  },
-  {
-   "id": "9008682f924ac1eb",
-   "title": "SEBI streamlines KYC norms to ease client onboarding",
-   "link": "https://newsonair.gov.in/sebi-streamlines-kyc-norms-to-ease-client-onboarding/",
-   "source": "News On AIR",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:21:08Z",
-   "summary": ""
-  },
-  {
-   "id": "054eb3d7aa9099cb",
-   "title": "Foreign investors return to FAR bonds, invest ₹9,535 crore in November",
-   "link": "https://www.business-standard.com/markets/news/foreign-investors-return-to-far-bonds-invest-9-535-crore-in-november-126112900514_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-11-29T12:19:46Z",
-   "summary": "The rupee is set to log its strongest monthly performance of 2026 with a gain of over 2 per cent in November, while softer domestic bond yields have supported investor sentiment"
-  },
-  {
-   "id": "f8f032a94abc8805",
-   "title": "50 bps RBI rate hike certain amid 6% inflation: SBI Research; MPC member flags cost pressures Indian economy",
-   "link": "https://www.india.com/business/50-bps-rbi-rate-hike-certain-amid-6-inflation-sbi-research-mpc-member-flags-cost-pressures-indian-economy-faces-8549036/",
-   "source": "India.com",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:14:23Z",
-   "summary": "An SBI Research report projects a jumbo 50 bps repo rate hike by the RBI in December amid 6% inflation, while MPC member Dr. Saugata Bhattacharya flags input-cost pressures facing the Indian economy. New Delhi: A jumbo 50 basis points (bps) repo rate hike by the Reserve Bank of India (RBI) in its December monetary policy now looks certain, with a 25 bps hike emerging as an outlier amid inflation hitting 6 per cent, irrespective of strong Q2 GDP growth, according to an SBI Research report released on Sunday."
   }
  ],
  "trending": [
@@ -462,34 +462,16 @@
    "source": "Economic Times Markets",
    "category": "Regulatory",
    "published": "2026-11-29T09:34:44Z",
-   "summary": "Covered by 10 sources (Odisha Bytes, Deccan Chronicle, Rediff.com…). New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent — irrespective of the strong GDP growth in Q2 — a report by SBI Research said on Sunday."
+   "summary": "Covered by 9 sources (Odisha Bytes, Deccan Chronicle, Rediff.com…). New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent — irrespective of the strong GDP growth in Q2 — a report by SBI Research said on Sunday."
   },
   {
-   "id": "ba7f0d94379b5e3f",
-   "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
-   "link": "https://www.business-standard.com/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html",
+   "id": "2d444055171cd117",
+   "title": "Tata Steel board to meet on December 1 amid concerns over APL Apollo deal",
+   "link": "https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html",
    "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:01:05Z",
-   "summary": "Covered by 5 sources (CNBC TV18, India.com, Business Standard…). SBI joins Nomura in forecasting a 50 bps rate hike in December amid rising inflationary pressures, while Bank of Baroda continues to expect a 25 bps increase in the repo rate"
-  },
-  {
-   "id": "c4c76b0631cb0b48",
-   "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
-   "link": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html",
-   "source": "Mint Markets",
-   "category": "Direct Tax",
-   "published": "2026-11-29T15:15:00Z",
-   "summary": "Covered by 4 sources (Mint, Bloomberg, The Statesman…). Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran."
-  },
-  {
-   "id": "070b2cc3be46b15f",
-   "title": "SEBI weighs separate trading platform for pre-IPO shares",
-   "link": "https://www.thehindubusinessline.com/markets/sebi-weighs-separate-trading-platform-for-pre-ipo-shares/article71757396.ece",
-   "source": "BusinessLine Markets",
-   "category": "Regulatory",
-   "published": "2026-11-29T12:01:13Z",
-   "summary": "Covered by 4 sources (BusinessLine, The Straits Times, Kotak Neo…). SEBI eyeing a separate pre-IPO trading platform with stricter disclosures and investor protections, plus updated listing oversight and GMP cautions. The Securities and Exchange Board of India (SEBI) is considering setting up a separate trading platform for shares of companies preparing to launch initial public offerings (IPOs), in a move that could bring greater regulatory oversight to the largely unregulated pre-IPO market."
+   "category": "Business",
+   "published": "2026-11-29T16:09:34Z",
+   "summary": "Covered by 6 sources (Business Standard, Business Today, Mint…). Tata Steel's board will consider stakeholder feedback and evaluate measures to address concerns over corporate governance, valuations and the interests of minority shareholders"
   },
   {
    "id": "e8c97b3aaa6c7013",
@@ -510,31 +492,40 @@
    "summary": "Covered by 4 sources (NDTV Profit, bfsi.economictimes.indiatimes.com, Press Trust of India…). Trading activity of foreign investors, movement in crude oil prices, macroeconomic data announcements and the RBI's interest rate decision are the key factors to drive investors' sentiment this week, market analysts said. Indian equities snapped their four-week winning streak as weakness in banking stocks, rising crude prices and caution ahead of the Reserve Bank of India's monetary policy decision prompted investors to book profits. \"The RBI's Monetary Policy Committee meeting from December 2-4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4."
   },
   {
-   "id": "9b36761908c3ff53",
-   "title": "Inflation to rise again in India? Finance Ministry issues warning",
-   "link": "https://madhyamamonline.com/india/inflation-to-rise-again-in-india-finance-ministry-issues-warning-1576945",
-   "source": "Madhyamam",
-   "category": "Economy",
-   "published": "2026-11-29T06:59:18Z",
-   "summary": "Covered by 4 sources (Madhyamam, Startup Fortune, The New Indian Express…). New Delhi: India could face renewed inflationary pressures in the coming months as prolonged festive consumption, the onset of the wedding season and weather-related uncertainties threaten to push up... The assessment was included in the ministry's monthly economic review released on Saturday, following a rise in retail inflation to 6.09 per cent in October, its highest level in two years. The figure exceeded the Reserve Bank of India's upper tolerance limit of 6 per cent."
-  },
-  {
-   "id": "ecdf32254dc68842",
-   "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-   "link": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
-   "source": "Press Trust of India",
-   "category": "Markets",
-   "published": "2026-11-29T05:24:28Z",
-   "summary": "Covered by 4 sources (BusinessLine, Economic Times, Press Trust of India…). Foreign investors have made a strong comeback to Indian equities, pumping in a record Rs 1.54 lakh crore in November, marking the highest-ever monthly inflow, driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies. The record inflows follow back-to-back pullouts by Foreign Portfolio Investors (FPIs), who withdrew Rs 34,843 crore in October and Rs 35,861 crore in September, according to NSDL data."
-  },
-  {
-   "id": "3365ab9d77056ff0",
-   "title": "Sebi Extends Tata Steel’s APL Apollo Open Offer Disclosure Deadline To 8 December",
-   "link": "https://www.businessworld.in/article/sebi-extends-tata-steel-s-apl-apollo-open-offer-disclosure-deadline-to-8-december-635583",
-   "source": "BW Businessworld",
+   "id": "f913b990ce7186e3",
+   "title": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/article71754303.ece",
+   "source": "BusinessLine",
    "category": "Regulatory",
-   "published": "2026-11-29T05:06:38Z",
-   "summary": "Covered by 4 sources (BW Businessworld, TradingView, scanx.trade…). SEBI extends Tata Steel's deadline to publish the detailed public statement for its proposed 26 per cent open offer in APL Apollo Tubes to 8 December The Securities and Exchange Board of India (Sebi) has given Tata Steel an additional seven days to publish the detailed public statement for its proposed open offer to acquire up to 26 per cent of APL Apollo Tubes, extending the deadline to 8 December 2026."
+   "published": "2026-11-29T16:00:00Z",
+   "summary": "Covered by 3 sources (BusinessLine, The Financial Express, Rediff MoneyWiz). Poll: RBI likely to raise repo rate by 25 bps to 5.75% on Dec 4, with some favoring 50 bps amid inflation risks and data-driven tightening. A businessline poll of 11 bank economists found that nine expect a 25 bps increase, which would take the repo rate to 5.75 per cent, while two respondents see a more aggressive 50 bps hike. All economists surveyed also expect the MPC to retain its “calibrated tightening” stance, signalling that further policy action will remain data-dependent."
+  },
+  {
+   "id": "be20faa66f2ed52f",
+   "title": "Trading gold and silver? SEBI’s December 1 rule could change how much money you need",
+   "link": "https://www.livemint.com/money/trading-gold-and-silver-sebi-s-december-1-rule-could-change-how-much-money-you-need-11795953986469.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-11-29T12:43:49Z",
+   "summary": "Covered by 3 sources (NDTV Profit, Mint, Livemint). SEBI’s revised commodity derivatives margin rules take effect on December 1, introducing minimum initial margins of 6%, 8% and 10% based on volatility. The Securities and Exchange Board of India (SEBI) is revising the margin framework for commodity derivatives trading from December 1, 2026, introducing different minimum initial margin requirements based on the volatility of commodities. Under the revised framework, the minimum initial margin will be 6% for low-volatility commodities, 8% for medium-volatility commodities and 10% for high-volatility commodities."
+  },
+  {
+   "id": "070b2cc3be46b15f",
+   "title": "SEBI weighs separate trading platform for pre-IPO shares",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-weighs-separate-trading-platform-for-pre-ipo-shares/article71757396.ece",
+   "source": "BusinessLine Markets",
+   "category": "Regulatory",
+   "published": "2026-11-29T12:01:13Z",
+   "summary": "Covered by 3 sources (BusinessLine, The Straits Times, Kotak Neo). SEBI eyeing a separate pre-IPO trading platform with stricter disclosures and investor protections, plus updated listing oversight and GMP cautions. The Securities and Exchange Board of India (SEBI) is considering setting up a separate trading platform for shares of companies preparing to launch initial public offerings (IPOs), in a move that could bring greater regulatory oversight to the largely unregulated pre-IPO market."
+  },
+  {
+   "id": "ba7f0d94379b5e3f",
+   "title": "SBI raises December RBI rate hike forecast to 50 bps from 25 bps earlier",
+   "link": "https://www.business-standard.com/finance/news/sbi-raises-december-rbi-rate-hike-forecast-to-50-bps-from-25-bps-earlier-126112900501_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-11-29T12:01:05Z",
+   "summary": "Covered by 3 sources (CNBC TV18, Business Standard, Informist). SBI joins Nomura in forecasting a 50 bps rate hike in December amid rising inflationary pressures, while Bank of Baroda continues to expect a 25 bps increase in the repo rate"
   },
   {
    "id": "e3c2838d3f0e25ce",
@@ -544,6 +535,15 @@
    "category": "Regulatory",
    "published": "2026-11-29T11:50:35Z",
    "summary": "Covered by 3 sources (Deccan Chronicle, ChiniMandi, Swarajya). Inflation in the information and communication equipment category rose to 7.75 per cent in October from 4.94 per cent in September"
+  },
+  {
+   "id": "8f8bec45366850cf",
+   "title": "Volkswagen's $1.2 Billion India Tax Battle Just Got Bigger. Why The Government Is Rejecting Its Defence And Dragging Its Rivals Into The Picture",
+   "link": "https://www.inventiva.co.in/trends/volkswagens-1-2-billion-india-tax-battle-just-got-bigger-why-the-government-is-rejecting-its-defence-and-dragging-its-rivals-into-the-picture/",
+   "source": "Inventiva",
+   "category": "Business",
+   "published": "2026-11-29T10:09:28Z",
+   "summary": "Covered by 3 sources (Inventiva, Business Upturn, Reuters). India's battle with Volkswagen over an alleged $1.2 billion customs duty shortfall has taken a sharper turn, with tax authorities rejecting the German What began as a dispute over how car components enter the country has now expanded into a contentious argument over unequal treatment, import classifications and the government’s approach to foreign manufacturers. The dispute dates back to allegations that Volkswagen systematically underpaid customs duties on components imported for assembling its Audi, Skoda and Volkswagen vehicles in India."
   }
  ],
  "skipped_sources": []

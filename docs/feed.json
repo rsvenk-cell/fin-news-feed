@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:55:54Z",
+ "generated": "2026-11-29T11:53:16Z",
  "daily": [
   {
    "id": "4234d410362ecbaf",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-11-29T10:55:54Z",
+   "published": "2026-11-29T11:53:16Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-11-29T10:55:54Z",
+   "published": "2026-11-29T11:53:16Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
    "source": "SEBI",
    "category": "Markets",
-   "published": "2026-11-29T10:55:54Z",
+   "published": "2026-11-29T11:53:16Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,17 +34,71 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7169-of-2026_105981.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-11-29T10:55:54Z",
+   "published": "2026-11-29T11:53:16Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "59d58dec68e73632",
-   "title": "From Nvidia to gold, why this 25-year-old investor sees a $500 trillion wealth wipeout coming",
-   "link": "https://www.livemint.com/economy/from-nvidia-to-gold-why-this-25-year-old-investor-sees-a-500-trillion-wealth-wipeout-coming-11795948178292.html",
-   "source": "Mint Economy",
+   "id": "d66c754fb83b6016",
+   "title": "Bank of Baroda deducts ₹1.2 crore from retiree’s FDs; Bombay HC steps in get him ₹1.5 crore- Here’s what happened",
+   "link": "https://www.livemint.com/money/bank-of-baroda-deducts-1-2-crore-from-retiree-s-fds-bombay-hc-steps-in-get-him-1-5-crore-here-s-what-happened-11795951298954.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-11-29T11:43:34Z",
+   "summary": "The petitioner had initially approached the Reserve Bank of India's Ombudsman against the deductions. However, his complaint was closed in December 2023 on the grounds that it was not maintainable."
+  },
+  {
+   "id": "79c23c70a30c520f",
+   "title": "Why the proposed India-West Asia-Europe trade route remains difficult to realise",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
+   "source": "Economic Times Economy",
    "category": "Economy",
-   "published": "2026-11-29T10:48:33Z",
-   "summary": "An account of the fund's performance, excerpts of which were published by ZeroHedge, revealed that both its long and short positions contributed to the losses."
+   "published": "2026-11-29T11:41:15Z",
+   "summary": "The India-Middle East-Europe Economic Corridor remains strategically important amid ongoing regional conflicts and disrupted shipping routes. Experts emphasise the need for political accommodation between Israel and Arab nations to enhance the corridor's viability. Progress on key rail links in Saudi Arabia, Jordan, and Israel is essential for operational success. While not a direct replacement for the Suez Canal, IMEC could provide a faster alternative for specific trade goods."
+  },
+  {
+   "id": "60442536205a8b1c",
+   "title": "Nasdaq 23/5 trading: What it is? How it works? New schedule, 1-hour pause - what does it mean for Indian and US investor",
+   "link": "https://www.livemint.com/market/stock-market-news/nasdaq-23-5-trading-what-it-is-how-it-works-new-schedule-1-hour-pause-what-does-it-mean-for-indian-and-us-investor-11795948404645.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-11-29T11:35:51Z",
+   "summary": "Nasdaq 23/5 trading: Alongside the existing premarket and after-hours sessions, US stock markets will have just a one-hour daily trading break, between 8 pm and 9 pm ET."
+  },
+  {
+   "id": "b2316dde46b8aab7",
+   "title": "India’s diminishing strategic value to the US reflected in trade deal impasse: Shyam Saran",
+   "link": "https://www.thehindubusinessline.com/economy/indias-diminishing-strategic-value-to-the-us-reflected-in-trade-deal-impasse-shyam-saran/article71757367.ece",
+   "source": "BusinessLine Economy",
+   "category": "Economy",
+   "published": "2026-11-29T11:31:05Z",
+   "summary": "India’s economic growth trajectory in the early 2000s was an indication of it narrowing its gap with China, but since the global financial crisis, this changed"
+  },
+  {
+   "id": "fab8df18d7df31ac",
+   "title": "The food-fuel nexus: How war, El Niño and state price gaps complicate RBI’s rate call",
+   "link": "https://www.livemint.com/economy/rbi-mpc-inflation-regional-price-gaps-interest-rates-11795942098148.html",
+   "source": "Mint Economy",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:30:41Z",
+   "summary": "When the designated government panel meets in early-December to decide on increasing interest rates, its policy choices will also be complicated by regional patterns in prices."
+  },
+  {
+   "id": "5ea8165897e5215c",
+   "title": "Cash Transaction Limit: RBI New Money Transfer Rules 2026",
+   "link": "https://www.caclubindia.com/articles/cash-transaction-limit-rbi-new-money-transfer-rules-2026-56745.asp",
+   "source": "CAclubindia",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:28:23Z",
+   "summary": "RBI's Domestic Money Transfer Directions, 2026 prescribe cash transaction limits, including ₹10,000 per cash payout, ₹5,000 per cash deposit through BCs and ATMs, and ₹50,000 NEFT transfers at bank branches, along with enhanced KYC and authentication requirements. While the Directions have been presented as RBI's new Domestic Money Transfer framework, many of the transaction limits remain unchanged. The primary objective of the Directions is to consolidate existing instructions, strengthen customer protection measures and enhance operational safeguards."
+  },
+  {
+   "id": "75b9b9b3a8a85c8f",
+   "title": "Web of EU regulations to hurt small Indian exporters despite FTA: GTRI",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/web-of-eu-regulations-to-hurt-small-indian-exporters-despite-fta-gtri/articleshow/136265368.cms",
+   "source": "Economic Times Economy",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:27:32Z",
+   "summary": "The new EU regulations will impose significant compliance costs on small Indian exporters to adhere to sustainability standards. Various directives will demand rigorous documentation about product origins and emissions data from manufacturers. Additionally, small firms may struggle with the financial implications when fulfilling European orders under these regulations. The Global Trade Research Initiative emphasizes the need for coordinated support from the Indian government and industry associations."
   },
   {
    "id": "a4c93ec87e6e0fe1",
@@ -56,33 +110,6 @@
    "summary": "Volkswagen faces a $1.2 billion (nearly ₹10,000 crore) customs duty demand over alleged misclassification of imported car components. India claims the company split shipments to pay lower duties. Volkswagen is embroiled in one of India's biggest-ever import duty disputes, with tax authorities demanding $1.2 billion (nearly ₹ 10,000 crore) in alleged unpaid customs duties over the German automaker's import of car components for assembly in the country, Reuters reported. At the heart of the dispute is how Volkswagen classified imported components for its Audi, Skoda and Volkswagen models."
   },
   {
-   "id": "95e63502157f77a3",
-   "title": "India eases deepwater oil block bidding rules, extends deadline to attract global energy majors",
-   "link": "https://www.livemint.com/economy/india-eases-deepwater-oil-block-bidding-rules-extends-deadline-to-attract-global-energy-majors-11795948161685.html",
-   "source": "Mint Economy",
-   "category": "Business",
-   "published": "2026-11-29T10:39:28Z",
-   "summary": "India has relaxed financial and technical bidding conditions for 18 unsold deepwater and ultra-deepwater oil and gas blocks, hoping to attract global companies with specialised exploration and drilling expertise. The revised framework also extends the bidding deadline to December 17."
-  },
-  {
-   "id": "9f76c3b7068a8a01",
-   "title": "Uttar Pradesh first state to cross ₹3 lakh crore in tax revenue in FY27",
-   "link": "https://www.thehindubusinessline.com/economy/uttar-pradesh-first-state-to-cross-3-lakh-crore-in-tax-revenue-in-fy27/article71756780.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-11-29T10:28:23Z",
-   "summary": "Maharashtra and Karnataka follow; Haryana records highest growth at 23% y-o-y Apart from the share in the Centre’s collection of taxes based on the devolution formula, States’ tax mop-up comprises six components – Goods and Services Tax (SGST), Stamps and Registration, Land Revenue, Sales Tax, State Excise Duty, and other taxes and duties. Among these, SGST has the maximum share. All the eight States taken for this report have shown collection from GST increasing despite rate rationalisation and doing away with compensation."
-  },
-  {
-   "id": "f227bf16b6638b73",
-   "title": "Four states account for three-fourth of RE capacity additions in July-September 2026",
-   "link": "https://www.thehindubusinessline.com/economy/four-states-account-for-three-fourth-of-re-capacity-additions-in-july-september-2026/article71757317.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-11-29T10:13:20Z",
-   "summary": "Renewable capacity surged in Q3 2026, led by Gujarat, Rajasthan, Uttar Pradesh, and Karnataka, totaling 10.66 GW with rooftop solar growth and strong BESS/pipeline plans. India added roughly 10.66 gigawatt (GW) of solar and wind power capacity during the July-September 2026 period, which included 8.90 GW of solar power and 1.76 GW of wind power. Gujarat led the Q3 2026 additions with 3.97 GW capacity, exceeding the combined total of Rajasthan, Uttar Pradesh and Karnataka (3.90 GW). The state also accounted for 55 per cent of total wind installations during the quarter, it added."
-  },
-  {
    "id": "8f8bec45366850cf",
    "title": "Volkswagen's $1.2 Billion India Tax Battle Just Got Bigger. Why The Government Is Rejecting Its Defence And Dragging Its Rivals Into The Picture",
    "link": "https://www.inventiva.co.in/trends/volkswagens-1-2-billion-india-tax-battle-just-got-bigger-why-the-government-is-rejecting-its-defence-and-dragging-its-rivals-into-the-picture/",
@@ -90,24 +117,6 @@
    "category": "Business",
    "published": "2026-11-29T10:09:28Z",
    "summary": "India's battle with Volkswagen over an alleged $1.2 billion customs duty shortfall has taken a sharper turn, with tax authorities rejecting the German What began as a dispute over how car components enter the country has now expanded into a contentious argument over unequal treatment, import classifications and the government’s approach to foreign manufacturers. The dispute dates back to allegations that Volkswagen systematically underpaid customs duties on components imported for assembling its Audi, Skoda and Volkswagen vehicles in India."
-  },
-  {
-   "id": "331d8171177863b8",
-   "title": "SCSS vs Bank FD: Compare 8.2% returns with HDFC, ICICI and Axis Bank senior citizen FD rates for retirement income",
-   "link": "https://www.livemint.com/money/personal-finance/scss-vs-bank-fd-compare-8-2-returns-with-hdfc-icici-and-axis-bank-senior-citizen-fd-rates-for-retirement-income-11795945585212.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-11-29T10:07:33Z",
-   "summary": "SCSS offers 8.2% interest for October–December 2026, compared with 7.2% at HDFC and ICICI Bank and 7.35% at Axis Bank on five-year senior citizen FDs. Compare returns on ₹30 lakh and understand the investment differences."
-  },
-  {
-   "id": "e8c97b3aaa6c7013",
-   "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
-   "link": "https://www.livemint.com/market/stock-market-news/stock-market-next-week-rbi-mpc-to-us-job-data-top-5-factors-that-may-dictate-sensex-nifty-movement-check-list-11795943676211.html",
-   "source": "Mint Markets",
-   "category": "Regulatory",
-   "published": "2026-11-29T10:04:15Z",
-   "summary": "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities enter the coming week following a pause in the recent rally, with the market's ability to hold key support levels likely to determine the next directional move."
   },
   {
    "id": "6b636a66eeba2f16",
@@ -119,10 +128,10 @@
    "summary": "ITAT Hyderabad holds domestic roaming charges are not royalty and allows verification of payee tax compliance under the first proviso to Section 201(1). Summary: The Income Tax Appellate Tribunal (ITAT), Hyderabad Bench ‘B’, comprising Judicial Member S.S. Godara and Accountant Member L.P. Sahu, held that domestic auto-roaming charges paid by Vodafone Idea Limited to other telecom operators did not constitute royalty attracting deduction of tax at source under Section 194J of the Income Tax Act, 1961."
   },
   {
-   "id": "5709e359082e2b91",
+   "id": "0223cf7010d8034b",
    "title": "Telecom Interconnection Charges Not Taxable as Royalty Under India-Singapore DTAA: ITAT Bangalore",
    "link": "https://taxguru.in/income-tax/telecom-interconnection-charges-not-taxable-royalty-india-singapore-dtaa-itat-bangalore.html",
-   "source": "TaxGuru Income Tax",
+   "source": "TaxGuru",
    "category": "Direct Tax",
    "published": "2026-11-29T09:36:10Z",
    "summary": "ITAT Bangalore holds telecom interconnection charges are not royalty under the India-Singapore DTAA and are not taxable without an Indian PE. Summary: The Income Tax Appellate Tribunal (ITAT), Bangalore Bench, comprising Accountant Member Chandra Poojari and Judicial Member Beena Pillai, adjudicated three appeals filed by Telecom Italia Sparkle Singapore Pte. Ltd. against the orders of the Commissioner of Income Tax (Appeals) for Assessment Years 2009-10, 2010-11 and 2011-12."
@@ -137,37 +146,10 @@
    "summary": ""
   },
   {
-   "id": "33062f3d7e7260c8",
-   "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
-   "source": "Economic Times Markets",
-   "category": "Regulatory",
-   "published": "2026-11-29T09:34:44Z",
-   "summary": "New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent — irrespective of the strong GDP growth in Q2 — a report by SBI Research said on Sunday."
-  },
-  {
-   "id": "64874f7f1db14765",
-   "title": "ITAT Mumbai Quashes Vodafone Reassessment and Deletes Rs. 5,708 Crore Demerger Addition",
-   "link": "https://taxguru.in/income-tax/itat-mumbai-quashes-vodafone-reassessment-deletes-rs-5-708-crore-demerger-addition.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-11-29T09:33:36Z",
-   "summary": "ITAT Mumbai quashes Vodafone's reassessment for AY 2009-10 and deletes Rs. 5,708 crore addition arising from its telecom infrastructure demerger. The assessee filed its original return of income on 26 September 2009 declaring nil taxable income after setting off unabsorbed depreciation. The return was subsequently revised twice. The original scrutiny assessment was completed under Section 143(3) on 29 December 2011, determining total income of Rs. 261,27,32,035 under the normal provisions and book profits of Rs. 1,114,86,97,454 under Section 115JB ."
-  },
-  {
-   "id": "cac7506012314181",
-   "title": "Indian economy likely to have grown between 7.4-7.8% in July-September quarter",
-   "link": "https://www.thehindubusinessline.com/economy/indian-economy-likely-to-have-grown-between-74-78-in-july-september-quarter/article71756786.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-11-29T09:32:48Z",
-   "summary": "Indian economy may grow 7.4-7.8% in Q2 FY27, with SBI, ICRA, and Baroda predicting varied sectoral impacts and deflators. Indian economy is likely to have grown between 7.4 and 7.8 per cent during July-September quarter of FY27. Estimates by various researchers are higher than the projection by RBI, which expects growth to be 7.2 per cent in Q2. Growth rate in Q2 FY26 was 8.1 per cent, while it was 7.8 per cent in Q1 FY27. The government will formally release the data for Q2 on Monday."
-  },
-  {
-   "id": "03d42283139391f1",
+   "id": "fa249055c2aed466",
    "title": "ITAT Mumbai Grants Vodafone Relief on Distributor Discounts, Roaming Charges and ESOP Costs",
    "link": "https://taxguru.in/income-tax/itat-mumbai-grants-vodafone-relief-distributor-discounts-roaming-charges-esop-costs.html",
-   "source": "TaxGuru Income Tax",
+   "source": "TaxGuru",
    "category": "Direct Tax",
    "published": "2026-11-29T09:30:29Z",
    "summary": "ITAT Mumbai grants Vodafone relief on distributor discounts, roaming charges, ESOP costs, interest expenditure and Section 14A disallowance for AY 2009-10. Summary: The Income Tax Appellate Tribunal (ITAT), Mumbai Bench, comprising Judicial Member Vikas Awasthy and Accountant Member Gagan Goyal, adjudicated the cross-appeals filed by Vodafone Idea Limited (formerly known as Idea Cellular Limited) and the Revenue for Assessment Year 2009-10 against the order of the Commissioner of Income Tax (Appeals)-4, Mumbai, dated 14 March 2014. The assessee was engaged in providing cellular telecommunication services across various telecom circles and trading in mobile handsets and accessories."
@@ -180,6 +162,15 @@
    "category": "Direct Tax",
    "published": "2026-11-29T09:28:04Z",
    "summary": "Did you know that even if your employer has already deducted TDS, you may still be losing money by not filing your Income Tax Return (ITR)? Many taxpayers belie Whether you are a salaried employee, freelancer, business owner, investor, or senior citizen, filing an ITR can be an important part of managing your finances. Let's understand the major benefits of filing an ITR in India and why you should file your return on time."
+  },
+  {
+   "id": "0b59e3f2d9e858f3",
+   "title": "Roaming Charges Attract TDS Under Section 194J: Madras High Court",
+   "link": "https://taxguru.in/income-tax/roaming-charges-attract-tds-section-194j-madras-high-court.html",
+   "source": "TaxGuru",
+   "category": "Direct Tax",
+   "published": "2026-11-29T09:25:49Z",
+   "summary": "Madras HC holds roaming charges constitute fees for technical services under Section 194J and remands the matter to ITAT for fresh consideration. Summary: The Madras High Court, comprising Justice R. Mahadevan and Justice Mohammed Shaffiq, held that roaming charges paid by telecom operators to other service providers constitute fees for technical services under Section 194J of the Income Tax Act, 1961, considering the human intervention and technical expertise involved in providing uninterrupted roaming services. The Court set aside the common order passed by the Income Tax Appellate Tribunal (ITAT), Chennai, and remanded the matter for fresh consideration."
   },
   {
    "id": "7adcd6e503ec8aeb",
@@ -200,6 +191,24 @@
    "summary": "The ICAI holds letters to existing clients seeking continuation of audit assignment amounted to Professional Misconduct. The matter arose from a complaint filed by CA Rohan Agrawal against CA Shriyans Kumar Jain. The respondent and his firm had been serving as statutory auditors of Madhav College, PGV College and other educational institutions managed by Madhya Bharat Shiksha Samiti for several years. However, for the financial year 2018-19, CA Rohan Agrawal was appointed as the statutory auditor, replacing the respondent and his firm."
   },
   {
+   "id": "9e271f1a2b022b4c",
+   "title": "Fraudsters Create Fake Government Body to Siphon Rs 2.60 Crore in Income Tax Refunds Using 155 PAN Cards",
+   "link": "https://the420.in/fraudsters-create-fake-government-body-to-siphon-rs-2-60-crore-in-income-tax-refunds-using-155-pan-cards/",
+   "source": "The420",
+   "category": "Direct Tax",
+   "published": "2026-11-29T08:26:16Z",
+   "summary": ""
+  },
+  {
+   "id": "df56e428886dea39",
+   "title": "Why ITAT Agra cancelled ₹24,410 penalty on trader who overstated F&O loss by ₹40,688",
+   "link": "https://www.livemint.com/money/personal-finance/why-itat-agra-cancelled-24-410-penalty-on-trader-who-overstated-f-o-losses-by-40688-11795925242866.html",
+   "source": "Livemint",
+   "category": "Direct Tax",
+   "published": "2026-11-29T04:46:14Z",
+   "summary": "ITAT Agra has deleted a ₹24,410 income tax penalty on a trader who overstated F&O losses by ₹40,688. Here's why the tribunal treated the discrepancy as a calculation error and what F&O traders should learn. Do you know that a minor calculation mistake or omission of details while submitting Futures and Options (F&O) losses in an Income Tax Return (ITR) filing can result in a tax dispute? Not only that, but such a tax dispute can also come along with penalty proceedings."
+  },
+  {
    "id": "cabf199a71e5ba80",
    "title": "CBDT Notifies New Rule 288A and Form No. 180A for Claiming Income-tax Exemption by New Development Bank",
    "link": "https://a2ztaxcorp.net/cbdt-notifies-new-rule-288a-and-form-no-180a-for-claiming-income-tax-exemption-by-new-development-bank/",
@@ -207,15 +216,6 @@
    "category": "Direct Tax",
    "published": "2026-11-29T04:38:11Z",
    "summary": "The Central Board of Direct Taxes (CBDT), vide Notification No. 155/2026 dated November 27, 2026, bearing G.S.R. 1011(E), has notified the Income-tax (Ninth The Notification has been issued in exercise of the powers conferred under Section 533 read with Section 11 and Schedule VII [Table: Sl. No. 49] of the Income-tax Act, 2025 . The amended Rules shall come into force from the date of their publication in the Official Gazette, i.e., November 27, 2026."
-  },
-  {
-   "id": "a4c4323d36e5fe1e",
-   "title": "How A Fictitious Govt Body Was Used In Rs 2.6 Crore Tax Refund Fraud",
-   "link": "https://www.rediff.com/news/report/rs-26-crore-income-tax-refund-fraud-unearthed-in-kerala/20261129.htm",
-   "source": "Rediff.com",
-   "category": "Direct Tax",
-   "published": "2026-11-29T04:05:28Z",
-   "summary": "Kochi City Cyber Crime Police have registered a case concerning an alleged Rs 2.6-crore income tax refund fraud. The perpetrators reportedly fabricated TDS credits by creating a fictitious government institution, 'Director Skill Development for Rural Women Empowerment', to obtain official tax numbers. They then uploaded bogus TDS credits worth Rs 28.26 crore and claimed refunds for 16 PAN holders, defrauding the Income Tax Department of Rs 2.6 crore. A detailed probe is underway, with bank accounts and PAN cards under scrutiny."
   },
   {
    "id": "3074227f01f04b4c",
@@ -274,12 +274,66 @@
  ],
  "breaking": [
   {
+   "id": "0979b29a1066ff9b",
+   "title": "AI-driven chip shortage pushes up consumer electronics prices in India: Finance Ministry",
+   "link": "https://www.tribuneindia.com/news/business/ai-driven-chip-shortage-pushes-up-consumer-electronics-prices-in-india-finance-ministry/",
+   "source": "The Tribune",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:22:29Z",
+   "summary": "Global shortages of memory chips, driven by rising demand from artificial intelligence (AI) data centres, are pushing up consumer electronics prices in India, according to the Department of Economic Affairs' Monthly Economic Review for November 2026. Inflation in the information and communication equipment category, which includes smartphones, laptops, tablets, televisions and other electronic accessories, rose to 7.75 per cent in October from 4.94 per cent in September."
+  },
+  {
+   "id": "9d871d5ca08dba97",
+   "title": "RBI cuts banks' daily cash reserve floor back to 90% from Dec. 1",
+   "link": "https://mlq.ai/news/rbi-cuts-banks-daily-cash-reserve-floor-back-to-90-from-dec-1/",
+   "source": "MLQ.ai",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:21:25Z",
+   "summary": ""
+  },
+  {
+   "id": "daa616376be53cc1",
+   "title": "Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike",
+   "link": "https://m.economictimes.com/news/economy/policy/experts-poll-majority-feels-rbi-to-tighten-repo-by-25-bps-some-expect-50-bps-hike/articleshow/136265066.cms",
+   "source": "The Economic Times",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:09:40Z",
+   "summary": "The Reserve Bank of India is anticipated to announce a 25 basis points increase in the repo rate. This decision is expected to be made during the monetary policy review from December 2 to December 4. Economists predict that inflationary pressures will lead the RBI to maintain a hawkish approach. In addition, upward revisions to inflation and GDP growth forecasts are likely to occur."
+  },
+  {
+   "id": "dd1bdd6514c7c758",
+   "title": "Stock Markets This Week: Trading Activity Of Foreign Investors, Oil, RBI Policy To Be Key Drivers",
+   "link": "https://www.ndtvprofit.com/markets/stock-markets-this-week-trading-activity-of-foreign-investors-oil-rbi-policy-to-be-key-drivers-12392331",
+   "source": "NDTV Profit",
+   "category": "Regulatory",
+   "published": "2026-11-29T11:02:29Z",
+   "summary": ""
+  },
+  {
+   "id": "59afb566e079db39",
+   "title": "India's Q2 GDP Growth Likely Topped RBI Forecast, Estimates Show",
+   "link": "https://www.industryodisha.com/india/india-s-q2-gdp-growth-likely-topped-rbi-forecast-estimates-show",
+   "source": "Industry Odisha",
+   "category": "Regulatory",
+   "published": "2026-11-29T10:58:14Z",
+   "summary": "India Q2 GDP growth is estimated at 7.4–7.8%, exceeding the RBI's 7.2% forecast, as SBI, ICRA and Bank of Baroda release projections. Industry Odisha Bureau, Nov 29: India's economy likely grew between 7.4% and 7.8% in the July to September quarter. Estimates from SBI, ICRA and Bank of Baroda all exceed the RBI's 7.2% projection. The government will release official second quarter GDP data for FY27 on Monday, 30 November. Most estimates suggest growth eased slightly from the previous quarter. Growth stood at 7.8% in the April to June quarter."
+  },
+  {
+   "id": "ad596309996dab6e",
+   "title": "Syria’s Finance Ministry denies new salary increase",
+   "link": "https://hawarnews.com/en/syrias-finance-ministry-denies-new-salary-increase",
+   "source": "ANHA",
+   "category": "Regulatory",
+   "published": "2026-11-29T10:55:59Z",
+   "summary": "The Finance Ministry denied reports circulating about salaries, the 2026 budget, and Saudi loans, confirming that the estimated budget deficit stands at $1.8 billion and that tax reforms remain under discussion. Syria’s Finance Ministry denies new salary increase 29 people injured in traffic accident of tourist bus carrying Jordanians in Damascus countryside Will al-Zaydi's policies spark Arab-Kurdish tensions in Iraq?"
+  },
+  {
    "id": "053482b4871c394e",
    "title": "RBI Introduces New ATM Rules, Caps Charges at ₹23 Per Extra Transaction",
    "link": "https://english.gujaratsamachar.com/news/national/rbi-introduces-new-atm-rules-caps-charges-at-rs-23-per-extra-transaction-99014172399",
    "source": "Gujarat Samachar",
    "category": "Regulatory",
-   "published": "2026-11-29T10:50:29Z",
+   "published": "2026-11-29T10:49:42Z",
    "summary": "RBI revises ATM cash withdrawal rules for transparency. After free limits, banks can charge ₹23 per extra transaction. Metro users get 3 free other-bank ATM transactions, non-metro 5, and own-bank 5. Failed transactions due to technical issues are free. PoS cash withdrawals up to ₹2000 per transaction are also available."
   },
   {
@@ -328,6 +382,15 @@
    "summary": "Daijiworld Media Network - New Delhi New Delhi, Nov 29: A sharp 50-basis-point (bps) interest rate hike by the Reserve Bank of India (RBI) in its December monetary policy review now appears increasingly likely, while a smaller 25-bps hike is considered an outlier amid inflation touching 6 per cent, despite strong GDP ....."
   },
   {
+   "id": "460896fb1ef5d933",
+   "title": "JSW Dulux Penalised Rs 5.8 Lakh For Sebi Board Norms Violation",
+   "link": "https://www.businessworld.in/article/jsw-dulux-penalised-rs-5-8-lakh-for-sebi-board-norms-violation-635744",
+   "source": "BW Businessworld",
+   "category": "Regulatory",
+   "published": "2026-11-29T10:30:05Z",
+   "summary": "JSW Dulux faces Rs 5.8 lakh in fines from BSE and NSE over alleged violations of Sebi's board composition norms. JSW Dulux, formerly Akzo Nobel India, has been penalised Rs 5.8 lakh by the BSE and the National Stock Exchange (NSE) for allegedly failing to maintain the board of directors in accordance with Sebi's prescribed corporate governance norms. The company said in a regulatory filing that both exchanges had imposed a fine of Rs 2.9 lakh each."
+  },
+  {
    "id": "22da5b2c3665ffa0",
    "title": "NTPC plans 4.8 GW new thermal capacity across four states to meet demand",
    "link": "https://www.business-standard.com/companies/news/ntpc-plans-4-8-gw-new-thermal-capacity-across-four-states-to-meet-demand-126112900363_1.html",
@@ -355,13 +418,22 @@
    "summary": "Hindustan Copper Ltd (HCL) Chairman and Managing Director Anupam Misra on Sunday said the state-run miner aims to triple its production from 40 lakh tonnes to 120 lakh tonnes over the next three years to boost mineral security and cut imports. Addressing a gathering on the company's foundation day here, Misra said the company remains optimistic about achieving the target, despite the scale of the challenge. Noting HCL's presence at Khetri in Rajasthan, Malanjkhand in Madhya Pradesh, Ghatsila in Jharkhand, and in Gujarat and Maharashtra, Misra said copper is vital for artificial intelligence, semiconductors, electric vehicles, aerospace and defence."
   },
   {
+   "id": "ffc4e64b7bc63071",
+   "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-market-next-week-rbi-mpc-to-us-job-data-top-5-factors-that-may-dictate-sensex-nifty-movement-check-list-11795943676211.html",
+   "source": "Livemint",
+   "category": "Regulatory",
+   "published": "2026-11-29T10:04:15Z",
+   "summary": "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities enter the coming week following a pause in the recent rally, with the market's ability to hold key support levels likely to determine the next directional move."
+  },
+  {
    "id": "50d7a5aeebf54c51",
    "title": "RBI rate decision, crude oil prices among key factors to watch in stock market this week",
    "link": "https://www.moneycontrol.com/news/business/markets/rbi-policy-decision-crude-oil-prices-and-fpi-flows-to-guide-stock-market-this-week-14091193.html",
    "source": "Moneycontrol.com",
    "category": "Regulatory",
    "published": "2026-11-29T10:00:13Z",
-   "summary": "Foreign investors recorded their highest-ever monthly investment in Indian equities in November, pumping in Rs 1.54 lakh crore. Discover the latest Business News , Sensex , and Nifty updates. Obtain Personal Finance insights, tax queries, and expert opinions on Moneycontrol or download the Moneycontrol App to stay updated!"
+   "summary": "Foreign investors recorded their highest-ever monthly investment in Indian equities in November, pumping in Rs 1.54 lakh crore. Indian stock markets are likely to remain focused on foreign investor activity, crude oil price movements, key economic data releases and the Reserve Bank of India's (RBI) interest rate decision this week, as investors assess domestic and global developments for further market direction, analysts said to news agency PTI. Indian equities snapped their four-week winning streak last week, as weakness in banking stocks, rising crude oil prices and caution ahead of the RBI's monetary policy decision prompted investors to book profits."
   },
   {
    "id": "d217d24c7837fa1f",
@@ -380,98 +452,26 @@
    "category": "Regulatory",
    "published": "2026-11-29T09:47:01Z",
    "summary": "The report questions NPCI’s authority to set merchant facing MDR, arguing that merchants are customers of system participants, not participants themselves, reports Saurabh Shukla. 5 Min Read New Delhi: India’s digital payment system UPI needs a transparent and legally robust framework for merchant charges and the Reserve Bank of India (RBI) should take the lead in setting the charges. Debit cards later gained popularity in developed economies from the mid-1980s and expanded in India during the 2000s and 2010s, supported by the growth of point of sale terminals, e-commerce and the launch of RuPay debit cards in 2012-13."
-  },
-  {
-   "id": "f966a1c7aedb55a3",
-   "title": "Israeli forces kill Palestinian man in West Bank, Gaza strike kills one",
-   "link": "https://www.business-standard.com/world-news/israeli-forces-kill-palestinian-man-in-west-bank-gaza-strike-kills-one-126112900315_1.html",
-   "source": "Press Trust of India",
-   "category": "Business",
-   "published": "2026-11-29T09:42:29Z",
-   "summary": "Israeli forces shot and killed a man in the occupied West Bank. The military claimed he tried to grab a soldier's weapon and that another soldier was injured in the clash. And in Gaza, Israel's near-daily strikes continued Sunday, killing one person and injuring others. Here is the latest news from the Middle East on Sunday. Read our full coverage here. Israeli forces shot dead a Palestinian man in the West Bank ---------------------------------------------------------------- Israeli forces shot and killed a Palestinian man, Hikmat Mohammed Faraj, 62, in the village of Madama in the occupied West Bank on Saturday, the Palestinian Health…"
-  },
-  {
-   "id": "39b874767d9abaae",
-   "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
-   "link": "https://www.business-standard.com/markets/news/foreign-investors-crude-oil-rbi-policy-likely-to-drive-market-this-week-126112900317_1.html",
-   "source": "Press Trust of India",
-   "category": "Regulatory",
-   "published": "2026-11-29T09:22:53Z",
-   "summary": "Trading activity of foreign investors, movement in crude oil prices, macroeconomic data announcements and the RBI's interest rate decision are the key factors to drive investors' sentiment this week, market analysts said. Indian equities snapped their four-week winning streak as weakness in banking stocks, rising crude prices and caution ahead of the Reserve Bank of India's monetary policy decision prompted investors to book profits. \"The RBI's Monetary Policy Committee meeting from December 2-4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4."
-  },
-  {
-   "id": "eece5b4d563c0b2b",
-   "title": "France's election rules limit funding options for presidential candidates",
-   "link": "https://www.business-standard.com/world-news/france-s-election-rules-limit-funding-options-for-presidential-candidates-126112900286_1.html",
-   "source": "Press Trust of India",
-   "category": "Business",
-   "published": "2026-11-29T09:19:40Z",
-   "summary": "There are no Elon Musk-like billionaire bankrollers in the race to succeed Emmanuel Macron as president of France. Campaign-financing rules that govern French elections are far more restrictive than those in the United States and largely exclude private money. Violators can face prison. Former President Nicolas Sarkozy is awaiting an appeals court verdict on Monday in one of several cases involving his campaign spending in 2007 and 2012. Sarkozy was sentenced to five years in prison for his role in a scheme to obtain funding from the government of then Libyan leader Moammar Gadhafi."
-  },
-  {
-   "id": "f9551d6b2bfc5c01",
-   "title": "Cement makers expect growth to accelerate in H2 led by infra, housing push",
-   "link": "https://www.business-standard.com/industry/news/cement-makers-expect-growth-to-accelerate-in-h2-led-by-infra-housing-push-126112900288_1.html",
-   "source": "Press Trust of India",
-   "category": "Economy",
-   "published": "2026-11-29T09:18:27Z",
-   "summary": "Leading cement manufacturers expect higher growth and improved margins in the second half of this financial year, supported by a pickup in construction activity, infrastructure spending and urban housing. Cement makers such as UltraTech Cement, Ambuja Cements, Shree Cement, and Dalmia Bharat posted sales growth in Q2 FY27 and expect demand to pick up further in H2 FY27 as they are betting on improved sales realisations to help offset elevated fuel and logistics costs. In their post-earnings calls, top leadership of listed cement makers expect industry demand to grow around 7-8 per cent in H2."
-  },
-  {
-   "id": "145ba8366b58a02c",
-   "title": "RBI policy, GDP data, crude oil: What will drive markets this week?",
-   "link": "https://english.mathrubhumi.com/news/money/stock-market-outlook-rbi-policy-fpi-flows-crude-oil-pti89wopvxd",
-   "source": "Mathrubhumi English",
-   "category": "Regulatory",
-   "published": "2026-11-29T09:11:55Z",
-   "summary": "Foreign investor activity, crude oil prices, and the RBI's upcoming monetary policy decision will be key drivers for Indian equity markets this week, analysts said. Indian equities snapped their four-week winning streak as weakness in banking stocks, rising crude prices and caution ahead of the Reserve Bank of India's monetary policy decision prompted investors to book profits. \"The RBI's Monetary Policy Committee meeting from December 2-4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4. Domestic economic releases will also remain in focus, particularly GDP growth and October industrial production."
-  },
-  {
-   "id": "4a5a5fbd10a28a46",
-   "title": "Vedanta Resources profit jumps four fold to $2,139 mn in Apr-Sep period",
-   "link": "https://www.business-standard.com/companies/news/vedanta-resources-profit-jumps-four-fold-to-2-139-mn-in-apr-sep-period-126112900293_1.html",
-   "source": "Press Trust of India",
-   "category": "Business",
-   "published": "2026-11-29T09:10:19Z",
-   "summary": "Vedanta Resources has reported a nearly four-fold jump in profit to USD 2,139 million for the first half of the current financial year, driven by higher production volumes and improved operational efficiencies. The company had reported profit of USD 559 million in the first half of the previous fiscal year. The company said its revenue rose to USD 12,294 million in the April-September period of this financial year, from over USD 9,367 million in the first half of the previous fiscal year."
-  },
-  {
-   "id": "de78dce83c86db5b",
-   "title": "Tata Sons listing, leadership dispute and Article 121: What’s at stake at the November 30 board meeting?",
-   "link": "https://www.thestatesman.com/business/tata-sons-board-meeting-on-november-30-chandrasekaran-reappointment-row-ipo-and-rbi-compliance-1503668403.html",
-   "source": "The Statesman",
-   "category": "Regulatory",
-   "published": "2026-11-29T09:08:00Z",
-   "summary": "Tata Sons' board meets on November 30 to discuss RBI compliance and a potential listing amid a legal challenge to N Chandrasekaran's reappointment. Tata Sons has to respond to an RBI communication by December 11, while the Bombay High Court will next hear the interim applications on January 21, 2027. The Tata Sons board will meet on Monday to consider regulatory compliance and discuss matters concerning a potential public offering, even as a legal challenge to Executive Chairman N Chandrasekaran’s reappointment remains pending before the Bombay High Court."
-  },
-  {
-   "id": "96f5c0c6d3e84c90",
-   "title": "Indian Markets: RBI Policy, FIIs, Oil Prices Key Drivers",
-   "link": "https://money.rediff.com/news/market/indian-markets-rbi-policy-fiis-oil-prices-key-drivers/58982520261129",
-   "source": "Rediff MoneyWiz",
-   "category": "Regulatory",
-   "published": "2026-11-29T09:03:58Z",
-   "summary": "Analysts predict Indian market sentiment will be driven by RBI's policy, foreign investor activity, crude oil prices, and key macroeconomic data this week."
   }
  ],
  "trending": [
   {
-   "id": "f8fb31c026c344f2",
-   "title": "Economy to sustain growth momentum in Dec quarter, but near-term inflation risks persist: finance ministry review",
-   "link": "https://www.livemint.com/economy/india-economy-growth-momentum-december-quarter-near-term-inflation-risks-continue-finance-ministry-review-11795858066819.html",
-   "source": "Mint Economy",
+   "id": "754ec8d2b0c0ddd4",
+   "title": "Wedding season, festive demand may push retail inflation higher, Finance Ministry warns",
+   "link": "https://english.mathrubhumi.com/news/money/india-retail-inflation-wedding-season-festive-demand-s53p85po",
+   "source": "Mathrubhumi English",
    "category": "Economy",
-   "published": "2026-11-28T11:05:45Z",
-   "summary": "Covered by 11 sources (Mathrubhumi English, Madhyamam, Startup Fortune…). The Union finance ministry reported firm Indian business activity, rising industrial output, and resilient domestic demand. Weather changes, oil-market volatility, and global trade uncertainty could fuel inflation, however. Strong reserves and capital inflows provide buffers."
+   "published": "2026-11-29T08:34:02Z",
+   "summary": "Covered by 7 sources (Mathrubhumi English, Madhyamam, Startup Fortune…). Retail inflation may rise in the coming months as festive and wedding-season demand pushes food and non-food prices higher, the Finance Ministry warned. The Monthly Economic Review (MER) for November said the domestic economic activity is expected to sustain its momentum into the December quarter of the current fiscal year, with high-frequency indicators pointing to continued expansion across goods movement, tax collections, energy consumption and freight."
   },
   {
-   "id": "39b874767d9abaae",
-   "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
-   "link": "https://www.business-standard.com/markets/news/foreign-investors-crude-oil-rbi-policy-likely-to-drive-market-this-week-126112900317_1.html",
-   "source": "Press Trust of India",
+   "id": "e8c97b3aaa6c7013",
+   "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
+   "link": "https://www.livemint.com/market/stock-market-news/stock-market-next-week-rbi-mpc-to-us-job-data-top-5-factors-that-may-dictate-sensex-nifty-movement-check-list-11795943676211.html",
+   "source": "Mint Markets",
    "category": "Regulatory",
-   "published": "2026-11-29T09:22:53Z",
-   "summary": "Covered by 8 sources (The Times of India, Mint, Livemint…). Trading activity of foreign investors, movement in crude oil prices, macroeconomic data announcements and the RBI's interest rate decision are the key factors to drive investors' sentiment this week, market analysts said. Indian equities snapped their four-week winning streak as weakness in banking stocks, rising crude prices and caution ahead of the Reserve Bank of India's monetary policy decision prompted investors to book profits. \"The RBI's Monetary Policy Committee meeting from December 2-4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4."
+   "published": "2026-11-29T10:04:15Z",
+   "summary": "Covered by 6 sources (The Times of India, Mint, Livemint…). Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities enter the coming week following a pause in the recent rally, with the market's ability to hold key support levels likely to determine the next directional move."
   },
   {
    "id": "09fe011957371c88",
@@ -510,6 +510,15 @@
    "summary": "Covered by 4 sources (Daijiworld, Economic Times, tennews.in…). New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent — irrespective of the strong GDP growth in Q2 — a report by SBI Research said on Sunday."
   },
   {
+   "id": "ecdf32254dc68842",
+   "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+   "link": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
+   "source": "Press Trust of India",
+   "category": "Markets",
+   "published": "2026-11-29T05:24:28Z",
+   "summary": "Covered by 4 sources (BusinessLine, Economic Times, Press Trust of India…). Foreign investors have made a strong comeback to Indian equities, pumping in a record Rs 1.54 lakh crore in November, marking the highest-ever monthly inflow, driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies. The record inflows follow back-to-back pullouts by Foreign Portfolio Investors (FPIs), who withdrew Rs 34,843 crore in October and Rs 35,861 crore in September, according to NSDL data."
+  },
+  {
    "id": "e4925e79bc02275a",
    "title": "Sebi weighs separate trading platform for shares of companies eyeing IPOs",
    "link": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html",
@@ -519,6 +528,15 @@
    "summary": "Covered by 4 sources (The Straits Times, Reuters, Bloomberg…). The platform would be limited to shares of companies preparing for an IPO and wouldn't extend to other unlisted companies, Sebi chariman said"
   },
   {
+   "id": "39b874767d9abaae",
+   "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
+   "link": "https://www.business-standard.com/markets/news/foreign-investors-crude-oil-rbi-policy-likely-to-drive-market-this-week-126112900317_1.html",
+   "source": "Press Trust of India",
+   "category": "Regulatory",
+   "published": "2026-11-29T09:22:53Z",
+   "summary": "Covered by 3 sources (NDTV Profit, Press Trust of India, Business Standard). Trading activity of foreign investors, movement in crude oil prices, macroeconomic data announcements and the RBI's interest rate decision are the key factors to drive investors' sentiment this week, market analysts said. Indian equities snapped their four-week winning streak as weakness in banking stocks, rising crude prices and caution ahead of the Reserve Bank of India's monetary policy decision prompted investors to book profits. \"The RBI's Monetary Policy Committee meeting from December 2-4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4."
+  },
+  {
    "id": "bdd77d7e6b9570b3",
    "title": "December 2026: 6 money changes to track, from credit card charges and digital KYC to RBI policy and pensions",
    "link": "https://www.livemint.com/money/personal-finance/december-2026-6-money-changes-to-track-from-credit-card-charges-and-digital-kyc-to-rbi-policy-and-pensions-11795940785993.html",
@@ -526,38 +544,12 @@
    "category": "Regulatory",
    "published": "2026-11-29T09:00:15Z",
    "summary": "Covered by 3 sources (Mint, Livemint, ETV Bharat). December 2026 brings six important financial updates covering SBI credit card charges, SEBI commodity margins, overseas investor KYC, Aadhaar fee waivers, pension deadlines and the RBI monetary policy decision."
-  },
-  {
-   "id": "cf1a48572b2cf8ce",
-   "title": "Gold price crash puts ₹23 trillion loan market under RBI scanner: What’s worrying the regulator",
-   "link": "https://www.livemint.com/economy/gold-price-crash-puts-23-trillion-loan-market-under-rbi-scanner-what-s-worrying-the-regulator-11795930723418.html",
-   "source": "Mint Economy",
-   "category": "Regulatory",
-   "published": "2026-11-29T05:57:20Z",
-   "summary": "Covered by 3 sources (Mint, Livemint, The Times of India). The RBI is stepping up scrutiny of gold lenders as falling bullion prices weaken collateral and raise concerns about repayment stress. IIFL Finance and Bajaj Finance have reported higher stress in gold-loan portfolios, while lenders face checks on asset quality and lending limits."
-  },
-  {
-   "id": "ecdf32254dc68842",
-   "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-   "link": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
-   "source": "Press Trust of India",
-   "category": "Markets",
-   "published": "2026-11-29T05:24:28Z",
-   "summary": "Covered by 3 sources (BusinessLine, Economic Times, Press Trust of India). Foreign investors have made a strong comeback to Indian equities, pumping in a record Rs 1.54 lakh crore in November, marking the highest-ever monthly inflow, driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies. The record inflows follow back-to-back pullouts by Foreign Portfolio Investors (FPIs), who withdrew Rs 34,843 crore in October and Rs 35,861 crore in September, according to NSDL data."
-  },
-  {
-   "id": "979f22fc749cda2b",
-   "title": "22K Gold Price India November 2026",
-   "link": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-29-november-city-wise-retail-rates-bangalore-chennai-delhi-mumbai-kolkata-11795922965315.html",
-   "source": "Livemint",
-   "category": "Business",
-   "published": "2026-11-29T09:50:00Z",
-   "summary": "About 1000+ searches in India. Gold, silver prices today, 29 November: Check retail rates of 24K, 22K, 18K gold, 999 silver—Chennai, Mumbai, Bangalore."
   }
  ],
  "skipped_sources": [
-  "Moneycontrol Business (ParseError: mismatched tag: line 18, column 5)",
-  "Moneycontrol Economy (ParseError: mismatched tag: line 18, column 5)",
-  "Moneycontrol Latest (ParseError: mismatched tag: line 18, column 5)"
+  "TaxGuru Income Tax (HTTPError: HTTP Error 415: Unsupported Media Type)",
+  "TaxGuru GST (HTTPError: HTTP Error 415: Unsupported Media Type)",
+  "TaxGuru Company Law (HTTPError: HTTP Error 415: Unsupported Media Type)",
+  "TaxGuru Accounts & Audit (HTTPError: HTTP Error 415: Unsupported Media Type)"
  ]
 }

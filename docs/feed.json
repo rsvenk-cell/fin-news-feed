@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:17:33Z",
+ "generated": "2026-12-01T17:59:53Z",
  "daily": [
   {
    "id": "8edcc6c009ac0c0b",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-raja-p-defaulter-pan-bkdpr6611l-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7704-of-2024_106029.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-01T15:17:33Z",
+   "published": "2026-12-01T17:59:53Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7704-of-2024-issued-to-raja-p-in-the-matter-of-arvind-remedies-ltd-_106025.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-01T15:17:33Z",
+   "published": "2026-12-01T17:59:53Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-augusta-investments-i-pte-ltd-marina-iv-lp-and-marina-v-holdings-lp_106021.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-01T15:17:33Z",
+   "published": "2026-12-01T17:59:53Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,17 +34,116 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/shri-santosh-kumar-shukla-takes-charge-as-executive-director-sebi_106020.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-01T15:17:33Z",
+   "published": "2026-12-01T17:59:53Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "667bf4f77efb16c0",
-   "title": "India’s Q2FY27 CAD narrows a tad to 2% of GDP",
-   "link": "https://www.thehindubusinessline.com/economy/indias-q2fy27-cad-narrows-a-tad-to-2-of-gdp/article71765979.ece",
-   "source": "BusinessLine Economy",
+   "id": "9564d90fa7c1e860",
+   "title": "ITAT Surat Upholds Rs. 50 Lakh Political Donation Disallowance Under Section 80GGC",
+   "link": "https://taxguru.in/income-tax/itat-surat-upholds-rs-50-lakh-political-donation-disallowance-section-80ggc.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-01T17:57:54Z",
+   "summary": "ITAT Surat upholds Rs.50 lakh deduction disallowance under Section 80GGC as the assessee failed to establish the genuineness of political donations. The assessee contended that the political party was registered under Section 29A of the Representation of the People Act, 1951, and that the donation receipt, PAN, registration number and address of the party had been furnished. It was argued that monitoring the statutory compliance of the political party was not the responsibility of the donor and that no concrete evidence established that the donation amount had been received back through accommodation entries."
+  },
+  {
+   "id": "476eb9e272b61b2e",
+   "title": "ITAT Bangalore Orders Reverification of TDS on Year-End Provisions and Payee Payments",
+   "link": "https://taxguru.in/income-tax/itat-bangalore-orders-reverification-tds-year-provisions-payee-payments.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-01T17:56:09Z",
+   "summary": "ITAT Bangalore remands TDS demand on year-end provisions for verification of payee identity, actual payments and interest under Section 201(1A). Summary: Volvo Group India Pvt. Ltd. challenged the order of CIT(A), Bengaluru-14, dated 7 February 2020 for AY 2014-15. The dispute concerned estimated year-end expense provisions of Rs.46,01,53,125 covering contractual payments, rent, professional charges, commission and non-resident payments. The assessee had voluntarily disallowed the provisions under Section 40(a)(ia) . The AO raised a demand of Rs.2,63,94,145 under Section 201(1) and levied interest under Section 201(1A). The CIT(A) sustained the treatment of the company as an assessee in default."
+  },
+  {
+   "id": "358118794cdba52e",
+   "title": "Bogus Credit Entries Must Be Examined in Appropriate Assessment Year: ITAT Guwahati",
+   "link": "https://taxguru.in/income-tax/bogus-credit-entries-examined-assessment-year-itat-guwahati.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-01T17:51:10Z",
+   "summary": "ITAT Guwahati rejects a belated pecuniary jurisdiction objection and remands sundry creditor additions for verification in the appropriate year. On merits, the Tribunal found an inherent error in treating the entire outstanding balance of sundry creditors as taxable income for the relevant assessment year, particularly when the balances included transactions pertaining to earlier years. It observed that even if the disputed credit entries were established to be bogus, the corresponding additions could be made only in the appropriate assessment year, subject to the statutory requirements and limitation applicable to reopening of assessments."
+  },
+  {
+   "id": "999b67042b01561f",
+   "title": "ITAT Delhi Allows Section 80G Deduction on Eligible CSR Donations and Directs Transfer Pricing Recalculation",
+   "link": "https://taxguru.in/income-tax/itat-delhi-section-80g-deduction-eligible-csr-donations-directs-transfer-pricing-recalculation.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-01T17:50:17Z",
+   "summary": "ITAT Delhi allowed ₹55.42 lakh Section 80G deduction on CSR donations, directed correction of working capital adjustment and excluded two comparables. Summary: The Delhi Bench of the Income Tax Appellate Tribunal (ITAT) allowed the appeal filed by Agilent Technologies (International) P. Ltd. concerning transfer pricing adjustments and disallowance of deduction under Section 80G of the Income-tax Act, 1961, for AY 2018-19. The assessee challenged transfer pricing adjustments of ₹6,97,29,898 in the information technology-enabled services (ITeS) segment and ₹54,08,684 in the software development services (SDS) segment."
+  },
+  {
+   "id": "5a57c698eeac93f0",
+   "title": "MTAR Technologies zooms 20%; Travelstack Tech IPO priced at ₹166-175/share",
+   "link": "https://www.business-standard.com/markets/news/mtar-technologies-zooms-20-travelstack-tech-ipo-priced-at-166-175-share-126120101417_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-01T17:45:50Z",
+   "summary": "Stock Market LIVE: GIFT Nifty marginally down; Asia markets trade negative; Brent crude at $115"
+  },
+  {
+   "id": "f81cb4fca164c3c3",
+   "title": "Karnataka PU Lecturer Recruitment 2026 OUT, Apply for 814 Posts, Eligibility and Last Date",
+   "link": "https://www.adda247.com/teaching-jobs-exam/karnataka-pu-lecturer-recruitment-2026/",
+   "source": "Adda247",
+   "category": "Regulatory",
+   "published": "2026-12-01T17:37:20Z",
+   "summary": ""
+  },
+  {
+   "id": "82f724bb1df423b1",
+   "title": "Gold prices outlook for December: Will fed rate hikes, US jobs data and $3,500 support level trigger the next move?",
+   "link": "https://www.livemint.com/economy/gold-prices-outlook-for-december-will-fed-rate-hikes-us-jobs-data-and-3-500-support-level-trigger-the-next-move-11796142131345.html",
+   "source": "Mint Economy",
    "category": "Economy",
-   "published": "2026-12-01T15:03:07Z",
-   "summary": "CAD narrows to 2% of GDP in Q2FY27 but widens to $19.2b, with strong services receipts and higher primary income outflows. India’s current account deficit (CAD) narrowed a shade to 2 per cent of GDP in the second quarter (Q2) of FY27 as compared to 2.1 per cent in Q2FY26 on the back of higher net services receipts, personal transfer receipts under the secondary income account, and a marginal decline in merchandise trade deficit. However, in absolute terms, CAD widened to $19.2 billion in Q2FY27 against $18.8 billion in Q2FY26."
+   "published": "2026-12-01T17:33:06Z",
+   "summary": "For December, the key question is whether the pressures that drove November's decline begin to ease. If interest-rate expectations moderate and gold holds above $3,500, prices could find a more stable footing."
+  },
+  {
+   "id": "6ff2298bd62499a1",
+   "title": "CBDT announces TDS relief on REIT, InvIT dividends: Who benefits and how will it impact post-tax returns for investors?",
+   "link": "https://www.livemint.com/money/personal-finance/cbdt-announces-tds-relief-on-reit-invit-dividends-who-benefits-and-how-will-it-impact-post-tax-returns-for-investors/amp-11796138813284.html",
+   "source": "Livemint",
+   "category": "Direct Tax",
+   "published": "2026-12-01T16:15:03Z",
+   "summary": "CBDT has exempted eligible REIT and InvIT dividend distributions from TDS, allowing investors to receive the money upfront. The relief improves liquidity but does not change final tax liability or increase post-tax returns. The Central Board of Direct Taxes (CBDT) has provided relief to investors in Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) by clarifying that tax deducted at source (TDS) will not apply to certain dividend distributions from these trusts, subject to specified conditions."
+  },
+  {
+   "id": "b825ec39abd171a9",
+   "title": "GSTR-3B Changes from April 2027: New ITC Reclaim Table 4(AA) to Replace Existing Reporting",
+   "link": "https://www.caclubindia.com/articles/gstr3b-changes-from-april-2027-new-itc-reclaim-table-4aa-to-replace-existing-reporting-56766.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-01T16:02:32Z",
+   "summary": "The proposed introduction of Table 4(AA) in GSTR-3B from April 2027 marks a significant change in the reporting of Input Tax Credit (ITC) reversals and reclaims The new Table 4(AA) will introduce a dedicated section for reporting such ITC reclaims, supported by the proposed Electronic Credit Reversal and Reclaim Statement (Form GST PMT-02A) . This initiative aims to enhance accuracy, transparency, and system-based monitoring of ITC reversals and reclaims while simplifying the overall GST compliance process for businesses."
+  },
+  {
+   "id": "7832bf7ecd952cbb",
+   "title": "Gold customs tariff value revised from December 1, 2026: CBIC sets rate at US$1,169 per 10 grams for specified imports",
+   "link": "https://www.livemint.com/money/gold-customs-tariff-value-revised-from-december-1-2026-cbic-sets-rate-at-us-1-169-per-10-grams-for-specified-imports-11796138765024.html",
+   "source": "Livemint",
+   "category": "Indirect Tax",
+   "published": "2026-12-01T15:43:00Z",
+   "summary": "The revision does not automatically increase the customs duty rate. However, assuming the applicable duty rate and other factors remain unchanged, a higher tariff value can increase the customs duty payable on covered imports. The Central Board of Indirect Taxes and Customs (CBIC) has revised the customs tariff value for specified gold imports to US$1,169 per 10 grams, effective December 1, 2026, up from US$1,149 per 10 grams notified on November 24, 2026. The revision increases the tariff valuation by US$20 per 10 grams."
+  },
+  {
+   "id": "22b949e8c13b3334",
+   "title": "CREDIT NOT OF LAST YEAR REVERSED IN CURRUNT FINANCIAL YEAR [Resolved] | GST",
+   "link": "https://www.caclubindia.com/experts/credit-not-of-last-year-reversed-in-currunt-financial-year-2963794.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-01T15:11:00Z",
+   "summary": ""
+  },
+  {
+   "id": "c27dee250b00556d",
+   "title": "Wealth Manager Job: Investment Advisory Role in Hyderabad",
+   "link": "https://www.caclubindia.com/jobs/wealth-manager-investment-advisory-22489.asp",
+   "source": "CAclubindia",
+   "category": "Business",
+   "published": "2026-12-01T15:04:23Z",
+   "summary": "Join Guardian Capital Investment Advisors as a Wealth Manager in Hyderabad. Develop financial plans & provide client service. Apply now for this full-time role! Quick Summary Guardian Capital Investment Advisors is seeking a Wealth Manager for their Investment Advisory team in Hyderabad. This full-time, on-site position involves financial planning, client servicing, and investment analysis. Ideal candidates will have an MBA or Master's in Finance, or be CA qualified. Freshers with relevant certifications like CFA or NISM are encouraged to apply. Job Description We are looking for a Wealth Manager, Investment Advisory to join our team."
   },
   {
    "id": "2e1e3cab60d73908",
@@ -56,48 +155,12 @@
    "summary": ""
   },
   {
-   "id": "d9fa251726554dcc",
-   "title": "Customs Valuation Must Include Royalty Where Payment Is a Condition of Sale of Imported Goods: CAAR Delhi",
-   "link": "https://taxguru.in/custom-duty/customs-valuation-include-royalty-payment-condition-sale-imported-goods-caar-delhi.html",
-   "source": "TaxGuru",
-   "category": "Indirect Tax",
-   "published": "2026-12-01T14:50:33Z",
-   "summary": "CAAR holds H&M trademark fees, overseas design charges and eligible pre-import logistics costs includible in customs assessable value. The applicant imports goods from several overseas manufacturers located in Bangladesh, including Flamingo Fashions Limited, Mascotex Limited, Echotex Limited, Interstoff Apparels Limited and Liberty Knitwear Limited. It contended that these manufacturers were independent third parties and that the goods were purchased on a principal-to-principal basis. Although payments to overseas suppliers were routed through H&M GBC in accordance with the applicable RBI framework, the applicant maintained that the invoice price constituted the entire consideration payable for the imported goods."
-  },
-  {
-   "id": "719f8de65ae57921",
-   "title": "CBIC Reassigns Pending Central Excise and Service Tax Appeals Under Order No. 03/2026",
-   "link": "https://taxguru.in/goods-and-service-tax/cbic-reassigns-pending-central-excise-service-tax-appeals-order-no-03-2026.html",
-   "source": "TaxGuru GST",
-   "category": "Indirect Tax",
-   "published": "2026-12-01T14:48:37Z",
-   "summary": "CBIC Order No. 03/2026 modifies earlier orders for assigning legacy Central Excise and Service Tax appeals filed on or after 1 July 2017. Summary: The Central Board of Indirect Taxes and Customs (CBIC), vide Order No. 03/2026 issued in November 2026, has reassigned specified Central Excise and Service Tax appeals to designated Central Excise Officers for passing Orders-in-Appeal. The order has been issued under Rule 3 of the Central Excise Rules, 2017, Rule 3 of the Service Tax Rules, 1994, and Section 174(2)(e) of the Central Goods and Services Tax Act, 2017, read with Notification No."
-  },
-  {
-   "id": "0d2de90b0248686b",
-   "title": "CBIC Automates AD Code and Incentive Bank Account Verification on ICEGATE",
-   "link": "https://taxguru.in/custom-duty/cbic-automates-ad-code-incentive-bank-account-verification-icegate.html",
-   "source": "TaxGuru",
-   "category": "Indirect Tax",
-   "published": "2026-12-01T14:48:08Z",
-   "summary": "CBIC Circular 51/2026-Customs introduces API-based AD Code and bank account verification on ICEGATE with automatic approval of validated applications. Summary: The Central Board of Indirect Taxes and Customs (CBIC), vide Circular No. 51/2026-Customs dated 1st December, 2026, has introduced an API-based verification mechanism for the registration and modification of Authorised Dealer (AD) Code and bank account details on ICEGATE . The initiative aims to streamline registration, reduce manual intervention and expedite the disposal of applications. The Directorate General of Systems (ICEGATE) has already established direct API integration with 30 major banks and is working towards integrating the remaining banks."
-  },
-  {
-   "id": "2152e457c55e2a10",
-   "title": "November 2026 Gross GST Collections Rise 27.2% to Rs. 2.17 Lakh Crore",
-   "link": "https://taxguru.in/goods-and-service-tax/november-2026-gross-gst-collections-rise-27-2-percent-rs-2-17-lakh-crore.html",
-   "source": "TaxGuru GST",
-   "category": "Indirect Tax",
-   "published": "2026-12-01T14:47:24Z",
-   "summary": "November 2026 gross GST collections rise 27.2% to Rs. 2,16,548 crore, while net GST revenue increases 16.8% to Rs. 1,77,682 crore. Summary : According to the provisional GST collection data as on 30 November 2026, total gross GST revenue increased by 27.2% to Rs. 2,16,548 crore in November 2026, compared with Rs. 1,70,276 crore in November 2025. Gross domestic revenue rose by 22.2% to Rs. 1,51,850 crore, while gross import revenue increased by 40.7% to Rs. 64,697 crore. The monthly gross collections comprised CGST of Rs. 40,925 crore, SGST of Rs. 49,921 crore and IGST of Rs. 1,25,702 crore."
-  },
-  {
-   "id": "f81cb4fca164c3c3",
-   "title": "Karnataka PU Lecturer Recruitment 2026 OUT, Apply for 814 Posts, Eligibility and Last Date",
-   "link": "https://www.adda247.com/teaching-jobs-exam/karnataka-pu-lecturer-recruitment-2026/",
-   "source": "Adda247",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:37:28Z",
+   "id": "d3c55d314a0e5b9d",
+   "title": "TDS 194IA on purchase of property [Resolved] | Income Tax",
+   "link": "https://www.caclubindia.com/experts/tds-194ia-on-purchase-of-property--2963799.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-01T14:33:00Z",
    "summary": ""
   },
   {
@@ -110,22 +173,13 @@
    "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM December 03, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1618"
   },
   {
-   "id": "d713bce9cee1ba2a",
-   "title": "PAN Surname Corrected Successfully but Not Updated in Income Tax e-Filing Profile",
-   "link": "https://www.caclubindia.com/forum/pan-surname-corrected-successfully-but-not-updated-in-income-tax-e-filing-profile-616329.asp",
-   "source": "CAclubindia",
-   "category": "Direct Tax",
-   "published": "2026-12-01T13:45:00Z",
-   "summary": "Dear expert The surname on the PAN card has been successfully corrected and the updated PAN card has been received However the old surname is still appearing in the Income Tax e Filing portal profile Could you please guide me on how to get the corrected surname updated in the Income Tax e"
-  },
-  {
    "id": "2543d516e9608e50",
    "title": "CBDT Waives TDS on Dividend Income from Business Trusts",
    "link": "https://money.rediff.com/amp/news/market/cbdt-waives-tds-on-dividend-income-from-business-trusts/59134220261201",
    "source": "Rediff Money",
    "category": "Direct Tax",
    "published": "2026-12-01T13:33:04Z",
-   "summary": "The CBDT has waived TDS on dividend income from business trusts like REITs & InvITs, improving investor cash flow and making investments more tax-efficient."
+   "summary": "The CBDT has waived TDS on dividend income from business trusts like REITs & InvITs, improving investor cash flow and making investments more tax-efficient. Kae Capital sold its 0.78% stake in Zetwerk Manufacturing for Rs 250 crore via a block... NLMC extends the bid deadline for the Rs 830-cr Zakhira land parcel e-auction to Dec... India's telecom sector gross revenue surged 12.7% to ₹1.12 lakh crore in Q3 2026, with..."
   },
   {
    "id": "5a107361919f3f13",
@@ -137,15 +191,6 @@
    "summary": ""
   },
   {
-   "id": "b825ec39abd171a9",
-   "title": "GSTR-3B Changes from April 2027: New ITC Reclaim Table 4(AA) to Replace Existing Reporting",
-   "link": "https://www.caclubindia.com/articles/gstr3b-changes-from-april-2027-new-itc-reclaim-table-4aa-to-replace-existing-reporting-56766.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-01T12:47:34Z",
-   "summary": "The proposed introduction of Table 4(AA) in GSTR-3B from April 2027 marks a significant change in the reporting of Input Tax Credit (ITC) reversals and reclaims The new Table 4(AA) will introduce a dedicated section for reporting such ITC reclaims, supported by the proposed Electronic Credit Reversal and Reclaim Statement (Form GST PMT-02A) . This initiative aims to enhance accuracy, transparency, and system-based monitoring of ITC reversals and reclaims while simplifying the overall GST compliance process for businesses."
-  },
-  {
    "id": "802d170d86ade0d9",
    "title": "BGR Energy receives ₹32.74 lakh GST demand order for FY23",
    "link": "https://scanx.trade/stock-market-news/companies/bgr-energy-receives-32-74-lakh-gst-demand-order-fy23/57674254",
@@ -153,15 +198,6 @@
    "category": "Indirect Tax",
    "published": "2026-12-01T12:39:58Z",
    "summary": "GST demand for FY20 and FY21 reduced to ₹3.99 lakh from ₹86.01 lakh. Relief of ₹82.01 lakh granted by Deputy Commissioner (Appeals), Tiruvallur. Separate Gujarat GST demand of ₹32.74 lakh for FY23 remains under review. Company states no major operational impact expected from revised Tamil Nadu orders."
-  },
-  {
-   "id": "c3ae5ea59713352c",
-   "title": "Wealth Manager Job: Investment Advisory Role in Hyderabad",
-   "link": "https://www.caclubindia.com/jobs/wealth-manager-investment-advisory-22489.asp?utm_source=user&utm_medium=slider&utm_campaign=jobs",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-01T12:09:46Z",
-   "summary": "Join Guardian Capital Investment Advisors as a Wealth Manager in Hyderabad. Develop financial plans & provide client service. Apply now for this full-time role! Quick Summary Guardian Capital Investment Advisors is seeking a Wealth Manager for their Investment Advisory team in Hyderabad. This full-time, on-site position involves financial planning, client servicing, and investment analysis. Ideal candidates will have an MBA or Master's in Finance, or be CA qualified. Freshers with relevant certifications like CFA or NISM are encouraged to apply. Job Description We are looking for a Wealth Manager, Investment Advisory to join our team."
   },
   {
    "id": "6b3fef67ae0aae7e",
@@ -209,22 +245,13 @@
    "summary": "A summary of performance under the Citizen’s Charter of Reserve Bank of India (RBI) during the month of November 2026 is given below – Description No. of Applications A Applications pending at the beginning of the month 2,498 B Applications received during the month 16,506 C Referred back to applicants for additional information 746 Total (A+B-C) 18,258 D Applications processed during the month – Within timeline – Beyond timeline 15,750 15,733 (99.9%) 17 (0.1%) E Applications pending at the end of the month – Within timeline – Beyond timeline 2,508 2,493 (99.4%) 15* (0.6%) * Awaiting inputs from external agencies…"
   },
   {
-   "id": "3c1f2e1d1a6b246c",
-   "title": "CBDT Grants TDS Exemption on Specified Dividend Income Received by Business Trust Unit Holders",
-   "link": "https://blog.saginfotech.com/cbdt-grants-tds-exemption-specified-dividend-income-business-trust-unit-holders",
-   "source": "SAG Infotech Official Tax Blog",
-   "category": "Direct Tax",
-   "published": "2026-12-01T11:49:17Z",
-   "summary": "The Central Government has notified a big tax deduction relief for unit holders of business trusts who are receiving dividend income from Special Purpose Vehicles (SPVs). Under the newest notification, no Tax Deducted at Source (TDS) will be needed on specified dividend income distributed by a business trust where the underlying SPVs have exercised the"
-  },
-  {
-   "id": "e19f6404913b402e",
-   "title": "Late PF, ESI Contributions Not Deductible Even If Paid Before ITR Deadline: ITAT Delhi",
-   "link": "https://www.livelawbiz.com/amp/income-tax/late-pf-esi-contributions-not-deductible-even-if-paid-before-itr-deadline-itat-delhi-560784",
-   "source": "LiveLawBiz",
-   "category": "Direct Tax",
-   "published": "2026-12-01T11:27:24Z",
-   "summary": "The Income Tax Appellate Tribunal (ITAT), Delhi, has reiterated that employees' contributions towards Provident Fund (PF) and Employees' State Insurance (ESI) deposited after the statutory deadlines... Relying on the Supreme Court's ruling in Checkmate Services Pvt. Ltd. v. CIT, the tribunal observed that employees' PF and ESI contributions must be deposited within the deadlines prescribed under the respective welfare laws “The deposit of such contributions within the due dates prescribed under the respective welfare enactments is an essential condition for claiming deduction under section 36(1)(va) of the Act.” , it ruled A Bench of Judicial Member Kavitha Rajagopal and Accountant…"
+   "id": "77a6b1740ec4cfe5",
+   "title": "ICAI Submits Suggestions on Draft Alternate Mechanism for Amendment of Liability and ITC in GSTR-3B",
+   "link": "https://studycafe.in/icai-submits-suggestions-on-draft-alternate-mechanism-for-amendment-of-liability-and-itc-in-gstr-3b-427936.html",
+   "source": "StudyCafe",
+   "category": "Indirect Tax",
+   "published": "2026-12-01T11:40:18Z",
+   "summary": "The ICAI has submitted its suggestions/feedback on the Alternate Mechanism for Amendment of Liability and ITC in FORM GSTR-3B, recently proposed at the 57th GST Council Meeting. The submission follows the CBIC's public consultation on the MyGov portal, which ran from November 1 to November 30, 2026. The said mechanism has been proposed for amendment of liability and ITC in GST returns, to minimise mismatches and related notices . According to the council, these provisions are likely to come into effect from the return of April 2027."
   },
   {
    "id": "8979ac62a7c93e9c",
@@ -236,234 +263,198 @@
    "summary": "The institute registered 9,166 cases under its post 2006 disciplinary mechanism till August 31, 2026, while its 2024 to 25 annual report recorded the conclusion of enquiries in 261 cases by its two disciplinary bodies. The Institute of Chartered Accountants of India ( ICAI ) has awarded punishment in 1,163 disciplinary cases against its members since 2007, according to the institute's latest published disciplinary statistics, highlighting the scale of enforcement under its professional misconduct framework."
   },
   {
-   "id": "13e92de348931c11",
-   "title": "ITAT Remands Gaming Influencer’s Case, Clarifies Section 44ADA Cannot Apply Merely Due to TDS Deduction Under Section 194J",
-   "link": "https://studycafe.in/itat-remands-gaming-influencer-s-case-clarifies-section-44ada-cannot-apply-merely-due-to-tds-deduction-under-section-194-427935.html",
-   "source": "StudyCafe",
-   "category": "Direct Tax",
-   "published": "2026-12-01T10:23:03Z",
-   "summary": "The assessee, Ocean Sharma, has declared an aggregate income of Rs 10.87 lakh for the Assessment Year 2024-25, including an income of Rs 10.37 lakh declared on a presumptive basis under Section 44AD of the Income Tax Act. This presumption was against the gross receipts of Rs 57.64 lakh. The assessee's income is sourced from esports casting and related activities, YouTube channel operations, brand promotion, influencer marketing and event hosting under the name and style of “Gamingpro Ocean”."
-  },
-  {
-   "id": "b82929441a1d7a9e",
-   "title": "CBDT Notifies Non-Deduction of TDS on Dividend Income Distributed by Business Trusts to Unit Holders under Section 393(1) of the Income-tax Act, 2025",
-   "link": "https://a2ztaxcorp.net/cbdt-notifies-non-deduction-of-tds-on-dividend-income-distributed-by-business-trusts-to-unit-holders-under-section-3931-of-the-income-tax-act-2025/",
+   "id": "3153865ca8692ed3",
+   "title": "CBIC Launches Unified Dashboard under SWIFT 2.0 for Online Issuance of EPCH Certificates; ICEGATE Facilitates Real-Time SCMTR Filing through Open API Integration",
+   "link": "https://a2ztaxcorp.net/cbic-launches-unified-dashboard-under-swift-2-0-for-online-issuance-of-epch-certificates-icegate-facilitates-real-time-scmtr-filing-through-open-api-integration/",
    "source": "A2Z Taxcorp LLP",
-   "category": "Direct Tax",
-   "published": "2026-12-01T09:56:33Z",
-   "summary": "The Central Board of Direct Taxes (CBDT), Ministry of Finance, vide Notification No. 157/2026 dated November 30, 2026, bearing S.O. 6485(E) dated November 30, The Taxation and Other Laws (Amendment) Act, 2026 (21 of 2026), had amended Schedule V [Table: Sl. No. 5] of the Income-tax Act, 2025, to provide exemption in respect of distributed income in the nature of dividends received or receivable from a Special Purpose Vehicle (SPV) by any unit holder of a business trust, where such SPV has exercised the option under Section 200 of the said Act."
-  },
-  {
-   "id": "ad3ac4640eb244ae",
-   "title": "Foreign Shares Disclosure: FAST-DS vs ITR-U Advice",
-   "link": "https://www.caclubindia.com/forum/fast-ds-or-itr-u-616327.asp",
-   "source": "CAclubindia",
-   "category": "Direct Tax",
-   "published": "2026-12-01T09:09:00Z",
-   "summary": "Confused about disclosing foreign RSUs & dividends? Learn if ITR-U, revised returns, or FAST-DS is best for your situation. Get expert advice now! - Income Tax ITR Filing In 2025, I declared the 16 shares received during that year in my ITR-2. However, I now understand that I may have needed to report the total cumulative number of shares held as of that year, rather than only the shares received during 2025. ITR-U for FY 2022-23 and FY 2023-24: Can I file updated returns for these two years to disclose the foreign shares in Schedule FA and correct the omissions?"
-  },
-  {
-   "id": "d0445bbf23429b16",
-   "title": "HomeTown narrows store EBITDA loss to 7.2% of sales in H1 FY27",
-   "link": "https://www.multibagg.ai/market-pulse/articles/hometown-store-economics-turnaround-fy27-ppt-cmx4cs2uh000j2hmttnz43ddr",
-   "source": "Multibagg AI",
-   "category": "Accounting",
-   "published": "2026-12-01T07:05:57Z",
-   "summary": "HomeTown cut its H1 FY27 store EBITDA loss to Rs 3.70 crore, or 7.2% of sales, as like-for-like retail sales grew 40%. Multibagg AI is an AI powered stock research and analysis platform. We provide data, information, content, and analytics for publicly traded Indian companies listed on NSE and BSE. AI can make mistakes, check important information. Prices might be delayed by a few minutes. Praxis Home Retail Limited reduced HomeTown’s all-store EBITDA loss to Rs 3.70 crore, or 7.2% of H1 FY27 net sales, from Rs 7.80 crore, or 18.0%, a year earlier."
+   "category": "Indirect Tax",
+   "published": "2026-12-01T09:56:35Z",
+   "summary": "The Central Board of Indirect Taxes and Customs (CBIC), through ICEGATE Advisory dated November 23, 2026, has announced the launch of a Unified Application Under the existing mechanism, trade users were required to submit applications manually for obtaining certificates issued by EPCH. With the introduction of the Unified Application Dashboard, trade users can now access certificate-related services through the SWIFT portal of ICEGATE, thereby reducing the need to approach individual agencies separately."
   }
  ],
  "breaking": [
   {
-   "id": "e9f1edee39605b6c",
-   "title": "Corporate bond issuances rise to over ₹1 trn in Nov from ₹64,484 cr in Oct",
-   "link": "https://www.business-standard.com/finance/news/corporate-bond-issuances-rise-to-over-1-trn-in-nov-from-64-484-cr-in-oct-126120101257_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-01T15:01:32Z",
-   "summary": "Companies stepped up debt market borrowings amid expectations of further RBI rate hikes, with FY27 issuances reaching ₹7.46 trillion"
-  },
-  {
-   "id": "9bb997bf7053cf84",
-   "title": "Rupee dips 40 paise as RBI prepares to withdraw oil support window",
-   "link": "https://www.thehindubusinessline.com/money-and-banking/rupee-dips-40-paise-as-rbi-prepares-to-withdraw-oil-support-window/article71765869.ece",
-   "source": "BusinessLine",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:58:18Z",
-   "summary": "The Indian rupee pared Monday’s gains and depreciated 42 paise to ₹92.7 a dollar on the news that the central bank will roll-back the special window for OMCs to buy dollars. The rupee opened at ₹92.04 against the green back and touched a high of ₹91.5 in the early session. However, it hit a low of ₹92.78 before hitting the day’s close. “The shift in the market’s mood after the information is what triggered ₹1 depreciation from the day’s high,” said VRC Reddy, who heads the treasury at Karur Vysya Bank Ritesh Bhansali, Deputy Chief Executive Officer at Mecklai Financial…"
-  },
-  {
-   "id": "2b05958d77661d5e",
-   "title": "India's current account deficit narrows to 2 pc of GDP in Q2 FY27 despite higher income outgo: RBI",
-   "link": "https://www.aninews.in/news/business/indias-current-account-deficit-narrows-to-2-pc-of-gdp-in-q2-fy27-despite-higher-income-outgo-rbi20261201201853",
-   "source": "ANI News",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:48:00Z",
-   "summary": "India's current account deficit (CAD) narrowed to 2 per cent of GDP in the July-September quarter of FY27 from 2.1 per cent in the corresponding period last year, supported by higher services receipts and a marginally lower merchandise trade deficit, according to data released by the Reserve Bank of India (RBI) on Tuesday."
-  },
-  {
-   "id": "b116237d23165e60",
-   "title": "SC upholds NCLAT order allowing IMPPA members to pursue oppression plea",
-   "link": "https://www.business-standard.com/india-news/sc-upholds-nclat-order-allowing-imppa-members-to-pursue-oppression-plea-126120101225_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:43:04Z",
-   "summary": "The Supreme Court dismissed the film producers' association's challenge to the NCLAT order despite objections over the petition's compliance with statutory membership requirements"
-  },
-  {
-   "id": "77455ccb163ecee2",
-   "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
-   "link": "https://taxguru.in/sebi/arbitrator-cannot-rewrite-contract-imposing-revenue-sharing-model-supreme-court.html",
+   "id": "454ed21f6da5dd81",
+   "title": "No Service Tax on Scheduled Banks Acting as RBI’s Statutory Agents: Supreme Court",
+   "link": "https://taxguru.in/service-tax/no-service-tax-scheduled-banks-acting-rbis-statutory-agents-supreme-court.html",
    "source": "TaxGuru",
    "category": "Regulatory",
-   "published": "2026-12-01T14:39:34Z",
-   "summary": "SEBI extends IT governance and cybersecurity requirements to eligible MII subsidiaries from April 1, 2027, with limited exemption provisions. Summary: SEBI, vide Circular No. HO/47/17/12(39)2026-MRD-POD4/I/26896/2026 dated December 1, 2026, has prescribed a comprehensive Technology Governance Framework for subsidiaries of Market Infrastructure Institutions (MIIs) . The IT framework and Cybersecurity and Cyber Resilience Framework (CSCRF) applicable to a parent MII shall apply in their entirety to subsidiaries performing activities within the MII’s domain, handling its data or sharing its infrastructure."
+   "published": "2026-12-01T17:53:01Z",
+   "summary": "Supreme Court upholds service tax exemption for scheduled banks performing statutory agency functions on behalf of RBI under Section 45 of the RBI Act. Summary: The Supreme Court dismissed the Revenue’s appeals challenging the exemption from service tax claimed by scheduled banks on commission received from the Reserve Bank of India (RBI). The Revenue argued that these services fell within banking or financial services under Section 65(12) of the Finance Act, 1994 and that the exemption notification covered only services provided by RBI."
   },
   {
-   "id": "b9d74ded2609c176",
-   "title": "RBI Defers Emirates NBD-RBL Bank Branch Merger To April 2027",
-   "link": "https://www.tradingview.com/news/moodys:a4e85fb083394:0-rbi-defers-emirates-nbd-rbl-bank-branch-merger-to-april-2027/",
+   "id": "020c015e245ea64b",
+   "title": "Rising public borrowing could crowd out India's private investment",
+   "link": "https://www.business-standard.com/opinion/editorial/rising-public-borrowing-could-crowd-out-india-s-private-investment-126120101418_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-01T17:46:27Z",
+   "summary": "The recent Reserve Bank of India (RBI) data, for instance, showed that bank credit to industry increased by over 18 per cent year-on-year in October"
+  },
+  {
+   "id": "fd8fb8c6cd90859e",
+   "title": "RBI December policy: HSBC sees repo rate at 6%, expects calibrated tightening stance to stay",
+   "link": "https://upstox.com/news/market-news/economy/rbi-december-policy-hsbc-sees-repo-rate-at-6-expects-calibrated-tightening-stance-to-stay/article-204277/",
+   "source": "Upstox",
+   "category": "Regulatory",
+   "published": "2026-12-01T17:38:48Z",
+   "summary": "In its report, India RBI watch - The pendulum has swung, HSBC economists Pranjul Bhandari, Aayushi Chaudhary and Priya Mehrishi said the balance of concerns has shifted from currency weakness towards inflation. In its December 1 policy preview note, HSBC Global Investment Research said the decision remains a close call but reiterated its expectation of a 50 bps rate hike. Image: Shutterstock The Reserve Bank of India's (RBI) final monetary policy review of calendar year 2026 is set to begin on Wednesday, December 2, with the monetary policy decision scheduled for Friday, December 4. Demat Account within minutes!"
+  },
+  {
+   "id": "7fe832b8ae27caed",
+   "title": "India must turn self-reliance into domestic investment and quality jobs",
+   "link": "https://www.business-standard.com/opinion/columns/india-must-turn-self-reliance-into-domestic-investment-and-quality-jobs-126120101412_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-01T17:36:57Z",
+   "summary": "Government and industry must examine how and why more investment has not taken place in areas where imports are rising rapidly"
+  },
+  {
+   "id": "810f426d97878e23",
+   "title": "Telangana Is Second Richest State In India, Says RBI",
+   "link": "https://www.deccanchronicle.com/southern-states/telangana/telangana-is-second-richest-state-in-india-says-rbi-2009846",
+   "source": "Deccan Chronicle",
+   "category": "Regulatory",
+   "published": "2026-12-01T17:31:06Z",
+   "summary": "Telangana’s gross state domestic product (GSDP) at current prices increased from Rs 16.09 lakh crore in 2024-25 to Rs 17.82 lakh crore in 2025-26. As Preferred Source Hyderabad: Telangana retained its second position in the country in per capita income for the second consecutive year, recording an increase from `3.80 lakh in 2024-25 to Rs 4.18 lakh in 2025-26, according to the Reserve Bank of India’s (RBI) latest ‘Handbook of Statistics on Indian States 2025-26’. Karnataka topped the country with a per capita income of Rs 4.33 lakh."
+  },
+  {
+   "id": "32da113c75b6a991",
+   "title": "Equities find traction in cash mkt; Nov's avg daily turnover at 5-mth high",
+   "link": "https://www.business-standard.com/markets/news/equities-find-traction-in-cash-mkt-nov-s-avg-daily-turnover-at-5-mth-high-126120101384_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-01T17:26:32Z",
+   "summary": "Derivatives activity was muted due to regulatory changes, uncertain market direction"
+  },
+  {
+   "id": "53149045c49094d1",
+   "title": "CSM Technologies ranks among India's top 75 large IT workplaces in 2026",
+   "link": "https://www.business-standard.com/companies/news/csm-technologies-ranks-among-india-s-top-75-large-it-workplaces-in-2026-126120101401_1.html",
+   "source": "Business Standard",
+   "category": "Direct Tax",
+   "published": "2026-12-01T17:19:57Z",
+   "summary": "The recognition follows an assessment of more than 730 organisations and feedback from over 2 million employees, with workplace experience forming the basis of the rankings"
+  },
+  {
+   "id": "9a6252f678041e4d",
+   "title": "Economists turn bullish on India's FY27 GDP growth after Q2FY27 data",
+   "link": "https://www.business-standard.com/economy/news/economists-turn-bullish-on-india-s-fy27-gdp-growth-after-q2fy27-data-126120101352_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-01T17:14:23Z",
+   "summary": "Nomura and QuantEco Research made the biggest upgrades, of 50 basis points (bps) each, to 7.5 per cent and 7.4 per cent respectively"
+  },
+  {
+   "id": "3e82ae4d8bf16a50",
+   "title": "Silver faces industrial, investment shifts as demand dynamics change",
+   "link": "https://www.business-standard.com/markets/news/silver-faces-industrial-investment-shifts-as-demand-dynamics-change-126113001189_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-01T17:11:19Z",
+   "summary": "Silver prices, silver demand, industrial demand, solar industry, copper substitution, investment demand, precious metals, commodity market, silver deficit, Kotak Securities, Angel One"
+  },
+  {
+   "id": "78fc727be9f54147",
+   "title": "Do financial services debt funds fit into your investment portfolio?",
+   "link": "https://www.business-standard.com/finance/personal-finance/do-financial-services-debt-funds-fit-into-your-investment-portfolio-126120101396_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-01T17:08:35Z",
+   "summary": "Passive funds track a predefined index. \"They cost less than active funds and do not depend on a fund manager's calls,\" says Harsh Vira, founder and CEO, FinPro Wealth"
+  },
+  {
+   "id": "d14c4f7e8f60d3ac",
+   "title": "Energy security trumps climate action at COP31: What happened in Antalya",
+   "link": "https://www.business-standard.com/world-news/energy-security-trumps-climate-action-at-cop31-what-happened-in-antalya-126120101395_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-01T17:00:18Z",
+   "summary": "Antalya talks stall without a cover decision as rich nations clash with developing economies over fossil fuel text, shrinking climate finance and carbon budget fairness"
+  },
+  {
+   "id": "933d18f98b4acd7d",
+   "title": "Devyani International, Sapphire Foods file merger application with NCLT",
+   "link": "https://www.business-standard.com/companies/news/devyani-international-sapphire-foods-file-merger-application-with-nclt-126120101394_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-01T16:59:03Z",
+   "summary": "The companies have filed a joint first motion application before the NCLT's Chandigarh Bench after securing CCI approval and clearance from the stock exchanges for the merger"
+  },
+  {
+   "id": "b6223a10c1529bcc",
+   "title": "IndiaAI Mission leads $27 million seed round in Soket AI for frontier AI",
+   "link": "https://www.business-standard.com/companies/start-ups/indiaai-mission-leads-27-million-seed-round-in-soket-ai-for-frontier-ai-126120101386_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-01T16:53:44Z",
+   "summary": "Bengaluru-based startup Soket AI releases the open weights of EKA-1, a 26-billion-parameter foundation model designed and trained in India to understand over 100 languages"
+  },
+  {
+   "id": "ffa762795b8c78b5",
+   "title": "Ixana's Wi-R chips enter mass production to power AI glasses, wearables",
+   "link": "https://www.business-standard.com/companies/start-ups/ixana-s-wi-r-chips-enter-mass-production-to-power-ai-glasses-wearables-126120101381_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-01T16:38:11Z",
+   "summary": "The startup has raised $19 million across multiple financing rounds for chips that enable AI glasses and wearables to offload computation to smartphones, extending battery life"
+  },
+  {
+   "id": "2f62f15c40d539ae",
+   "title": "Fairfax deal: IDBI Bank staff to go on nationwide strike on December 3",
+   "link": "https://www.business-standard.com/companies/news/idbi-bank-employees-officers-to-strike-on-december-3-over-privatisation-126120101372_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-01T16:21:02Z",
+   "summary": "Over 300,000 members of bank employees' and officers' associations are expected to join the protest, which is likely to disrupt operations across several public sector banks"
+  },
+  {
+   "id": "c85128448bb19589",
+   "title": "RBI to conduct ₹1 trillion overnight VRR auction to meet liquidity needs",
+   "link": "https://www.business-standard.com/finance/news/rbi-to-conduct-1-trillion-overnight-vrr-auction-to-meet-liquidity-needs-126120101367_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-01T16:09:53Z",
+   "summary": ""
+  },
+  {
+   "id": "40631cd0dcfaccb7",
+   "title": "World stocks kick off December with gains, dollar eases",
+   "link": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/",
+   "source": "Reuters",
+   "category": "Markets",
+   "published": "2026-12-01T15:45:19Z",
+   "summary": ""
+  },
+  {
+   "id": "c3733015f7278d3f",
+   "title": "She had over 14 kg of gold jewellery. CBDT Instruction No. 1916 and wealth tax records explained most of it, but not 770.9 grams; what ITAT held",
+   "link": "https://upstox.com/news/personal-finance/tax/she-had-over-14-kg-of-gold-jewellery-cbdt-instruction-no-1916-and-wealth-tax-records-explained-most-of-it-but-not-770-9-grams-what-itat-held/article-204276/",
+   "source": "Upstox",
+   "category": "Direct Tax",
+   "published": "2026-12-01T15:42:15Z",
+   "summary": "The ITAT ruling is a reminder that the CBDT instruction is not a blanket amnesty. It gives a ceiling by gender and status, and everything beyond it must still be explained. ITAT found no infirmity in the conclusion that 770.90 grams remained unexplained. | Representational image/AI generated When the income tax department searched the premises of the Gautam Khaitan group on January 19, 2019, it took away jewellery weighing 5,066.69 grams from the bedroom of Rekha Khaitan and another 9,092.56 grams from her bank locker two days later. Demat Account within minutes!"
+  },
+  {
+   "id": "cebd2aae213b7a64",
+   "title": "Varun Beverages settles disclosure violation case with SEBI for Rs 21.94 lakh, SAT had termed that disclosure was ‘Camouflaged’- Moneycontrol.com",
+   "link": "https://www.linkedin.com/posts/moneycontrol_varun-beverages-settles-disclosure-violation-activity-7533554009559957504-xa2D",
+   "source": "LinkedIn",
+   "category": "Regulatory",
+   "published": "2026-12-01T15:34:02Z",
+   "summary": "#MarketsWithMC | Varun Beverages settles disclosure violation case with SEBI for Rs 21.94 lakh, SAT had termed that disclosure was ‘Camouflaged’ - Varun Beverages settled a SEBI case for Rs 21.94 lakh. - SEBI alleged delayed disclosures regarding foreign business SPAs. - VBL paid the settlement amount without admitting guilt. Brajesh Kumar with more details https://lnkd.in/g8dKCNcq"
+  },
+  {
+   "id": "a0df0da6afa98672",
+   "title": "SEBI bans 16 entities for up to 3 years over fund diversion",
+   "link": "https://www.tradingview.com/news/moodys:8950a4a68f074:0-sebi-bans-16-entities-for-up-to-3-years-over-fund-diversion/",
    "source": "TradingView",
    "category": "Regulatory",
-   "published": "2026-12-01T14:39:30Z",
-   "summary": "Emirates NBD-RBL Bank merger has been deferred to April 1, 2027, extending the integration timeline for the lenders' three Indian branchesThe Reserve Bank of India (RBI) has pushed back the merger of Emirates NBD Bank's three Indian branches with RBL Bank by four months to April 1, 2027, from the e…"
-  },
-  {
-   "id": "7b2fc80a3695b6f1",
-   "title": "Real estate sector weighs impact of possible RBI rate hike",
-   "link": "https://www.constructionworld.in/latest-construction-news/real-estate-news/eal-estate-sector-weighs-impact-of-possible-rbi-rate-hike/101205",
-   "source": "Construction World",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:34:25Z",
-   "summary": "Developers expect housing demand to remain resilient ahead of December MPC review Real estate developers expect the Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC), scheduled to meet from 2–4 December 2026, to weigh inflationary pressures against the need to sustain economic growth. Industry representatives have flagged the potential impact of a 25-basis-point repo rate hike on home loan costs, affordability and residential demand.Suresh H A, Managing Director, Sanjeevini Group, expects a 25-basis-point increase to marginally raise borrowing costs for homebuyers."
-  },
-  {
-   "id": "a3d70efd5050d4bb",
-   "title": "SEBI extends IT, cybersecurity framework to subsidiaries of market infrastructure institutions",
-   "link": "https://www.moneycontrol.com/news/business/markets/sebi-extends-it-cybersecurity-framework-to-subsidiaries-of-market-infrastructure-institutions-14093255.html",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:32:51Z",
-   "summary": "Subsidiaries handling MII-related activities, data or shared infrastructure will be covered by the parent institution's technology governance norms; implementation from April 1, 2027. Market regulator Securities and Exchange Board of India (SEBI) has extended the technology governance and cybersecurity framework applicable to market infrastructure institutions (MIIs) to their subsidiaries, tightening oversight of technology-related operations across the market infrastructure ecosystem."
-  },
-  {
-   "id": "aa2d3dcd813802f1",
-   "title": "RBI Money-Mule Debit-Hold SOP: Draft-to-Final Changes and Commercial Bank Implementation Controls",
-   "link": "https://taxguru.in/rbi/rbi-money-mule-debit-hold-sop-draft-final-commercial-bank-implementation-controls.html",
-   "source": "TaxGuru",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:31:55Z",
-   "summary": "Practical comparison of RBI’s final commercial-bank KYC debit-hold SOP with the draft, covering seven-day customer response, police referral, 31st-day review, r Summary: RBI’s Commercial Banks—Know Your Customer Second Amendment Directions, 2026 create a uniform SOP for highly suspicious transactions and accounts, including suspected money-mule , cyber-fraud and terrorist-financing activity. The final directions were issued on 27 November 2026 and apply from 1 July 2027 unless a bank chooses an earlier implementation date."
-  },
-  {
-   "id": "e6e7766a22f181a8",
-   "title": "RBI scales back special dollar window for oil companies as rupee recovers",
-   "link": "https://www.business-standard.com/finance/news/rbi-scales-back-special-dollar-window-for-oil-companies-as-rupee-recovers-126120101194_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:23:52Z",
-   "summary": "Oil marketing companies will now meet half their dollar requirements from the open market as the RBI scales back its special facility following the rupee's recovery in November"
-  },
-  {
-   "id": "2d1a266b52dd3e1a",
-   "title": "Tata Capital gets RBI green light to buy 88.6% stake in Yogakshemam Loans",
-   "link": "https://scanx.trade/stock-market-news/companies/tata-capital-secures-rbi-approval-88-6-stake-yogakshemam-loans/57677439",
-   "source": "scanx.trade",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:21:29Z",
-   "summary": "RBI granted approval on December 1, 2026, for the acquisition. Tata Capital to buy **88.6%** stake in Yogakshemam Loans. Transaction basis is fully diluted share capital. Initial board approval was received on July 13, 2026."
-  },
-  {
-   "id": "e6a7a7e0fde2932b",
-   "title": "Alcobev stocks in high spirits on premiumisation, favourable macro trends",
-   "link": "https://www.business-standard.com/markets/news/alcobev-stocks-in-high-spirits-on-premiumisation-favourable-macro-trends-126120101188_1.html",
-   "source": "Business Standard",
-   "category": "Indirect Tax",
-   "published": "2026-12-01T14:20:07Z",
-   "summary": "Rising per capita incomes, favourable demographics and state excise reforms are expected to drive growth in India's alcobev market, with premiumisation boosting profitability"
-  },
-  {
-   "id": "7a17bbb0420770f5",
-   "title": "Nomura raises India's FY27 GDP growth forecast by 50 bps to 7.5%",
-   "link": "https://www.business-standard.com/finance/news/nomura-raises-india-s-fy27-gdp-growth-forecast-by-50-bps-to-7-5-126120101179_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-01T14:18:33Z",
-   "summary": "The brokerage expects the RBI to raise the repo rate by 50 basis points to 6 per cent in December and forecasts India's GDP growth to slow to 6.7 per cent in FY28"
-  },
-  {
-   "id": "b7338b8ef4f5e2f5",
-   "title": "Account aggregator network moves to common economic model from Dec 1",
-   "link": "https://www.business-standard.com/finance/news/account-aggregator-network-moves-to-common-economic-model-from-dec-1-126120101163_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-01T14:10:23Z",
-   "summary": "The new framework streamlines fee payments and distribution across the consent-based financial data-sharing network through a published pricing matrix and consolidated billing The AA network had 177 FIPs, 16 AAs and 1,212 FIUs as of October 30. It has processed more than 7 billion data shares and 620 million consents to date (Representatiive Image)"
-  },
-  {
-   "id": "2556ee19e53e3b14",
-   "title": "Axis Bank eyes margin recovery from Q4FY27, ₹1,000 crore in AI-led savings",
-   "link": "https://www.business-standard.com/finance/news/axis-bank-eyes-margin-recovery-from-q4fy27-1-000-crore-in-ai-led-savings-126120101156_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-01T14:06:16Z",
-   "summary": "The private sector lender expects margins to improve from the March quarter, supported by higher-yielding retail assets, while AI initiatives are set to boost profitability"
-  },
-  {
-   "id": "fee2d4c7de1fcbd4",
-   "title": "Iconix International targets India among top five markets in 3-5 years",
-   "link": "https://www.business-standard.com/companies/news/iconix-international-targets-india-among-top-five-markets-in-3-5-years-126120101147_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-01T14:01:09Z",
-   "summary": "The US-based brand management company plans to add around two brands annually in India and double its retail network over the next three to five years through its joint venture"
-  },
-  {
-   "id": "59ec13a425b5d4cc",
-   "title": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
-   "link": "https://www.business-standard.com/markets/news/blackrock-sees-india-growth-easing-to-7-in-2027-as-policy-buffers-fade-126120101137_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-01T13:59:06Z",
-   "summary": "BlackRock expects India's economic growth to moderate as policy buffers fade and inflation rises, but remains optimistic about the long-term prospects of Indian equities"
-  },
-  {
-   "id": "dcba04621ea734f1",
-   "title": "Auto sales growth moderates to 5.5% in Nov amid high base, supply woes",
-   "link": "https://www.business-standard.com/industry/auto/auto-sales-growth-moderates-to-5-5-in-nov-amid-high-base-supply-woes-126120101133_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-01T13:55:19Z",
-   "summary": "Domestic passenger vehicle sales rose to around 445,000 units in November, with a high base, fewer working days and differing dealer inventory positions weighing on growth"
-  },
-  {
-   "id": "e8fe2355d7d59047",
-   "title": "SEBI eyes faster REIT, InvIT listings to accelerate asset monetisation; reduce listing timeline to T+3",
-   "link": "https://www.thehindu.com/business/sebi-eyes-faster-reit-invit-listings-to-accelerate-asset-monetisation-reduce-listing-timeline-to-t3/article71765535.ece/amp/",
-   "source": "The Hindu",
-   "category": "Regulatory",
-   "published": "2026-12-01T13:53:51Z",
-   "summary": "SEBI aims to accelerate REIT/InvIT monetisation by faster listings (T+3), simplified rights issues, and broader participation to grow infrastructure funding. The Securities and Exchange Board of India (SEBI) is looking to strengthen the regulatory framework governing Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs), with a focus on accelerating asset monetisation, improving market efficiency and widening investor participation. SEBI Chairman Tuhin Kanta Pandey said the regulator was working towards reducing the timeline for public issues from the existing T+6 to T+3 working days."
-  },
-  {
-   "id": "92c006f5102cd42a",
-   "title": "RBI Digital Payments Index rises 3.89 percent to 536.85 in March 2026",
-   "link": "https://psuwatch.com/newsupdates/rbi-digital-payments-index-rises-389-percent-to-53685-in-march-2026",
-   "source": "PSU Watch",
-   "category": "Regulatory",
-   "published": "2026-12-01T13:52:53Z",
-   "summary": "New Delhi: India recorded a further expansion in digital payment adoption during the six months ended March 2026, with the Reserve Bank of India’s (RBI) Digital The composite index rose by 20.09 points to 536.85 in March 2026 from 516.76 in September 2025, reflecting continued progress in the digitisation of financial transactions across the country. While digital payment penetration continues to increase, a comparison of successive RBI-DPI readings points to a moderation in the pace of expansion. The index grew by 4.77 percent between March and September 2025, against 3.89 percent in the subsequent six-month period."
+   "published": "2026-12-01T15:31:56Z",
+   "summary": "The Securities and Exchange Board of India (SEBI) has barred 16 entities, including from the securities market, for up to three years for manipulating GB Global Ltd's financial statements and diverting funds through a network of entities.These include Purushottam Mandhana and Manish Biharilal Mandh…"
   }
  ],
  "trending": [
-  {
-   "id": "fd23190623f77163",
-   "title": "Gold, silver prices today: Crash or recovery? Fed rate hike fears trigger decline; what's next? Kitco shares targets",
-   "link": "https://www.livemint.com/market/commodities/gold-silver-prices-today-crash-or-recovery-fed-rate-hike-fears-trigger-decline-whats-next-kitco-shares-targets-11796103441979.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-01T06:07:57Z",
-   "summary": "Covered by 7 sources (bfsi.economictimes.indiatimes.com, Rediff, ThePrint…). Gold and silver prices fell on Tuesday as a stronger US dollar, rising Treasury yields and expectations of a Federal Reserve rate hike outweighed safe-haven demand. MCX gold dropped 0.85% to ₹1,22,940 per 10 grams, while silver slid 1.13% to ₹1,48,520 per kg."
-  },
   {
    "id": "590546e188235bde",
    "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
@@ -471,16 +462,25 @@
    "source": "Economic Times Markets",
    "category": "Regulatory",
    "published": "2026-12-01T10:27:48Z",
-   "summary": "Covered by 6 sources (Mint, BusinessLine, Economic Times…). The Indian rupee closed at 92.50 per dollar after peaking at 91.56 during trading. This drop came after the Reserve Bank of India advised oil firms to acquire dollars from the open market and state-run banks. In November, the rupee saw its most significant monthly increase in eight years, driven by favorable market changes. The domestic economy demonstrated impressive growth of 7.9% last quarter, even amid rising oil costs."
+   "summary": "Covered by 8 sources (Mint, BusinessLine, Economic Times…). The Indian rupee closed at 92.50 per dollar after peaking at 91.56 during trading. This drop came after the Reserve Bank of India advised oil firms to acquire dollars from the open market and state-run banks. In November, the rupee saw its most significant monthly increase in eight years, driven by favorable market changes. The domestic economy demonstrated impressive growth of 7.9% last quarter, even amid rising oil costs."
   },
   {
-   "id": "7f6caa6c3a264224",
-   "title": "Sebi engaging govt, PSUs to promote Reits, InvITs for asset monetisation",
-   "link": "https://www.business-standard.com/finance/news/sebi-engaging-govt-psus-to-promote-reits-invits-for-asset-monetisation-126120100583_1.html",
-   "source": "Press Trust of India",
+   "id": "7cf90378b55bbeb2",
+   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+   "source": "RBI Press Releases",
    "category": "Regulatory",
-   "published": "2026-12-01T09:33:33Z",
-   "summary": "Covered by 6 sources (The Hindu, ET Government, BusinessLine…). Markets regulator SEBI is engaging with government bodies and public sector enterprises to encourage greater adoption of Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) for asset monetisation and capital recycling, its Chairman Tuhin Kanta Pandey said on Tuesday. He said the regulator is working towards expanding the ecosystem and facilitating greater participation in these investment vehicles. The move is aimed at encouraging the monetisation of operational assets and recycling capital into fresh investments, thereby creating additional funding opportunities for infrastructure development."
+   "published": "2026-12-01T14:05:00Z",
+   "summary": "Covered by 7 sources (RBI, Livemint, CAclubindia…). On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM December 03, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1618"
+  },
+  {
+   "id": "6ff2298bd62499a1",
+   "title": "CBDT announces TDS relief on REIT, InvIT dividends: Who benefits and how will it impact post-tax returns for investors?",
+   "link": "https://www.livemint.com/money/personal-finance/cbdt-announces-tds-relief-on-reit-invit-dividends-who-benefits-and-how-will-it-impact-post-tax-returns-for-investors/amp-11796138813284.html",
+   "source": "Livemint",
+   "category": "Direct Tax",
+   "published": "2026-12-01T16:15:03Z",
+   "summary": "Covered by 6 sources (Livemint, TradeFlock, LinkedIn…). CBDT has exempted eligible REIT and InvIT dividend distributions from TDS, allowing investors to receive the money upfront. The relief improves liquidity but does not change final tax liability or increase post-tax returns. The Central Board of Direct Taxes (CBDT) has provided relief to investors in Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) by clarifying that tax deducted at source (TDS) will not apply to certain dividend distributions from these trusts, subject to specified conditions."
   },
   {
    "id": "90667fd91ce162bb",
@@ -488,7 +488,7 @@
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-01T15:17:33Z",
+   "published": "2026-12-01T17:59:53Z",
    "summary": "Covered by 5 sources (SEBI, BusinessLine, TaxGuru…). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -501,13 +501,13 @@
    "summary": "Covered by 5 sources (TaxGuru, BusinessLine, Mint…). November 2026 gross GST collections rise 27.2% to Rs. 2,16,548 crore, while net GST revenue increases 16.8% to Rs. 1,77,682 crore. Summary : According to the provisional GST collection data as on 30 November 2026, total gross GST revenue increased by 27.2% to Rs. 2,16,548 crore in November 2026, compared with Rs. 1,70,276 crore in November 2025. Gross domestic revenue rose by 22.2% to Rs. 1,51,850 crore, while gross import revenue increased by 40.7% to Rs. 64,697 crore. The monthly gross collections comprised CGST of Rs. 40,925 crore, SGST of Rs."
   },
   {
-   "id": "bd02ec75ef9c5dc6",
-   "title": "RBI scales back special dollar window for oil companies as rupee recovers",
-   "link": "https://www.business-standard.com/finance/news/rbi-scales-back-special-dollar-window-for-oil-companies-as-rupee-recovers-126120101194_1.html",
-   "source": "Business Standard",
+   "id": "b3a2d4010b85b801",
+   "title": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
+   "source": "Economic Times Markets",
    "category": "Regulatory",
-   "published": "2026-12-01T14:23:52Z",
-   "summary": "Covered by 5 sources (Business Standard, PRESS Insider, LinkedIn…). Oil marketing companies will now meet half their dollar requirements from the open market as the RBI scales back its special facility following the rupee's recovery in November"
+   "published": "2026-12-01T13:17:06Z",
+   "summary": "Covered by 5 sources (LinkedIn, Moneycontrol.com, LiveLawBiz…). Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters. The firm agreed to a settlement of Rs 21.94 lakh in light of allegations concerning delays in providing information about terminated Share Purchase Agreements and regulatory notices. The company sought closure without acknowledging any wrongdoing, leading to the formal conclusion of the adjudication process once payment was made."
   },
   {
    "id": "55eabd4135637cdc",
@@ -519,31 +519,31 @@
    "summary": "Covered by 5 sources (Rediff, TaxGuru, SAG Infotech Official Tax Blog…). CBDT Notification No. 157/2026 exempts eligible business trust dividend income from TDS where the SPV exercises the option under Section 200. Summary: The Central Board of Direct Taxes (CBDT), vide Notification No. 157/2026 dated 30 November 2026, has notified non-deduction of tax at source on specified dividend income distributed to business trust unit holders . The notification follows the amendment to Schedule V [Table: Sl. No. 5] of the Income-tax Act, 2025, through the Taxation and Other Laws (Amendment) Act, 2026."
   },
   {
-   "id": "7cf90378b55bbeb2",
-   "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
-   "source": "RBI Press Releases",
+   "id": "7f6caa6c3a264224",
+   "title": "Sebi engaging govt, PSUs to promote Reits, InvITs for asset monetisation",
+   "link": "https://www.business-standard.com/finance/news/sebi-engaging-govt-psus-to-promote-reits-invits-for-asset-monetisation-126120100583_1.html",
+   "source": "Press Trust of India",
    "category": "Regulatory",
-   "published": "2026-12-01T14:05:00Z",
-   "summary": "Covered by 4 sources (RBI, CAclubindia, Mint…). On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 02, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 1 09:30 AM to 10:00 AM December 03, 2026 (Thursday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1618"
+   "published": "2026-12-01T09:33:33Z",
+   "summary": "Covered by 5 sources (The Hindu, ET Government, BusinessLine…). Markets regulator SEBI is engaging with government bodies and public sector enterprises to encourage greater adoption of Real Estate Investment Trusts (REITs) and Infrastructure Investment Trusts (InvITs) for asset monetisation and capital recycling, its Chairman Tuhin Kanta Pandey said on Tuesday. He said the regulator is working towards expanding the ecosystem and facilitating greater participation in these investment vehicles. The move is aimed at encouraging the monetisation of operational assets and recycling capital into fresh investments, thereby creating additional funding opportunities for infrastructure development."
   },
   {
-   "id": "8663b303a16ff8c0",
-   "title": "Sensex today | Stock Market Highlights: Sensex drops 537 pts, Nifty closes at 25,893 as profit-booking and F&O volatility weigh on markets",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-1st-december-2026/article71761799.ece",
-   "source": "BusinessLine Markets",
+   "id": "6cdc7b123e00f930",
+   "title": "Gold falls on stronger dollar, US Fed rate-hike fears; silver mixed",
+   "link": "https://www.business-standard.com/markets/commodities/gold-falls-on-stronger-dollar-us-fed-rate-hike-fears-silver-mixed-126120100276_1.html",
+   "source": "Business Standard",
    "category": "Markets",
-   "published": "2026-12-01T10:18:11Z",
-   "summary": "Covered by 4 sources (BusinessLine, Mint, Business Standard…). Sensex, Nifty, Share Prices Highlights: Indian shares fell on Tuesday ​as investors booked profits after November's surge brought benchmarks close ‌to record highs, while most Tata group stocks gained ​on reports of a potential listing ⁠of holding company Tata Sons."
+   "published": "2026-12-01T05:49:16Z",
+   "summary": "Covered by 5 sources (bfsi.economictimes.indiatimes.com, ThePrint, HDFC Sky…). In the domestic market, gold futures on the Multi Commodity Exchange (MCX) were trading near Rs 1,24,900 per 10 gram, while silver futures were trading near Rs 1,53,450 per kg"
   },
   {
-   "id": "26e471d777022d87",
-   "title": "RBI – Digital Payments Index for March 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
-   "source": "RBI Press Releases",
+   "id": "4ab169983e140e63",
+   "title": "Tata Sons IPO plans, listing approval impact: Big jump! Tata Investment, Tata Chemicals surge up to 13% - Gainers list",
+   "link": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-plans-listing-approval-impact-big-jump-tata-investment-tata-chemicals-surge-up-to-13-gainers-list-11796098154410.html",
+   "source": "Mint Markets",
    "category": "Regulatory",
-   "published": "2026-12-01T09:10:00Z",
-   "summary": "Covered by 4 sources (RBI, PSU Watch, Business Standard…). The Reserve Bank of India (RBI) has been publishing a composite Reserve Bank of India – Digital Payments Index (RBI-DPI) since January 1, 2021 with March 2018 as base to capture the extent of digitisation of payments across the country. The index for March 2026 stands at 536.85 as against 516.76 for September 2025 which was announced on February 12, 2026. The increase in RBI-DPI index was driven by growth in parameters viz. Payment Infrastructure - Demand side factors, Payment Performance, and Payment Enablers across the country over the period."
+   "published": "2026-12-01T04:22:04Z",
+   "summary": "Covered by 5 sources (Bloomberg, Fortune India, Mint…). Tata Group shares mostly rose after Tata Sons’ board backed steps toward a stock market listing, in line with RBI directives, and rejected Noel Tata’s plan to keep the holding company private. Tata Investment Corporation gained 13%, while several group stocks declined."
   }
  ],
  "skipped_sources": []

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:13:45Z",
+ "generated": "2026-12-03T08:33:12Z",
  "daily": [
   {
    "id": "783975a0e707d285",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
    "source": "SEBI",
    "category": "Business",
-   "published": "2026-12-03T05:13:45Z",
+   "published": "2026-12-03T08:33:12Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-03T05:13:45Z",
+   "published": "2026-12-03T08:33:12Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7170-of-2026-filed-by-ashok-kumar-jain_82621.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-03T05:13:45Z",
+   "published": "2026-12-03T08:33:12Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,116 +34,197 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-raja-p-defaulter-pan-bkdpr6611l-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7704-of-2024_106029.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-03T05:13:45Z",
+   "published": "2026-12-03T08:33:12Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "645b1138bfe52633",
-   "title": "Supreme Court Dismisses Shell India SLP, Keeps Amended Section 153(6) Question Open",
-   "link": "https://taxguru.in/income-tax/supreme-court-dismisses-shell-india-slp-amended-section-153-6-question-open.html",
+   "id": "36fd619c0934ed6f",
+   "title": "Foreign Parent ESOP Valuation in India: Why US 409A Valuation Is Insufficient",
+   "link": "https://taxguru.in/income-tax/409a-valuation-not-indian-fmv-taxing-esops-parent-grants-indian-employees.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-03T05:11:43Z",
-   "summary": "The Supreme Court dismissed the Revenue’s SLP in Shell India Markets and left open the question under Section 153(6) as amended by the Finance Act, 2026. Summary : The Supreme Court condoned the delay and dismissed the Revenue’s Special Leave Petition against the Bombay High Court’s order concerning Shell India Markets Private Limited for AY 2007–08. It declined to interfere and expressly left open for an appropriate case the question of law raised by the Additional Solicitor General under Section 153(6) of the Income-tax Act, 1961, as amended by the Finance Act, 2026 ."
+   "published": "2026-12-03T08:33:04Z",
+   "summary": "Understand foreign parent ESOP taxation under Income-tax Act, 2025, Rule 15, merchant banker valuation, FEMA, DTAA and foreign asset reporting. When a US parent grants stock options to employees of its Indian subsidiary, the Indian perquisite is taxed under section 17(1)(d) of the Income-tax Act, 2025 ( section 17(2)(vi) of the Income-tax Act, 1961 for exercises before 1 April 2026). The fair market value comes from Rule 15(6) of the Income-tax Rules, 2026 (formerly Rule 3(8)(iii) of the Income-tax Rules, 1962). It does not come from the 409A report. That should be obvious."
   },
   {
-   "id": "aa52be1832a31ffb",
-   "title": "Higher Addition Than Recorded Escapement Does Not Automatically Invalidate Reopening: Delhi HC",
-   "link": "https://taxguru.in/income-tax/higher-addition-recorded-escapement-not-automatically-invalidate-reopening-delhi-hc.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-03T05:11:12Z",
-   "summary": "Delhi High Court upheld reassessment initiation based on search material and remanded the ₹58.87 lakh accommodation entry dispute to the ITAT. Summary: The Delhi High Court set aside the order of the Income Tax Appellate Tribunal (ITAT) quashing reassessment proceedings under Sections 147 and 148 of the Income-tax Act, 1961, for AY 2010-11. The proceedings arose from a search and seizure operation conducted on 18 November 2015 at the premises of Shri Pradeep Kumar Jindal, who was allegedly involved in providing accommodation entries through companies controlled by him."
+   "id": "458e3e4427882c5f",
+   "title": "Travel insurance claims: Why medical cover matters more than lost bags",
+   "link": "https://www.business-standard.com/finance/personal-finance/travel-insurance-claims-why-medical-cover-matters-more-than-lost-bags-126120300540_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-03T08:19:54Z",
+   "summary": "Medical emergencies account for over 80 per cent of payouts in an analysis of travel insurance claims. Travellers explain why sub-limits and exclusions matter Two or three days after arriving in Germany, Abhinav Jain’s daughter developed a severe cold and breathing difficulty. A paediatrician referred her to a hospital in Mannheim, where she was admitted with pneumonia. The hospital did not recognise his insurer, Acko, and told him he would receive the bill after treatment. Jain called Acko’s emergency helpline and provided his passport, visa and entry stamp details. Within 10-12 hours, the insurer had contacted the hospital."
   },
   {
-   "id": "f084724be9786faa",
-   "title": "Actual Payment Before Year-End Does Not Exclude Section 40(a)(ia): Madras HC",
-   "link": "https://taxguru.in/income-tax/actual-payment-year-not-exclude-section-40-ia-madras-hc.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-03T05:10:21Z",
-   "summary": "Madras High Court held that Section 40(a)(ia) covers amounts already paid without complying with TDS requirements, following Palam Gas Service. Summary: The Madras High Court allowed the Revenue’s appeal against the order of the Income Tax Appellate Tribunal (ITAT) dated 5 February 2016 for Assessment Year 2005-06 concerning disallowance of subcontract expenses under Section 40(a)(ia) of the Income-tax Act, 1961. The principal issue was whether disallowance for failure to deduct or remit tax under Section 194C was restricted to expenditure remaining payable as on 31 March or also extended to amounts already paid during the relevant financial year."
+   "id": "a3b38b49f1cc460c",
+   "title": "Gold prices crash 21% since US-Iran war began: Why is safe-haven rally missing this time? Key factors explained",
+   "link": "https://www.livemint.com/money/personal-finance/gold-prices-crash-21-since-us-iran-war-began-why-is-safe-haven-rally-missing-this-time-key-factors-explained-11796280892914.html",
+   "source": "Mint Money",
+   "category": "Economy",
+   "published": "2026-12-03T08:19:07Z",
+   "summary": "Gold prices have fallen despite the US-Iran war, with a stronger US dollar, rising bond yields and inflation concerns outweighing safe-haven demand. Here's what explains the correction, the risks of further declines and the factors that could drive gold's recovery."
   },
   {
-   "id": "dcbdf21f243756f2",
-   "title": "Foodlink F&B Holdings share price see muted listing, rally nearly 6% thereafter",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/foodlink-fb-holdings-share-price-see-muted-listing-rally-nearly-6-thereafter/article71771878.ece",
+   "id": "01067ab0f2c5edfd",
+   "title": "GSTR-9 FY 2025-26: Export and SEZ Reconciliation Before Filing",
+   "link": "https://taxguru.in/goods-and-service-tax/gstr-9-fy-2025-26-export-sez-reconciliation-filing.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-12-03T08:19:01Z",
+   "summary": "Reconcile export and SEZ turnover, LUT supplies, IGST payments and refunds before filing GSTR-9 for FY 2025-26 with an invoice-level control guide. Summary: Exporters preparing GSTR-9 for FY 2025-26 should reconcile their outward supplies with customs records, GST returns, accounting ledgers and refund applications before finalising the annual return. Zero-rated supplies made with payment of tax and those made without payment of tax belong in different reporting categories, while supplies to SEZ units or developers require separate identification. Deemed exports are not interchangeable with zero-rated exports."
+  },
+  {
+   "id": "11b0871b2f3ce2ad",
+   "title": "India-US trade talks positive, forward-looking as tariff pressure mounts",
+   "link": "https://www.business-standard.com/economy/news/india-us-trade-talks-positive-forward-looking-bta-ustr-tariffs-126120300539_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-03T08:18:47Z",
+   "summary": "The latest negotiations came days after Washington proposed tariffs of up to 25 per cent on Indian goods, with a possible 17 per cent rate if the two countries conclude a trade agreement"
+  },
+  {
+   "id": "df0a9c588c3617e2",
+   "title": "RBI MPC meeting: Market expects up to 50 bps rate hike — experts unveil this investment strategy; 15 stocks to buy",
+   "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-market-expects-up-to-50-bps-rate-hike-experts-unveil-this-investment-strategy-15-stocks-to-buy-11796281662539.html",
+   "source": "Mint Markets",
+   "category": "Regulatory",
+   "published": "2026-12-03T08:17:12Z",
+   "summary": "RBI MPC meeting: Brokerages like Nomura, SBI Securities, and Morgan Stanley have predicted 50 bps rate hike RBI MPC meeting | Stocks to buy: The three-day Reserve Bank of India (RBI) Monetary Policy Committee (MPC) meeting began on Wednesday, 2 December 2026, and the market is eagerly awaiting the outcome, expected on 4 December 2026 at 10:00 AM. The market believes that Governor Sanjay Malhotra may announce a 50 bps rate hike because inflation in India has moved above the RBI's tolerance band of 6%."
+  },
+  {
+   "id": "96dc5c7688a2dab1",
+   "title": "Indian insurers leave ₹1.63 trillion on the table for private funds",
+   "link": "https://www.business-standard.com/industry/news/domestic-investors-aif-share-ivca-crisil-insurance-pension-funds-126120300527_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-03T08:13:23Z",
+   "summary": "Insurers put less than 1 per cent into AIFs against limits of up to 5 per cent, even as domestic money outpaces foreign capital, an IVCA-Crisil report finds"
+  },
+  {
+   "id": "4c8e1607df79d5ad",
+   "title": "Today’s Gold Rate in India December 3: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+   "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-3-2026/article71772308.ece",
    "source": "BusinessLine Markets",
    "category": "Markets",
-   "published": "2026-12-03T05:07:13Z",
-   "summary": "The stock opened at ₹192 on the NSE and ₹192.15 on the BSE before gaining nearly 6% to touch the ₹202 mark on the NSE"
+   "published": "2026-12-03T08:10:53Z",
+   "summary": "Gold Rate Today: Today's gold prices of 22, 24 carat up across other cities on December 3 Gold prices rose across most other cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities. Gold prices in India today were ₹11,835 for 1 gram of 22-carat gold (up by ₹265) and ₹94,680 for 8 grams of 22-carat gold (up by ₹2,120). 22 Carat: The gold prices in Coimbatore today were ₹11,755 for 1 gram of 22-carat gold (up by ₹265) and ₹94,040 for 8 grams of 22-carat gold (up by ₹2,120)."
   },
   {
-   "id": "8686b4f1373bfe09",
-   "title": "HyFarm bridges research and farm practices through farmer-focused initiatives",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/hyfarm-bridges-research-and-farm-practices-through-farmer-focused-initiatives/article71769135.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-03T04:58:06Z",
-   "summary": "HyFarm connects research to farming with 7,500+ farmers via crop planning, agronomic guidance, and tech-enabled advisory through Paathshala, VigyaanShala, and FarmOji. A media statement said HyFarm works with over 7,500 farmers through structured crop planning, agronomic guidance and technology-enabled advisory services. HyFun’s seed multiplication programme, which focuses on strengthening the availability of quality planting material for farmers, involves the systematic multiplication of selected potato seed varieties, beginning with the identification and selection of healthy, quality planting material, followed by successive stages of multiplication, crop monitoring and quality assessment before the seeds are made available to farmers."
+   "id": "0d0815aa1033d888",
+   "title": "Today’s Gold Rate in India December 3: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+   "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-3-2026/article71772307.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-03T08:10:50Z",
+   "summary": "Gold Rate Today: Today's gold prices of 22, 24 carat up across metro cities on December 3 Gold prices rose across most metro cities today compared to yesterday. Below is a detailed breakdown of gold prices in these cities. Gold prices in India today were ₹11,835 for 1 gram of 22-carat gold (up by ₹265) and ₹94,680 for 8 grams of 22-carat gold (up by ₹2,120). 22 Carat: The gold prices in Delhi today were ₹11,855 for 1 gram of 22-carat gold (up by ₹265) and ₹94,840 for 8 grams of 22-carat gold (up by ₹2,120)."
   },
   {
-   "id": "05dbd4c99d6755d9",
-   "title": "Happiest Minds shares jump 13% as CCI clears ITC Infotech merger deal",
-   "link": "https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html",
-   "source": "Business Standard",
-   "category": "Indirect Tax",
-   "published": "2026-12-03T04:55:12Z",
-   "summary": "Competition Commission of India has approved the proposed combination involving acquisition of 22.1 per cent equity stake in Happiest Minds from the promoter and promoter group by ITC Infotech India"
-  },
-  {
-   "id": "c95894d5093f127f",
-   "title": "IDBI Bank strike today, 3 December: Why are employees protesting and which banks could be hit? Check available services",
-   "link": "https://www.livemint.com/money/personal-finance/idbi-bank-strike-today-3-december-why-are-employees-protesting-and-which-banks-could-be-hit-check-available-services-11796271724231.html",
+   "id": "d9c6894a45c50022",
+   "title": "Gold price expectations: How US jobs data impacted the yellow metal; here's what investors should look out for",
+   "link": "https://www.livemint.com/money/gold-price-expectations-how-us-jobs-data-impacted-the-yellow-metal-heres-what-investors-should-look-out-for-11796280655519.html",
    "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-03T04:54:16Z",
-   "summary": "IDBI Bank employees are staging a nationwide strike on 3 December against the lender's proposed privatisation. Here's why bank unions are protesting, which banks could face disruptions, what services will remain operational and how customers can manage their banking needs."
-  },
-  {
-   "id": "1c038e644f89f7c9",
-   "title": "Razorpay IPO to include ₹2,700 crore fresh issue, large investor OFS",
-   "link": "https://www.business-standard.com/markets/ipo/razorpay-ipo-updated-draft-papers-rs-2700-crore-fresh-issue-ofs-126120300223_1.html",
-   "source": "Business Standard",
    "category": "Markets",
-   "published": "2026-12-03T04:51:19Z",
-   "summary": "The fintech's IPO will also include an offer for sale of up to 306.41 million shares, with Tiger Global, Ribbit Capital, Matrix Partners and the founders among sellers"
+   "published": "2026-12-03T08:06:28Z",
+   "summary": "Gold held its gains after a sharp rise as AI stocks rebounded, while investors awaited US jobs data. Analysts cautioned the price outlook depends on employment figures, US Federal Reserve policy and interest rates."
   },
   {
-   "id": "a912aca859045753",
-   "title": "Crompton Greaves Consumer shares slump 9% as CFO quits; stock down 26% in 6 months. Can it rebound? Key levels to watch",
-   "link": "https://www.livemint.com/market/stock-market-news/crompton-greaves-consumer-shares-slump-9-as-cfo-quits-stock-down-26-in-6-months-can-it-rebound-key-levels-to-watch-11796270462446.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-03T04:48:16Z",
-   "summary": "Crompton shares down nearly 9% following CFO Kaleeswaran Arunachalam’s resignation, effective December 13, 2026. The co launched 2 premium COB downlighter ranges for homes and commercial spaces. A technical analyst said buying emerged near ₹195, but the stock faces resistance at ₹215 and ₹220."
+   "id": "301accac3f257878",
+   "title": "Income Tax Department Sending Unexpected TDS Message: Know What to Do Next?",
+   "link": "https://www.caclubindia.com/articles/income-tax-department-sending-unexpected-tds-message-know-what-to-do-next-56802.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-03T07:42:07Z",
+   "summary": ""
   },
   {
-   "id": "1df20145c4f3b76a",
-   "title": "Foodlink F&B Holdings makes tepid debut, up less than 1% from IPO price",
-   "link": "https://www.business-standard.com/markets/news/foodlink-f-b-holdings-share-price-makes-tepid-debut-up-less-than-1-from-ipo-price-126120300219_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-03T04:47:30Z",
-   "summary": "On BSE, Foodlink F&B Holdings' share price debuted at ₹192.15, up 0.6 per cent. Meanwhile, it listed at ₹192 on the National Stock Exchange, a premium of just 0.5 per cent."
-  },
-  {
-   "id": "e723f7c02afaa7b6",
-   "title": "Sugarcane growers demand ₹4,200 per tonne, threaten march to Manjara factory chief’s bungalow",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/sugarcane-growers-demand-4200-per-tonne-threaten-march-to-manjara-factory-chiefs-bungalow/article71771841.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-03T04:46:14Z",
-   "summary": "According to the farmers, sugar was being quoted at ₹50-54 per kg this year, compared with ₹36-38 last year, marking an increase of around ₹1,400 per quintal"
-  },
-  {
-   "id": "a43e061cc0f3a76c",
-   "title": "Writ Amendment Relates Back to Original Filing for Vivad Se Vishwas Eligibility: Karnataka HC",
-   "link": "https://taxguru.in/income-tax/writ-amendment-relates-original-filing-vivad-se-vishwas-eligibility-karnataka-hc.html",
+   "id": "7f28e1220b4b22a9",
+   "title": "Section 69 Addition Requires Disclosure of Adverse Evidence: ITAT Jaipur",
+   "link": "https://taxguru.in/income-tax/section-69-addition-requires-disclosure-adverse-evidence-itat-jaipur.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-03T04:44:28Z",
-   "summary": "Karnataka High Court allows Vivad Se Vishwas Scheme 2024 benefit as amendment challenging assessment orders relates back to the original writ filing date. The Department had raised tax demands against Torgal Distilleries for assessment years beginning with AY 1997–98 . When the company failed to meet the demands, the Department proceeded against its directors under Section 179 of the Income-tax Act, 1961. The dispute also involved attachment proceedings under Sections 222 and 223 . On 4 February 2020 , the company and its directors filed writ petitions challenging the recovery action."
+   "published": "2026-12-03T07:38:56Z",
+   "summary": "ITAT Jaipur remanded Section 69 additions of ₹4.57 lakh and ₹50 lakh for confrontation of seized material and verification of bank and ledger evidence. For Assessment Year 2018–19 , the Assessing Officer relied on documents said to have been found during a search of the Silver & Art Palace Group . The assessee, who was associated with the group, was also searched. In the assessment under Section 153A , the Assessing Officer held that the assessee had paid ₹4,57,000 in cash towards a property at village Aani, Tehsil Amer ."
+  },
+  {
+   "id": "645952826ed6d77c",
+   "title": "Section 263 Revision Invalid Where Section 45(2) Applies: ITAT Jaipur",
+   "link": "https://taxguru.in/income-tax/section-263-revision-invalid-section-45-2-applies-itat-jaipur.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-03T07:24:24Z",
+   "summary": "Jaipur ITAT quashes Section 263 revision, upholding capital gains up to factory land conversion into stock-in-trade and business income thereafter. Summary: The Jaipur Income Tax Appellate Tribunal held that the Principal Commissioner could not revise an assessment under Section 263 merely because factory land was subsequently developed and sold as part of a real estate project. In Jai Drinks Pvt. Ltd. v. PCIT , the company had used the land as a capital asset in its soft drink manufacturing business before converting it into stock-in-trade ."
+  },
+  {
+   "id": "5a8b594b83d9f1f4",
+   "title": "ED raids jewellers in Chennai, Rajkot and Kolkata over alleged gold import duty evasion",
+   "link": "https://www.zeebiz.com/india/news-ed-raids-jewellers-gold-import-duty-evasion-fake-exports-406371",
+   "source": "Zee Business",
+   "category": "Indirect Tax",
+   "published": "2026-12-03T06:46:43Z",
+   "summary": "The Enforcement Directorate has conducted searches at premises linked to certain jewellers and their associates in Chennai, Rajkot and Kolkata. The action is part of a money laundering investigation into alleged customs duty evasion through fraudulent gold exports. The searches are being carried out by the ED's Chennai Zonal Office under the Prevention of Money Laundering Act (PMLA). The probe is into claims by jewellers of using faux deals to evade customs duty on gold imports. Authorities are reviewing documents and computer files to determine the specifics of the transactions and who was involved in the purported scheme."
+  },
+  {
+   "id": "7a45d0b70a69b63c",
+   "title": "Transparency in Cross-border and FX Transactions: Disclosure by ADs",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111",
+   "source": "RBI Press Releases",
+   "category": "Regulatory",
+   "published": "2026-12-03T06:45:00Z",
+   "summary": "The Reserve Bank of India authorises Authorised Dealer Category-I banks (AD I banks) under the Foreign Exchange Management Act, 1999 (FEMA), to facilitate cross-border and foreign exchange transactions including those related to exports, imports, foreign direct investments (FDI), overseas investments, personal remittances, and external commercial borrowings (ECBs). 2. In this context, the Reserve Bank of India has advised all AD I banks to disclose their cross border and FX service-related requirements in a standardised tabular format and provide a link of the same on their bank’s homepage prominently."
+  },
+  {
+   "id": "32de2bb2196a8a64",
+   "title": "Fusion CX Limited (NSE:FUSIONCX) Updates Corporate Identification Number Following Stock Exchange Listing",
+   "link": "https://kalkinemedia.com/in/news/announcements/fusion-cx-limited-nsefusioncx-updates-corporate-identification-number-following-stock-exchange-listing",
+   "source": "Kalkine Media",
+   "category": "Markets",
+   "published": "2026-12-03T06:31:00Z",
+   "summary": "Please follow the instructions on the e-mail to complete your registration. If you can't find it, Please check your spam folder On 2 December 2026, Fusion CX Limited notified stock exchanges that its Corporate Identification Number (CIN) has been changed. Following the listing of its equity shares on the National Stock Exchange of India Limited (NSE) and BSE Limited (BSE) on 22 October 2026, and pursuant to its application to the Registrar of Companies, Kolkata I, the CIN was updated from U72900WB2004PLC097921 to L72900WB2004PLC097921."
+  },
+  {
+   "id": "bccad05aae9f3c10",
+   "title": "GSTR-9 Turnover Limit for FY 2025-26",
+   "link": "https://www.caclubindia.com/articles/gstr9-turnover-limit-for-fy-202526-56815.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-03T06:29:00Z",
+   "summary": ""
+  },
+  {
+   "id": "38a6e3342c833cc6",
+   "title": "TDS Applicability on Land Rent – Monthly Rent Exceeds ₹50,000 Due to Escalation from November 2026",
+   "link": "https://www.caclubindia.com/forum/tds-applicability-on-land-rent-8211-monthly-rent-exceeds-8377-50-000-due-to-escalation-from-november-2026-616335.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-03T06:18:00Z",
+   "summary": ""
+  },
+  {
+   "id": "dc57b51a9e41a39c",
+   "title": "ED raids jewellery traders in Chennai in Rs 1,000 crore gold export scam case",
+   "link": "https://telanganatoday.com/ed-raids-jewellery-traders-in-chennai-in-rs-1-000-crore-gold-export-scam-case",
+   "source": "Telangana Today",
+   "category": "Indirect Tax",
+   "published": "2026-12-03T06:13:27Z",
+   "summary": "The Enforcement Directorate searched jewellery trade premises in Chennai, Rajkot and Kolkata in a money laundering probe linked to alleged Rs 1,000 crore irregularities involving fake gold jewellery exports, imports and customs duty evasion. Chennai: The Enforcement Directorate (ED) on Thursday launched searches at multiple locations in Chennai, Tamil Nadu; Rajkot, Gujarat; and Kolkata, West Bengal, in connection with an alleged Rs 1,000 crore fraud involving the export and import of fake gold jewellery and suspected evasion of customs duty."
+  },
+  {
+   "id": "dca99d9bb66717e1",
+   "title": "CBDT Notifies Statue of Unity Authority for Income Tax Exemption from Tax Year 2026-27",
+   "link": "https://studycafe.in/cbdt-notifies-statue-of-unity-authority-for-income-tax-exemption-from-tax-year-2026-27-427952.html",
+   "source": "StudyCafe",
+   "category": "Direct Tax",
+   "published": "2026-12-03T05:37:09Z",
+   "summary": "CBDT has notified the Statue of Unity Area Development and Tourism Governance Authority for specified income tax benefits, effective from Tax Year 2026-27, subject to prescribed conditions. The aforementioned approval has been officially announced vide Notification No. S.O. 6507(E), dated December 01, 2026, effective from the tax year 2026-2027. According to the notification, the approval will only remain active subject to the condition that the assessee continues to be an authority constituted under the Statute of Unity Area Development and Tourism Governance Act, 2019, by the Government of Gujarat, with one or more of the purposes specified in Schedule VII…"
+  },
+  {
+   "id": "3ae2c76d8078d159",
+   "title": "Download DSCR & Loan Eligibility Calculator Spreadsheet",
+   "link": "https://www.caclubindia.com/share_files/dscr-loan-eligibility-calculator-85846.asp",
+   "source": "CAclubindia",
+   "category": "Business",
+   "published": "2026-12-03T05:26:00Z",
+   "summary": ""
   },
   {
    "id": "5624381772d5bd09",
@@ -155,42 +236,6 @@
    "summary": "Pernod Ricard has filed a writ petition in the Allahabad High Court contesting onerous bank guarantee conditions and elevated customs duties on bulk Scotch svg]:px-3 text-base rounded-full\">Share Market snapshot: Global spirits maker Pernod Ricard has mounted a legal challenge against Indian customs authorities regarding onerous financial conditions on bulk Scotch concentrate imports. The dispute centres on customs reclassifying bulk Scotch imports under higher duty brackets despite trade pact tariff cuts, creating working capital lockups and potential supply chain bottlenecks for domestic spirits distillers."
   },
   {
-   "id": "c6666d8eeaeccda8",
-   "title": "ICAI Releases CA Final Study Material Applicable for May 2027 Exams",
-   "link": "https://www.caclubindia.com/news/icai-releases-ca-final-study-material-applicable-for-may-2027-exams-26995.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-03T04:02:00Z",
-   "summary": "The November 2024 edition, reprinted from August 2025 onwards, continues to be applicable. Students do not need to automatically replace this material with a newer edition. For Paper 6, ICAI has prescribed a combination of study material and case-based resources. Students should refer to: Students can access the prescribed study material through the official ICAI website and its Board of Studies Knowledge Portal. Finance news reporter covering taxation, GST, income tax, business compliance, and economy updates. I simplify complex financial topics into easy-to-understand articles for professionals, taxpayers, and business owners on leading finance and tax platforms."
-  },
-  {
-   "id": "444638c587591eab",
-   "title": "Long Term Capital Gain Tax Free Limit For FY 2026-27",
-   "link": "https://www.caclubindia.com/articles/long-term-capital-gain-tax-free-limit-for-fy-202627-56739.asp",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-03T03:58:55Z",
-   "summary": "For FY 2026-27 (Tax Year 2026-27), long term capital gains of up to ₹1,25,000 from listed equity shares, equity-oriented mutual funds and business trust units a If you have sold shares or redeemed equity mutual funds this year, one number decides your tax bill more than any other: the annual LTCG exemption. Many investors still remember the old ₹1 lakh limit , and the arrival of the new Income-tax Act, 2025 has added fresh confusion over section numbers."
-  },
-  {
-   "id": "4b36669ab0cff10c",
-   "title": "Offshore Subsidiary & Indian Tax Residency: POEM Rules Every Group Must Know",
-   "link": "https://www.caclubindia.com/articles/offshore-subsidiary-indian-tax-residency-poem-rules-every-group-must-know-56762.asp",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-03T03:42:00Z",
-   "summary": "Understand when an offshore subsidiary can become an Indian tax resident under POEM rules. Explore CBDT guidelines, key risk factors and a practical compliance checklist for India-based directors. A company is resident in India for a tax year if it is an Indian company, or if its POEM during that year is in India. The test sat in section 6(3) of the Income-tax Act, 1961. For tax years beginning on or after 1 April 2026, the Income-tax Act, 2025 applies, and the corresponding provision is section 6(10). The residence test itself has not changed."
-  },
-  {
-   "id": "1170060b5d510222",
-   "title": "Music Concert Tickets Up to Rs 500: Is GST Exempt? Ticketing Platform Charges and ITC Explained",
-   "link": "https://www.caclubindia.com/articles/music-concert-tickets-up-to-rs-500-is-gst-exempt-ticketing-platform-charges-and-itc-explained-56793.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-03T03:38:00Z",
-   "summary": "Understand GST exemption on music concert tickets priced up to Rs 500, GST on ticketing platform charges, applicable rates and Input Tax Credit (ITC) implications. Under Serial No. 81 of Notification No. 12/2017-Central Tax (Rate), dated 28.06.2017, as amended by Notification No. 2/2018-Central Tax (Rate), dated 25.01.2018, admission to specified events, including concerts and musical performances, is exempt from GST where the consideration for admission does not exceed ₹500 per person. In the present case, ABC Music proposes to organise a music concert and sell admission tickets at ₹500 or below per person through a third-party online ticketing platform."
-  },
-  {
    "id": "f999da59e106bbaa",
    "title": "Rs 1.48 lakh Short-Term Capital Gains, zero income tax: Why ITAT Jaipur ruled in stock investor’s favour",
    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-1-48-lakh-short-term-capital-gains-zero-income-tax-why-itat-jaipur-ruled-in-stock-investors-favour/articleshow/136366793.cms",
@@ -198,42 +243,6 @@
    "category": "Direct Tax",
    "published": "2026-12-03T01:30:00Z",
    "summary": "Stock market guy chooses new tax regime and paid no income tax on Rs 1.48 lakh STCG; Income Tax Dept sends notice; He wins case in ITAT Jaipur Rs 1.89 crore gold and silver jewellery found at jewellery shop treated as unexplained assets by Income Tax Dept; shop owner wins case in ITAT Bangalore Why did market fall today? Sensex plunges over 850 pts, Nifty ends below 25,700. 5 major reasons behind Rs 4.5 lakh crore selloff ‘Shoot Trump, be a hero’: Who is Venezuelan man arrested by ICE over distrubing stickers targeting US president?"
-  },
-  {
-   "id": "b8d4fe2053f5d162",
-   "title": "Corporate Compliance: MCA Extends Annual Filing Deadlines For FY 2025-26",
-   "link": "https://www.legal500.com/intelligence/india/corporate-commercial-law/corporate-compliance-mca-extends-annual-filing-deadlines-for-fy-2025-26",
-   "source": "Legal 500",
-   "category": "Regulatory",
-   "published": "2026-12-02T19:25:09Z",
-   "summary": "The Ministry of Corporate Affairs has extended filing deadlines for financial statements and annual returns for FY 2025-26, allowing companies additional time… In a welcome move, the Ministry of Corporate Affairs (MCA), by General Circular No. 05/2026 dated 24 October 2026, has extended the time for filing financial statements and annual returns for the financial year 2025-26, without payment of additional fees. On 14 July 2025, revised e-forms for these filings were deployed on the MCA-21 Version 3 portal."
-  },
-  {
-   "id": "65e427fbbb2bf470",
-   "title": "Pernod Ricard moves Allahabad HC over bulk Scotch import, seeks return of excess bank guarantee",
-   "link": "https://legal.economictimes.indiatimes.com/amp/news/litigation/pernod-ricard-moves-allahabad-hc-over-bulk-scotch-import-seeks-return-of-excess-bank-guarantee/136386437",
-   "source": "ETLegalWorld.com",
-   "category": "Business",
-   "published": "2026-12-02T17:58:59Z",
-   "summary": "Pernod Ricard India has filed a writ petition in the Allahabad High Court against customs authorities over excessive bank guarantees required for the release of seized Scotch whisky consignments, amid concerns regarding tariff concessions under the India-UK trade agreement. We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page."
-  },
-  {
-   "id": "2a4021a04513e8ce",
-   "title": "Paper industry flags GST anomalies, import surge; seeks duty hike to 25%",
-   "link": "https://timesofindia.indiatimes.com/city/chennai/paper-industry-flags-gst-anomalies-import-surge-seeks-duty-hike-to-25/articleshow/136384656.cms",
-   "source": "The Times of India",
-   "category": "Indirect Tax",
-   "published": "2026-12-02T17:25:00Z",
-   "summary": "Indian paper industry seeks uniform 5% GST to fix inverted duty, faster refunds; urges customs duty hike to 25% as imports surge to 1.96 mt."
-  },
-  {
-   "id": "3971f7c68ba7f534",
-   "title": "French liquor major Pernod Ricard moves Allahabad high court against Rs 17.36 crore customs security for",
-   "link": "https://timesofindia.indiatimes.com/city/delhi/french-liquor-major-pernod-ricard-moves-allahabad-high-court-against-rs-17-36-crore-customs-security-for-seized-scotch-whisky-concentrate-calls-release-conditions-harsh-arbitrary-and-onerous/articleshow/136383955.cms",
-   "source": "The Times of India",
-   "category": "Indirect Tax",
-   "published": "2026-12-02T16:56:00Z",
-   "summary": "French spirits major Pernod Ricard's Indian arm has moved the Allahabad high court against customs authorities' demand for a Rs 17.36 crore bond and bank guarantee to secure the provisional release of its seized alcohol concentrate consignments, calling the conditions 'harsh, arbitrary and onerous'."
   },
   {
    "id": "e43f80739d571f74",
@@ -261,197 +270,188 @@
    "category": "Regulatory",
    "published": "2026-12-02T13:30:00Z",
    "summary": "The Reserve Bank of India has today released the following draft Amendment Directions for seeking public comments: Draft Reserve Bank of India (Non-Banking Financial Companies – Acceptance of Public Deposits) Amendment Directions, 2026 Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026 . 2. The comments / feedback on the draft Amendment Directions are invited from the NBFCs/HFCs, members of public and other stakeholders till December 24, 2026."
-  },
-  {
-   "id": "cad18d146f3b8371",
-   "title": "RBI releases Annual Report of Ombudsman Scheme, 2025-26",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
-   "source": "RBI Press Releases",
-   "category": "Regulatory",
-   "published": "2026-12-02T11:35:00Z",
-   "summary": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period April 1, 2025 to March 31, 2026 . The Annual Report covers the activities under the RB-IOS, 2021 as well as major developments during the year in consumer education and protection and the way forward. This year’s report is accompanied by a supplement covering the findings of a ‘Study on Complaint Typologies’ carried out by the Consumer Education and Protection Department of Reserve Bank of India. (Brij Raj) Chief General Manager Press Release: 2026-2027/1626"
   }
  ],
  "breaking": [
   {
-   "id": "20680d1f2f77535a",
-   "title": "BSE shares rise 2% after SEBI approval for MSCI India Index derivatives",
-   "link": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-2-after-sebi-approval-for-msci-india-index-derivatives/article71771855.ece",
-   "source": "BusinessLine",
-   "category": "Regulatory",
-   "published": "2026-12-03T05:04:54Z",
-   "summary": "The exchange plans to introduce cash-settled monthly index futures and monthly index options on the MSCI BSE India Index The MSCI BSE India Index is designed to measure the performance of the large- and mid-cap segments of the Indian equity market. It comprises 165 constituents and represents approximately 85 per cent of the Indian equity universe. The exchange is expected to provide details regarding the launch timing and contract specifications at a later date. Global brokerage Macquarie has an outperform rating on BSE with a target price of ₹4,050."
-  },
-  {
-   "id": "ca619c80795701b7",
-   "title": "MSEDCL IPO: ₹10,000 Crore Issue Filed with SEBI",
-   "link": "https://www.nagpurtoday.in/msedcl-ipo-10000-crore-sebi/",
-   "source": "Nagpur Today",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:56:39Z",
-   "summary": "MSEDCL files DRHP for a ₹10,000 crore IPO, with ₹9,500 crore earmarked for debt repayment. Nagpur's Butibori and MIHAN feature among its key industrial areas. Mumbai, December 3, 2026: Maharashtra’s power distribution giant, Maharashtra State Electricity Distribution Company Limited (MSEDCL), is moving towards the stock market with a proposed ₹10,000 crore Initial Public Offering (IPO). The company has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI), marking a significant development for Maharashtra’s power sector."
-  },
-  {
-   "id": "74af4ae1412d3fc0",
-   "title": "INDIA BONDS-India bonds steady before RBI policy verdict",
-   "link": "https://www.marketscreener.com/news/india-bonds-india-bonds-steady-before-rbi-policy-verdict-ce7851ddd98ef22d",
-   "source": "marketscreener.com",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:40:16Z",
-   "summary": ""
-  },
-  {
-   "id": "8f772eba3b3cf332",
-   "title": "Rupee Falls to 93.09 Against US Dollar Amid RBI Policy",
-   "link": "https://money.rediff.com/news/market/rupee-falls-to-93-09-against-us-dollar-amid-rbi-policy/59242720261203",
-   "source": "Rediff MoneyWiz",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:28:45Z",
-   "summary": "The Indian Rupee drops 14 paise to 93.09 against the US dollar due to higher dollar demand from oil companies and cautious sentiment ahead of RBI's policy decision."
-  },
-  {
-   "id": "c159aa802ac4e2d9",
-   "title": "RBI consolidates ATM and PoS cash withdrawal rules under 2026 Directions capping fees and PoS limits",
-   "link": "https://www.scconline.com/blog/post/2026/12/03/rbi-atm-pos-cash-withdrawal-directions-2026/",
-   "source": "SCC Online",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:27:43Z",
-   "summary": "RBI's Directions consolidate ATM and PoS cash withdrawal rules, capping PoS fees at 1% and ATM charges at ₹23 for banks and users. The Directions are applicable to all authorised payment system providers and system participants (as defined under the Payment and Settlement Systems Act, 2007 ), alongside scheduled commercial banks including Regional Rural Banks/Urban Co-operative Banks/State Co-operative Banks/District Central Co-operative Banks."
-  },
-  {
-   "id": "c58b3955d9fa7252",
-   "title": "Stock Market Update 3 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening",
-   "link": "https://www.kotakneo.com/news/market-news/stock-market-update-3-december-2026-sensex-nifty/",
-   "source": "Kotak Neo",
-   "category": "Markets",
-   "published": "2026-12-03T04:20:56Z",
-   "summary": "The Indian stock market indices traded in the red after opening higher on Thursday, 3 December 2026. The Sensex fell around 77 points, while the Nifty 50 traded below 25,650. Sensex and Nifty 50 Traded in the Red After Opening Higher on Thursday. | Image source: AI-generated visual representation. svg]:max-h-full [&>svg]:max-w-full\" aria-hidden=\"true\" width=\"24\" height=\"30\" viewBox=\"0 0 24 30\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> Summary a]:no-underline\">Indian stock market indices pared early gains to trade lower on Thursday morning. The Sensex fell around 77 points, while the Nifty 50 traded below 25,650."
-  },
-  {
-   "id": "170552d061b62f41",
-   "title": "Ghaziabad consumer forum cites RBI rules, asks SBI to refund Rs 69k lost to cyber fraud",
-   "link": "https://timesofindia.indiatimes.com/city/noida/ghaziabad-consumer-forum-cites-rbi-rules-asks-sbi-to-refund-rs-69k-lost-to-cyber-fraud/articleshow/136389086.cms",
-   "source": "The Times of India",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:17:00Z",
-   "summary": "A district consumer commission has directed State Bank of India to refund Rs 69,000 withdrawn from a customer’s account by fraudsters in 2020. Citing Reserve Bank of India provisions, the commission said the bank must prove a customer’s complicity or negligence in cases of fraudulent withdrawal."
-  },
-  {
-   "id": "2834d46a297378ca",
-   "title": "RBI likely to hike repo rate by another 25 bps, jumbo policy cut not ruled out",
-   "link": "https://bfsi.economictimes.indiatimes.com/amp/articles/rbi-likely-to-hike-repo-rate-by-another-25-bps-jumbo-policy-cut-not-ruled-out/136400199",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:15:49Z",
-   "summary": "The Reserve Bank of India (RBI) is expected to hike the repo rate by 25 basis points this week amidst escalating inflation driven by food and core prices. A report suggests the possibility of a 50 bps increase as inflation pressures mount globally."
-  },
-  {
-   "id": "481fd80da3af9518",
-   "title": "RBI MPC Meeting 2026: What Will Become More Expensive And What Could Get Cheaper?",
-   "link": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-what-will-become-more-expensive-and-what-could-get-cheaper-1820014399-1",
-   "source": "Jagran Josh",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:14:16Z",
-   "summary": "RBI MPC Meeting 2026: Find out what could become more expensive or cheaper after the December 4 repo rate decision, and how it may affect your EMIs, loans and FD returns. RBI MPC Meeting, 2026: Will your next home loan EMI burn a bigger hole in your pocket, or will your fixed deposit finally have something to celebrate? The Reserve Bank of India's (RBI) Monetary Policy Committee (MPC) meeting is underway from December 2 to 4, 2026. This meeting will bring a direct effect on everyone’s wallet soon."
-  },
-  {
-   "id": "0c8c6a26b04851c8",
-   "title": "RBI proposes 5-year bar on fresh business loans for wilful defaulters, double threshold to ₹50 lakh",
-   "link": "https://upstox.com/news/business-news/financial-regulations/rbi-proposes-5-year-bar-on-fresh-business-loans-for-wilful-defaulters-double-threshold-to-50-lakh/article-204386/",
-   "source": "Upstox",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:12:21Z",
-   "summary": "The central bank has proposed raising the threshold for classifying wilful defaulters from ₹25 lakh to ₹50 lakh from April 1, 2027. The Reserve Bank of India (RBI) has proposed barring wilful defaulters and entities associated with them from accessing fresh bank loans to set up new businesses for five years after their names are removed from the list of wilful defaulters. Demat Account within minutes! Join now The draft Reserve Bank of India (Commercial Banks – Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026, proposes to overhaul the existing process of identifying and classifying wilful defaulters."
-  },
-  {
-   "id": "aadc734f10030dcd",
-   "title": "BSE Gets Sebi Nod to Launch Derivatives on MSCI BSE India Index",
-   "link": "https://www.tradingview.com/news/moodys:194a58e0016dc:0-bse-gets-sebi-nod-to-launch-derivatives-on-msci-bse-india-index/",
-   "source": "TradingView",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:11:00Z",
-   "summary": "BSE Gets Sebi Nod to Launch Derivatives on MSCI BSE India Index MUMBAI BSE has received approval from the Securities and Exchange Board of India (Sebi) to launch derivative contracts on the MSCI BSE India Index, the exchange said in a regulatory filing on Wednesday. The index, comprising 165 consti…"
-  },
-  {
-   "id": "5384ef47e74a34e2",
-   "title": "Rs 44 interest outgo for every Rs 100 of AP’s borrowing: RBI report",
-   "link": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/03/rs-44-interest-outgo-for-every-rs-100-of-aps-borrowing-rbi-report",
-   "source": "The New Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:09:39Z",
-   "summary": "VIJAYAWADA: Andhra Pradesh earmarked Rs 34,998 crore for interest payments against a planned borrowing requirement of Rs 79,927 crore in 2025-26—equal to nearly The RBI compilation of State budget estimates shows AP’s budgeted gross fiscal deficit rose from Rs 73,362 crore in 2024-25 to Rs 79,927 crore in 2025-26. Alongside Rs 34,998 crore set aside to service past debt, the State budgeted Rs 21,935 crore for pensions—together accounting for Rs 56,933 crore, or more than a fifth of its total revenue expenditure."
-  },
-  {
-   "id": "042d5c972544a993",
-   "title": "Food inflation climbs 8.9 per-cent in October, adding pressure on RBI",
-   "link": "https://telanganatoday.com/food-inflation-climbs-8-9-per-cent-in-october-adding-pressure-on-rbi",
-   "source": "Telangana Today",
-   "category": "Regulatory",
-   "published": "2026-12-03T04:07:51Z",
-   "summary": "Bank of Baroda expects the Reserve Bank of India to raise the repo rate by 25 basis points this week, citing rising food and core inflation, while warning that a 50-basis-point hike remains possible The report said a further 50-basis-point rate hike was also possible, given risks to the food inflation trajectory from weather-related shocks. Despite a moderation in global oil prices following the US mid-term elections, global central banks are widely expected to raise rates in December as inflation remains elevated in almost all major economies, the report said. Policymakers are also wary of second-round effects."
-  },
-  {
-   "id": "83e33533f1161995",
-   "title": "RBI Proposes New Rules for NBFC and HFC Public Deposit Maturity and Repayment",
-   "link": "https://ffnews.com/news/rbi-proposes-new-rules-for-nbfc-and-hfc-public-deposit-maturity-and-cc1aeac8",
+   "id": "19911a0297019648",
+   "title": "RBI Proposes Raising Wilful Defaulter Threshold to ₹50 Lakh to Streamline Banking Oversight",
+   "link": "https://ffnews.com/news/rbi-proposes-raising-wilful-defaulter-threshold-to-50-lakh-to-ad6b51db",
    "source": "FF News",
    "category": "Regulatory",
-   "published": "2026-12-03T04:03:25Z",
+   "published": "2026-12-03T08:13:29Z",
    "summary": "FF News is the fintech news network covering payments, insurtech, tradetech and capital markets."
   },
   {
-   "id": "dbc838fe9d875676",
-   "title": "Sensex, Nifty open higher ahead of RBI policy decision",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-ahead-of-rbi-policy-decision/article71771806.ece",
+   "id": "c842eba645bbd947",
+   "title": "Stock Market Today Live, December 3: Sensex, Nifty reverse early gains, slip to day’s lows ahead of RBI policy",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-3rd-december-2026/article71769399.ece",
    "source": "BusinessLine",
    "category": "Regulatory",
-   "published": "2026-12-03T04:01:09Z",
-   "summary": "Indian benchmarks open higher ahead of RBI policy as Sensex hits 84k and Nifty nears 25,800 amid mixed global cues. Among the top Nifty gainers, Max Healthcare rose 1.78 per cent to ₹1,066.70, Bharat Electronics (BEL) gained 1.69 per cent to ₹424.55, and BSE advanced 1.51 per cent to ₹4,030. HDFC Bank rose 1.50 per cent to ₹871, and Power Grid climbed 1.43 per cent to ₹269.80. UltraTech Cement led the losers, falling 0.65 per cent to ₹12,320. State Bank of India slipped 0.42 per cent to ₹1,128.70, and Bharti Airtel declined 0.34 per cent to ₹2,043."
+   "published": "2026-12-03T08:11:53Z",
+   "summary": "Sensex Today, Nifty 50 | Stock Market Live Updates - Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 3rd December 2026. Among the top Nifty gainers, Max Healthcare rose 3.79% to ₹1,087.70, BSE gained 2.09% to ₹4,053, and Dr Reddy’s Laboratories advanced 1.65% to ₹1,388.30. Bharat Electronics (BEL) rose 1.40% to ₹423.35, and Apollo Hospitals climbed 1.31% to ₹9,227. UltraTech Cement led the losers, falling 2.34% to ₹12,110. HDFC Life declined 2.10% to ₹573.15, and Grasim Industries fell 2.04% to ₹3,048.40."
   },
   {
-   "id": "8dd1f670287e907c",
-   "title": "INDIA STOCKS-Indian shares open higher after two sessions of losses; RBI policy awaited",
-   "link": "https://bfsi.economictimes.indiatimes.com/amp/articles/india-stocks-indian-shares-open-higher-after-two-sessions-of-losses-rbi-policy-awaited/136400128",
-   "source": "bfsi.economictimes.indiatimes.com",
+   "id": "9d50cc79795cbf14",
+   "title": "Skipper shares gain 5% after company bags ₹1,143 crore power T&D orders",
+   "link": "https://www.business-standard.com/markets/news/skipper-shares-gain-5-after-company-bags-1-143-crore-power-t-d-orders-126120300503_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-03T08:02:29Z",
+   "summary": "The orders include the supply of transmission towers and monopoles for power T&D projects in North America, along with two 765 kV transmission line projects from a domestic developer."
+  },
+  {
+   "id": "845a38b9e70e0344",
+   "title": "Sensex, Nifty turn lower ahead of RBI policy",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-gains-trade-lower-ahead-of-rbi-policy/article71772268.ece",
+   "source": "BusinessLine",
    "category": "Regulatory",
-   "published": "2026-12-03T04:01:06Z",
-   "summary": "Indian stocks opened higher after two sessions of losses, with the Nifty 50 and Sensex gaining in anticipation of the Reserve Bank of India's policy decision amid rising inflation concerns. We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see."
+   "published": "2026-12-03T08:01:35Z",
+   "summary": "Equity benchmarks gave up their opening gains and traded lower on Thursday afternoon, December 3, as selling in banking and IT stocks dragged the indices down a day before the Reserve Bank of India’s monetary policy decision. Among the top Nifty gainers, Max Healthcare rose 3.79 per cent to ₹1,087.70, BSE gained 2.09 per cent to ₹4,053, and Dr Reddy’s Laboratories advanced 1.65 per cent to ₹1,388.30. Bharat Electronics (BEL) rose 1.40 per cent to ₹423.35, and Apollo Hospitals climbed 1.31 per cent to ₹9,227. UltraTech Cement led the losers, falling 2.34 per cent to ₹12,110."
   },
   {
-   "id": "8c3fa41eee45501b",
-   "title": "India’s RBI Set For a Second Consecutive Interest-Rate Hike",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-   "source": "Bloomberg.com",
+   "id": "fb85ea0436cf6637",
+   "title": "2 new forms for opening post office savings accounts from April: Details",
+   "link": "https://www.business-standard.com/finance/personal-finance/2-new-forms-for-opening-post-office-savings-accounts-from-april-details-126120300504_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-03T07:58:28Z",
+   "summary": "Applicants will need to provide personal details and investment information separately when opting for PPF, NSC, Sukanya Samriddhi and other schemes"
+  },
+  {
+   "id": "2ee248e48a85fb99",
+   "title": "Smaller banks under pressure ahead of RBI Policy; CUB, DCB, slide up to 6%",
+   "link": "https://www.business-standard.com/markets/news/smaller-banks-under-pressure-ahead-of-rbi-policy-cub-dcb-tmb-slide-up-to-6-126120300475_1.html",
+   "source": "Business Standard",
    "category": "Regulatory",
-   "published": "2026-12-03T03:57:00Z",
-   "summary": ""
+   "published": "2026-12-03T07:55:36Z",
+   "summary": "Bank Stocks: At 12:31 PM on Thursday, the Nifty Bank and Nifty Private Bank index were down 1% each, while the Nifty PSU Bank index slipped 2% compared to a 0.6% fall in the Nifty 50. Shares price of City Union Bank and DCB Bank were down 6% each on the BSE."
   },
   {
-   "id": "51977275c85d0b24",
-   "title": "RBI extends Restrictions on Nasik Jilha Mahila Vikas Sah Bank",
-   "link": "https://www.indiancooperative.com/co-op-news-snippets/rbi-extends-restrictions-on-nasik-jilha-mahila-vikas-sah-bank/",
-   "source": "Indian Cooperative",
-   "category": "Regulatory",
-   "published": "2026-12-03T03:49:16Z",
-   "summary": "The Reserve Bank of India (RBI) has extended the regulatory directions imposed on Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nashik, for another three months, till March 9, 2027. The... The extension, issued under Section 35A read with Section 56 of the Banking Regulation Act, 1949, will come into effect from the close of business on December 9, 2026, and remain in force until the close of business on March 9, 2027, subject to review. The bank was initially placed under RBI directions dated December 8, 2025, for six months."
+   "id": "3dab32346a4c846c",
+   "title": "REIT, InvIT dividends without TDS: Which investors qualify and what changes",
+   "link": "https://www.business-standard.com/finance/personal-finance/reit-invit-dividends-without-tds-which-investors-qualify-and-what-changes-126120300498_1.html",
+   "source": "Business Standard",
+   "category": "Direct Tax",
+   "published": "2026-12-03T07:54:17Z",
+   "summary": "Eligible SPV-linked dividends will be paid without upfront tax deduction, but interest and rental income will continue to follow existing TDS rules"
   },
   {
-   "id": "be0951b0e207589a",
-   "title": "Indian Stocks Slip As Markets Wait For RBI Decision",
-   "link": "https://finimize.com/content/indian-stocks-slip-as-markets-wait-for-rbi-decision",
-   "source": "Finimize",
-   "category": "Regulatory",
-   "published": "2026-12-03T03:49:13Z",
-   "summary": ""
-  },
-  {
-   "id": "887ef25636c3eca3",
-   "title": "SEBI Warns Indian Investors Over Losses in Overseas Stock Accounts Following Suspected Data Breach",
-   "link": "https://www.kotakneo.com/news/regulations/sebi-warns-indian-investors-over-losses-in-overseas-stock-accounts-following-suspected-data-breach",
+   "id": "bc27b428f617cacc",
+   "title": "PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision",
+   "link": "https://www.kotakneo.com/news/stocks/pnb-sbi-share-prices-fall-as-psu-bank-stocks-extend-losses-ahead-of-rbi-monetary-policy-decision/",
    "source": "Kotak Neo",
    "category": "Regulatory",
-   "published": "2026-12-03T03:43:24Z",
-   "summary": "SEBI warns Indian investors after losses in overseas stock accounts linked to a suspected data breach, highlighting limited regulatory protection and recovery options. SEBI Warns Investors of Overseas Trading Losses Following Suspected Data Breach. | Image source: AI-generated visual representation. svg]:max-h-full [&>svg]:max-w-full\" aria-hidden=\"true\" width=\"24\" height=\"30\" viewBox=\"0 0 24 30\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> Summary a]:no-underline\">SEBI has warned Indian investors about losses in overseas trading accounts following a suspected data breach. The regulator highlighted limited legal protections and difficulties recovering funds through foreign investment platforms."
+   "published": "2026-12-03T07:42:42Z",
+   "summary": "PNB shares fell nearly 3% and SBI declined over 1% on December 3 as PSU banking stocks extended losses ahead of Friday's RBI repo rate decision. PNB and SBI Shares Fall as PSU Bank Stocks Extend Losses Ahead of the RBI's December 4 Monetary Policy Decision. | Image source: AI-generated visual representation. svg]:max-h-full [&>svg]:max-w-full\" aria-hidden=\"true\" width=\"24\" height=\"30\" viewBox=\"0 0 24 30\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> Summary a]:no-underline\">State-owned lenders came under renewed selling pressure on Thursday, with the upcoming monetary policy decision in focus as investors assess the outlook for lending rates and borrowing costs."
+  },
+  {
+   "id": "06bcc33f884c29b5",
+   "title": "Indian lenders raise reserve buffers on rising bets of upsized RBI rate hike",
+   "link": "https://www.reuters.com/world/india/indian-lenders-raise-reserve-buffers-rising-bets-upsized-rbi-rate-hike-2026-12-03/",
+   "source": "Reuters",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:39:00Z",
+   "summary": ""
+  },
+  {
+   "id": "56d05473aeb36fc6",
+   "title": "Inflation puts central banks in a spot as RBI, US Fed rate decisions approach",
+   "link": "https://www.cnbctv18.com/videos/market/inflation-puts-central-banks-in-a-spot-as-rbi-us-fed-rate-decisions-approach-20047312.htm",
+   "source": "CNBC TV18",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:35:18Z",
+   "summary": ""
+  },
+  {
+   "id": "019eeaa6d5e7f135",
+   "title": "RBI MPC: 90% of economists see 25 bps rate hike; GDP growth forecast may be raised - CNBC TV18",
+   "link": "https://www.linkedin.com/posts/cnbc-tv18_rbi-mpc-90-of-economists-see-25-bps-rate-activity-7534157049018953728-zQK5",
+   "source": "LinkedIn",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:30:18Z",
+   "summary": ""
+  },
+  {
+   "id": "918fb681e444cdde",
+   "title": "Razorpay IPO: Profitability, higher payment processing costs, RBI's KYC observations and SFIO case...",
+   "link": "https://www.moneycontrol.com/technology/razorpay-ipo-profitability-higher-payment-processing-costs-rbi-s-kyc-observations-and-sfio-case-against-founders-among-key-risks-flagged-in-drhp-article-14094885.html",
+   "source": "Moneycontrol.com",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:23:14Z",
+   "summary": "The payments firm has disclosed regulatory observations relating to merchant onboarding and anti-money laundering compliance, a pending SFIO complaint against its founders and risks linked to its business operations. Payments firm Razorpay has flagged its continued net losses, higher payment processing costs, regulatory scrutiny and legal proceedings involving its founders among the key risk factors investors should consider ahead of its proposed initial public offering (IPO)."
+  },
+  {
+   "id": "1fc0c8fb4d692289",
+   "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+   "link": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189",
+   "source": "Investing.com",
+   "category": "Markets",
+   "published": "2026-12-03T07:23:05Z",
+   "summary": ""
+  },
+  {
+   "id": "cdbbe2a7088a8690",
+   "title": "Services PMI rises to 5-month high in Nov on output growth, exports",
+   "link": "https://www.business-standard.com/economy/news/india-services-pmi-november-2026-five-month-high-orders-exports-126120300446_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-03T07:21:28Z",
+   "summary": "New orders grew at the fastest pace since June and export demand recovered, though services employment stalled after ten consecutive months of job creation"
+  },
+  {
+   "id": "e910fe0c5b3c64db",
+   "title": "Market Midday, 3 December 2026: Sensex and Nifty 50 Trade in Red Amid Domestic Concerns",
+   "link": "https://www.kotakneo.com/news/market-news/sensex-nifty-fall-amid-rbi-rate-hike-concerns-and-profit-booking/",
+   "source": "Kotak Neo",
+   "category": "Markets",
+   "published": "2026-12-03T07:20:16Z",
+   "summary": "Sensex and Nifty 50 slipped in midday trade as investors weighed RBI rate hike concerns, profit booking and stock-specific developments across sectors. RBI Rate Concerns And Profit Booking Weigh On Benchmark Indices in Midday Trade. | Imagesource: AI-generated visual representation. svg]:max-h-full [&>svg]:max-w-full\" aria-hidden=\"true\" width=\"24\" height=\"30\" viewBox=\"0 0 24 30\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> Summary a]:no-underline\">The Sensex and Nifty 50 stayed lower in late morning trade. Broader markets traded mixed. Profit booking coupled with concerns about a possible rate hike by the Reserve Bank of India (RBI) dragged benchmarks as the day progressed."
+  },
+  {
+   "id": "9ebe9a33f53c0d8c",
+   "title": "Gold price slump prompts Indian lenders to seek six-month relief from RBI",
+   "link": "https://www.business-standard.com/finance/news/gold-price-slump-prompts-indian-lenders-to-seek-six-month-relief-from-rbi-126120300435_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:16:30Z",
+   "summary": "Gold price news: Lenders want the Reserve Bank of India to defer auctions of pledged gold as an 18% fall in prices pushes some loans beyond prescribed loan-to-value limits The gold loan market has doubled to ₹23.3 trillion ($251 billion) over the ‌last two years, as the rally in prices of the precious metal allowed lenders to extend larger loans | Credit: Bloomberg"
+  },
+  {
+   "id": "089c389785b5cd7e",
+   "title": "RBI MPC Meeting December 2026: Date, time, expectations & live details",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-mpc-meeting-december-2026-date-time-expectations-live-details/article71772094.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:04:25Z",
+   "summary": "RBI MPC Meeting Dec 2026: followed by strapline. Follow Businessline for live Updates tomorrow. The RBI Governor Sanjay Malhotra and the MPC’s six-member panel will weigh in on the inflation outlook, growth projections, and increasing interest rates. The bi-monthly MPC meeting is scheduled from December 2-4, 2026. The policy outcome will be announced at 10:00 a.m. on December 4. The meeting will be followed by a press conference by Governor Malhotra later in the day. The RBI is expected to increase interest rates this week for the second time in a row to control inflation pressures."
+  },
+  {
+   "id": "a1f26720549c108d",
+   "title": "Indian Banks Stock Up On RBI Cash Before Rate Call",
+   "link": "https://finimize.com/content/indian-banks-stock-up-on-rbi-cash-before-rate-call",
+   "source": "Finimize",
+   "category": "Regulatory",
+   "published": "2026-12-03T07:01:37Z",
+   "summary": ""
+  },
+  {
+   "id": "0b2c9318d7c4580a",
+   "title": "Gold lenders seek 6-month RBI relief as 18% price slump puts pledged jewellery at risk of auction: Report",
+   "link": "https://economictimes.indiatimes.com/industry/banking/finance/gold-lenders-seek-6-month-rbi-relief-as-18-price-slump-puts-pledged-jewellery-at-risk-of-auction-report/articleshow/136405721.cms?UTM_Source=Google_Newsstand&UTM_Campaign=RSS_Feed&UTM_Medium=Referral",
+   "source": "The Economic Times",
+   "category": "Regulatory",
+   "published": "2026-12-03T06:59:24Z",
+   "summary": "Indian lenders have approached the RBI seeking a six-month reprieve after falling gold prices pushed several loans beyond prescribed LTV limits, triggering margin calls and potential auctions of pledged jewellery. With borrower stress rising and delinquencies increasing, lenders are tightening fresh disbursals and seeking more time for repayments."
+  },
+  {
+   "id": "23779dc62612d878",
+   "title": "Sensex gives up early gains, slides over 500 points as RBI MPC decision looms",
+   "link": "https://www.theweek.in/news/biz-tech/2026/12/03/indian-stock-market-extends-losses-ahead-of-rbi-decision.html",
+   "source": "The Week",
+   "category": "Regulatory",
+   "published": "2026-12-03T06:58:00Z",
+   "summary": ""
   }
  ],
  "trending": [
@@ -462,7 +462,7 @@
    "source": "Sahi",
    "category": "Indirect Tax",
    "published": "2026-12-03T04:08:08Z",
-   "summary": "Covered by 14 sources (Sahi, ETLegalWorld.com, Big News Network.com…). Pernod Ricard has filed a writ petition in the Allahabad High Court contesting onerous bank guarantee conditions and elevated customs duties on bulk Scotch svg]:px-3 text-base rounded-full\">Share Market snapshot: Global spirits maker Pernod Ricard has mounted a legal challenge against Indian customs authorities regarding onerous financial conditions on bulk Scotch concentrate imports. The dispute centres on customs reclassifying bulk Scotch imports under higher duty brackets despite trade pact tariff cuts, creating working capital lockups and potential supply chain bottlenecks for domestic spirits distillers."
+   "summary": "Covered by 12 sources (Sahi, Big News Network.com, Business Standard…). Pernod Ricard has filed a writ petition in the Allahabad High Court contesting onerous bank guarantee conditions and elevated customs duties on bulk Scotch svg]:px-3 text-base rounded-full\">Share Market snapshot: Global spirits maker Pernod Ricard has mounted a legal challenge against Indian customs authorities regarding onerous financial conditions on bulk Scotch concentrate imports. The dispute centres on customs reclassifying bulk Scotch imports under higher duty brackets despite trade pact tariff cuts, creating working capital lockups and potential supply chain bottlenecks for domestic spirits distillers."
   },
   {
    "id": "e8122ffea126d20d",
@@ -471,7 +471,7 @@
    "source": "Mint Markets",
    "category": "Regulatory",
    "published": "2026-12-03T01:18:17Z",
-   "summary": "Covered by 7 sources (BusinessLine, Kotak Neo, Moneycontrol.com…). Indian markets are expected to open higher on Thursday, supported by positive global cues and a premium in Gift Nifty, after the Sensex and Nifty 50 fell for a second session. Investors remain cautious ahead of the RBI decision, with crude prices and bond yields weighing on sentiment."
+   "summary": "Covered by 9 sources (BusinessLine, Mint, Kotak Neo…). Indian markets are expected to open higher on Thursday, supported by positive global cues and a premium in Gift Nifty, after the Sensex and Nifty 50 fell for a second session. Investors remain cautious ahead of the RBI decision, with crude prices and bond yields weighing on sentiment."
   },
   {
    "id": "a49ac754005c22dc",
@@ -480,25 +480,25 @@
    "source": "Business Standard",
    "category": "Regulatory",
    "published": "2026-12-02T16:36:30Z",
-   "summary": "Covered by 7 sources (Upstox, The Indian Express, ETLegalWorld.com…). The framework replaces the two-stage process with a single-stage mechanism, retaining safeguards and credit curbs on wilful defaulters."
+   "summary": "Covered by 7 sources (FF News, Moneylife, Upstox…). The framework replaces the two-stage process with a single-stage mechanism, retaining safeguards and credit curbs on wilful defaulters."
   },
   {
-   "id": "a6d167f27e795a9f",
-   "title": "RBI MPC begins repo rate review as growth, inflation test policy stance",
-   "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-begins-repo-rate-review-as-growth-inflation-test-policy-stance/articleshow/136361034.cms",
-   "source": "Economic Times Economy",
-   "category": "Direct Tax",
-   "published": "2026-12-02T06:01:46Z",
-   "summary": "Covered by 7 sources (bfsi.economictimes.indiatimes.com, Realty Plus Magazine, Mint…). The Reserve Bank of India's (RBI) Monetary Policy Committee has begun its three day policy review this week, which has economists split over the anticipated repo rate increase, amid strong economic growth and rising inflation. Markets have shown tense anticipation over the committee's policy statement as well as its assessment of the growth and inflation outlook."
+   "id": "783975a0e707d285",
+   "title": "Advisory regarding Investment in Unregulated Products, including Foreign Securities",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
+   "source": "SEBI",
+   "category": "Business",
+   "published": "2026-12-03T08:33:12Z",
+   "summary": "Covered by 5 sources (SEBI, LiveLawBiz, Moneylife…). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "296a2d9a8150fce4",
-   "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
-   "link": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
-   "source": "Business Standard",
+   "id": "fa054578113c06a5",
+   "title": "Gold price slump prompts Indian lenders to seek six-month relief from RBI",
+   "link": "https://www.business-standard.com/finance/news/gold-price-slump-prompts-indian-lenders-to-seek-six-month-relief-from-rbi-126120300435_1.html",
+   "source": "Reuters",
    "category": "Regulatory",
-   "published": "2026-12-02T16:14:53Z",
-   "summary": "Covered by 6 sources (BusinessLine, TradingView, Facebook…). The exchange plans to introduce cash-settled monthly futures and options contracts on the index, which comprises 165 stocks and represents about 85 per cent of India's equity universe."
+   "published": "2026-12-03T07:16:30Z",
+   "summary": "Covered by 5 sources (Reuters, Business Standard, The Economic Times…). Lenders want the Reserve Bank of India to defer auctions of pledged gold as an 18% fall in prices pushes some loans beyond prescribed loan-to-value limits"
   },
   {
    "id": "ca419cc12ae2f3f7",
@@ -510,31 +510,31 @@
    "summary": "Covered by 5 sources (scanx.trade, Sahi, Business Upturn…). NBCC and HSCC filed a confirmation petition with the MCA on December 1, 2026. The petition seeks sanction for the proposed merger scheme. Filing follows an MCA Order dated October 9, 2026, and subsequent corrigendum."
   },
   {
-   "id": "63f5a9942a3dc29e",
-   "title": "CBDT Introduces New Rule 281B and Form 173B for Non-Residents Claiming Tax Exemption",
-   "link": "https://blog.saginfotech.com/cbdt-introduces-rule-281b-form-173b-non-residents-claiming-tax-exemption",
-   "source": "SAG Infotech Official Tax Blog",
-   "category": "Direct Tax",
-   "published": "2026-12-02T13:32:15Z",
-   "summary": "Covered by 5 sources (SAG Infotech Official Tax Blog, Taxscan, Times Now…). The Central Board of Direct Taxes (CBDT) has rolled out a new compliance provision for non-residents who wish to claim exemption under Schedule IV [Table: Sl. No. 13B] of the Income-tax Act, 2025. The CBDT, through Notification No. 156/2026 dated November 30, 2026, published in the Gazette of India on December 1, 2026, has issued"
+   "id": "aedb4c4e0907c98c",
+   "title": "India's services PMI hits 5-month high in November as domestic and export demand rebound",
+   "link": "https://economictimes.indiatimes.com/news/economy/indicators/indias-services-pmi-hits-5-month-high-in-november-as-domestic-and-export-demand-rebound-pmi-shows/articleshow/136402572.cms",
+   "source": "Economic Times Economy",
+   "category": "Economy",
+   "published": "2026-12-03T05:23:33Z",
+   "summary": "Covered by 4 sources (Business Standard, Mint, BusinessLine…). In November, India's services sector surged to a five-month peak as demand escalated, reflected by a Services Purchasing Managers' Index of 56.0. This indicates vibrant activity and notable foreign interest. Conversely, employment figures took a hit with the sub-index falling to 49.9, marking an end to job creation. Although costs remained steady even amidst inflation, the Reserve Bank of India may pursue a key rate hike due to these circumstances."
   },
   {
-   "id": "93a71f7388ea5149",
-   "title": "Finance Ministry to monitor KYC-related issues in a time-bound manner",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/finance-ministry-to-monitor-kyc-related-issues-in-a-time-bound-manner/136398436",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-03T02:59:55Z",
-   "summary": "Covered by 4 sources (bfsi.economictimes.indiatimes.com, Daily Excelsior, PSU Watch…). The Finance Ministry aims to enhance the KYC ecosystem across the financial sector for ease of access. A workshop addressed KYC matters, emphasizing digital onboarding for Non-Resident Indians and Foreign Portfolio Investors. The initiative supports the 'One Nation, One KYC' vision, ensuring streamlined processes and cost-effectiveness. Immediate priorities include launching CKYCRR 2.0 and facilitating interoperability with KYC Registration Agencies."
+   "id": "7731d197b7e385d0",
+   "title": "Customs Notification No. 100/2026-Customs (NT) - Filing regulations for fish caught by Indian-flagged vessels",
+   "link": "https://www.caclubindia.com/notice_circulars/customs-notification-no-100-2026-customs-nt-filing-regulations-for-fish-caught-by-indian-flagged-vessels-11760.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-03T05:15:00Z",
+   "summary": "Covered by 4 sources (CAclubindia, The Economic Times, TaxCorp AI…)."
   },
   {
-   "id": "e7a35263fee53478",
-   "title": "Indian shares may open higher after 2-day losses; RBI policy awaited",
-   "link": "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-higher-after-2-day-losses-rbi-policy-awaited-11796264871949.html",
+   "id": "ee589af03ec463e9",
+   "title": "MSEDCL IPO: Maharashtra state electricity distributor files papers for ₹10,000 crore public issue",
+   "link": "https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html",
    "source": "Mint Markets",
-   "category": "Regulatory",
-   "published": "2026-12-03T02:29:29Z",
-   "summary": "Covered by 4 sources (bfsi.economictimes.indiatimes.com, Mint, Reuters…). GIFT Nifty futures were at 25,883.5 points as of 7:42 a.m. IST, indicating a positive start for the benchmark Nifty 50 index, which closed at 25,670 points on Wednesday."
+   "category": "Markets",
+   "published": "2026-12-02T17:42:58Z",
+   "summary": "Covered by 4 sources (Upstox, Rediff MoneyWiz, BusinessLine…). Maharashtra’s state-owned electricity distributor MSEDCL has filed for an IPO of up to ₹10,000 crore. The fresh issue will fund loan repayments, with no existing shareholders selling stakes. The utility reported ₹9.31 billion in profit after tax on ₹1.3 trillion in revenue for fiscal 2026."
   },
   {
    "id": "7561f4a88046362f",
@@ -546,16 +546,14 @@
    "summary": "Covered by 4 sources (MarketWatch, Economic Times, Mint…). PTC Industries offers deeper upstream specialization in aerospace superalloys and titanium with higher trailing profitability, while Raymond offers higher top-line revenue, say experts RAYMOND DEFENCE Asit Manohar Published 2 Dec 2026, 04:28 PM IST Prefer Livemint on Google Raymond vs PTC Industries shares compared: Amid bloodbath on Dalal Street with key benchmark indices Nifty 50 index losing 223 points, the BSE Sensex crashing over 850 points, and the Bank Nifty index nosediving close to 400 points, two defence and aerospace stocks PTC Industries and Raymond showed strong resililence against the weak trends…"
   },
   {
-   "id": "4b5b3fa25683a94e",
-   "title": "Ipo",
-   "link": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%E2%82%B92700-cr-fresh-issue-in-ipo/",
-   "source": "Inc42",
+   "id": "98f10a41c3c071b8",
+   "title": "Flipkart Ceo Rohit Bhagat",
+   "link": "https://www.thehindu.com/business/Industry/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group/article71772020.ece",
+   "source": "The Hindu",
    "category": "Business",
-   "published": "2026-12-03T05:00:00Z",
-   "summary": "About 500+ searches in India. Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO."
+   "published": "2026-12-03T07:30:00Z",
+   "summary": "About 2000+ searches in India. Rohit Bhagat named executive chair and CEO of Flipkart Group."
   }
  ],
- "skipped_sources": [
-  "Business Standard Latest (ParseError: undefined entity: line 1688, column 132)"
- ]
+ "skipped_sources": []
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T04:08:10Z",
+ "generated": "2026-12-05T06:03:41Z",
  "daily": [
   {
    "id": "801d6e0b91685e1a",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-05T04:08:10Z",
+   "published": "2026-12-05T06:03:41Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-05T04:08:10Z",
+   "published": "2026-12-05T06:03:41Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
    "source": "SEBI",
    "category": "Markets",
-   "published": "2026-12-05T04:08:10Z",
+   "published": "2026-12-05T06:03:41Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,125 +34,179 @@
    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-05T04:08:10Z",
+   "published": "2026-12-05T06:03:41Z",
    "summary": ""
   },
   {
-   "id": "bccad05aae9f3c10",
-   "title": "GSTR-9 Turnover Limit for FY 2025-26",
-   "link": "https://www.caclubindia.com/articles/gstr9-turnover-limit-for-fy-202526-56815.asp",
+   "id": "a4e739a569df1b27",
+   "title": "Nvidia slides after OpenAI fears, slow 10-Q add to anxiety",
+   "link": "https://www.thehindubusinessline.com/markets/nvidia-slides-after-openai-fears-slow-10-q-add-to-anxiety/article71779988.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-05T05:56:01Z",
+   "summary": "The stock fell as much as 9.3 per cent to $136.51 in New York on Friday, marking the biggest intraday drop since Nov. 20, before the return of Jensen Huang as the company’s CEO"
+  },
+  {
+   "id": "728b97ef2ae3d370",
+   "title": "IREDA board approves up to ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
+   "link": "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-05T05:44:42Z",
+   "summary": "IREDA’s board approved raising up to ₹2,994 crore through a Qualified Institutions Placement, subject to shareholder and regulatory approvals. The proposal includes a cap of 3.76% on the post-issue dilution of the President of India’s shareholding."
+  },
+  {
+   "id": "9711035f996c30d3",
+   "title": "IBBI issues guidelines for panel of insolvency professionals",
+   "link": "https://www.thehindubusinessline.com/economy/ibbi-issues-guidelines-for-panel-of-insolvency-professionals/article71779982.ece",
+   "source": "BusinessLine Economy",
+   "category": "Regulatory",
+   "published": "2026-12-05T05:35:33Z",
+   "summary": "The 'Panel of Insolvency Professionals Guidelines, 2026' has been issued to ensure timely appointment of IPs as interim resolution professionals, resolution professionals, liquidators or bankruptcy trustees"
+  },
+  {
+   "id": "ec16198e3dcdc1e4",
+   "title": "LG Electronics, Dr Lal PathLabs among 7 mid and small cap stocks Axis Securities is bullish on, with up to 31% upside. Do you own any?",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/lg-electronics-dr-lal-pathlabs-among-7-mid-and-small-cap-stocks-axis-securities-is-bullish-on-with-up-to-31-upside-do-you-own-any/slideshow/136472185.cms",
+   "source": "Economic Times Markets",
+   "category": "Markets",
+   "published": "2026-12-05T05:29:46Z",
+   "summary": "The brokerage favours a selective approach, with a preference for stocks offering strong earnings visibility. Here are the seven mid and small cap stocks Axis is bullish on."
+  },
+  {
+   "id": "82366de66c95ea36",
+   "title": "Indian households see price pressures rising, RBI survey finds",
+   "link": "https://www.thehindubusinessline.com/economy/indian-households-see-price-pressures-rising-rbi-survey-finds/article71779978.ece",
+   "source": "BusinessLine Economy",
+   "category": "Regulatory",
+   "published": "2026-12-05T05:29:06Z",
+   "summary": "RBI survey shows Indian households expect inflation to stay elevated, with steady spending sentiment and mixed rural outlook. Indian households expect price pressures to remain elevated, with inflation seen edging higher over the next three months and year, according to a Reserve Bank of India survey Friday. “The proportion of respondents anticipating a rise in general prices and inflation has also increased for both the time horizons,” found the latest inflation expectations survey, conducted Nov. 5-17 among more than 6,000 households across 19 major cities."
+  },
+  {
+   "id": "9df04574a5edee1f",
+   "title": "Bona Fide Additional Depreciation Claim Not Misreporting U/s 270A(9): ITAT Ranchi",
+   "link": "https://taxguru.in/income-tax/bona-fide-additional-depreciation-claim-not-misreporting-270a-9-itat-ranchi.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-05T05:27:33Z",
+   "summary": "ITAT Ranchi deletes Rs. 37.65 lakh Section 270A penalty, holding that disallowed additional depreciation alone does not establish misreporting. In Parwati Cold Storage v. ITO , ITA No. 448/RAN/2026, decided on 30 November 2026 for Assessment Year 2023–24 , the Ranchi Bench of the Income Tax Appellate Tribunal deleted a ₹37,65,370 penalty levied for under-reporting of income in consequence of misreporting. The principal dispute arose from the disallowance of additional depreciation on machinery installed in a cold storage facility. The Tribunal held that the disallowed depreciation claim did not, by itself, constitute misreporting under Section 270A(9) ."
+  },
+  {
+   "id": "dabc05997024ca58",
+   "title": "Jewellery Stock Discrepancy Taxable as Business Income: ITAT Ranchi",
+   "link": "https://taxguru.in/income-tax/jewellery-stock-discrepancy-taxable-business-income-itat-ranchi.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-05T05:19:28Z",
+   "summary": "ITAT Ranchi upholds reduction of jewellery stock addition from Rs. 62.05 lakh to Rs. 9.61 lakh and its taxation as normal business income. In Tribhuvansons Jewellers Private Limited v. DCIT , ITA No. 197/RAN/2026, decided on 30 November 2026 for Assessment Year 2017–18 , the Ranchi Bench of the Income Tax Appellate Tribunal upheld an order that reduced an addition arising from a jewellery stock discrepancy from ₹62,05,566 to ₹9,61,863 ."
+  },
+  {
+   "id": "c99bb542c060d3fa",
+   "title": "Full Leave Encashment Exemption Denied U/s 154 for Unproven Govt Employee Status: ITAT Ranchi",
+   "link": "https://taxguru.in/income-tax/full-leave-encashment-exemption-denied-154-unproven-govt-employee-status-itat-ranchi.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-05T05:11:36Z",
+   "summary": "ITAT Ranchi upholds restriction of leave encashment exemption to Rs. 3 lakh as government employee status was not apparent from the return. The Ranchi Income Tax Appellate Tribunal held that a claim for full exemption of retirement leave encashment could not be allowed through rectification under Section 154 where the assessee’s status as a government employee was not apparent from the record. In Puran Prasad Yadav v. Income Tax Officer , the assessee sought to exempt the entire ₹13,11,575 received on retirement."
+  },
+  {
+   "id": "7054bedec6caa3be",
+   "title": "A Taxpayer May Default in Appearance, but GST Authorities Cannot Default in Their Statutory Responsibilities",
+   "link": "https://www.caclubindia.com/articles/a-taxpayer-may-default-in-appearance-but-gst-authorities-cannot-default-in-their-statutory-responsibilities-56834.asp",
    "source": "CAclubindia",
    "category": "Indirect Tax",
-   "published": "2026-12-05T04:04:32Z",
-   "summary": "As the financial year comes to an end, one question that frequently arises among taxpayers, accountants and business owners is: 'Do I need to file GSTR-9?' The In this article, we explain the GSTR-9 turnover limit for FY 2025-26, how aggregate turnover is calculated, who is required to file the annual return, and key points taxpayers should keep in mind before the filing season begins. GSTR-9 is the Annual Return under GST that provides a consolidated summary of all outward supplies, inward supplies, tax payments and Input Tax Credit (ITC) reported during a financial year."
+   "published": "2026-12-05T05:08:00Z",
+   "summary": "GSTAT ruling clarifies that GST authorities must follow statutory procedures, grant mandatory personal hearings and pass reasoned orders, even when taxpayers fail to appear. Several important questions arise in this context. Can the First Appellate Authority confirm a tax demand merely because the taxpayer has failed to attend three personal hearings? Does failure to decide a first appeal within one year render the original tax demand void? Can an adjudicating authority dispense with a personal hearing merely because the taxpayer has not specifically requested it?"
   },
   {
-   "id": "d2ea373ed79a2f83",
-   "title": "ICAI Releases CA Foundation Study Material Applicable for May 2027 Exams",
-   "link": "https://www.caclubindia.com/news/icai-releases-ca-foundation-study-material-applicable-for-may-2027-exams-26999.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-05T04:00:00Z",
-   "summary": "For Quantitative Aptitude, the prescribed material is the August 2024 edition, with reprints from August 2026 onwards, along with the May 2027 RTP. Finance news reporter covering taxation, GST, income tax, business compliance, and economy updates. I simplify complex financial topics into easy-to-understand articles for professionals, taxpayers, and business owners on leading finance and tax platforms."
+   "id": "815bce83b3770b38",
+   "title": "Gold price prediction: Why UBS forecast note cut 2026 target to ₹1.27 lakh/10 gms but still bullish for long-term",
+   "link": "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-05T05:07:53Z",
+   "summary": "UBS lowered its 2026 and 2027 average gold-price forecasts after higher real interest rates, a stronger US dollar and competition from equities weighed on bullion. It kept its end-2027 target at $5,000 an ounce and raised longer-term projections."
   },
   {
-   "id": "c835a465a984b56b",
-   "title": "Fed rate hike seen next week, with two on tap in 2027",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
+   "id": "5cff4ce477f81d25",
+   "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms",
    "source": "Economic Times Markets",
    "category": "Markets",
-   "published": "2026-12-05T03:54:16Z",
-   "summary": "US employers faced an unexpected job loss of 6,000 in November, affecting the labor market's stability and expectations. The Federal Reserve remains committed to raising interest rates despite the recent job market decline, which raises concerns. Economists had anticipated a job gain, highlighting the volatility of payroll numbers in recent months. Traders adjusted their predictions for interest rate adjustments in light of this employment report."
+   "published": "2026-12-05T05:07:39Z",
+   "summary": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market analysts indicate that vulnerabilities in digital security systems are drawing attention and raising questions. Major tech companies are urged to enhance encryption systems due to advances in quantum computing."
   },
   {
-   "id": "2141f97df2092890",
-   "title": "5 world market themes for the week ahead",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/5-world-market-themes-for-the-week-ahead/articleshow/136470268.cms",
-   "source": "Economic Times Markets",
-   "category": "Economy",
-   "published": "2026-12-05T03:53:00Z",
-   "summary": "Central banks worldwide, including the US Federal Reserve, are preparing for key interest rate decisions. Investors are concerned about recent warnings regarding AI risks impacting various industries, including cryptocurrencies and banking. Economic data from China, including trade and price figures, is expected to reveal the state of its economy. Brazil and Turkey are also making headlines with their interest rate announcements amid economic uncertainties."
+   "id": "b971630a14c525ac",
+   "title": "Section 68 Addition Remanded in Best Judgment Assessment Despite Non-Compliance: ITAT Ranchi",
+   "link": "https://taxguru.in/income-tax/section-68-addition-remanded-judgment-assessment-non-compliance-itat-ranchi.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-05T05:02:18Z",
+   "summary": "ITAT Ranchi remands a Section 68 addition of Rs. 46,66,081 to the Assessing Officer for fresh verification of claimed secured bank borrowings. The Ranchi Income Tax Appellate Tribunal held that an assessee could be given a further opportunity to substantiate disputed loan credits in the interest of justice , despite failing to respond to assessment notices and remaining unrepresented at the Tribunal hearing. In Arjun Mandal v. Income Tax Officer , the Tribunal restored a dispute over an addition of ₹46,66,081 under Section 68 to the Assessing Officer for fresh adjudication."
   },
   {
-   "id": "31da5a31793bf7b2",
-   "title": "ICAI President Highlights WOFA 2026, Global Expansion and Key Professional Initiatives for Chartered Accountants",
-   "link": "https://www.caclubindia.com/news/icai-president-highlights-wofa-2026-global-expansion-and-key-professional-initiatives-for-chartered-accountants-26998.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-05T03:50:00Z",
-   "summary": "ICAI President highlights WOFA 2026 in Visakhapatnam, global expansion, audit quality, GST reforms, and ethical practices for Chartered Accountants. With the theme \"Redefining Excellence: Technology | Trust | Transformation\", WOFA 2026 is expected to bring together accounting professionals, policymakers, industry leaders and thought leaders from across the world. The event has already received registrations from nearly 4,000 delegates representing more than 30 countries, reflecting growing international interest in the global accountancy forum. Progress, in its truest sense, is never the outcome of individual efforts alone; it emerges when ideas converge, perspectives intersect, and collective wisdom finds a common purpose."
-  },
-  {
-   "id": "580b455aa6ff0d1e",
-   "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
+   "id": "32f4604954092409",
+   "title": "Wall Street’s 23-hour trading shift: What it means for investors and the risks ahead",
+   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-23-hour-trading-shift-what-it-means-for-investors-and-the-risks-ahead/slideshow/136471294.cms",
    "source": "Economic Times Markets",
    "category": "Markets",
-   "published": "2026-12-05T03:47:38Z",
-   "summary": "Goldman Sachs Research envisions a robust rebound for Indian equities, projecting a NIFTY 50 index benchmark of 28,500 by 2027. Anticipated growth in corporate earnings is set to hit 15 percent in the years 2027 and 2028. Despite challenges such as US tariffs and global tensions, India's economic strength may bolster this recovery. However, risks like soaring oil prices and inflation could hinder this positive outlook."
+   "published": "2026-12-05T04:45:41Z",
+   "summary": "Indian investors could soon trade eligible US stocks such as Nvidia, Apple, Microsoft and Tesla during their regular daytime hours, without having to stay awake late at night."
   },
   {
-   "id": "07cbb66fb6240946",
-   "title": "Post Office Time Deposit Scheme: Latest December 2026 Interest Rate",
-   "link": "https://www.caclubindia.com/articles/post-office-time-deposit-scheme-latest-december-2026-interest-rate--56781.asp",
+   "id": "431f992193065ff4",
+   "title": "Gold, silver prices today, 5 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+   "link": "https://www.livemint.com/money/gold-silver-prices-today-5-december-check-retail-rates-of-24k-22k-18k-gold-999-fine-silver-chennai-mumbai-delhi-11796437174923.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-05T04:41:02Z",
+   "summary": "Gold, silver prices today: Check retail prices of 18K, 22K and 24K gold and 999 Fine silver in your cities — Delhi, Kolkata, Ahmedabad, Mumbai, Bengaluru, Chennai, Hyderabad and Coimbatore on 5 December."
+  },
+  {
+   "id": "7caaa7d4a2e804f6",
+   "title": "ITAT cancels ₹11 lakh tax penalty on property buyer who received cash gifts from family: Key lessons for taxpayers",
+   "link": "https://www.livemint.com/money/personal-finance/itat-cancels-11-lakh-tax-penalty-on-property-buyer-who-received-cash-gifts-from-family-key-lessons-for-taxpayers-11796444397103.html",
+   "source": "Mint Money",
+   "category": "Direct Tax",
+   "published": "2026-12-05T04:40:53Z",
+   "summary": "The Chennai ITAT has cancelled an ₹11 lakh income tax penalty imposed on a property buyer who received cash gifts from family members. The ruling explains how genuine transactions, reasonable cause and legal authority matter under Sections 269ST and 271DA."
+  },
+  {
+   "id": "eb2545e7c89edbb5",
+   "title": "GST LUT & e-FIRA for US Service Exports: India Tax Guide",
+   "link": "https://www.caclubindia.com/forum/gst-lut-and-e-fira-requirement-for-exporting-digital-marketing-amp-lead-gen-services-to-usa-616338.asp",
    "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-05T03:44:27Z",
-   "summary": "Check the latest Post Office Time Deposit (FD) interest rates for December 2026. Know 1-5 year returns, investment limits, tax benefits and maturity rules. For the October-December 2026 quarter, including December 2026, the government has kept interest rates unchanged. Investors can continue to earn competitive returns through the scheme while enjoying the security of a government-backed savings product. Among all available options, the 5-year Time Deposit continues to offer the highest interest rate of 7.5% per annum. The Post Office Time Deposit Scheme allows individuals to invest a lump sum amount for a fixed period and earn guaranteed returns."
+   "category": "Indirect Tax",
+   "published": "2026-12-05T04:31:00Z",
+   "summary": "Exporting digital marketing services to the US? Understand GST LUT, e-FIRA, and Section 44ADA eligibility. Get expert tax advice for Indian consultants. - GST Others I am an independent digital marketing and performance lead-generation consultant based in India, providing online marketing and inbound call campaign management services exclusively to B2B clients located in the United States. All payments are received directly in USD into my Indian current bank account."
   },
   {
-   "id": "a2623dfbcae48a06",
-   "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms",
-   "source": "Economic Times Markets",
-   "category": "Markets",
-   "published": "2026-12-05T03:43:11Z",
-   "summary": "Next week, the Federal Reserve is expected to raise interest rates to combat high inflation pressures. The stock market has faced volatility, especially in AI-related shares, which have started to raise doubts. Recent economic indicators suggest a cautious approach by investors as they await further Federal Reserve signals. Federal Reserve Chair Kevin Warsh's comments will be closely monitored for insights into future rate hikes."
+   "id": "93a63d530a40f806",
+   "title": "CBDT Notifies New Forms 41 and 41A for Claiming DTAA Relief Under Income Tax Rules 2026",
+   "link": "https://www.caclubindia.com/news/cbdt-notifies-new-forms-41-and-41a-for-claiming-dtaa-relief-under-income-tax-rules-2026-27001.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-05T04:16:00Z",
+   "summary": "CBDT introduces new Forms 41 & 41A for DTAA relief. Learn about updated documentation for non-residents claiming treaty benefits under Indian Income Tax Rules. Through Notification No. 161/2026 dated December 4, 2026 , published in the Gazette of India, the CBDT has substituted Rule 75 of the Income-tax Rules, 2026, dealing with documents required for claiming double taxation relief under Section 159(1) and (2) of the Income-tax Act, 2025. The amendment also introduces revised Forms 41 and 41A and specifies the documentation that non-resident taxpayers must furnish to establish their residential status and eligibility for treaty benefits."
   },
   {
-   "id": "6164dfd43801c2a2",
-   "title": "On food system resilience and nutrition security",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/on-food-system-resilience-and-nutrition-security/article71778536.ece",
+   "id": "3eb978fba4423b10",
+   "title": "Income Tax Notification No. 164/2026 - Taxpayer information sharing with West Bengal Finance Department",
+   "link": "https://www.caclubindia.com/notice_circulars/income-tax-notification-no-164-2026-taxpayer-information-sharing-with-west-bengal-finance-department-11770.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-05T04:11:00Z",
+   "summary": "Find out how the Central Government is sharing taxpayer information with the West Bengal Finance Department for welfare schemes. S.O: ln pursu.l'm:<' or section :!S8( I )(t,) or ln..:omc•~ Acc. 2025, the Ci!'1Urt1I Oovemmcnt hereby Sp¢Citics Secrctruy. fin ance Deparu,1enL, Go\"crnmcnt of West Bengal for the. pa) ..,t'!-t for idt:1u..i(\"ing eligibt.: h~oeticiarle,, u,lller 1he various welfare S<.'hcmes of G.cwtrnmen1 ol \\Ves1ll<ngal. Finance news reporter covering taxation, GST, income tax, business compliance, and economy updates. I simplify complex financial topics into easy-to-understand articles for professionals, taxpayers, and business owners on leading finance and tax platforms."
+  },
+  {
+   "id": "804ce430e569c74b",
+   "title": "Can technology close the trust gap in farm credit?",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/can-technology-close-the-trust-gap-in-farm-credit/article71778592.ece",
    "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-05T03:37:58Z",
-   "summary": "Policy-focused view on building resilient food systems to close nutrition gaps and ensure secure, affordable diets in India. The report indicated that about 520 million people, equivalent to 35.5 per cent of India’s population, could not afford a healthy diet in 2025. A ‘production–consumption paradox’ emerges: despite food production being pegged at 1,721 grams per day above projected demand, actual consumption remains about 20 per cent below the prescribed level, underscoring the gap between food consumption and dietary requirements for nutrition security."
-  },
-  {
-   "id": "bb09b424dae6813c",
-   "title": "India’s next productivity revolution starts below the surface",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-next-productivity-revolution-starts-below-the-surface/article71778513.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-05T03:28:48Z",
-   "summary": "Greater attention to soil health, root health and timely diagnosis can help farmers get more value from every acre, every input and every drop of water"
-  },
-  {
-   "id": "568daabbead4b469",
-   "title": "Planning to invest in Gold ETFs? Check these 5 key factors before choosing a fund for best returns in future",
-   "link": "https://www.livemint.com/money/personal-finance/planning-to-invest-in-gold-etfs-check-these-5-key-factors-before-choosing-a-fund-for-best-returns-in-future-11796440086520.html",
-   "source": "Mint Money",
    "category": "Business",
-   "published": "2026-12-05T03:27:38Z",
-   "summary": "Gold ETFs offer a convenient way to invest in gold without holding physical metal. Before investing, compare five key factors, including expense ratio, tracking error, liquidity, AUM and NAV premium or discount, to make informed investment decisions."
-  },
-  {
-   "id": "79d81ca9ee4f001b",
-   "title": "8th Pay Commission: How much could your salary increase under Axis Bank's fitment factor estimates of 1.83, 2 and 2.2?",
-   "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-how-much-could-your-salary-increase-under-axis-banks-fitment-factor-estimates-of-1-83-2-and-22-11796436644376.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-05T02:57:54Z",
-   "summary": "Axis Bank Research estimates that the 8th Pay Commission could deliver a 14.3% real salary hike at a fitment factor of 1.83. Here is how salaries could change under fitment factors of 1.83, 2 and 2.2, and what the higher scenarios could mean for government finances."
-  },
-  {
-   "id": "38d4a9be5ca7d701",
-   "title": "8th Pay Commission: Pensioners seek 20% interim relief and 50% DR merger before revised pension payouts in 2027",
-   "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-pensioners-seek-20-interim-relief-and-50-dr-merger-before-revised-pension-payouts-in-2027-11796436505950.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-05T02:24:33Z",
-   "summary": "Central government pensioners have sought 20% interim pension relief and a 50% dearness relief merger ahead of the 8th Pay Commission's implementation. Here's what the FCPA has demanded and how much additional pension retirees could receive."
+   "published": "2026-12-05T03:56:50Z",
+   "summary": "Technology narrows the farm credit trust gap, but accurate ground records and tenant verification remain essential for faster sanctions. That doubt has a cost. Agriculture carried the highest gross bad loan ratio of any sector at 6.2 per cent in September 2024, according to Reserve Bank of India data. Bad loans on Kisan Credit Cards stood at ₹97,543 crore in December 2024 against ₹68,547 crore in March 2021. Public money rides on these loans."
   },
   {
    "id": "7bcc56059dd28089",
@@ -164,76 +218,22 @@
    "summary": "Aeron Composite Limited filed unaudited H1 FY27 standalone results, reporting ₹129.81 crore revenue and an unmodified limited review conclusion under first-time Aeron Composite Limited reported standalone revenue from operations of ₹129.81 crore for the half year ended September 30, 2026, in its first reported results under Ind AS, alongside an unmodified limited review conclusion. The filing records profit after tax of ₹4.60 crore and basic earnings per share of ₹2.70 for the period. Aeron Composite Limited filed unaudited standalone financial results for the half year ended September 30, 2026."
   },
   {
-   "id": "be2aad51939dc515",
+   "id": "2969a84964859317",
+   "title": "Supreme Court Allows Appeals in Customs Refund Case — Remands for Decision on Merits. The Supreme Court found that the application for refund was filed within the limitation period but did not address the merits of the refund regarding the classification o",
+   "link": "https://lawtext.in/judgement.php?bid=17668&ref=LT000008",
+   "source": "Lawtext",
+   "category": "Indirect Tax",
+   "published": "2026-12-04T16:27:37Z",
+   "summary": "A) Customs Law - Refund Application - Limitation Period - Customs Act, 1962, Section 129D - The Tribunal found that the application for refund was filed within the limitation period, which the Supreme Court upheld, stating that the finding of fact called for no interference. However, the court noted that the merits of the refund, specifically whether the goods were accessories or spare parts, were not addressed by the lower authorities. Held that the case should be remanded for a decision on the merits of the refund (Paras 1-3)."
+  },
+  {
+   "id": "00f1efd3670ee3f0",
    "title": "Your Queries on Income tax: No tax on only rental income up to Rs 12 lakh but file ITR",
-   "link": "https://www.financialexpress.com/money/your-queries-on-income-tax-no-tax-on-only-rental-income-up-to-rs-12-lakh-but-file-itr-4401900/lite/",
+   "link": "https://www.financialexpress.com/money/your-queries-on-income-tax-no-tax-on-only-rental-income-up-to-rs-12-lakh-but-file-itr-4401900/",
    "source": "The Financial Express",
    "category": "Direct Tax",
    "published": "2026-12-04T15:58:24Z",
    "summary": ""
-  },
-  {
-   "id": "a351596ca6e06ffb",
-   "title": "Accra-based finance leader Ajay Acharya wins ICAI award",
-   "link": "https://newsghana.com.gh/accra-based-finance-leader-ajay-acharya-wins-icai-award/",
-   "source": "NewsGhana",
-   "category": "Accounting",
-   "published": "2026-12-04T15:44:43Z",
-   "summary": "Ajay Raj Acharya, an Accra-based chartered accountant with food ingredients company ofi, has won a 40 Under 40 business leader award from the Institute of… The ICAI award honours a chartered accountant who runs finance for ofi's cashew and cocoa businesses in Ghana and Burkina Faso. The ICAI 40 Under 40 CA Business Leader Award, now in its fifth season, was presented at a ceremony in Gurugram, India, on 28 November 2026. The institute’s Members in Industry and Business Committee organised it with Zee Business. Acharya did not attend."
-  },
-  {
-   "id": "f01a3cbbf264376b",
-   "title": "NFRA261218C00066000 interactive stock chart | NFRA Dec 2026 66.000 call stock",
-   "link": "https://au.finance.yahoo.com/chart/NFRA261218C00066000",
-   "source": "Yahoo Finance Australia",
-   "category": "Accounting",
-   "published": "2026-12-04T15:05:54Z",
-   "summary": ""
-  },
-  {
-   "id": "ad34d116820c81c9",
-   "title": "CBDT Notification 156/2026: Procedural Mandates of Rule 281B and Form 173B for Non-Resident Exemptions",
-   "link": "https://thetaxcorp.in/article/cbdt-notification-1562026-procedural-mandates-of-rule-281b-and-form-173b-for",
-   "source": "TaxCorp AI",
-   "category": "Direct Tax",
-   "published": "2026-12-04T14:49:18Z",
-   "summary": ""
-  },
-  {
-   "id": "9e463f41bcc957eb",
-   "title": "Telangana HC Condones 202-Day ITAT Appeal Delay Subject to Rs.15,000 Costs",
-   "link": "https://taxguru.in/income-tax/telangana-hc-condones-202-day-itat-appeal-delay-subject-rs-15-000-costs.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-04T14:44:03Z",
-   "summary": "Telangana High Court condones 202-day delay in ITAT appeal for AY 2018-19, subject to Rs.15,000 costs within 15 days and production of receipt. Summary : The Telangana High Court considered an appeal under Section 260-A of the Income Tax Act, 1961 filed by SLS Developers for Assessment Year 2018-19 against the ITAT Hyderabad order dated 20.08.2025 dismissing its appeal as time-barred by 202 days. The assessee sought condonation of delay , explaining that post-COVID-19 business disruptions had brought its business to a standstill and prevented timely pursuit of the appeal."
-  },
-  {
-   "id": "34ef0a299b698cf3",
-   "title": "Section 148 Notice Beyond Three Years Invalid with PCIT Approval: ITAT Hyderabad",
-   "link": "https://taxguru.in/income-tax/section-148-notice-years-invalid-pcit-approval-itat-hyderabad.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-04T14:42:07Z",
-   "summary": "ITAT Hyderabad quashes AY 2018-19 reassessment for invalid Section 151(ii) approval, holding the Finance Act, 2023 proviso cannot apply retrospectively. Summary : The Income Tax Appellate Tribunal (ITAT), Hyderabad, allowed the appeal of Kineta Global Limited for Assessment Year 2018-19 against the order of the CIT(A), National Faceless Appeal Centre, dated 03/03/2025, which upheld a reassessment under Section 147 read with Section 144B of the Income-tax Act, 1961."
-  },
-  {
-   "id": "1d52ff7d122e74ef",
-   "title": "Non-Member Deposits Alone Cannot Defeat Section 80P Deduction: ITAT Hyderabad",
-   "link": "https://taxguru.in/income-tax/non-member-deposits-cannot-defeat-section-80p-deduction-itat-hyderabad.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-04T14:41:27Z",
-   "summary": "ITAT Hyderabad upheld Section 80P deductions on member lending and co-operative bank deposits and allowed interest paid on share capital. Summary : The Hyderabad Bench of the Income Tax Appellate Tribunal (ITAT) dismissed the Revenue’s appeals for AYs 2017-18 and 2018-19 concerning deductions claimed by Rangareddy District Judicial Employee Mutually Aided Co-operative Society, registered under the Andhra Pradesh Mutually Aided Co-operative Societies Act. For AY 2017-18, the society returned income of Rs.21,18,480 and claimed deductions of Rs.1,04,92,276 under Section 80P(2)(a)(i) and Rs.1,20,81,643 under Section 80P(2)(d) of the Income Tax Act, 1961."
-  },
-  {
-   "id": "39f85ca21cb2d46c",
-   "title": "ITAT Hyderabad Recalls Section 80P Appeal Order After Condonation of ITR Filing Delay",
-   "link": "https://taxguru.in/income-tax/itat-hyderabad-recalls-section-80p-appeal-order-condonation-itr-filing-delay.html",
-   "source": "TaxGuru",
-   "category": "Direct Tax",
-   "published": "2026-12-04T14:40:28Z",
-   "summary": "ITAT Hyderabad recalls its AY 2018-19 order on Rs. 1,00,66,122 Section 80P deduction after the CIT condoned delay in filing the return. Summary : ITAT Hyderabad considered a miscellaneous application filed by Andhra Pragati Farmers Service Coop. Society seeking recall of the composite order dated 17 October 2023 insofar as it disposed of the appeal for AY 2018-19. The dispute concerned denial of deduction of Rs. 1,00,66,122 under Section 80P(2) of the Income Tax Act, 1961 through rectification proceedings under Section 154 ."
   },
   {
    "id": "42dc0f5fc2898496",
@@ -274,6 +274,96 @@
  ],
  "breaking": [
   {
+   "id": "a5ae7a1087a1b8a8",
+   "title": "RBI Single Access Route: Boosting Foreign Investment in Corporate Bonds",
+   "link": "https://vajiramandravi.com/current-affairs/rbi-single-access-route/",
+   "source": "Vajiram & Ravi",
+   "category": "Regulatory",
+   "published": "2026-12-05T05:56:41Z",
+   "summary": "Understand the RBI Single Access Route, removal of investment caps, NRI and OCI relaxations, and its impact on India's corporate bond market. ‹ › What the SAR Replaces The new system replaces two previous routes: The General Route. The Voluntary Retention Route (VRR). Both earlier routes came with investment caps and lock-in periods — both of which have now been removed under the SAR. This change applies only to fresh inflows. Existing foreign investments made under the VRR and General Route will continue until the end of their committed tenure."
+  },
+  {
+   "id": "37e6916e11fb7303",
+   "title": "AEPC Seeks Policy Support for Apparel Exporters Amid RBI’s 50 bps Repo Rate Hike",
+   "link": "https://www.apparelviews.com/aepc-seeks-policy-support-for-apparel-exporters-amid-rbis-50-bps-repo-rate-hike",
+   "source": "Apparel Views",
+   "category": "Regulatory",
+   "published": "2026-12-05T05:51:10Z",
+   "summary": "The Apparel Export Promotion Council (AEPC) has highlighted the need for policy support to protect apparel exporters from rising borrowing costs following the Reserve Bank of India's (RBI) decision to increase the policy repo rate by 50 basis points from 5.5% to 6%. While controlling inflation an"
+  },
+  {
+   "id": "073e00d4a1f7a55d",
+   "title": "India's forex reserves rise $13.16 billion y-o-y to $699.39 billion: RBI",
+   "link": "https://www.thehindubusinessline.com/economy/indias-forex-reserves-rise-1316-billion-y-o-y-to-69939-billion-rbi/article71779946.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-05T05:21:41Z",
+   "summary": "India’s forex reserves rose year-on-year to $699.39 billion, driven by higher FCA despite a weekly dip from gold holdings. India's foreign exchange reserves stood at $699.39 billion as of November 27, 2026, providing a substantial external buffer for the economy amid global financial market uncertainties. However, the reserves declined by $1.51 billion during the week, primarily reflecting a fall in gold holdings, even as foreign currency assets registered an increase, according to the latest Reserve Bank of India (RBI) data."
+  },
+  {
+   "id": "ad1085d4df4c7bbc",
+   "title": "Flipkart Seeks RBI Approval To Transfer NBFC Licence To PhonePe",
+   "link": "https://www.bwdisrupt.com/article/flipkart-seeks-rbi-approval-to-transfer-nbfc-licence-to-phonepe-636791",
+   "source": "BW Disrupt",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:53:29Z",
+   "summary": "Walmart-backed ecommerce major Flipkart has approached the Reserve Bank of India (RBI) seeking approval to transfer its non-banking financial company (NBFC), Flipkart Finance Ltd, to digital payments platform PhonePe, according to a Reuters report.The proposed move could strengthen PhonePe's lending business by allowing it to extend loans directly to customers rather than depending on external banking and financial institution partners. PhonePe and Flipkart are both controlled by US retail giant Walmart.According to the Reuters report, citing two people familiar with the development, the proposed transaction also involves the transfer of employees associated with Flipkart's lending business to PhonePe."
+  },
+  {
+   "id": "2140dbff5c8830ac",
+   "title": "RBI fixes next sovereign gold bond redemption price at Rs 12,613 per gram",
+   "link": "https://www.investmentguruindia.com/newsdetail/rbi-fixes-next-sovereign-gold-bond-redemption-price-at-rs-12-613-per-gram992195",
+   "source": "Investment Guru India",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:53:23Z",
+   "summary": "The Reserve Bank of India (RBI) has fixed the premature redemption price of Sovereign Gold Bonds (SGBs) 2021-22 Series VIII at Rs 12,613 per gram, allowing eligible investors to exit the scheme on December 7, after completing the mandatory five-year holding period. The tranche, originally issued on December 7, 2021, under the Sovereign Gold Bond Scheme, allows premature redemption after five years. Under the scheme rules, investors can redeem their holdings after the fifth year on an interest payment date."
+  },
+  {
+   "id": "158f49e44f318d32",
+   "title": "Gold Falls 2.7% as Dollar Hits 21-Month High, Silver Crashes 6% on RBI Hike",
+   "link": "https://hdfcsky.com/news/gold-falls-2-7percent-as-dollar-hits-21-month-high-silver-crashes-6percent-on-rbi-hike",
+   "source": "HDFC Sky",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:40:05Z",
+   "summary": "HCL Technologies ₹1,438.80 60.30 ( 4.37% ) UltraTech Cement ₹11,869 -354.00 ( -2.90% ) Axis Bank ₹1,443 35.50 ( 2.52% ) Bajaj Finance ₹1,060.50 -30.60 ( -2.80% ) Kotak Mahindra Bank ₹529.95 12.60 ( 2.44% ) Trent ₹3,354.30 -90.70 ( -2.63% ) Tech Mahindra ₹913.90 17.90 ( 2.00% ) Bajaj Finserv ₹1,776.60 -41.40 ( -2.28% ) TCS ₹2,546 46.00 ( 1.84% ) Max Healthcare ₹1,087.80 -22.20 ( -2.00% ) Hindustan Unilever ₹2,207 39.60 ( 1.83% ) Dr."
+  },
+  {
+   "id": "d6237a02e23b8dfc",
+   "title": "Markets end higher amid volatility; RBI rate hike, rupee volatility keep investors on edge",
+   "link": "https://www.moneycontrol.com/news/photos/business/markets/markets-end-higher-amid-volatility-rbi-rate-hike-rupee-volatility-keep-investors-on-edge-14096559.html",
+   "source": "Moneycontrol.com",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:20:43Z",
+   "summary": "Foreign institutional investors (FIIs) extended their buying streak for the sixth consecutive week."
+  },
+  {
+   "id": "0a2154fc50c23321",
+   "title": "RBI goes for steep rate hike as inflation bites | Hindustan Times Mumbai - newspaper",
+   "link": "https://www.magzter.com/stories/newspaper/Hindustan-Times-Mumbai/RBI-GOES-FOR-STEEP-RATE-HIKE-AS-INFLATION-BITES",
+   "source": "Magzter",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:18:03Z",
+   "summary": ""
+  },
+  {
+   "id": "b796de5d27d05445",
+   "title": "RBI proposes wider financial data sharing through Account Aggregators",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-proposes-wider-financial-data-sharing-through-account-aggregators/articleshow/136470481.cms",
+   "source": "The Economic Times",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:07:49Z",
+   "summary": "The central bank has proposed expanding theAccount Aggregator (AA) framework to include deposit accounts held jointly bytwo or more individuals or legal entities. It will promote open finance byenabling the sharing of a broader set of financial data. KYC and KYB: Narayana Hrudayalaya – Dr Devi Shetty set out to make heart surgery affordable. Is low cost still a strength? Part 1 of 3 Huawei launches its own OS to compete with Google and Apple. But can it win beyond China? Check the score based on the company's fundamentals, solvency, growth, risk & ownership to decide the right stocks."
+  },
+  {
+   "id": "4b0c40ccb73131e3",
+   "title": "Growth, inflation outlooks up as RBI flags rising price pressures",
+   "link": "https://www.telegraphindia.com/business/growth-inflation-outlooks-up-as-rbi-flags-rising-price-pressures-prnt/cid/2192844",
+   "source": "Telegraph India",
+   "category": "Regulatory",
+   "published": "2026-12-05T03:58:30Z",
+   "summary": ""
+  },
+  {
    "id": "1bdca9eaf65f51b9",
    "title": "RBI raises repo rate to 6%, liberalises foreign investment to deepen India’s debt market",
    "link": "https://government.economictimes.indiatimes.com/news/governance/rbi-raises-repo-rate-to-6-liberalises-foreign-investment-to-deepen-indias-debt-market/136469405",
@@ -283,13 +373,22 @@
    "summary": "RBI raises the repo rate by 50 basis points to 6% to contain inflation while liberalising foreign investment regulations to deepen India’s debt market, diversify funding sources and attract global capital."
   },
   {
-   "id": "78a69639a3095ae4",
-   "title": "RBI partially rolls back forex measures",
-   "link": "https://m.economictimes.com/markets/forex/forex-news/rbi-partially-rolls-back-forex-measures/articleshow/136470244.cms",
-   "source": "The Economic Times",
+   "id": "af8ba1eb8077b2c3",
+   "title": "RBI MPC Meet Dec 2026: Date, Time, When & Where, Expectations & live details",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-mpc-meeting-december-2026-date-time-expectations-live-details/article71772094.ece",
+   "source": "BusinessLine",
    "category": "Regulatory",
-   "published": "2026-12-05T03:51:04Z",
-   "summary": "The central bank has partially rolled back forex measures introduced in October to stabilize the rupee. State-run oil retailers can now source 50% of their dollar needs from the open market. Additionally, banks are no longer required to maintain Foreign Exchange Risk Reserve against certain derivative contracts. Central Bank Governor Sanjay Malhotra indicated that future adjustments will be influenced by market data."
+   "published": "2026-12-05T03:53:22Z",
+   "summary": "RBI MPC Meeting Dec 2026: followed by strapline. Follow Businessline for live Updates tomorrow. The RBI Governor Sanjay Malhotra and the MPC’s six-member panel will weigh in on the inflation outlook, growth projections, and increasing interest rates. The bi-monthly MPC meeting is scheduled from December 2-4, 2026. The policy outcome will be announced at 10:00 a.m. on December 4. The meeting will be followed by a press conference by Governor Malhotra later in the day. The RBI is expected to increase interest rates this week for the second time in a row to control inflation pressures."
+  },
+  {
+   "id": "54e3fb9b3501c702",
+   "title": "RBI's 50 bps rate hike may hit consumer demand, prompt companies to recalibrate capex, CFOs say",
+   "link": "https://cfo.economictimes.indiatimes.com/news/policy/rbis-50-bps-rate-hike-may-hit-consumer-demand-prompt-companies-to-recalibrate-capex-cfos-say/136468702",
+   "source": "ETCFO.com",
+   "category": "Regulatory",
+   "published": "2026-12-05T03:51:31Z",
+   "summary": "In response to ongoing inflation worries, the Reserve Bank of India has raised the benchmark repo rate. CFOs from various industries note that increased borrowing expenses may hamstring consumer spending and stifle growth. Companies are expected to be more cautious with their capital investments. The logistics sector appears especially vulnerable, facing heightened costs that could squeeze profit margins and complicate demand."
   },
   {
    "id": "e33f6156732fdb86",
@@ -301,22 +400,13 @@
    "summary": "Sensex rose 0.55% and Nifty gained 0.36% this week as the RBI hiked repo rate by 50 bps to 6%, lifting banking and IT stocks. HCL Technologies ₹1,438.80 60.30 ( 4.37% ) UltraTech Cement ₹11,869 -354.00 ( -2.90% ) Axis Bank ₹1,443 35.50 ( 2.52% ) Bajaj Finance ₹1,060.50 -30.60 ( -2.80% ) Kotak Mahindra Bank ₹529.95 12.60 ( 2.44% ) Trent ₹3,354.30 -90.70 ( -2.63% ) Tech Mahindra ₹913.90 17.90 ( 2.00% ) Bajaj Finserv ₹1,776.60 -41.40 ( -2.28% ) TCS ₹2,546 46.00 ( 1.84% ) Max Healthcare ₹1,087.80 -22.20 ( -2.00% ) Hindustan Unilever ₹2,207 39.60 ( 1.83%…"
   },
   {
-   "id": "bff95ffe06aa3542",
-   "title": "Sebi court gives jail to Four Season Farm directors for illegal",
-   "link": "https://m.economictimes.com/markets/stocks/news/sebi-court-gives-jail-to-four-season-farm-directors-for-illegal/articleshow/136470045.cms",
-   "source": "The Economic Times",
+   "id": "c635e2d13086b0bf",
+   "title": "The Cost of Growth: How RBI's Rate Hike Will Test Industry",
+   "link": "https://www.rprealtyplus.com/news-views/the-cost-of-growth-how-rbis-rate-hike-will-test-industry-128020.html",
+   "source": "Realty Plus Magazine",
    "category": "Regulatory",
-   "published": "2026-12-05T03:39:28Z",
-   "summary": "A Sebi special court has sentenced four directors of Four Season Farms to one months imprisonment each. The court found them guilty of illegally mobilising over Rs 15 crore through an unregistered collective investment scheme. In addition to the jail term, each director has been fined Rs 5 lakh for their actions. The company itself faces a penalty of Rs 10 lakh as well."
-  },
-  {
-   "id": "929ccd349f5974f4",
-   "title": "Sebi to prosecute Avadhut Sathe, academy for non-compliance",
-   "link": "https://m.economictimes.com/markets/stocks/news/sebi-to-prosecute-avadhut-sathe-academy-for-non-compliance/articleshow/136469875.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-05T03:30:10Z",
-   "summary": "Securities and Exchange Board of India has begun legal action against Avadhut Sathe Trading Academy and its director. This prosecution follows their failure to deposit ₹546 crore as ordered by Sebi in December 2025. The Sebi special court has issued a summons to both the academy and its director regarding this issue. Non-compliance with Sebi orders can result in significant penalties, including imprisonment."
+   "published": "2026-12-05T03:26:53Z",
+   "summary": ""
   },
   {
    "id": "d29068c8ae497adf",
@@ -362,96 +452,6 @@
    "category": "Regulatory",
    "published": "2026-12-05T03:13:57Z",
    "summary": "NEW DELHI: The Reserve Bank of India’s (RBI) 50-basis-point repo rate hike is expected to weigh on housing demand as it comes against a backdrop of rising prope A second back-to-back repo rate hike after a period of nearly three-and-a-half years will not only push borrowing costs up for homebuyers but for developers as well. Anuj Puri, chairman of Anarock Group, said that the 50-bps hike in the repo rate to 6% is sharper than many had expected and will have some ripple effects on the housing market, which had only just regained some momentum."
-  },
-  {
-   "id": "ecc2abab7d1c73a6",
-   "title": "RBI’s 50-Basis-Point Rate Hike Puts Real Estate And Borrowers Under Pressure",
-   "link": "https://www.rprealtyplus.com/news-views/rbis-50-basis-point-rate-hike-puts-real-estate-and-borrowers-under-pressure-128016.html",
-   "source": "Realty Plus Magazine",
-   "category": "Regulatory",
-   "published": "2026-12-05T03:08:18Z",
-   "summary": ""
-  },
-  {
-   "id": "e49f161bd435dd3f",
-   "title": "Banks to raise funds via general purpose bonds as RBI eases funding rules",
-   "link": "https://www.telegraphindia.com/business/banks-to-raise-funds-via-general-purpose-bonds-as-rbi-eases-funding-rules-prnt/cid/2192843",
-   "source": "Telegraph India",
-   "category": "Regulatory",
-   "published": "2026-12-05T03:05:08Z",
-   "summary": ""
-  },
-  {
-   "id": "af7272815384435e",
-   "title": "RBI’s Rate Hike Changes the Economics of Buying and Building Homes",
-   "link": "https://www.rprealtyplus.com/news-views/rbis-rate-hike-changes-the-economics-of-buying-and-building-homes-128014.html",
-   "source": "Realty Plus Magazine",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:56:45Z",
-   "summary": ""
-  },
-  {
-   "id": "fa65e21fee2fc859",
-   "title": "RBI announces SGB 2021-22 Series VIII premature redemption price at ₹12,613 per unit; check how much return investors will earn",
-   "link": "https://upstox.com/news/personal-finance/commodities/rbi-announces-sgb-2021-22-series-8-premature-redemption-price-at-rs-12613-per-unit-check-how-much-return-investors-will-earn/article-204525/",
-   "source": "Upstox",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:34:30Z",
-   "summary": "RBI fixes the premature redemption price of SGB 2021-22 Series VIII at ₹12,613 per unit from December 7, 2026. Check issue price, returns and redemption details. Investors should note that the last date for submitting redemption requests may differ across tranches. | Image: Shutterstock. The Reserve Bank of India (RBI) has announced the premature redemption price for Sovereign Gold Bond (SGB) 2021-22 Series VIII at ₹12,613 per unit. Investors who purchased this tranche in December 2021 will be eligible to redeem their holdings from December 7, 2026, upon completion of the mandatory five-year lock-in period. Demat Account within minutes!"
-  },
-  {
-   "id": "fd0116a8c5e5163f",
-   "title": "RBI imposes curbs on two Maharashtra cooperative banks",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-imposes-curbs-on-two-maharashtra-cooperative-banks/136469145",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:30:13Z",
-   "summary": "The Reserve Bank of India has placed a six-month ban on both Nirmal Urban Cooperative Bank and Nagar Sahakari Bank, restricting withdrawals and limiting lending and investment capabilities. Following unsuccessful discussions with the RBI, these banks must work towards improvement. Eligible depositors can expect insurance coverage from the DICGC, while the RBI will monitor their financial health closely during this timeframe."
-  },
-  {
-   "id": "5d0f3b358187143c",
-   "title": "Bankers welcome RBI's general-purpose bond move to widen funding avenues",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/bankers-welcome-rbis-general-purpose-bond-move-to-widen-funding-avenues/136469164",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:30:13Z",
-   "summary": "The Reserve Bank of India has introduced a groundbreaking initiative permitting banks to issue general-purpose bonds. This strategic decision is designed to bolster funding options amid slow deposit growth. Bankers are optimistic, believing these measures will enhance financial accessibility and encourage investor involvement. Additionally, a recent monetary policy committee rate hike is expected to help stabilize inflation."
-  },
-  {
-   "id": "e4fba0d829d0b628",
-   "title": "RBI may deliver one more rate hike at least, after 50-bp increase",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-may-deliver-one-more-rate-hike-at-least-after-50-bp-increase/136468938",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:24:01Z",
-   "summary": "The next move will depend on the trajectory of food prices and global financial conditions, with persistent inflationary pressures potentially prompting a further increase to 6.50%."
-  },
-  {
-   "id": "71c311e79fab9a5f",
-   "title": "RBI announces GOI Floating Rate Bond 2031 interest rate for December 2026-June 2027; check details",
-   "link": "https://upstox.com/news/personal-finance/latest-updates/rbi-announces-goi-floating-rate-bond-2031-interest-rate-for-december-2026-june-2027-check-details/article-204524/",
-   "source": "Upstox",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:12:42Z",
-   "summary": "RBI has fixed the interest rate on Government of India Floating Rate Bond 2031 at 7.55% for December 7, 2026, to June 6, 2027. Check details. The coupon rate on FRB 2031 is linked to the average Weighted Average Yield (WAY) of the last three auctions of 182-day Treasury Bills (T-Bills). | Image: Shutterstock. The Reserve Bank of India (RBI) has announced an interest rate of 7.55% per annum on the Government of India Floating Rate Bond 2031 (FRB 2031) for the six months from December 7, 2026, to June 6, 2027. Demat Account within minutes!"
-  },
-  {
-   "id": "f96983c39061feee",
-   "title": "RBI Governor Sanjay Malhotra defends listing norms for upper-layer NBFCs",
-   "link": "https://m.economictimes.com/markets/stocks/news/rbi-governor-sanjay-malhotra-defends-listing-norms-for-upper-layer-nbfcs/articleshow/136468817.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-05T02:12:32Z",
-   "summary": "RBI Governor Sanjay Malhotra stated that the new listing criteria for upper-layer non-bank lenders will enhance resilience. He emphasized that the rules aim to improve management and strength of financial entities. Malhotra acknowledged the inevitability of failures despite regulatory measures to reduce them. The rules mandate that top-tier NBFCs, including Tata Sons, must be listed on stock exchanges."
-  },
-  {
-   "id": "d78415a80a03c8ce",
-   "title": "SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%",
-   "link": "https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html",
-   "source": "Livemint",
-   "category": "Regulatory",
-   "published": "2026-12-05T01:52:02Z",
-   "summary": "The RBI has announced the premature redemption date and price for SGB 2021-22 Series VIII. Eligible investors can exit on Monday, 7 December, with potential capital gains of up to 166%. The Reserve Bank of India ( RBI ) has fixed the premature redemption price of Sovereign Gold Bonds (SGBs) 2021-22 Series VIII at ₹ 12,613 per gram. Investors holding this tranche will be eligible for premature redemption on Monday, 7 December. SGBs are government securities denominated in grams of gold. They allow investors to benefit from changes in gold prices without buying or storing physical gold."
   }
  ],
  "trending": [
@@ -462,7 +462,7 @@
    "source": "TaxGuru Accounts & Audit",
    "category": "Accounting",
    "published": "2026-12-04T12:05:03Z",
-   "summary": "Covered by 13 sources (TaxGuru, The Times of India, The Indian Express…). RBI raises repo rate to 6% and Bank Rate to 6.25%. Explore the impact on inflation, rupee, home loan EMIs, fixed deposits, MSMEs and stock markets."
+   "summary": "Covered by 10 sources (TaxGuru, Apparel Views, Moneycontrol.com…). RBI raises repo rate to 6% and Bank Rate to 6.25%. Explore the impact on inflation, rupee, home loan EMIs, fixed deposits, MSMEs and stock markets."
   },
   {
    "id": "3829158f2fc3f3d0",
@@ -474,58 +474,22 @@
    "summary": "Covered by 7 sources (India Today, A2Z Taxcorp LLP, Storyboard18…). Pernod Ricard has accused India of breaching the India-UK trade pact over duties on bulk Scotch whisky. The dispute tests promised tariff relief in a market central to global Scotch sales. The allegations come as the British government has criticised the handling of the issue, calling the problems faced by Scotch whisky importers \"unacceptable\" and urging India to resolve the matter immediately, reported Reuters. The dispute centres on whether bulk Scotch whisky concentrates imported from the UK should qualify for reduced customs duty under the India-UK trade agreement."
   },
   {
+   "id": "ad1085d4df4c7bbc",
+   "title": "Flipkart Seeks RBI Approval To Transfer NBFC Licence To PhonePe",
+   "link": "https://www.bwdisrupt.com/article/flipkart-seeks-rbi-approval-to-transfer-nbfc-licence-to-phonepe-636791",
+   "source": "BW Disrupt",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:53:29Z",
+   "summary": "Covered by 6 sources (BW Disrupt, Business Standard, Reuters…). Walmart-backed ecommerce major Flipkart has approached the Reserve Bank of India (RBI) seeking approval to transfer its non-banking financial company (NBFC), Flipkart Finance Ltd, to digital payments platform PhonePe, according to a Reuters report.The proposed move could strengthen PhonePe's lending business by allowing it to extend loans directly to customers rather than depending on external banking and financial institution partners."
+  },
+  {
    "id": "d7246470e385030c",
    "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64129",
    "source": "RBI Press Releases",
    "category": "Regulatory",
    "published": "2026-12-04T13:35:00Z",
-   "summary": "Covered by 6 sources (RBI, CAclubindia, Upstox…). On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 75,000 1 09:30 AM to 10:00 AM December 08, 2026 (Tuesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1651"
-  },
-  {
-   "id": "9cc838b88e0018ca",
-   "title": "RBI MPC Meeting: Big announcement! Banks allowed to raise funds through issue of general-purpose bonds - What Guv said",
-   "link": "https://www.livemint.com/economy/rbi-mpc-meeting-big-announcement-banks-allowed-to-raise-funds-through-issue-of-general-purpose-bonds-what-guv-said-11796366262328.html",
-   "source": "Mint Economy",
-   "category": "Regulatory",
-   "published": "2026-12-04T06:45:04Z",
-   "summary": "Covered by 6 sources (Telegraph India, bfsi.economictimes.indiatimes.com, Magzter…). RBI Governor Sanjay Malhotra announced a proposal for banks to issue general-purpose bonds domestically, with conditions still to be specified. The Reserve Bank of India (RBI) proposed letting banks raise money through general-purpose bonds in India. Governor Sanjay Malhotra announced the proposal on December 4 during his monetary policy statement. He said the permission would be “subject to some necessary conditions”. His statement gave no details on those conditions or when the proposal could take effect. Sanjay Malhotra presented the proposal under “Broadening Capital Resources for Banks”."
-  },
-  {
-   "id": "4ada49e398747ee7",
-   "title": "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
-   "link": "https://www.livemint.com/market/commodities/gold-price-crash-puts-pledged-jewellery-at-risk-what-zerodha-warns-gold-loan-borrowers-about-as-jewellery-auctions-rise-11796368043803.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-04T07:53:35Z",
-   "summary": "Covered by 5 sources (The New Indian Express, The Times of India, bfsi.economictimes.indiatimes.com…). Gold’s sharp decline from its January peak is pushing some gold loans above permitted loan-to-value limits, even when borrowers have not missed payments. Lenders may demand partial repayment or extra collateral; failing that, pledged jewellery could be auctioned."
-  },
-  {
-   "id": "1f1423637d7575e6",
-   "title": "RBI MPC meeting decision on bonds, fintech companies: What Governor Sanjay Malhotra said in rate hike speech",
-   "link": "https://www.livemint.com/money/rbi-mpc-meeting-decision-on-bonds-fintech-companies-what-governor-sanjay-malhotra-said-in-rate-hike-announcement-speech-11796363680258.html",
-   "source": "Mint Money",
-   "category": "Regulatory",
-   "published": "2026-12-04T07:21:52Z",
-   "summary": "Covered by 5 sources (The Economic Times, The Times of India, bfsi.economictimes.indiatimes.com…). The Reserve Bank of India MPC increased the benchmark repo rate by 50 bps to 6% on 4 December. RBI Governor Sanjay Malhotra also announced additional measures for bank bonds, fintech companies and ease of foreign investment."
-  },
-  {
-   "id": "087ecb976e4a1822",
-   "title": "Flipkart seeks RBI nod to transfer NBFC licence to PhonePe ahead of IPO",
-   "link": "https://www.business-standard.com/companies/news/flipkart-seeks-rbi-nod-to-transfer-nbfc-licence-to-phonepe-ahead-of-ipo-126120401363_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-04T16:14:40Z",
-   "summary": "Covered by 4 sources (Business Standard, Reuters, Inc42…)."
-  },
-  {
-   "id": "75c0d3058683db0d",
-   "title": "CBDT spells out tax treaty rules for foreign investors after Tiger Global setback",
-   "link": "https://m.economictimes.com/nri/invest/cbdt-spells-out-tax-treaty-rules-for-foreign-investors-after-tiger-global-setback/articleshow/136456224.cms",
-   "source": "The Economic Times",
-   "category": "Direct Tax",
-   "published": "2026-12-04T13:46:34Z",
-   "summary": "Covered by 4 sources (The Economic Times, A2Z Taxcorp LLP, Business Standard…). India has established clearer documentation requirements for foreign investors seeking tax treaty benefits after a significant Supreme Court ruling. The Central Board of Direct Taxes now requires investors to submit a tax residency certificate and additional information. Investments made before April 1, 2017, will maintain existing protections, while new disclosures apply to later investments. These steps aim to enhance consistency and restore investor confidence in the tax system."
+   "summary": "Covered by 5 sources (RBI, CAclubindia, Upstox…). On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 07, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 75,000 1 09:30 AM to 10:00 AM December 08, 2026 (Tuesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1651"
   },
   {
    "id": "b60336c7cddf0cb3",
@@ -534,16 +498,61 @@
    "source": "RBI Press Releases",
    "category": "Regulatory",
    "published": "2026-12-04T12:20:00Z",
-   "summary": "Covered by 4 sources (RBI, Upstox, Mint…). In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated October 21, 2021 (SGB 2021-22 Series VIII - Issue date December 07, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the due date of premature redemption of the above tranche shall be on December 07, 2026. 2."
+   "summary": "Covered by 5 sources (RBI, Mint, Investment Guru India…). In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated October 21, 2021 (SGB 2021-22 Series VIII - Issue date December 07, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the due date of premature redemption of the above tranche shall be on December 07, 2026. 2."
   },
   {
-   "id": "1187654196324fe5",
-   "title": "RBI raises repo rate to 6%: Farms, factories and a world full of risks",
-   "link": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
-   "source": "Economic Times Economy",
+   "id": "9cc838b88e0018ca",
+   "title": "RBI MPC Meeting: Big announcement! Banks allowed to raise funds through issue of general-purpose bonds - What Guv said",
+   "link": "https://www.livemint.com/economy/rbi-mpc-meeting-big-announcement-banks-allowed-to-raise-funds-through-issue-of-general-purpose-bonds-what-guv-said-11796366262328.html",
+   "source": "Mint Economy",
    "category": "Regulatory",
-   "published": "2026-12-04T07:48:03Z",
-   "summary": "Covered by 4 sources (ET Government, Cafemutual, Business Standard…). The Reserve Bank of India has raised the repo rate by 0.50 percentage points to 6%, as rising retail inflation and food prices add to economic concerns. India's economy grew by 7.9% in the July-September quarter, but El Niño risks, pressure on farm output and global uncertainty remain key challenges. Why has the RBI increased interest rates despite strong growth? What does it expect for inflation and the economy, and how could the decision affect home, car and other loans? We break it down."
+   "published": "2026-12-04T06:45:04Z",
+   "summary": "Covered by 5 sources (Telegraph India, bfsi.economictimes.indiatimes.com, Magzter…). RBI Governor Sanjay Malhotra announced a proposal for banks to issue general-purpose bonds domestically, with conditions still to be specified. The Reserve Bank of India (RBI) proposed letting banks raise money through general-purpose bonds in India. Governor Sanjay Malhotra announced the proposal on December 4 during his monetary policy statement. He said the permission would be “subject to some necessary conditions”. His statement gave no details on those conditions or when the proposal could take effect. Sanjay Malhotra presented the proposal under “Broadening Capital Resources for Banks”."
+  },
+  {
+   "id": "1a2579073f299ac2",
+   "title": "RBI Hikes Repo Rate by 50 bps to 6%",
+   "link": "https://www.caclubindia.com/news/rbi-hikes-repo-rate-by-50-bps-to-6-percent-27000.asp",
+   "source": "CAclubindia",
+   "category": "Regulatory",
+   "published": "2026-12-05T04:09:00Z",
+   "summary": "Covered by 4 sources (CAclubindia, HDFC Sky, Business Standard…). The RBI has raised the repo rate by 50 bps to 6% to tackle rising inflation. Learn how this impacts home loans, businesses, and investors. Alongside the repo rate hike, the MPC decided to retain its 'calibrated tightening' stance , indicating that controlling inflation and maintaining price stability remain central to its monetary policy approach. The latest decision is particularly important for borrowers, home loan customers, businesses, banks and investors, as changes in the repo rate can influence borrowing costs, lending rates and overall liquidity conditions in the economy."
+  },
+  {
+   "id": "4a03f3ffe0f833d7",
+   "title": "CBDT Extends New DTAA Residence Verification Rules to AY 2026-27 and Earlier Years",
+   "link": "https://taxguru.in/income-tax/cbdt-extends-dtaa-residence-verification-rules-ay-2026-27-earlier-years.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-04T14:12:00Z",
+   "summary": "Covered by 4 sources (CAclubindia, TaxGuru, A2Z Taxcorp LLP…). CBDT Notification 162/2026 applies Rule 75 residence verification to Section 90 treaty claims in assessments for AY 2026-27 and earlier years. Summary : The Central Board of Direct Taxes (CBDT), through Notification No. 162/2026 dated 4 December 2026, issued the Income-tax (Removal of Difficulties) Second Order, 2026, bearing S.O. 6584(E), under sections 535(1) and (2) of the Income-tax Act, 2025 . The Order addresses difficulties in verifying the residence of non-residents claiming double taxation relief under section 90 of the Income-tax Act, 1961, in assessments continuing under that Act."
+  },
+  {
+   "id": "4ada49e398747ee7",
+   "title": "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
+   "link": "https://www.livemint.com/market/commodities/gold-price-crash-puts-pledged-jewellery-at-risk-what-zerodha-warns-gold-loan-borrowers-about-as-jewellery-auctions-rise-11796368043803.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-04T07:53:35Z",
+   "summary": "Covered by 4 sources (The New Indian Express, The Times of India, Mint…). Gold’s sharp decline from its January peak is pushing some gold loans above permitted loan-to-value limits, even when borrowers have not missed payments. Lenders may demand partial repayment or extra collateral; failing that, pledged jewellery could be auctioned."
+  },
+  {
+   "id": "04b3f417d1d17387",
+   "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+   "source": "SEBI",
+   "category": "Regulatory",
+   "published": "2026-12-05T06:03:41Z",
+   "summary": "Covered by 3 sources (SEBI, CAclubindia, ETCFO.com). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+  },
+  {
+   "id": "c7e32991ed25d16f",
+   "title": "Crypto Exchange Binance",
+   "link": "https://www.tradingview.com/news/binance_news:390fb2d72094b:0-russia-s-central-bank-residents-hold-740-million-in-crypto-on-centralized-exchanges-bitcoin-accounts-for-65/",
+   "source": "TradingView",
+   "category": "Business",
+   "published": "2026-12-05T05:40:00Z",
+   "summary": "About 2000+ searches in India. Russia's Central Bank: Residents Hold $740 Million in Crypto on Centralized Exchanges, Bitcoin Accounts for 65%."
   }
  ],
  "skipped_sources": [

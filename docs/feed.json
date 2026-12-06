@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:07:19Z",
+ "generated": "2026-12-06T15:51:50Z",
  "daily": [
   {
    "id": "801d6e0b91685e1a",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T14:07:19Z",
+   "published": "2026-12-06T15:51:50Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T14:07:19Z",
+   "published": "2026-12-06T15:51:50Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
    "source": "SEBI",
    "category": "Markets",
-   "published": "2026-12-06T14:07:19Z",
+   "published": "2026-12-06T15:51:50Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,8 +34,17 @@
    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T14:07:19Z",
+   "published": "2026-12-06T15:51:50Z",
    "summary": ""
+  },
+  {
+   "id": "f10c01136ac43ac4",
+   "title": "RBI rate hike: Why home loan borrowers may face higher EMIs before FD investors benefit from higher interest rates",
+   "link": "https://www.livemint.com/money/personal-finance/rbi-rate-hike-why-home-loan-borrowers-may-face-higher-emis-before-fd-investors-benefit-from-higher-interest-rates-11796566451762.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-12-06T15:51:50Z",
+   "summary": "RBI's 50 bps repo rate hike may benefit home loan borrowers faster than FD investors. While floating-rate loans respond relatively quickly, banks may take longer to raise deposit rates, leaving savers waiting for better returns on fresh FDs."
   },
   {
    "id": "7fe764ca71837518",
@@ -43,8 +52,80 @@
    "link": "https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html",
    "source": "Mint Money",
    "category": "Regulatory",
-   "published": "2026-12-06T14:01:10Z",
+   "published": "2026-12-06T15:51:50Z",
    "summary": "Gold prices have recovered above ₹1.30 lakh per 10 grams despite the RBI's 50 bps repo rate hike. Here's what is driving the rebound, how interest rates and the dollar affect bullion, and what jewellery buyers and investors should watch next."
+  },
+  {
+   "id": "f764ce321b9c519e",
+   "title": "NPS tax benefits explained: How much can you claim as deductions under the old and new income tax regimes in FY 2026-27?",
+   "link": "https://www.livemint.com/money/personal-finance/nps-tax-benefits-explained-how-much-can-you-claim-as-deductions-under-the-old-and-new-income-tax-regimes-in-fy-202627-11796560912673.html",
+   "source": "Mint Money",
+   "category": "Direct Tax",
+   "published": "2026-12-06T15:51:50Z",
+   "summary": "NPS offers tax deductions under both income tax regimes, but the benefits differ. While the old regime allows up to ₹2 lakh in deductions on personal contributions, the new regime permits eligible employer contributions of up to 14% of salary."
+  },
+  {
+   "id": "018a5b4d9bf8c0ce",
+   "title": "PNB ordered to refund ₹74.5 lakh with interest if it fails to hand over auctioned property to successful bidder—Details",
+   "link": "https://www.livemint.com/money/pnb-ordered-to-refund-74-5-lakh-with-interest-if-it-fails-to-hand-over-auctioned-property-to-successful-bidderdetails-11796559426397.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-06T15:51:50Z",
+   "summary": "The commission held that a buyer who has paid the full purchase price cannot be made to wait indefinitely for possession. It concluded that withholding the property despite receiving the entire payment amounted to deficiency in service."
+  },
+  {
+   "id": "32e6640ef5d34b4e",
+   "title": "Indian refiners likely to continue to procure crude from W Asia, South America in December",
+   "link": "https://www.thehindubusinessline.com/markets/commodities/indian-refiners-likely-to-continue-to-procure-crude-from-w-asia-s-america-in-december/article71784172.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-06T14:57:10Z",
+   "summary": "Indian refiners to maintain diverse crude imports from West Asia, Africa, and South America in December, with Russia still key but diluted. Indian crude oil imports in the current month are expected to follow November 2026 cues with Saudi Arabia and Iraq contributing large volumes followed by Brazil, Venezuela, Nigeria and Angola. Kpler expects the world’s third largest crude oil importer to procure roughly 1.5-1.7 million barrels per day (mb/d) in December. “Looking ahead, we expect Russian crude imports to remain relatively around 1.5-1.7 mb/d in December compared with the exceptionally high levels seen during June and July."
+  },
+  {
+   "id": "4ba1921995b82a40",
+   "title": "Europe leads deal activity in November as US clients tighten spending",
+   "link": "https://www.thehindubusinessline.com/economy/europe-leads-deal-activity-in-november-as-us-clients-tighten-spending/article71784161.ece",
+   "source": "BusinessLine Economy",
+   "category": "Business",
+   "published": "2026-12-06T14:36:52Z",
+   "summary": "A BNP Paribas report said deal signings declined month on month in November after October’s recovery, primarily due to subdued activity in the Americas, while Europe continued to show resilience"
+  },
+  {
+   "id": "70b5e640f984788e",
+   "title": "Mere Non-Filing of ITR Does Not Establish Income Misreporting: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/mere-non-filing-itr-not-establish-income-misreporting-itat-mumbai.html",
+   "source": "TaxGuru",
+   "category": "Direct Tax",
+   "published": "2026-12-06T14:31:14Z",
+   "summary": "ITAT Mumbai upholds deletion of Rs. 92.76 lakh penalty under Section 270A, holding that mere non-filing of ITR does not establish misreporting. The AO subsequently imposed an aggregate penalty of Rs. 94,18,232 under Section 270A through an order dated 15 September 2022. Of this amount, Rs. 92,76,090 represented a penalty at 200% of the tax of Rs. 46,38,045 computed on the income of Rs. 1,36,35,380 disclosed in response to the notice under Section 148. The AO treated the failure to furnish the original return and subsequent disclosure after departmental detection as misrepresentation or suppression of facts under Section 270A(9)(a)."
+  },
+  {
+   "id": "9b255109c32a52ff",
+   "title": "GSTAT Bengaluru Imposes Exemplary Costs for Ignoring Binding Circulars and Judgments",
+   "link": "https://taxguru.in/goods-and-service-tax/gstat-bengaluru-imposes-exemplary-costs-ignoring-binding-circulars-judgments.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-12-06T14:30:54Z",
+   "summary": "GSTAT Bengaluru quashes Rs. 35.73 lakh GST demand on subsidiary shareholding and imposes Rs. 10,000 costs for arbitrary appellate adjudication. Summary : The Bengaluru State Bench of the Goods and Services Tax Appellate Tribunal (GSTAT), comprising Smt. Sudha Koka, Member (Technical), and Shri Srikanth Venkatraman, Member (Judicial), held that mere holding of equity shares in a subsidiary company does not constitute a taxable supply under the GST law and cannot attract liability under the Reverse Charge Mechanism (RCM) . The Tribunal set aside the entire demand of Rs."
+  },
+  {
+   "id": "b9ca8d93eca482f8",
+   "title": "Entire ITC Cannot Be Denied Without Determining Ineligible Credit: GSTAT Chandigarh",
+   "link": "https://taxguru.in/goods-and-service-tax/entire-itc-cannot-denied-without-determining-ineligible-credit-gstat-chandigarh.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-12-06T14:29:49Z",
+   "summary": "GSTAT Chandigarh quashes Rs. 8.45 lakh ITC demand and orders fresh adjudication over Rule 42 reversals, RCM credit and natural justice violations. Summary : The Chandigarh State Bench of the Goods and Services Tax Appellate Tribunal (GSTAT), comprising Shri Jatinder Pal Singh, Judicial Member, and Shri Pradeep Kumar Goel, Technical Member, set aside an order confirming recovery of the entire input tax credit (ITC) of Rs. 8,45,754 availed by Findoc Investmart Private Limited during Financial Year 2019-20, together with applicable interest and penalty of Rs. 94,174."
+  },
+  {
+   "id": "fda671cd0e0086a7",
+   "title": "Customs alleges Tk69 lakh duty evasion by BSRM",
+   "link": "https://tob.news/ctg-customs-foils-bsrm-steels-tk69-lakh-duty-evasion-bid/",
+   "source": "Daily Times Of Bangladesh",
+   "category": "Indirect Tax",
+   "published": "2026-12-06T13:52:51Z",
+   "summary": "Customs officials have detected an attempt to evade about Tk69 lakh in duties on an import consignment of steel manufacturer BSRM Steels Limited after finding steel pipes and hollow profiles concealed under a declaration of “ferrous waste and scrap”. A 100 per cent physical inspection of four suspicious containers out of six imported by the …"
   },
   {
    "id": "d05ad04bf5a32d4c",
@@ -65,51 +146,6 @@
    "summary": "CAIT urges India to craft a comprehensive National Retail Trade Policy to promote fair competition, simplify compliance, and support small traders. The Confederation of All India Traders (CAIT) has urged the government to formulate and implement a comprehensive national retail trade policy at the earliest. In a letter written to the Union Minister of Commerce and Industry Piyush Goyal, Praveen Khandelwal, Member of Parliament from Chandni Chowk and Secretary General of CAIT, stated that the retail and wholesale trade sectors continue to remain without a dedicated national policy and should get their rightful place in the national development agenda."
   },
   {
-   "id": "7df41aaf84e4bf28",
-   "title": "SEBI eases voting norms as private InvITs look to tap public markets",
-   "link": "https://www.thehindubusinessline.com/markets/sebi-eases-voting-norms-as-private-invits-look-to-tap-public-markets/article71783513.ece",
-   "source": "BusinessLine Markets",
-   "category": "Regulatory",
-   "published": "2026-12-06T13:31:23Z",
-   "summary": "SEBI eases private InvIT voting to 75% of votes cast, boosting private-to-public conversions and broader liquidity opportunities. Privately-listed infrastructure investment trusts (InvITs) could find it easier to transition to public markets after the Securities and Exchange Board of India (SEBI) relaxed the unitholder approval requirement, removing a procedural hurdle that industry participants said had made conversions difficult to execute. Under the revised rules issued on December 3, approval from unitholders representing at least 75 per cent of the total votes cast will be sufficient for conversion into a public InvIT."
-  },
-  {
-   "id": "d7fc8387d25b5bdc",
-   "title": "Mutual Funds raise banking bets as credit growth, asset quality improve",
-   "link": "https://www.thehindubusinessline.com/markets/mutual-funds-raise-banking-bets-as-credit-growth-asset-quality-improve/article71783409.ece",
-   "source": "BusinessLine Markets",
-   "category": "Economy",
-   "published": "2026-12-06T13:22:27Z",
-   "summary": "The allocation to banks also rose sequentially, with holdings increasing from ₹11.06 lakh crore in September to ₹11.20 lakh crore in October. Private sector banks accounted for most of the increase, with mutual fund investments rising 30 per cent to ₹9.45 lakh crore from ₹7.27 lakh crore during the period. Exposure to public sector banks grew 16 per cent to ₹1.75 lakh crore from ₹1.50 lakh crore. ICICI Bank emerged as the biggest beneficiary, attracting mutual fund investments worth ₹2.91 lakh crore in October compared with ₹2.40 lakh crore in March."
-  },
-  {
-   "id": "f764ce321b9c519e",
-   "title": "NPS tax benefits explained: How much can you claim as deductions under the old and new income tax regimes in FY 2026-27?",
-   "link": "https://www.livemint.com/money/personal-finance/nps-tax-benefits-explained-how-much-can-you-claim-as-deductions-under-the-old-and-new-income-tax-regimes-in-fy-202627-11796560912673.html",
-   "source": "Mint Money",
-   "category": "Direct Tax",
-   "published": "2026-12-06T13:00:01Z",
-   "summary": "NPS offers tax deductions under both income tax regimes, but the benefits differ. While the old regime allows up to ₹2 lakh in deductions on personal contributions, the new regime permits eligible employer contributions of up to 14% of salary."
-  },
-  {
-   "id": "018a5b4d9bf8c0ce",
-   "title": "PNB ordered to refund ₹74.5 lakh with interest if it fails to hand over auctioned property to successful bidder—Details",
-   "link": "https://www.livemint.com/money/pnb-ordered-to-refund-74-5-lakh-with-interest-if-it-fails-to-hand-over-auctioned-property-to-successful-bidderdetails-11796559426397.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-06T12:44:39Z",
-   "summary": "The commission held that a buyer who has paid the full purchase price cannot be made to wait indefinitely for possession. It concluded that withholding the property despite receiving the entire payment amounted to deficiency in service."
-  },
-  {
-   "id": "cc55a697f72784cf",
-   "title": "EPFO WhatsApp service: How to check EPF balance, last 5 transactions and download passbook in 10 languages",
-   "link": "https://www.livemint.com/money/personal-finance/epfo-whatsapp-service-how-to-check-epf-balance-last-5-transactions-and-download-passbook-in-10-languages-11796557026006.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-06T12:42:35Z",
-   "summary": "The service is open to EPFO members whose mobile number is registered with their UAN, since the OTP is sent only to that number. The language menu shows up right after you message EPFO. When you send \"Hi\" to the official number, the chatbot replies with a welcome message and asks you to pick your preferred language. All the options that follow, including balance, transactions, and passbook, are then shown in that language. If you want to switch later, the main menu has an option to change your preferred language. You don't need to start a new chat."
-  },
-  {
    "id": "cbdba27491a6d890",
    "title": "Second-Hand Digital Photocopiers Cannot Be Imported Without Licence: Madras HC",
    "link": "https://taxguru.in/custom-duty/hand-digital-photocopiers-cannot-imported-without-licence-madras-hc.html",
@@ -117,24 +153,6 @@
    "category": "Indirect Tax",
    "published": "2026-12-06T12:42:22Z",
    "summary": "Madras High Court holds that second-hand digital multifunction printing and copying machines require an import licence under the applicable Foreign Trade Policy Summary : The Madras High Court, comprising Justice T.S. Sivagnanam and Justice R.N. Manjula, held that second-hand digital multifunction printing and copying machines were subject to the import restrictions applicable to photocopier machines under paragraph 2.17 of the relevant Foreign Trade Policy (FTP). The Court dismissed an appeal filed by Unitech Enterprises under Section 130(1) of the Customs Act, 1962, challenging Final Order No."
-  },
-  {
-   "id": "82d78b8ff9d7fe63",
-   "title": "Section 260A Appeal Unsustainable Without Establishing Perversity in Tribunal Findings: MP HC",
-   "link": "https://taxguru.in/income-tax/section-260a-appeal-unsustainable-without-establishing-perversity-tribunal-findings-madhya-pradesh-high-court.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-06T12:41:30Z",
-   "summary": "MP High Court dismisses Revenue’s appeal against estimated liquor business profits, holding that factual disputes cannot justify an appeal under Section 260A. Summary : The Madhya Pradesh High Court at Jabalpur, comprising Justice Sushrut Arvind Dharmadhikari and Justice Anuradha Shukla, dismissed the Revenue’s appeal under Section 260A of the Income Tax Act, 1961, against the order dated 21 September 2022 passed by the Income Tax Appellate Tribunal (ITAT), Indore, in ITA No. 324/IND/2020 for Assessment Year 2016-17. The respondent-assessee, Vanisha Minerals Pvt."
-  },
-  {
-   "id": "556ec6c272bdd51b",
-   "title": "NCLT Chennai Approves Amalgamation of Sunfast TVS and TVS Engineering with Sundram Fasteners",
-   "link": "https://taxguru.in/company-law/nclt-chennai-approves-amalgamation-sunfast-tvs-tvs-engineering-sundram-fasteners.html",
-   "source": "TaxGuru Company Law",
-   "category": "Regulatory",
-   "published": "2026-12-06T12:40:43Z",
-   "summary": "NCLT Chennai sanctions merger of Sunfast TVS and TVS Engineering with Sundram Fasteners, preserving statutory liabilities and employee rights. Summary : The Chennai Division Bench of the National Company Law Tribunal (NCLT), comprising Shri Sanjiv Jain, Member (Judicial), and Shri Venkataraman Subramaniam, Member (Technical), sanctioned the Scheme of Amalgamation of Sunfast TVS Limited and TVS Engineering Limited with Sundram Fasteners Limited under Sections 230 to 232 of the Companies Act, 2013 , read with the Companies (Compromises, Arrangements and Amalgamations) Rules, 2016."
   },
   {
    "id": "fb1066f3ba6cf991",
@@ -146,13 +164,22 @@
    "summary": "Commerce and Industry Minister Piyush Goyal confirmed ongoing bilateral trade agreement discussions between India and the US. The talks focus on finalising a first tranche agreement reflecting strong economic ties. Additionally, India is negotiating a free trade agreement with Canada to protect farmers and other sectors. Prime Minister Narendra Modi will visit Canada soon for further discussions on these agreements."
   },
   {
-   "id": "073dc1f62db7afd2",
-   "title": "Tax on US Stocks in India (2026): Capital Gains, Dividends, TCS, Schedule FA",
-   "link": "https://taxguru.in/income-tax/tax-stocks-india-2026-capital-gains-dividends-tcs-schedule-fa.html",
-   "source": "TaxGuru Income Tax",
+   "id": "a92617d26b672286",
+   "title": "BSRM attempts to evade Tk 69.18 lakh in customs duties thru misdeclaration",
+   "link": "https://www.bssnews.net/business/453866",
+   "source": "Bangladesh Sangbad Sangstha (BSS)",
+   "category": "Indirect Tax",
+   "published": "2026-12-06T11:48:45Z",
+   "summary": ""
+  },
+  {
+   "id": "40cc1f2b2ba34c7c",
+   "title": "Why Cash Deposits Below Rs 10 Lakh Can Still Trigger Income Tax Scrutiny",
+   "link": "https://twaslnews1.twaslnews.com/8961051/",
+   "source": "شبكة تواصل الإخبارية",
    "category": "Direct Tax",
-   "published": "2026-12-06T11:37:50Z",
-   "summary": "Understand Indian taxation of US stocks and ETFs, capital gains, dividends, TCS, foreign tax credit, Schedule FA, FAST-DS 2026 and reporting obligations. Buying Apple, Nvidia or an S&P 500 ETF from your phone takes about two minutes. Getting the tax and reporting right takes a good deal longer. A single US share touches several regulatory facets: foreign exchange rules, tax collected at source, capital gains tax, US dividend withholding, a foreign tax credit claim and a foreign asset disclosure. For larger holdings, an error in the disclosure alone can attract penalties that exceed the value of the investment."
+   "published": "2026-12-06T11:45:39Z",
+   "summary": ""
   },
   {
    "id": "bfe2d25b7e543981",
@@ -161,7 +188,7 @@
    "source": "CAclubindia",
    "category": "Indirect Tax",
    "published": "2026-12-06T11:30:00Z",
-   "summary": "In bill of entry custom Dept Mention freight cap 20 on invoice value accordingly charged igst But actual freight paid is higher than 20 So on remaing freight difference amount is igst payable as zRCM"
+   "summary": ""
   },
   {
    "id": "ec4ac4c96f50660a",
@@ -179,7 +206,7 @@
    "source": "CAclubindia",
    "category": "Indirect Tax",
    "published": "2026-12-06T11:13:00Z",
-   "summary": "Dear Sir exempted rodtep license sales of fy2025 26 shown in gstr3b of fy2026 27 while filing gstr9 of fy2025 26 which table of gstr9 to show rodtep exempted sales Kindly advise - GST Return For exempted RoDTEP license/scrip sales relating to FY 2025–26 that were reported in FY 2026–27 returns, report the value in Table 10 ( Supplies / tax declared through Amendments (+) ) of GSTR-9 for FY 2025–26 (with tax as Nil, assuming exemption applies), rather than Table 5D."
+   "summary": ""
   },
   {
    "id": "444638c587591eab",
@@ -188,15 +215,6 @@
    "source": "CAclubindia",
    "category": "Business",
    "published": "2026-12-06T10:44:44Z",
-   "summary": "For FY 2026-27 (Tax Year 2026-27), long term capital gains of up to ₹1,25,000 from listed equity shares, equity-oriented mutual funds and business trust units a If you have sold shares or redeemed equity mutual funds this year, one number decides your tax bill more than any other: the annual LTCG exemption. Many investors still remember the old ₹1 lakh limit , and the arrival of the new Income-tax Act, 2025 has added fresh confusion over section numbers."
-  },
-  {
-   "id": "a92617d26b672286",
-   "title": "BSRM attempts to evade Tk 69.18 lakh in customs duties thru misdeclaration",
-   "link": "https://www.bssnews.net/business/453866",
-   "source": "Bangladesh Sangbad Sangstha (BSS)",
-   "category": "Indirect Tax",
-   "published": "2026-12-06T10:35:07Z",
    "summary": ""
   },
   {
@@ -218,13 +236,13 @@
    "summary": "Axis Securities remains positive on Indian equities, citing improving earnings and renewed FII buying. The brokerage has identified eight largecap stocks, including Bharti Airtel, Bajaj Finance and Eternal, with potential upside of up to 23% over 12 months."
   },
   {
-   "id": "9199bb69a2ea124f",
-   "title": "CBIC set for major customs warehousing overhaul from Jan 1",
-   "link": "https://m.economictimes.com/news/economy/policy/cbic-set-for-major-customs-warehousing-overhaul-from-jan-1/articleshow/136496230.cms",
-   "source": "The Economic Times",
-   "category": "Indirect Tax",
-   "published": "2026-12-06T08:29:28Z",
-   "summary": "India is preparing to reform its customs warehousing framework by mandating electronic tracking of bonded cargo. Proposed changes include a minimum solvency requirement for public warehouses and duty-linked transit insurance. The revised system aims to enhance trade logistics and strengthen the supply-chain infrastructure. Warehouse operators will need to comply with new digital management and reporting requirements. These reforms are effective from January 1 next year and will focus on accountability."
+   "id": "0dce2aa383ce9a19",
+   "title": "SpiceJet Q4 Results: Net loss widens to Rs 705 crore; fundraise to put airline on ‘stable footing’, says MD Ajay Singh",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
+   "source": "Economic Times Markets",
+   "category": "Business",
+   "published": "2026-12-06T07:51:41Z",
+   "summary": "In the March quarter of FY26, SpiceJet faced a standalone net loss of Rs 705 crore, a stark rise from losses of Rs 269 crore last quarter and Rs 325 crore from the same period last year. The airline attributes this downturn to soaring aviation fuel prices and geopolitical unrest. To counteract these challenges, it plans to secure Rs 5,500 crore while halting all scheduled flights until December 10, 2026."
   },
   {
    "id": "6a544afd93690e59",
@@ -234,24 +252,6 @@
    "category": "Direct Tax",
    "published": "2026-12-06T06:44:00Z",
    "summary": ""
-  },
-  {
-   "id": "678acc701f2f8680",
-   "title": "Hope it will get settled: Nirmala Sitharaman raises Scotch duty row with UK",
-   "link": "https://www.indiatoday.in/business/story/nirmala-sitharaman-raises-bulk-scotch-whisky-import-issue-with-uk-hopeful-of-resolution-3055054-2026-12-06",
-   "source": "India Today",
-   "category": "Indirect Tax",
-   "published": "2026-12-06T06:30:54Z",
-   "summary": "Though technical in nature, the issue carries weight as it relates to duty concessions on Scotch whisky imports under the India-UK trade pact. It relates to customs classification of the product. \"It is in our own interest and the interest of bilateral relations to have this smoothly addressed. I hope it will get settled. The UK Chancellor of Exchequer is incidentally coming to India next week for Economic Financial Dialogue,\" Sitharaman told reporters here. Under the pact, India has given duty concessions on Scotch whisky under HS codes 220830 and 220890."
-  },
-  {
-   "id": "b2aa2cb15d85cc88",
-   "title": "Government confident of resolving Scotch whisky import row with UK: FM Nirmala Sitharaman",
-   "link": "https://www.newindianexpress.com/business/2026/Dec/06/government-confident-of-resolving-scotch-whisky-import-row-with-uk-fm-nirmala-sitharaman",
-   "source": "The New Indian Express",
-   "category": "Indirect Tax",
-   "published": "2026-12-06T04:49:02Z",
-   "summary": "NEW DELHI: The government is confident of resolving the dispute over Scotch whisky imports from the UK, finance minister Nirmala Sitharaman said on Saturday, ad Updated on : 06 Dec 2026, 4:49 am 2 min read Copied NEW DELHI: The government is confident of resolving the dispute over Scotch whisky imports from the UK, finance minister Nirmala Sitharaman said on Saturday, adding it was in the interest of both countries and their bilateral relationship to settle the matter smoothly. “I had a conversation with my counterpart, the UK chancellor of the exchequer, yesterday on this specific issue."
   },
   {
    "id": "3f2346db327d363f",
@@ -274,13 +274,85 @@
  ],
  "breaking": [
   {
+   "id": "e95adafaca625c01",
+   "title": "RBI likely to raise repo rate again as MPC meeting begins",
+   "link": "https://propnewstime.com/latestnewsstories/NDE5NDQ=/rbi-likely-to-raise-repo-rate-again-as-mpc-meeting-begins",
+   "source": "PropNewsTime",
+   "category": "Regulatory",
+   "published": "2026-12-06T15:30:40Z",
+   "summary": "Experts expect a 25-50 basis point hike, the second in a row, with Governor Malhotra announcing the decision on Friday. The Reserve Bank of India's Monetary Policy Committee began its three-day meeting this week, and most experts expect another increase in the repo rate. Estimates range from 25 basis points to 50 basis points, as consumer price inflation remains above the tolerance band and food and crude prices stay elevated. A hike would be the second in a row after the October increase. Governor Sanjay Malhotra will announce the decision on Friday."
+  },
+  {
+   "id": "50bf0e5fa4d2a1d1",
+   "title": "SEBI cautions citizens against investing in unregulated products",
+   "link": "https://newsonair.gov.in/sebi-cautions-citizens-against-investing-in-unregulated-products/",
+   "source": "News On AIR",
+   "category": "Regulatory",
+   "published": "2026-12-06T15:29:25Z",
+   "summary": ""
+  },
+  {
+   "id": "fa90cada2d60b0fc",
+   "title": "Real Estate Braces For Higher Borrowing Costs After RBI's 50 Bps Repo Rate Hike",
+   "link": "https://www.businessworld.in/article/real-estate-braces-for-higher-borrowing-costs-after-rbi-s-50-bps-repo-rate-hike-636624",
+   "source": "BW Businessworld",
+   "category": "Regulatory",
+   "published": "2026-12-06T14:56:42Z",
+   "summary": "Industry leaders highlight affordability concerns as higher interest rates threaten purchasing capacity, particularly among first-time and mid-income homebuyers The Reserve Bank of India's (RBI) decision to raise the repo rate by 50 basis points to 6 per cent could put additional pressure on housing affordability and increase financing costs for real estate developers. However, industry executives expect residential demand to remain supported by underlying economic fundamentals, including urbanisation, rising household incomes and sustained end-user participation. The latest increase, following a 25-basis-point hike in October, takes the cumulative rise to 75 basis points."
+  },
+  {
+   "id": "fa5d567353b3e7f5",
+   "title": "RBI raises India's GDP growth forecast to 7.5% despite El Niño pressure: What's powering the economy?",
+   "link": "https://twaslnews1.twaslnews.com/8973311/",
+   "source": "شبكة تواصل الإخبارية",
+   "category": "Regulatory",
+   "published": "2026-12-06T14:50:28Z",
+   "summary": ""
+  },
+  {
+   "id": "4a0a813f2bf3b600",
+   "title": "RBI fixes next sovereign gold bond redemption price at Rs 12,613 per gram",
+   "link": "https://www.morungexpress.com/rbi-fixes-next-sovereign-gold-bond-redemption-price-at-rs-12613-per-gram",
+   "source": "MorungExpress",
+   "category": "Regulatory",
+   "published": "2026-12-06T14:39:52Z",
+   "summary": "New Delhi, December 5 (IANS) The Reserve Bank of India (RBI) has fixed the premature redemption price of Sovereign Gold Bonds (SGBs) 2021-22 Series VIII at Rs 12,613 per gram, allowing eligible investors to exit the scheme on December 7, after completing"
+  },
+  {
+   "id": "df000ddf07fd7c5f",
+   "title": "FM Nirmala Sitharaman says drug menace threatens health and aspirations of India’s youth",
+   "link": "https://newsonair.gov.in/fm-nirmala-sitharaman-says-drug-menace-threatens-health-and-aspirations-of-indias-youth/",
+   "source": "News On AIR",
+   "category": "Regulatory",
+   "published": "2026-12-06T14:33:46Z",
+   "summary": "Finance Minister Nirmala Sitharaman has said that the menace of drugs is not merely a law enforcement challenge, but it threatens the health, well-being and aspirations of the youth. Addressing the 69th foundation day programme of the Directorate of Revenue Intelligence DRI in New Delhi today, Ms Sitharaman said that combating drug trafficking is an integral part of the Prime Minister’s vision of a Nasha Mukt Bharat and of safeguarding the immense potential of the youth of the country."
+  },
+  {
    "id": "3745854322d3a2db",
    "title": "Flipkart seeks RBI nod to hand its lending licence to PhonePe",
    "link": "https://yourstory.com/2026/12/lipkart-seeks-rbi-nod-to-hand-its-lending-licence-to-phonepe",
    "source": "YourStory.com",
    "category": "Regulatory",
-   "published": "2026-12-06T13:49:30Z",
-   "summary": "The move would give PhonePe its own NBFC licence as it expands its lending business ahead of a planned public listing. Walmart-backed Flipkart has asked the Reserve Bank of India (RBI) to approve the transfer of its non-bank lending unit to PhonePe, another Indian company controlled by the US retailer, according to people aware of the matter. The sources spoke on condition of anonymity. The licence itself has an unusual history. Both Flipkart and PhonePe had applied for an NBFC licence, but the RBI granted it to only Flipkart, in March 2025."
+   "published": "2026-12-06T14:07:16Z",
+   "summary": "The move would give PhonePe its own NBFC licence as it expands its lending business ahead of a planned public listing. Walmart-backed Flipkart has sought the Reserve Bank of India's (RBI) approval to transfer its non-bank lending unit to PhonePe, another Indian company controlled by the US retailer, according to people aware of the matter. The sources spoke on condition of anonymity. The licence itself has an unusual history. Both Flipkart and PhonePe had applied for an NBFC licence, but the RBI granted it to only Flipkart, in March 2025."
+  },
+  {
+   "id": "695ab119b6f6e14a",
+   "title": "Razorpay IPO papers reveal Rs 58 crore in losses from security breaches, multiple RBI red flags",
+   "link": "https://www.moneycontrol.com/news/business/ipo/razorpay-ipo-papers-reveal-rs-58-crore-in-losses-from-security-breaches-multiple-rbi-red-flags-14097203.html",
+   "source": "Moneycontrol.com",
+   "category": "Regulatory",
+   "published": "2026-12-06T14:02:38Z",
+   "summary": "Razorpay's IPO papers disclose security breaches involving Rs 58 crore, alongside RBI concerns over KYC compliance, merchant onboarding and net worth calculations."
+  },
+  {
+   "id": "98a33de06efb1d98",
+   "title": "SEBI CAS Rules From Dec 7 2026: New Market & F&O Timings",
+   "link": "https://hdfcsky.com/blogs/share-market/sebi-revised-closing-auction-session-rules-from-dec-7-2026",
+   "source": "HDFC Sky",
+   "category": "Regulatory",
+   "published": "2026-12-06T14:00:52Z",
+   "summary": "SEBI cuts the Closing Auction Session to 10 minutes from Dec 7. Equity trading ends at 3:30 pm, stock F&O runs till 3:45 pm, and settlement rules change. HCL Technologies ₹1,438.80 60.30 ( 4.37% ) UltraTech Cement ₹11,869 -354.00 ( -2.90% ) Axis Bank ₹1,443 35.50 ( 2.52% ) Bajaj Finance ₹1,060.50 -30.60 ( -2.80% ) Kotak Mahindra Bank ₹529.95 12.60 ( 2.44% ) Trent ₹3,354.30 -90.70 ( -2.63% ) Tech Mahindra ₹913.90 17.90 ( 2.00% ) Bajaj Finserv ₹1,776.60 -41.40 ( -2.28% ) TCS ₹2,546 46.00 ( 1.84% ) Max Healthcare ₹1,087.80 -22.20 ( -2.00% ) Hindustan Unilever ₹2,207…"
   },
   {
    "id": "a382fa4633469c8a",
@@ -292,6 +364,33 @@
    "summary": ""
   },
   {
+   "id": "a32e7537422f8d92",
+   "title": "SEBI eases voting norms as private InvITs look to tap public markets",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-eases-voting-norms-as-private-invits-look-to-tap-public-markets/article71783513.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-06T13:30:52Z",
+   "summary": "SEBI eases private InvIT voting to 75% of votes cast, boosting private-to-public conversions and broader liquidity opportunities. Privately-listed infrastructure investment trusts (InvITs) could find it easier to transition to public markets after the Securities and Exchange Board of India (SEBI) relaxed the unitholder approval requirement, removing a procedural hurdle that industry participants said had made conversions difficult to execute. Under the revised rules issued on December 3, approval from unitholders representing at least 75 per cent of the total votes cast will be sufficient for conversion into a public InvIT."
+  },
+  {
+   "id": "8252cb120d42077a",
+   "title": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI’s rate hike boosts sentiment",
+   "link": "https://ddnews.gov.in/en/sensex-rebounds-430-points-nifty-tops-25650-as-rbis-rate-hike-boosts-sentiment/",
+   "source": "DD News",
+   "category": "Regulatory",
+   "published": "2026-12-06T13:20:58Z",
+   "summary": ""
+  },
+  {
+   "id": "3d70207155a44cb0",
+   "title": "IPO Action: 15 public issues to hit capital markets; 10 stocks to make debut next week",
+   "link": "https://www.moneycontrol.com/news/business/ipo/ipo-action-15-public-issues-to-hit-capital-markets-10-stocks-to-make-debut-next-week-14097170.html",
+   "source": "Moneycontrol.com",
+   "category": "Markets",
+   "published": "2026-12-06T13:11:43Z",
+   "summary": "The total fundraising through these 15 initial public offerings (IPOs) is expected to be around Rs 9,850 crore, including Rs 9,604 crore worth of mainboard public issues."
+  },
+  {
    "id": "7026d1d566982a0a",
    "title": "FM urges banks to go slow on gold auctions, allow borrowers 'little space'",
    "link": "https://www.business-standard.com/finance/news/fm-urges-banks-to-go-slow-on-gold-auctions-allow-borrowers-little-space-126120600582_1.html",
@@ -301,13 +400,13 @@
    "summary": ""
   },
   {
-   "id": "8188cb8a00464ce6",
+   "id": "0cdfdb22c369d2ba",
    "title": "Falling gold prices no concern for economy, says Nirmala Sitharaman",
-   "link": "https://freepresskashmir.news/2026/12/06/falling-gold-prices-no-concern-for-economy-says-nirmala-sitharaman/",
+   "link": "https://freepresskashmir.news/2026/12/06/falling-gold-prices-no-concern-for-economy-says-nirmala-sitharaman/amp/",
    "source": "Free Press Kashmir",
    "category": "Economy",
-   "published": "2026-12-06T12:52:43Z",
-   "summary": "New Delhi: Finance Minister Nirmala Sitharaman has said that the recent decline in gold prices does not pose a concern for the Indian economy, while acknowledging the potential risk of defaults on loans secured against pledged gold. Backing the Reserve Bank of India's (RBI) position that auctioning pledged gold should be treated as a last"
+   "published": "2026-12-06T12:57:46Z",
+   "summary": "New Delhi: Finance Minister Nirmala Sitharaman has said that the recent decline in gold prices does not pose a concern for the Indian economy, while acknowledging the potential risk of defaults on loans secured against pledged gold. Backing the Reserve Bank of India’s (RBI) position that auctioning pledged gold should be treated as a last …"
   },
   {
    "id": "1248be481f9e3832",
@@ -326,15 +425,6 @@
    "category": "Regulatory",
    "published": "2026-12-06T12:00:08Z",
    "summary": ""
-  },
-  {
-   "id": "4a0a813f2bf3b600",
-   "title": "RBI fixes next sovereign gold bond redemption price at Rs 12,613 per gram",
-   "link": "https://www.morungexpress.com/rbi-fixes-next-sovereign-gold-bond-redemption-price-at-rs-12613-per-gram",
-   "source": "MorungExpress",
-   "category": "Regulatory",
-   "published": "2026-12-06T11:39:04Z",
-   "summary": "New Delhi, December 5 (IANS) The Reserve Bank of India (RBI) has fixed the premature redemption price of Sovereign Gold Bonds (SGBs) 2021-22 Series VIII at Rs 12,613 per gram, allowing eligible investors to exit the scheme on December 7, after completing"
   },
   {
    "id": "a8accaf2b982a185",
@@ -362,143 +452,17 @@
    "category": "Regulatory",
    "published": "2026-12-06T11:02:27Z",
    "summary": "New Delhi, 06 December (H.S.): Monday, December 7, will mark a significant change in the trading framework of the Indian stock market, with revised timings for the Closing Auction Session (CAS), extended trading hours for equity derivatives and a Under the revised framework, the duration of the Closing Auction Session will be reduced by half, from 20 minutes to 10 minutes. At the same time, traders operating in the futures and options segment will generally get an additional five minutes of trading time, extending the session until 3:45 p.m."
-  },
-  {
-   "id": "7ce5b7c14b3d4992",
-   "title": "Foreign Investors Turn Net Sellers Ahead of RBI Policy Announcement, Offload Rs. 1,552 Crore Worth of Shares in Two Sessions; Domestic Funds Step In",
-   "link": "https://english.hindusthansamachar.in/Encyc/2026/12/6/FII-Outflow-Domestic-Support.php",
-   "source": "Hindusthan Samachar English",
-   "category": "Regulatory",
-   "published": "2026-12-06T11:02:27Z",
-   "summary": "New Delhi, 06 December (H.S.): After a sustained rally in the Indian stock market, foreign institutional investors (FIIs) appear to have abruptly changed their stance, stepping up selling over two consecutive trading sessions. According to provisio According to official figures, foreign institutional investors recorded net sales of shares worth Rs. 456.31 crore in the cash market on Friday, December 4, the final trading session of the week. A day earlier, on Thursday, December 3, foreign investors had also engaged in significant profit-booking, offloading shares worth Rs. 1,096.08 crore."
-  },
-  {
-   "id": "319af363998d1c11",
-   "title": "Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/do-not-see-inflation-as-a-worry-govt-rbi-working-to-address-it-fm-nirmala-sitharaman/136496349",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-06T11:01:02Z",
-   "summary": "India's Finance Minister Nirmala Sitharaman emphasized the need to address rising inflation through various government measures. The Reserve Bank of India raised the benchmark policy rate to control inflation that has exceeded its target. Sitharaman expressed confidence in achieving budgeted revenue targets despite challenging global conditions. She acknowledged the importance of private sector investment and the need for wage growth in alignment with corporate profits."
-  },
-  {
-   "id": "4da6cf8ce0dea94b",
-   "title": "Bajaj Adventure Bike India Launch Likely in Q1 2027 – Details",
-   "link": "https://bikeadvice.in/bajaj-adventure-bike-india-launch-likely-in-q1-2027-details/",
-   "source": "BikeAdvice",
-   "category": "Business",
-   "published": "2026-12-06T10:58:05Z",
-   "summary": "Bajaj Adventure Bike India Launch will take place in Q1 2027 while it could be called the 'Trekker' as the brand had trademarked this moniker We earlier told you that the upcoming Bajaj adventure motorcycle will have its world premiere by the end of 2026 in India. The same was also confirmed by Waldyr Ferreira – Executive Director of Bajaj Brazil, who told the local media that it could be launched in December 2026 in the Latin American country. However, now it appears that the first adventure motorcycle from Bajaj Auto will be unveiled in Q1 2027."
-  },
-  {
-   "id": "f5fbd6f73510e544",
-   "title": "Sitharaman says inflation must be tackled but is 'not a worry' as India sticks to fiscal goals",
-   "link": "https://www.indiaweekly.biz/nirmala-sitharaman-fiscal-deficit-inflation-indian-economy/",
-   "source": "India Weekly",
-   "category": "Economy",
-   "published": "2026-12-06T10:49:24Z",
-   "summary": "India's finance minister says the government will meet its budgeted fiscal deficit and revenue targets for 2026-27, while working with the Reserve Bank of India to bring down inflation after it rose above 6 percent in October. India confident of meeting fiscal deficit target of 4.3% of GDP for 2026-27 Government will meet budgeted revenue targets, Sitharaman says Retail inflation hit 6.09% in October, above the RBI's tolerance limit Sitharaman to meet UK Chancellor John Healey on December 10 INDIA is confident of meeting its fiscal deficit target of 4.3 percent of GDP for 2026-27, Finance Minister Nirmala Sitharaman said…"
-  },
-  {
-   "id": "3093553e3dc7bab9",
-   "title": "Why are Nvidia CEO Jensen Huang's nails black? Viral photos leave internet guessing",
-   "link": "https://www.moneycontrol.com/news/trends/why-are-nvidia-ceo-jensen-huang-s-nails-black-viral-photos-leave-internet-guessing-14097115.html",
-   "source": "Moneycontrol.com",
-   "category": "Business",
-   "published": "2026-12-06T10:28:21Z",
-   "summary": "Doctors cited medications and medical treatments among the possible reasons for diffuse nail pigmentation. Certain chemotherapy drugs, antibiotics such as tetracyclines, antimalarial medications and immunosuppressive therapies have all been associated with darkened nails. While Huang's testimony largely focused on artificial intelligence, semiconductor policy and China-related issues, images of his hands quickly went viral online, prompting a wave of memes, jokes and amateur medical theories. Photos from the hearing show multiple fingernails with a greyish-black appearance, leading internet users across Threads and X to speculate about the possible cause."
-  },
-  {
-   "id": "8139e9b951556cc5",
-   "title": "Bankers welcome RBI's general-purpose bond move to widen funding avenues",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/bankers-welcome-rbis-general-purpose-bond-move-to-widen-funding-avenues/136473754",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-06T09:39:44Z",
-   "summary": "The Reserve Bank of India has introduced a groundbreaking initiative permitting banks to issue general-purpose bonds. This strategic decision is designed to bolster funding options amid slow deposit growth. Bankers are optimistic, believing these measures will enhance financial accessibility and encourage investor involvement. Additionally, a recent monetary policy committee rate hike is expected to help stabilize inflation."
-  },
-  {
-   "id": "dc331e7356e174ad",
-   "title": "RBI asks gold lenders to be empathetic towards borrowers, says auction should be last resort",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-asks-gold-lenders-to-be-empathetic-towards-borrowers-says-auction-should-be-last-resort/136446787",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-06T09:24:56Z",
-   "summary": ""
-  },
-  {
-   "id": "53352c56da807f3d",
-   "title": "RBI raises FY27 GDP growth forecast to 7.5%, cites strong domestic demand",
-   "link": "https://ddindia.co.in/2026/12/rbi-raises-fy27-gdp-growth-forecast-to-7-5-cites-strong-domestic-demand/",
-   "source": "DD India",
-   "category": "Regulatory",
-   "published": "2026-12-06T09:24:20Z",
-   "summary": ""
-  },
-  {
-   "id": "ed20b9beed83a193",
-   "title": "RBI coin rules explained: Why ₹1, ₹2, ₹5, ₹10 and ₹20 coins of different designs remain legal tender in India",
-   "link": "https://www.livemint.com/money/personal-finance/rbi-coin-rules-explained-why-1-2-5-10-and-20-coins-of-different-designs-remain-legal-tender-in-india-11796547113821.html",
-   "source": "Livemint",
-   "category": "Regulatory",
-   "published": "2026-12-06T09:23:29Z",
-   "summary": "The RBI has clarified that ₹1, ₹2, ₹5, ₹10 and ₹20 coins featuring different designs remain legal tender in India. Here is how consumers can identify suspicious coins and avoid rejecting genuine currency. Are you a frequent user of cash? Have you ever received a ₹ 5, 10 or 20 coin with a design that is slightly different from the ones you generally see? Did it ever make you wonder whether the currency coin provided to you is genuine or not?"
-  },
-  {
-   "id": "a5c4df53e80bac1b",
-   "title": "Commerce ministry recommends anti-dumping duty on two Chinese products",
-   "link": "https://www.moneycontrol.com/news/india/comm-ministry-recommends-anti-dumping-duty-on-two-chinese-products-14097090.html",
-   "source": "Moneycontrol.com",
-   "category": "Indirect Tax",
-   "published": "2026-12-06T09:20:00Z",
-   "summary": "The duty, which aims to provide a level playing field to Indian firms, was recommended on Halo Isobutene-Isoprene Rubber and on sublimation paper These recommendations were made after two separate probes by the Directorate General of Trade Remedies (DGTR). According to a notification, anti-dumping duty in the range of USD 358 per tonne and USD 1,324 per tonne was suggested on the chemical used in the rubber industry and imported from China, Singapore and the US."
   }
  ],
  "trending": [
   {
-   "id": "7fe764ca71837518",
-   "title": "Gold price crosses ₹1.30 lakh again despite RBI rate hike: Why bullion prices are rising and what investors should know",
-   "link": "https://www.livemint.com/money/personal-finance/gold-price-crosses-1-30-lakh-again-despite-rbi-rate-hike-why-bullion-prices-are-rising-and-what-investors-should-know-11796564366770.html",
+   "id": "59f8c998fef72551",
+   "title": "RBI 50 bps repo rate hike impact: ₹50 lakh home loan — Should you make one-time ₹1.76 lakh prepayment or increase EMI?",
+   "link": "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html",
    "source": "Mint Money",
    "category": "Regulatory",
-   "published": "2026-12-06T14:01:10Z",
-   "summary": "Covered by 6 sources (Mint, Livemint, BusinessLine…). Gold prices have recovered above ₹1.30 lakh per 10 grams despite the RBI's 50 bps repo rate hike. Here's what is driving the rebound, how interest rates and the dollar affect bullion, and what jewellery buyers and investors should watch next."
-  },
-  {
-   "id": "a8accaf2b982a185",
-   "title": "PNB, Union Bank of India hike lending rates by 50 bps after RBI repo rate increase",
-   "link": "https://www.cnbctv18.com/personal-finance/pnb-union-bank-of-india-hike-lending-rates-by-50-bps-rbi-repo-rate-increase-20049137.htm",
-   "source": "CNBC TV18",
-   "category": "Regulatory",
-   "published": "2026-12-06T11:23:48Z",
-   "summary": "Covered by 6 sources (CNBC TV18, Equitymaster, Kotak Neo…). Punjab National Bank and Union Bank of India raised lending rates by 50 bps following the RBI repo rate hike, increasing borrowing costs for customers. PNB has revised its Repo Linked Lending Rate (RLLR) upwards to 8.85% from 8.35%, effective December 5, 2026, the bank said in a regulatory filing. The revised rate includes a Bank Strategic Premium (BSP) of 0.35%. Union Bank of India has also increased its External Benchmark Lending Rate (EBLR) by 50 bps to 8.75% from 8.25%, with effect from December 5."
-  },
-  {
-   "id": "ce78379e87ffa2ed",
-   "title": "Government taking measures to address inflation issue, says FM Sitharaman",
-   "link": "https://www.thehindubusinessline.com/economy/government-taking-measures-to-address-inflation-issue-says-fm-sitharaman/article71781221.ece",
-   "source": "BusinessLine Economy",
-   "category": "Regulatory",
-   "published": "2026-12-05T15:38:58Z",
-   "summary": "Covered by 6 sources (bfsi.economictimes.indiatimes.com, India Weekly, The Quint…). Finance Minister Sitharaman says government-taking steps to curb inflation amid RBI's elevated rates and El Niño impacts. With inflation on the rise, Finance Minister Nirmala Sitharaman on Saturday assured that the government has been taking steps to address the issue of inflation. Retail inflation breached the RBI’s tolerance limit of 6 per cent in October and touched 6.09 per cent. “Inflation has to be addressed; there is no doubt about it. There are a lot of measures the government is taking on the supply-side aspect,” Sitharaman said."
-  },
-  {
-   "id": "801d6e0b91685e1a",
-   "title": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
-   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
-   "source": "SEBI",
-   "category": "Regulatory",
-   "published": "2026-12-06T14:07:19Z",
-   "summary": "Covered by 3 sources (SEBI, TaxCorp AI, ETCFO.com). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
-  },
-  {
-   "id": "0d82e43e34640a55",
-   "title": "Gold price crash: No reason to worry about gold loans, says Sitharaman; borrowers should get time to reclaim jewellery",
-   "link": "https://www.livemint.com/money/personal-finance/gold-price-crash-no-reason-to-worry-about-gold-loan-market-says-nirmala-sitharaman-borrowers-should-get-time-to-recla-11796558283233.html",
-   "source": "Mint Money",
-   "category": "Regulatory",
-   "published": "2026-12-06T12:03:38Z",
-   "summary": "Covered by 3 sources (Mint, Livemint, India Today). Finance Minister Nirmala Sitharaman sees no reason for concern over falling gold prices and their impact on gold loans. She acknowledged lender concerns over collateral values and backed RBI's view that auctioning pledged jewellery should be the last resort."
+   "published": "2026-12-06T15:51:50Z",
+   "summary": "Covered by 5 sources (Mint, Livemint, BW Businessworld…). RBI’s 50 bps repo rate hike could increase home loan EMIs or extend repayment tenures. The analysis compares three options for borrowers with a ₹50 lakh home loan: doing nothing, making a one-time prepayment or increasing the EMI to reduce interest costs."
   },
   {
    "id": "5da79ae6f1532b38",
@@ -507,7 +471,16 @@
    "source": "FlipItMoney",
    "category": "Regulatory",
    "published": "2026-12-06T11:20:45Z",
-   "summary": "Covered by 3 sources (FlipItMoney, Business Standard, BusinessLine). The Reserve Bank of India has proposed allowing banks to issue general-purpose bonds, providing an additional funding source amid elevated credit-deposit ratios Ad 6/12/2026, 4:49:01 pm RBI's general-purpose bonds may raise costs and refinancing risks for banks: experts The Reserve Bank of India has proposed allowing banks to issue general-purpose bonds, providing an additional funding source amid elevated credit-deposit ratios. These bonds, capped at 25% of Tier 1 capital, would diversify liabilities but cost more and carry refinancing risks."
+   "summary": "Covered by 4 sources (FlipItMoney, bfsi.economictimes.indiatimes.com, Business Standard…). The Reserve Bank of India has proposed allowing banks to issue general-purpose bonds, providing an additional funding source amid elevated credit-deposit ratios Ad 6/12/2026, 4:49:01 pm RBI's general-purpose bonds may raise costs and refinancing risks for banks: experts The Reserve Bank of India has proposed allowing banks to issue general-purpose bonds, providing an additional funding source amid elevated credit-deposit ratios. These bonds, capped at 25% of Tier 1 capital, would diversify liabilities but cost more and carry refinancing risks."
+  },
+  {
+   "id": "aec4a83d09bdee37",
+   "title": "RBI sees no major impact of 50 bps rate hike on GDP growth: Governor Malhotra",
+   "link": "https://ddindia.co.in/2026/12/rbi-sees-no-major-impact-of-50-bps-rate-hike-on-gdp-growth-governor-malhotra/",
+   "source": "DD India",
+   "category": "Regulatory",
+   "published": "2026-12-06T09:18:18Z",
+   "summary": "Covered by 4 sources (DD India, Equitymaster, India News Network…)."
   },
   {
    "id": "bcc23402bb7bcb06",
@@ -516,7 +489,25 @@
    "source": "DD India",
    "category": "Regulatory",
    "published": "2026-12-06T09:07:55Z",
-   "summary": "Covered by 3 sources (DD India, CNBC TV18, PropNewsTime). The Reserve Bank of India (RBI) on Friday raised its policy repo rate by 50 basis points to 6 per cent, tightening monetary policy amid rising inflationary pressures while retaining its calibrated tightening stance. The decision was taken by the Monetary Policy Committee (MPC) during its December meeting, following a 25-basis-point hike in October …"
+   "summary": "Covered by 4 sources (DD India, Awaz The Voice, CNBC TV18…)."
+  },
+  {
+   "id": "fda671cd0e0086a7",
+   "title": "Customs alleges Tk69 lakh duty evasion by BSRM",
+   "link": "https://tob.news/ctg-customs-foils-bsrm-steels-tk69-lakh-duty-evasion-bid/",
+   "source": "Daily Times Of Bangladesh",
+   "category": "Indirect Tax",
+   "published": "2026-12-06T13:52:51Z",
+   "summary": "Covered by 3 sources (Daily Times Of Bangladesh, Bangladesh Sangbad Sangstha (BSS), Daily Observer). Customs officials have detected an attempt to evade about Tk69 lakh in duties on an import consignment of steel manufacturer BSRM Steels Limited after finding steel pipes and hollow profiles concealed under a declaration of “ferrous waste and scrap”. A 100 per cent physical inspection of four suspicious containers out of six imported by the …"
+  },
+  {
+   "id": "319af363998d1c11",
+   "title": "Do not see inflation as a worry, Govt, RBI working to address it: FM Nirmala Sitharaman",
+   "link": "https://bfsi.economictimes.indiatimes.com/articles/do-not-see-inflation-as-a-worry-govt-rbi-working-to-address-it-fm-nirmala-sitharaman/136496349",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "category": "Regulatory",
+   "published": "2026-12-06T11:01:02Z",
+   "summary": "Covered by 3 sources (bfsi.economictimes.indiatimes.com, India Weekly, The Quint). India's Finance Minister Nirmala Sitharaman emphasized the need to address rising inflation through various government measures. The Reserve Bank of India raised the benchmark policy rate to control inflation that has exceeded its target. Sitharaman expressed confidence in achieving budgeted revenue targets despite challenging global conditions. She acknowledged the importance of private sector investment and the need for wage growth in alignment with corporate profits."
   },
   {
    "id": "678acc701f2f8680",
@@ -528,37 +519,22 @@
    "summary": "Covered by 3 sources (India Today, The New Indian Express, Fortune India). Though technical in nature, the issue carries weight as it relates to duty concessions on Scotch whisky imports under the India-UK trade pact. It relates to customs classification of the product. \"It is in our own interest and the interest of bilateral relations to have this smoothly addressed. I hope it will get settled. The UK Chancellor of Exchequer is incidentally coming to India next week for Economic Financial Dialogue,\" Sitharaman told reporters here."
   },
   {
-   "id": "116dc142ab3c8a78",
-   "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week",
-   "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-us-fed-meeting-to-fii-flows-5-factors-that-will-dictate-sensex-nifty-next-week-11796530116057.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-06T05:12:56Z",
-   "summary": "Covered by 3 sources (Mint, DD India, bfsi.economictimes.indiatimes.com). Stock market outlook: The Indian stock market witnessed volatility throughout the week but managed to close with marginal gains, suggesting a consolidation phase after November's strong rally."
-  },
-  {
-   "id": "35ae76591199b42c",
-   "title": "RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures",
-   "link": "https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html",
-   "source": "TaxGuru Accounts & Audit",
-   "category": "Accounting",
-   "published": "2026-12-05T18:53:07Z",
-   "summary": "Covered by 3 sources (TaxGuru, bfsi.economictimes.indiatimes.com, Investment Guru India). RBI December 2026 monetary policy raises the repo rate to 6% and announces reforms in bank bonds, foreign debt investment, account aggregators and FDI. Summary: The Reserve Bank of India (RBI), in its monetary policy announced by Governor Sanjay Malhotra on 4 th Dec- 2026 , increased the policy repo rate by 50 basis points to 6%, while retaining the stance of calibrated tightening. Consequently, the Standing Deposit Facility rate was adjusted to 5.75%, while the Marginal Standing Facility and Bank Rate were increased to 6.25%."
-  },
-  {
-   "id": "cf2d5dbd485c878e",
-   "title": "Sitharaman Comments Gold Collateral Value",
-   "link": "https://www.reuters.com/world/india/india-central-bank-sees-no-systemic-risk-gold-loans-urges-restraint-auctions-2026-12-04/",
-   "source": "Reuters",
-   "category": "Business",
-   "published": "2026-12-06T13:30:00Z",
-   "summary": "About 200+ searches in India. India central bank sees no systemic risk in gold loans, urges restraint on auctions."
+   "id": "51e0bf9ee7499dda",
+   "title": "RBI Governor Launches Financial Inclusion Campaign Across Rajasthan -",
+   "link": "https://thepublicworld.com/archives/122176",
+   "source": "thepublicworld.com",
+   "category": "Regulatory",
+   "published": "2026-12-06T04:40:48Z",
+   "summary": "Covered by 3 sources (thepublicworld.com, The Times of India, MillenniumPost). The Public World - Statewide drive to cover all Gram Panchayats and urban local bodies until February 12, 2027; over 1,000 customers benefit from banking Jaipur: Reserve Bank of India (RBI) Governor Shri Sanjay Malhotra inaugurated the state-level Financial Inclusion (FI) Saturation Campaign in Rajasthan at a special camp in Bassi, Jaipur district. The launch marks the beginning of a statewide campaign covering all Gram Panchayats and urban local bodies until February 12, 2027, following the lifting of the Model Code of Conduct (MCC) in the state."
   }
  ],
  "skipped_sources": [
   "Business Standard Economy (HTTPError: HTTP Error 403: Forbidden)",
   "Business Standard Markets (HTTPError: HTTP Error 403: Forbidden)",
   "Business Standard Finance (HTTPError: HTTP Error 403: Forbidden)",
+  "Moneycontrol Business (ParseError: mismatched tag: line 18, column 5)",
+  "Moneycontrol Economy (ParseError: mismatched tag: line 18, column 5)",
+  "Moneycontrol Latest (ParseError: mismatched tag: line 18, column 5)",
   "Business Standard Latest (HTTPError: HTTP Error 403: Forbidden)"
  ]
 }

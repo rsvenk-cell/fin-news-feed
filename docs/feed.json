@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:13:24Z",
+ "generated": "2026-12-06T02:55:41Z",
  "daily": [
   {
    "id": "801d6e0b91685e1a",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T01:13:24Z",
+   "published": "2026-12-06T02:55:41Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T01:13:24Z",
+   "published": "2026-12-06T02:55:41Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
    "source": "SEBI",
    "category": "Markets",
-   "published": "2026-12-06T01:13:24Z",
+   "published": "2026-12-06T02:55:41Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,7 +34,52 @@
    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T01:13:24Z",
+   "published": "2026-12-06T02:55:41Z",
+   "summary": ""
+  },
+  {
+   "id": "505cbe794d8a4691",
+   "title": "8th Pay Commission: Axis Bank Research estimates October 2027 rollout and ₹3.8 lakh crore payout in FY28-FY29",
+   "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-research-estimates-october-2027-rollout-and-3-8-lakh-crore-payout-in-fy28fy29-11796523657222.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-06T02:46:49Z",
+   "summary": "The 8th Pay Commission may bring revised salaries and pensions from October 2027, according to Axis Bank Research. The report estimates a ₹3.8 lakh crore payout in FY28 and FY29, assuming a fitment factor of 1.83."
+  },
+  {
+   "id": "7161fbb014888729",
+   "title": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+   "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-06T02:00:26Z",
+   "summary": "Gold Price Today, 6 December 2026: The MCX gold rate today in India is ₹1,30,159 per 10 gm, around ₹11,000 above the 15-month low of ₹1,19,110"
+  },
+  {
+   "id": "67b337f9aa4e55d5",
+   "title": "Money movies list: Want to get better with money? Watch these 5 films on investing, wealth and financial discipline",
+   "link": "https://www.livemint.com/money/personal-finance/money-movies-list-want-to-get-better-with-money-watch-these-5-films-on-investing-wealth-and-financial-discipline-11796519569307.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-06T01:51:43Z",
+   "summary": "Looking to improve your money management skills? These five films, including The Big Short, Wall Street and Dumb Money, explore investing, wealth creation, market risks and financial discipline, offering useful lessons on making informed financial decisions."
+  },
+  {
+   "id": "790a42f2b7bf5f0e",
+   "title": "Bank holiday today: Are SBI, HDFC, ICICI, Axis, PNB branches across India closed for the weekend on Sunday, 6 December?",
+   "link": "https://www.livemint.com/money/bank-holiday-today-are-sbi-hdfc-icici-axis-pnb-branches-across-india-closed-for-the-weekend-on-sunday-6-december-11796521254793.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-12-06T01:51:24Z",
+   "summary": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar."
+  },
+  {
+   "id": "bccad05aae9f3c10",
+   "title": "GSTR-9 Turnover Limit for FY 2025-26",
+   "link": "https://www.caclubindia.com/articles/gstr9-turnover-limit-for-fy-202526-56815.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-06T01:14:43Z",
    "summary": ""
   },
   {
@@ -56,24 +101,6 @@
    "summary": ""
   },
   {
-   "id": "81972f15671576c0",
-   "title": "Best 3 stocks to buy under ₹100: Sagility, Websol Energy, Lloyds Engineering by Sumeet Bagadia | Target, stop-loss",
-   "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-100-sagility-websol-energy-lloyds-engineering-by-sumeet-bagadia-target-stoploss-11796478846950.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-06T01:00:24Z",
-   "summary": "Stock market prediction: The immediate support for the Nifty 50 index is at 62,500–63,000, says Sumeet Bagadia of Choice Broking Stocks to buy under ₹ 100 | Shares to buy: The key benchmark indices of the Indian stock market ended the week with modest gains, recovering from mid-week volatility. The Nifty 50 advanced 91 points to close at 25,698, while the Sensex gained 457 points to settle at 83,796. Markets remained sensitive to domestic monetary policy expectations and developments on the India–US trade front. Friday’s recovery helped the benchmarks finish in positive territory after three consecutive sessions of decline."
-  },
-  {
-   "id": "7385d6d785613c0e",
-   "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
-   "link": "https://www.livemint.com/market/chinas-top-fund-managers-pivot-beyond-ai-after-painful-reversal-11796518629664.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-06T00:57:09Z",
-   "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners."
-  },
-  {
    "id": "f5b9841b9e4b2ca6",
    "title": "Pernod Ricard Opens Legal Battle Over 162.5% Scotch Import Duty and 223.9% Bank Guarantee Demand in India",
    "link": "https://the420.in/pernod-ricard-opens-legal-battle-over-162-5-scotch-import-duty-and-223-9-bank-guarantee-demand-in-india/",
@@ -81,15 +108,6 @@
    "category": "Business",
    "published": "2026-12-05T22:15:45Z",
    "summary": "New Delhi: Global spirits maker Pernod Ricard has initiated legal action against the Indian government over heavy import duties and bank guarantee Prefer The420 on Google Stay ahead with our breaking stories and exclusive coverage prioritized on Google. ​The Indian unit of Pernod Ricard submitted the petition on November 21, 2026, describing the bank guarantee terms as harsh, arbitrary, and excessively burdensome. On November 27, the court sought a formal response from the central government and scheduled the next hearing for February 2027."
-  },
-  {
-   "id": "bccad05aae9f3c10",
-   "title": "GSTR-9 Turnover Limit for FY 2025-26",
-   "link": "https://www.caclubindia.com/articles/gstr9-turnover-limit-for-fy-202526-56815.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-05T22:13:49Z",
-   "summary": ""
   },
   {
    "id": "444638c587591eab",
@@ -206,7 +224,7 @@
    "source": "Moneycontrol.com",
    "category": "Markets",
    "published": "2026-12-05T13:45:21Z",
-   "summary": ""
+   "summary": "The UK Chancellor of the Exchequer will be visiting India next week for the Economic and Financial Dialogue. FM Sitharaman hopes to resolve the bulk Scotch dispute during the visit."
   },
   {
    "id": "c35b94196c275ddf",
@@ -216,24 +234,6 @@
    "category": "Regulatory",
    "published": "2026-12-05T13:26:31Z",
    "summary": ""
-  },
-  {
-   "id": "586093cadf5a44bb",
-   "title": "TDS Deducted Yet Rs 21.38 Lakh Tax Notice Received For Not Filing ITR",
-   "link": "https://www.timesbull.com/tds-deducted-yet-rs-21-38-lakh-tax-notice-received-for-not-filing-itr/",
-   "source": "Times Bull",
-   "category": "Direct Tax",
-   "published": "2026-12-05T13:00:49Z",
-   "summary": "Latest Income Tax News: New income tax laws, the RBI’s hike in interest rates, GST collections, and fluctuations in the stock market are currently major topics of discussion. The impact of these developments is clearly visible on the general public, employees, business owners, and investors alike."
-  },
-  {
-   "id": "5aef8f3842a163d1",
-   "title": "CBDT Notifies Income-tax (Eleventh Amendment) Rules, 2026: Revises Rule 75, Introduces New Form 41A for DTAA Relief Claims",
-   "link": "https://studycafe.in/cbdt-notifies-income-tax-eleventh-amendment-rules-2026-revises-rule-75-introduces-new-form-41a-for-dtaa-relief-claims-427980.html",
-   "source": "StudyCafe",
-   "category": "Direct Tax",
-   "published": "2026-12-05T12:39:06Z",
-   "summary": "CBDT has substituted Rule 75 of the Income-tax Rules, 2026, introducing revised documentation and tax residency verification requirements. The Central Board of Direct Taxes ( CBDT ) , under the Ministry of Finance (Department of Revenue), vide Notification No. 161/2026, dated December 04, 2026, has introduced the Income-tax (Eleventh Amendment) Rules, 2026, effective from the date of publication of the notification in the Official Gazette, i.e., from December 04, 2026."
   },
   {
    "id": "42dc0f5fc2898496",
@@ -274,22 +274,40 @@
  ],
  "breaking": [
   {
+   "id": "72135f3ecb1c1b20",
+   "title": "Fortis moves NCLT against Shivinder Singh’s insolvency plea over Rs 397 crore diversion flagged by SEBI",
+   "link": "https://www.moneycontrol.com/news/business/fortis-moves-nclt-against-shivinder-singh-s-insolvency-plea-over-rs-397-crore-diversion-flagged-by-sebi-14096916.html",
+   "source": "Moneycontrol.com",
+   "category": "Regulatory",
+   "published": "2026-12-06T02:21:15Z",
+   "summary": "SEBI order recorded that an aggregate amount of Rs 397.12 crore was diverted from Fortis Healthcare between January and June 2016 under the guise of inter-corporate deposits. The two companies have filed an intervention application before the NCLT's New Delhi bench, seeking permission to participate in the proceedings and oppose Singh's plea for initiation of the insolvency resolution process against himself under Section 94 of the Insolvency and Bankruptcy Code (IBC), 2016. According to Fortis Healthcare's regulatory filing dated December 3, the application, numbered IA No. 71 of 2026, has been filed in Company Petition (IB) No."
+  },
+  {
    "id": "8a8aa824cc7754a6",
    "title": "One Nation One KYC: Finance Ministry pushes CKYC 2.0 rollout, here's what investors need to know",
    "link": "https://www.industryodisha.com/india/one-nation-one-kyc-finance-ministry-pushes-ckyc-2-0-rollout",
    "source": "Industry Odisha",
    "category": "Regulatory",
-   "published": "2026-12-06T00:00:05Z",
+   "published": "2026-12-06T02:00:05Z",
    "summary": "The Finance Ministry made launching CKYCRR 2.0 and better coordination with KYC Registration Agencies (KRAs) priorities. Industry Odisha Bureau, 5 December 2026: The Union government is easing the know-your-customer (KYC) requirements across banks by upgrading the Central KYC Records Registry (CKYCRR). Which is why the need for 'One Nation, One KYC' has kicked. The Finance Ministry is now focusing on launching the updated version of the Central Know Your Customer Records Registry, known as CKYCRR 2.0. The goal is to stop customers from having to submit the identity and address documents again and again when they use different financial services."
   },
   {
-   "id": "60688339c5a91609",
-   "title": "FM Sitharaman nudges India Inc on wages as investment, FDI cycle gathers pace",
-   "link": "https://m.economictimes.com/news/economy/policy/fm-sitharaman-nudges-india-inc-on-wages-as-investment-fdi-cycle-gathers-pace/articleshow/136488189.cms",
-   "source": "The Economic Times",
-   "category": "Business",
-   "published": "2026-12-06T00:00:00Z",
-   "summary": "Finance Minister Nirmala Sitharaman highlighted the importance of wage growth in relation to corporate profitability. She mentioned that private investments are slowly increasing following the corporate tax cut in 2019. Sitharaman also noted the government's commitment to reform processes and improving ease of doing business."
+   "id": "d05f02c92f5951ae",
+   "title": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets",
+   "link": "https://www.equiti.com/sc-en/news/market-news/us-payrolls-miss-forecasts-ai-selloff-weighs-on-stocks-rbi-surprises-markets/",
+   "source": "www.equiti.com",
+   "category": "Regulatory",
+   "published": "2026-12-06T01:46:39Z",
+   "summary": ""
+  },
+  {
+   "id": "ecf4a221dc0d456b",
+   "title": "Andhra Pradesh tops in farm output, bank credit, but trails in jobs and fiscal health: RBI report",
+   "link": "https://timesofindia.indiatimes.com/city/vijayawada/andhra-pradesh-tops-in-farm-output-bank-credit-but-trails-in-jobs-and-fiscal-health-rbi-report/amp_articleshow/136488478.cms",
+   "source": "The Times of India",
+   "category": "Regulatory",
+   "published": "2026-12-05T23:49:00Z",
+   "summary": "Andhra Pradesh leads India in fruit, fish and egg output and has a high bank CD ratio, but RBI data shows higher unemployment and fiscal strain in 2025-26. We encourage you to review our Terms of Service , and Privacy Policy . By continuing, you agree to the Terms listed here. In case you want to opt out, please click \"Do Not Sell or Share My Personal Information\" link in the footer of this page. We won't sell or share your personal information to inform the ads you see."
   },
   {
    "id": "fc9e094fff3e43d3",
@@ -301,9 +319,9 @@
    "summary": ""
   },
   {
-   "id": "77e5f112278486f8",
+   "id": "ea66f1a5aa0542f0",
    "title": "Private investment picking up; 2026-27 to see positive growth despite RBI hike, says FM",
-   "link": "https://www.dailyexcelsior.com/private-investment-picking-up-2026-27-to-see-positive-growth-despite-rbi-hike-says-fm/amp",
+   "link": "https://www.dailyexcelsior.com/private-investment-picking-up-2026-27-to-see-positive-growth-despite-rbi-hike-says-fm/",
    "source": "Daily Excelsior",
    "category": "Regulatory",
    "published": "2026-12-05T22:38:50Z",
@@ -317,24 +335,6 @@
    "category": "Regulatory",
    "published": "2026-12-05T21:01:00Z",
    "summary": "Finance minister Nirmala Sitharaman Saturday said the Tata group dispute should be settled amicably so that there is no damage to the brand, and some of the Parsi elders and corporate leaders can play a role."
-  },
-  {
-   "id": "b3f73a755a044101",
-   "title": "RBI Monetary Policy: In Pursuit of Price Stability",
-   "link": "https://www.newindiaabroad.com/english/opinion/rbi-monetary-policy-in-pursuit-of-price-stability",
-   "source": "New India Abroad",
-   "category": "Regulatory",
-   "published": "2026-12-05T20:41:36Z",
-   "summary": "Representative Image"
-  },
-  {
-   "id": "95a59fee52fb8dd1",
-   "title": "RBI rate hike to keep growth momentum intact: Sitharaman",
-   "link": "https://www.thehansindia.com/news/cities/new-delhi/rbi-rate-hike-to-keep-growth-momentum-intact-sitharaman-1148763",
-   "source": "The Hans India",
-   "category": "Regulatory",
-   "published": "2026-12-05T19:38:01Z",
-   "summary": "FM Says Centre to continue supply-side steps to curb inflation Select Hans India Now FOLLOW ON G o o g l e News New Delhi: The Union government is going to continue supply-side measures to manage inflation as the Reserve Bank of India (RBI) does its part to control prices, Finance Minister Nirmala Sitharaman said on Saturday, adding that she was not worried about growth being affected by the repo rate hike by the central bank. \"The RBI on its own wants to address it, and rightly, monetary policy measures are being adopted to keep inflation under control."
   },
   {
    "id": "a89e5db671864c0e",
@@ -382,15 +382,6 @@
    "summary": ""
   },
   {
-   "id": "0ba7a662beedb65f",
-   "title": "Working on resolving scotch duty dispute under India-UK trade deal: FM Nirmala Sitharaman",
-   "link": "https://m.economictimes.com/industry/cons-products/liquor/working-on-resolving-scotch-duty-dispute-under-india-uk-trade-deal-fm-nirmala-sitharaman/articleshow/136486918.cms",
-   "source": "The Economic Times",
-   "category": "Business",
-   "published": "2026-12-05T18:16:12Z",
-   "summary": "Finance Minister Nirmala Sitharaman expressed optimism about resolving the tariff dispute over Scotch whisky imports. The issue involves bulk Scotch held at Indian ports facing a 150% duty. This dispute arises despite a trade agreement providing for a 75% duty rate with a ten-year reduction plan. Sitharaman and UK Chancellor John Healey are addressing this matter during upcoming discussions."
-  },
-  {
    "id": "a7e97049e708c086",
    "title": "RBI raises repo rate by 50 bps to 6%; real estate sector flags higher borrowing costs",
    "link": "https://propnewstime.com/latestnewsstories/NDE4MTI=/rbi-raises-repo-rate-by-50-bps-to-6--real-estate-sector-flags-higher-borrowing-costs",
@@ -418,15 +409,6 @@
    "summary": "RBI Governor Sanjay Malhotra on Saturday inaugurated a state-level Financial Inclusion Saturation Campaign in Rajasthan at a special camp in Bassi, Jaipur district. Organised by the State Bank of... The campaign offers Re-KYC updates, digital banking onboarding, enrolment under PMJJBY, PMSBY and APY, and assistance in reclaiming unclaimed deposits through the UDGAM portal. It also promotes safe digital banking and doorstep services through Business Correspondents. More than thousand customers benefited from banking services available under one roof."
   },
   {
-   "id": "a6b1f7bcbde9a2aa",
-   "title": "India and the UK working to resolve Scotch whisky classification issue, says Nirmala Sitharaman",
-   "link": "https://www.thestatesman.com/world/india-and-the-uk-working-to-resolve-scotch-whisky-classification-issue-says-nirmala-sitharaman-1503671181.html",
-   "source": "The Statesman",
-   "category": "Regulatory",
-   "published": "2026-12-05T17:14:00Z",
-   "summary": "She noted that the UK Chancellor is scheduled to visit India next week for the India-UK Economic and Financial Dialogue. Union Finance Minister Nirmala Sitharaman on Saturday said she discussed the issue concerning imports of certain bulk Scotch whisky products with the UK Chancellor of the Exchequer and expressed hope that the matter would be resolved through ongoing engagement between the two sides. While speaking to mediapersons in the national capital, Sitharaman stated that it was in the interest of both countries and their broader bilateral relationship to address the issue smoothly, IANS reported."
-  },
-  {
    "id": "e139244c26cec019",
    "title": "Sitharaman: Inflation Not A Worry, RBI Acts As Growth Holds",
    "link": "https://www.thequint.com/news/breaking-news/sitharaman-inflation-policy-rbi-growth-supply-measures",
@@ -436,15 +418,6 @@
    "summary": "Finance Minister Nirmala Sitharaman addresses inflation, RBI rate hikes, and government supply-side measures to stabilise prices and support growth. According to The Indian Express , Sitharaman explained that while inflation must be addressed, the government is implementing several supply-side measures, such as releasing buffer stocks of rice and wheat, easing import restrictions on pulses and edible oils, and ensuring continued sugar production. She noted that these steps are intended to stabilise prices and support households affected by rising costs."
   },
   {
-   "id": "a1f829b5aef10812",
-   "title": "‘Better Wages’: Nirmala Sitharaman Backs PM Modi’s Call, Urges Companies to Share Profits With Workers Instead of Only Dividends",
-   "link": "https://pragativadi.com/better-wages-nirmala-sitharaman-backs-pm-modis-call-urges-companies-to-share-profits-with-workers-instead-of-only-dividends/",
-   "source": "Pragativadi",
-   "category": "Business",
-   "published": "2026-12-05T17:05:18Z",
-   "summary": "Union Finance Minister Nirmala Sitharaman emphasizes sharing profits with employees for better wages and corporate responsibility. Union Finance Minister Nirmala Sitharaman on Saturday, December 5, 2026, urged Indian companies to share a reasonable portion of their profits with employees in the form of better wages, echoing Prime Minister Narendra Modi’s recent appeal to corporate leaders. ​Speaking in an interview with CNN-News18, Sitharaman noted that employee wages have remained largely stagnant while corporate appetite for risk-taking and new initiatives has been limited, adding that firms should not restrict profit distribution solely to shareholders via dividends."
-  },
-  {
    "id": "cbc8558e417b1d12",
    "title": "Do not see inflation as a worry, Govt and RBI working to address it: FM Nirmala Sitharaman",
    "link": "https://www.deccanherald.com/business/do-not-see-inflation-as-a-worry-govt-and-rbi-working-to-address-it-fm-nirmala-sitharaman-4243535",
@@ -452,17 +425,44 @@
    "category": "Regulatory",
    "published": "2026-12-05T16:23:54Z",
    "summary": "Price rise outlook: Finance Minister Nirmala Sitharaman stated that the government and RBI are taking steps to control inflation and boost supply."
+  },
+  {
+   "id": "186c953bf3e26069",
+   "title": "RBI rate hike to keep growth momentum intact, expect good quarters ahead: FM Nirmala Sitharaman",
+   "link": "https://investmentguruindia.com/newsdetail/rbi-rate-hike-to-keep-growth-momentum-intact-expect-good-quarters-ahead-fm-nirmala-sitharaman319485",
+   "source": "Investment Guru India",
+   "category": "Regulatory",
+   "published": "2026-12-05T15:46:10Z",
+   "summary": "Finance Minister Nirmala Sitharaman on Saturday said that the Reserve Bank of India 's decision to raise the repo rate by 50 basis points is unlikely to derail economic growth, expressing confidence that strong consumption, rising tax collections and improving private investment will support the economy through the rest of FY27, according to reports. Reports suggest that FM Sitharaman dismissed concerns that the higher borrowing costs resulting from the rate hike would significantly weigh on economic activity. “It will not be the case."
+  },
+  {
+   "id": "250377196898f214",
+   "title": "Event Update on RBI Monetary Policy - December 2026 - Axis Direct",
+   "link": "https://investmentguruindia.com/newsdetail/event-update-on-rbi-monetary-policy-december-2026---axis-direct825169",
+   "source": "Investment Guru India",
+   "category": "Regulatory",
+   "published": "2026-12-05T15:46:10Z",
+   "summary": "Consumer Goods Sector Update : Luggage : Festive shift and price hike to aid recove... From a banking sector perspective, the RBI’s latest print suggests credit growth to have clearly held up well, at over ~19%, while deposit growth continues to lag at 16%. The FCNR(B) flows, which have supported Q2 deposit growth, would have been largely deployed or will be entirely used by banks by Q3. We believe this will result in an increase in the competitive intensity amongst banks for deposits, specifically retail deposits, in the coming quarters amid credit growth buoyancy."
+  },
+  {
+   "id": "6584662cc7b1650c",
+   "title": "SEBI's revised closing-auction rules to reshape F&O trading from Dec 7",
+   "link": "https://cfo.economictimes.indiatimes.com/news/policy/sebis-revised-closing-auction-rules-to-reshape-fo-trading-from-dec-7/136469123",
+   "source": "ETCFO.com",
+   "category": "Regulatory",
+   "published": "2026-12-05T15:22:30Z",
+   "summary": "India's futures and options (F&O) traders will need to recalibrate their trading and hedging strategies from December 7 as the Securities and Exchange Board of India (SEBI) implements a revised Closing Auction Session (CAS) framework that changes how expiring stock and index derivatives contracts are settled."
   }
  ],
  "trending": [
   {
-   "id": "95a59fee52fb8dd1",
-   "title": "RBI rate hike to keep growth momentum intact: Sitharaman",
-   "link": "https://www.thehansindia.com/news/cities/new-delhi/rbi-rate-hike-to-keep-growth-momentum-intact-sitharaman-1148763",
-   "source": "The Hans India",
-   "category": "Regulatory",
-   "published": "2026-12-05T19:38:01Z",
-   "summary": "Covered by 6 sources (The Hans India, Telegraph India, Investment Guru India…). FM Says Centre to continue supply-side steps to curb inflation Select Hans India Now FOLLOW ON G o o g l e News New Delhi: The Union government is going to continue supply-side measures to manage inflation as the Reserve Bank of India (RBI) does its part to control prices, Finance Minister Nirmala Sitharaman said on Saturday, adding that she was not worried about growth being affected by the repo rate hike by the central bank."
+   "id": "35ae76591199b42c",
+   "title": "RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures",
+   "link": "https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html",
+   "source": "TaxGuru Accounts & Audit",
+   "category": "Accounting",
+   "published": "2026-12-05T18:53:07Z",
+   "summary": "Covered by 7 sources (TaxGuru, CAclubindia, Investment Guru India…). RBI December 2026 monetary policy raises the repo rate to 6% and announces reforms in bank bonds, foreign debt investment, account aggregators and FDI. Summary: The Reserve Bank of India (RBI), in its monetary policy announced by Governor Sanjay Malhotra on 4 th Dec- 2026 , increased the policy repo rate by 50 basis points to 6%, while retaining the stance of calibrated tightening. Consequently, the Standing Deposit Facility rate was adjusted to 5.75%, while the Marginal Standing Facility and Bank Rate were increased to 6.25%."
   },
   {
    "id": "3dbe2e20caa1aa6f",
@@ -474,22 +474,13 @@
    "summary": "Covered by 6 sources (TaxCorp AI, TaxGuru, CAclubindia…). CBDT specifies West Bengal Finance Secretary under Section 258(1)(b) for sharing taxpayer information to identify eligible welfare scheme beneficiaries. Notification u/s 258(1)(b) of the Income Tax Act, 2025 specifying Secretary, Finance Department, Government of West Bengal for sharing of information regarding income tax payers for identifying eligible beneficiaries under the various welfare schemes of Government of West Bengal- Notification No. 164/2026-IT Summary: The Central Board of Direct Taxes (CBDT), through Notification No. 164/2026-Income Tax dated 4th December, 2026, issued under S.O."
   },
   {
-   "id": "eefe230314da9b12",
-   "title": "Parsi elders, business leaders should help resolve Tata dispute: FM Nirmala Sitharaman",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/parsi-elders-business-leaders-should-help-resolve-tata-dispute-fm-nirmala-sitharaman/articleshow/136489245.cms",
-   "source": "The Times of India",
+   "id": "a97c74769ea39e07",
+   "title": "‘Inflation has to be addressed’: FM Sitharaman outlines Centre’s steps after RBI rate hike",
+   "link": "https://www.telegraphindia.com/business/inflation-has-to-be-addressed-fm-sitharaman-outlines-centres-steps-after-rbi-rate-hike/cid/2192942",
+   "source": "Telegraph India",
    "category": "Regulatory",
-   "published": "2026-12-05T21:01:00Z",
-   "summary": "Covered by 5 sources (The Times of India, The Economic Times, Livemint…). Finance minister Nirmala Sitharaman Saturday said the Tata group dispute should be settled amicably so that there is no damage to the brand, and some of the Parsi elders and corporate leaders can play a role."
-  },
-  {
-   "id": "e139244c26cec019",
-   "title": "Sitharaman: Inflation Not A Worry, RBI Acts As Growth Holds",
-   "link": "https://www.thequint.com/news/breaking-news/sitharaman-inflation-policy-rbi-growth-supply-measures",
-   "source": "The Quint",
-   "category": "Regulatory",
-   "published": "2026-12-05T17:13:30Z",
-   "summary": "Covered by 5 sources (The Quint, Deccan Herald, The Week…). Finance Minister Nirmala Sitharaman addresses inflation, RBI rate hikes, and government supply-side measures to stabilise prices and support growth. According to The Indian Express , Sitharaman explained that while inflation must be addressed, the government is implementing several supply-side measures, such as releasing buffer stocks of rice and wheat, easing import restrictions on pulses and edible oils, and ensuring continued sugar production. She noted that these steps are intended to stabilise prices and support households affected by rising costs."
+   "published": "2026-12-05T18:27:40Z",
+   "summary": "Covered by 5 sources (Telegraph India, Investment Guru India, Moneycontrol.com…)."
   },
   {
    "id": "1997ad269fa256d6",
@@ -501,15 +492,6 @@
    "summary": "Covered by 5 sources (The Financial Express, Business Standard, Moneycontrol.com…)."
   },
   {
-   "id": "59f8c998fef72551",
-   "title": "RBI 50 bps repo rate hike impact: ₹50 lakh home loan — Should you make one-time ₹1.76 lakh prepayment or increase EMI?",
-   "link": "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html",
-   "source": "Mint Money",
-   "category": "Regulatory",
-   "published": "2026-12-05T08:43:14Z",
-   "summary": "Covered by 5 sources (Gujarat Samachar, ETV Bharat, National Herald…). RBI’s 50 bps repo rate hike could increase home loan EMIs or extend repayment tenures. The analysis compares three options for borrowers with a ₹50 lakh home loan: doing nothing, making a one-time prepayment or increasing the EMI to reduce interest costs."
-  },
-  {
    "id": "1a2579073f299ac2",
    "title": "RBI Hikes Repo Rate by 50 bps to 6%",
    "link": "https://www.caclubindia.com/news/rbi-hikes-repo-rate-by-50-bps-to-6-percent-27000.asp",
@@ -519,13 +501,13 @@
    "summary": "Covered by 5 sources (CAclubindia, The Pamphlet, SCC Online…)."
   },
   {
-   "id": "35ae76591199b42c",
-   "title": "RBI Monetary Policy December 2026: Repo Rate Raised to 6% and Key Regulatory Measures",
-   "link": "https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html",
-   "source": "TaxGuru Accounts & Audit",
-   "category": "Accounting",
-   "published": "2026-12-05T18:53:07Z",
-   "summary": "Covered by 4 sources (TaxGuru, CAclubindia, Drishti IAS…). RBI December 2026 monetary policy raises the repo rate to 6% and announces reforms in bank bonds, foreign debt investment, account aggregators and FDI. Summary: The Reserve Bank of India (RBI), in its monetary policy announced by Governor Sanjay Malhotra on 4 th Dec- 2026 , increased the policy repo rate by 50 basis points to 6%, while retaining the stance of calibrated tightening. Consequently, the Standing Deposit Facility rate was adjusted to 5.75%, while the Marginal Standing Facility and Bank Rate were increased to 6.25%."
+   "id": "e139244c26cec019",
+   "title": "Sitharaman: Inflation Not A Worry, RBI Acts As Growth Holds",
+   "link": "https://www.thequint.com/news/breaking-news/sitharaman-inflation-policy-rbi-growth-supply-measures",
+   "source": "The Quint",
+   "category": "Regulatory",
+   "published": "2026-12-05T17:13:30Z",
+   "summary": "Covered by 4 sources (The Quint, Deccan Herald, India Today…). Finance Minister Nirmala Sitharaman addresses inflation, RBI rate hikes, and government supply-side measures to stabilise prices and support growth. According to The Indian Express , Sitharaman explained that while inflation must be addressed, the government is implementing several supply-side measures, such as releasing buffer stocks of rice and wheat, easing import restrictions on pulses and edible oils, and ensuring continued sugar production. She noted that these steps are intended to stabilise prices and support households affected by rising costs."
   },
   {
    "id": "85f6adb5a36c24c7",
@@ -537,22 +519,46 @@
    "summary": "Covered by 4 sources (NiftyTrader, Kotak Neo, Mint…). From December 7, SEBI will shorten the Closing Auction Session to 10 minutes and extend eligible stocks’ regular trading to 3:30 pm. Expiring stock and index derivatives will settle using the 3 pm–3:30 pm VWAP, while expiring index derivatives will stop trading at 3:30 pm."
   },
   {
+   "id": "801d6e0b91685e1a",
+   "title": "Conviction by the Special Court in the prosecution case SEBI vs. Four Season Farms Ltd. and Others (SEBI Spl Case No. 428/ 2014)",
+   "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
+   "source": "SEBI",
+   "category": "Regulatory",
+   "published": "2026-12-06T02:55:41Z",
+   "summary": "Covered by 3 sources (SEBI, ETCFO.com, Rediff.com). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+  },
+  {
    "id": "04b3f417d1d17387",
    "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-06T01:13:24Z",
+   "published": "2026-12-06T02:55:41Z",
    "summary": "Covered by 3 sources (SEBI, CAclubindia, ETCFO.com). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+  },
+  {
+   "id": "eefe230314da9b12",
+   "title": "Parsi elders, business leaders should help resolve Tata dispute: FM Nirmala Sitharaman",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/parsi-elders-business-leaders-should-help-resolve-tata-dispute-fm-nirmala-sitharaman/articleshow/136489245.cms",
+   "source": "The Times of India",
+   "category": "Regulatory",
+   "published": "2026-12-05T21:01:00Z",
+   "summary": "Covered by 3 sources (The Times of India, Moneycontrol.com, Storyboard18). Finance minister Nirmala Sitharaman Saturday said the Tata group dispute should be settled amicably so that there is no damage to the brand, and some of the Parsi elders and corporate leaders can play a role."
+  },
+  {
+   "id": "7cd964ff006335ec",
+   "title": "H 1B Visa Audit Labor Department",
+   "link": "https://www.newsweek.com/h-1b-visa-crackdown-labor-department-launches-aggressive-audit-12796996",
+   "source": "Newsweek",
+   "category": "Business",
+   "published": "2026-12-06T02:40:00Z",
+   "summary": "About 200+ searches in India. H-1B Visa Crackdown: Labor Department Launches ‘Aggressive’ Audit."
   }
  ],
  "skipped_sources": [
   "Business Standard Economy (HTTPError: HTTP Error 403: Forbidden)",
   "Business Standard Markets (HTTPError: HTTP Error 403: Forbidden)",
   "Business Standard Finance (HTTPError: HTTP Error 403: Forbidden)",
-  "Moneycontrol Business (HTTPError: HTTP Error 403: Forbidden)",
-  "Moneycontrol Economy (HTTPError: HTTP Error 403: Forbidden)",
-  "Moneycontrol Latest (HTTPError: HTTP Error 403: Forbidden)",
   "Business Standard Latest (HTTPError: HTTP Error 403: Forbidden)"
  ]
 }

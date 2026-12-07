@@ -319,8 +319,16 @@ def load_source(src, max_words, matchers):
             items = parse_trends(root, max_words, matchers)
         else:
             items = parse_feed_items(root, src, max_words, matchers)
+        if not items and src.get("backup_query"):
+            raise ValueError("no items")
         return src["name"], items, None
     except Exception as exc:                            # one bad source never stops the run
+        if src.get("backup_query"):                     # publisher feed down: use Google News for that site
+            backup = {k: v for k, v in src.items() if k not in ("url", "backup_query")}
+            backup.update(type="google_news", query=src["backup_query"], when="1d")
+            name, items, err = load_source(backup, max_words, matchers)
+            if items:
+                return f"{name} (via Google News)", items, None
         return src["name"], [], f"{type(exc).__name__}: {exc}"
 
 
@@ -388,6 +396,30 @@ def select_breaking(items, cfg, daily):
         if not is_duplicate(i, chosen + daily, ids):
             chosen.append(i)
             ids.add(i["id"])
+    return chosen
+
+
+def select_general(items, cfg):
+    """General breaking news: newest first, mixed across publishers."""
+    cutoff = NOW - timedelta(hours=cfg.get("general_max_age_hours", 12))
+    brands = {i["category"] for i in items} - {"Top Stories"}
+    for i in items:                                    # Google Top Stories from a listed publisher
+        if i["category"] == "Top Stories":             # get that publisher's label
+            i["category"] = next((b for b in brands if b.lower() in i["source"].lower()), "Top Stories")
+    fresh = sorted((i for i in items if i["published"] >= cutoff),
+                   key=lambda i: i["published"], reverse=True)
+    chosen, ids, per_src = [], set(), {}
+    for i in fresh:
+        if len(chosen) >= cfg.get("general_max", 40):
+            break
+        brand = i["category"]
+        if per_src.get(brand, 0) >= cfg.get("general_per_source_max", 6):
+            continue
+        if is_duplicate(i, chosen, ids):
+            continue
+        chosen.append(i)
+        ids.add(i["id"])
+        per_src[brand] = per_src.get(brand, 0) + 1
     return chosen
 
 
@@ -572,6 +604,7 @@ def main():
 
     daily_raw, d_ok, d_fail = load_all(conf["daily"], max_words, matchers)
     breaking_raw, b_ok, b_fail = load_all(conf["breaking"], max_words, matchers)
+    general_raw, g_ok, g_fail = load_all(conf.get("general", []), max_words, matchers)
     trend_raw, t_ok, t_fail = [], [], []
     for src in conf["trending"]:                       # use the first trends address that works
         trend_raw, ok, fail = load_all([src], max_words, matchers)
@@ -583,15 +616,16 @@ def main():
     daily = select_daily(daily_raw, cfg)
     breaking = select_breaking(breaking_raw, cfg, daily)
     trending = select_trending(daily_raw + breaking_raw, trend_raw, cfg)
+    general = select_general(general_raw, cfg)
 
     # Fill empty summaries from each article's own page (publisher's description / opening lines).
     unique = {}
-    for i in daily + breaking + trending:
+    for i in daily + breaking + trending + general:
         if i.get("_rank") is None:                     # Google Trends items already have text
             unique.setdefault(i["id"], i)
     with ThreadPoolExecutor(max_workers=4) as pool:
-        done = list(pool.map(lambda i: enrich(i, max_words), list(unique.values())[:110]))
-    for lst in (daily, breaking, trending):
+        done = list(pool.map(lambda i: enrich(i, max_words), list(unique.values())[:150]))
+    for lst in (daily, breaking, trending, general):
         for i in lst:
             src = unique.get(i["id"])
             if src is not None and src is not i:
@@ -599,10 +633,10 @@ def main():
     with_summary = sum(1 for i in unique.values() if i["summary"])
     print(f"Article pages read: {sum(done)} of {len(done)}; items with a summary: {with_summary} of {len(unique)}")
 
-    print("Sources OK:\n  " + "\n  ".join(d_ok + b_ok + t_ok))
-    if d_fail or b_fail or t_fail:
-        print("Sources skipped (will retry next run):\n  " + "\n  ".join(d_fail + b_fail + t_fail))
-    print(f"Daily: {len(daily)}  Breaking: {len(breaking)}  Trending: {len(trending)}")
+    print("Sources OK:\n  " + "\n  ".join(d_ok + b_ok + t_ok + g_ok))
+    if d_fail or b_fail or t_fail or g_fail:
+        print("Sources skipped (will retry next run):\n  " + "\n  ".join(d_fail + b_fail + t_fail + g_fail))
+    print(f"Daily: {len(daily)}  Breaking: {len(breaking)}  Trending: {len(trending)}  General: {len(general)}")
 
     if not (daily or breaking or trending):
         print("No items fetched at all; keeping the previous feed.json.")
@@ -613,7 +647,8 @@ def main():
         "daily": [public(i) for i in daily],
         "breaking": [public(i) for i in breaking],
         "trending": [public(i) for i in trending],
-        "skipped_sources": d_fail + b_fail + t_fail,
+        "general": [public(i) for i in general],
+        "skipped_sources": d_fail + b_fail + t_fail + g_fail,
     }
     os.makedirs(os.path.dirname(OUT_FILE), exist_ok=True)
     with open(OUT_FILE, "w", encoding="utf-8") as f:

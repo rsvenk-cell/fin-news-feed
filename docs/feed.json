@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:37:46Z",
+ "generated": "2026-12-12T09:27:39Z",
  "daily": [
   {
    "id": "da97217e3c50c1fa",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T07:37:46Z",
+   "published": "2026-12-12T09:27:39Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T07:37:46Z",
+   "published": "2026-12-12T09:27:39Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T07:37:46Z",
+   "published": "2026-12-12T09:27:39Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,26 +34,152 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7181-of-2026-filed-by-abhishek-kumar-shaw_106225.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T07:37:46Z",
+   "published": "2026-12-12T09:27:39Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "5cf1d70f7a7e1126",
-   "title": "Two Alang ship recycling yards set to join European list of approved facilities",
-   "link": "https://www.thehindubusinessline.com/economy/logistics/two-alang-ship-recycling-yards-set-to-join-european-list-of-approved-facilities/article71807108.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-12T07:18:39Z",
-   "summary": "European Commission says member states had backed its proposal to include Shree Ram Vessel Scrap and YSI Recyclers in the list, despite the European Parliament voting against their inclusion"
+   "id": "f58fab7bf4da2d7f",
+   "title": "Train delay case: Consumer commission orders Railways to pay ₹22,245 to a passenger who missed his connecting train",
+   "link": "https://www.livemint.com/money/personal-finance/train-delay-case-consumer-commission-orders-railways-to-pay-rs-22-245-to-a-passenger-who-missed-his-connecting-train-11797066301645.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-12T09:22:46Z",
+   "summary": "A Patna consumer commission has ordered the Railways to pay ₹22,245 to a passenger who missed his connecting train due to an express train delay. The ruling includes a ticket refund, compensation and litigation costs."
   },
   {
-   "id": "9d8a1b85da0ed159",
-   "title": "Goodwill Depreciation Denied as Asset Never Entered Depreciation Block: ITAT Hyderabad",
-   "link": "https://taxguru.in/income-tax/goodwill-depreciation-denied-asset-never-entered-depreciation-block-itat-hyderabad.html",
-   "source": "TaxGuru Income Tax",
+   "id": "8d3f814d080a8611",
+   "title": "Gold loan approvals to become more difficult? Drop in gold prices, increases in defaults will weigh on lenders",
+   "link": "https://www.livemint.com/money/gold-loan-approvals-to-become-more-difficult-drop-in-gold-prices-increases-in-defaults-will-weigh-on-lenders-11797065115578.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-12T09:16:34Z",
+   "summary": "Moody’s Ratings warned that further declines in gold prices could increase defaults, reduce collateral recoveries and weaken profitability at gold-focused NBFCs. Lenders may tighten terms, raise provisions and slow lending."
+  },
+  {
+   "id": "864c96a283880092",
+   "title": "PM Modi eyes key trade deals in global trip as US talks drag on",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms",
+   "source": "Economic Times Economy",
+   "category": "Economy",
+   "published": "2026-12-12T09:15:13Z",
+   "summary": "PM Modi pursues trade agreements with Canada and Europe as India seeks partnerships amid uncertainty over ties with the United States. He is expected to secure a Canada deal before the G20 summit, then visit Belgium for European Union talks. The proposed EU agreement would remove tariffs on Indian exports worth over $33 billion and improve access for services firms."
+  },
+  {
+   "id": "d2b9cac52277125d",
+   "title": "RBI likely to hold rates, rupee may strengthen to 90-92: SBI Research",
+   "link": "https://www.business-standard.com/finance/news/rbi-likely-to-hold-rates-rupee-may-strengthen-to-90-92-sbi-research-126121200456_1.html",
+   "source": "Press Trust of India",
+   "category": "Regulatory",
+   "published": "2026-12-12T09:09:19Z",
+   "summary": "The US Federal Reserve's aggressive fight against inflation, weakening employment indicators and growing financial market uncertainty could pose risks to global economic stability, but India is likely to see a pause in interest rates, an appreciating rupee and easing bond yields through the end of the current financial year, according to SBI Research. In its latest EcoWrap report, SBI Research flagged growing contradictions in the US economic outlook, warning that the Federal Reserve's decision to maintain a restrictive monetary policy despite signs of labour market weakness could unsettle financial markets and heighten global economic uncertainty."
+  },
+  {
+   "id": "c2f26793c0cb8550",
+   "title": "Securities Transaction Tax Rate FY 2026-27: How Much STT Do You Pay on Every Trade?",
+   "link": "https://www.caclubindia.com/articles/securities-transaction-tax-rate-fy-202627-how-much-stt-do-you-pay-on-every-trade--56894.asp",
+   "source": "CAclubindia",
+   "category": "Business",
+   "published": "2026-12-12T09:07:00Z",
+   "summary": ""
+  },
+  {
+   "id": "f50fcc2cc15bdf86",
+   "title": "The Cybersecurity Talent Gap: How Career Switchers Are Breaking into Security Jobs Through Online Training",
+   "link": "https://www.caclubindia.com/articles/the-cybersecurity-talent-gap-how-career-switchers-are-breaking-into-security-jobs-through-online-training-56895.asp",
+   "source": "CAclubindia",
+   "category": "Accounting",
+   "published": "2026-12-12T08:53:00Z",
+   "summary": ""
+  },
+  {
+   "id": "27c291123ca052d8",
+   "title": "Concurrent Gainers: 7 stocks that gain for 5 days in a row",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-7-stocks-that-gain-for-5-days-in-a-row/slideshow/136676617.cms",
+   "source": "Economic Times Markets",
+   "category": "Markets",
+   "published": "2026-12-12T08:48:25Z",
+   "summary": "Seven BSE 500 stocks extended their winning streaks for five consecutive trading sessions through December 11, with Capri Global Capital, Apollo Tyres and Craftsman Automation gaining up to 14.60%."
+  },
+  {
+   "id": "91cb1d8dc47bf4bf",
+   "title": "Long-Term Capital Gain Tax on Shares FY 2026-27: Rates and Limit For Stock Market Investor",
+   "link": "https://www.caclubindia.com/articles/longterm-capital-gain-tax-on-shares-fy-202627-rates-and-limit-for-stock-market-investor-56867.asp",
+   "source": "CAclubindia",
+   "category": "Markets",
+   "published": "2026-12-12T08:48:23Z",
+   "summary": ""
+  },
+  {
+   "id": "56e22e98d2399865",
+   "title": "Problem in gst portal - Return - GST",
+   "link": "https://www.caclubindia.com/forum/problem-in-gst-portal-616377.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T08:28:00Z",
+   "summary": ""
+  },
+  {
+   "id": "942a00db7cdfc6e1",
+   "title": "Dubai Gold vs India: How the 20g and 40g Duty-Free Rules Affect Your Savings",
+   "link": "https://ascendants.in/spotlight/dubai-vs-india-gold-prices-20g-40g-duty-free-limit-customs-duty-2026/",
+   "source": "ascendants.in",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T08:25:52Z",
+   "summary": "Dubai’s lower gold prices can offer Indian travellers an opportunity to save money, but the actual benefit depends heavily on how much jewellery they bring home. Under India’s 2026 customs rules, eligible female passengers can bring up to 40 grams of gold jewellery duty-free, while other passengers have a limit of 20 grams. Purchases exceeding …"
+  },
+  {
+   "id": "ced2a81576f9cafc",
+   "title": "ITAT Mumbai partly allows cross-appeals in PRL Developers: selling and admin costs held revenue; Ind AS 109 CCPS fair-value gain not taxable; interest issue remanded",
+   "link": "https://thetaxcorp.in/article/itat-mumbai-partly-allows-cross-appeals-in-prl-developers-selling-and-admin",
+   "source": "TaxCorp AI",
    "category": "Direct Tax",
-   "published": "2026-12-12T07:16:55Z",
-   "summary": "ITAT Hyderabad denies goodwill depreciation for failure to include it in the asset block and remands the Dahej unit loss set-off claim for verification. Summary: ITAT Hyderabad considered an appeal filed by Coromandel International Limited for AY 2015-16 against the order of CIT(A), NFAC, Delhi, concerning depreciation on goodwill arising from amalgamation and set-off of business losses of its Dahej SEZ unit. The assessee had amalgamated Liberty Phosphate Limited, Liberty Urvarak Limited and Sabero Organics Gujarat Limited."
+   "published": "2026-12-12T08:03:07Z",
+   "summary": ""
+  },
+  {
+   "id": "7bcbdb0a634a418f",
+   "title": "CBIC Requires Plant Quarantine Clearance for Cut Flower Imports at Three Ports",
+   "link": "https://taxguru.in/custom-duty/cbic-requires-plant-quarantine-clearance-cut-flower-imports-ports.html",
+   "source": "TaxGuru",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T08:02:20Z",
+   "summary": "Cut flowers and flower buds under HS 0603 may enter only through Chennai Airport, Amritsar Airport or Kandla Seaport, subject to plant quarantine clearance. Reference is invited to DGFT, Notification No. 50/2026-27 dated 19.11.2026, regarding import of cut flowers and flower buds falling under ITC (HS) Code 0603 through notified ports. 2. The DGFT, vide Notification No. 50/2026-27 dated 19.11.2026, has amended the import policy condition of Cut Flowers under HS Code 0603, in continuation of Notification No. 17/2015-2020 dated 09.07.2020. The revised import policy condition, as notified by DGFT, is reproduced below: 3."
+  },
+  {
+   "id": "12f4f379240abe70",
+   "title": "CBIC Makes IUPAC Names and CAS Numbers Mandatory for 47 Dual-Use Chemicals",
+   "link": "https://taxguru.in/custom-duty/cbic-iupac-names-cas-numbers-mandatory-47-dual-chemicals.html",
+   "source": "TaxGuru",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T08:01:46Z",
+   "summary": "From 10 January 2027, importers and exporters must declare both identifiers for 47 listed chemicals. Customs will no longer accept a self-undertaking. Summary : Importers and exporters must declare both the IUPAC name and the CAS number for each of the 47 dual-use chemicals listed in the annexure to CBIC Circular No. 56/2026-Customs, dated 10 December 2026. The requirement applies to filings made on or after 10 January 2027. Importers must provide both details when filing the Bill of Entry , and exporters must do so when filing the Shipping Bill ."
+  },
+  {
+   "id": "837adbe61450e84e",
+   "title": "CBIC Lists Authorised Officers at Five More Food Import Entry Points",
+   "link": "https://taxguru.in/custom-duty/cbic-lists-authorised-officers-food-import-entry-points.html",
+   "source": "TaxGuru",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T08:01:33Z",
+   "summary": "CBIC Instruction No. 28/2026-Customs lists the officers and port codes for food imports at Navi Mumbai, Vizhinjam, Dalpatpur, Sanganer and Pulichapallam. Subject: – Authorised Officers under Section 25 read with Section 47 (5) of Food Safety Standards (FSS) Act, 2006 and Regulation 13 (1) of FSS (Import) Regulation, 2017 –reg. Reference is invited to Customs Instruction No. 16/2026-Customs dated 15.09.2026 regarding authorized officers under Section 25 read with Section 47(5) of Food Safety Standard Act, 2006 and Regulation 13(1) of FSS (Import) Regulation 2017 and FSSAI Notifications dated 15.10.2026 and 30.11.2026 (copy enclosed). 2."
+  },
+  {
+   "id": "135b282b8ee8b7a4",
+   "title": "Let Export Order Date Determines RoDTEP and RoSCTL Eligibility and Rates: CBIC",
+   "link": "https://taxguru.in/custom-duty/export-order-date-determines-rodtep-rosctl-eligibility-rates-cbic.html",
+   "source": "TaxGuru",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T08:01:24Z",
+   "summary": "CBIC Circular No. 55/2026-Customs clarifies which rates apply when RoDTEP or RoSCTL rules change after a shipping bill is filed but before export clearance. Summary : The Central Board of Indirect Taxes and Customs (CBIC) has clarified that the date Customs issues the Let Export Order (LEO) determines both eligibility and the applicable rate under the Remission of Duties and Taxes on Exported Products (RoDTEP) and Rebate of State and Central Taxes and Levies (RoSCTL) schemes. Circular No."
+  },
+  {
+   "id": "7205ce906efe094a",
+   "title": "Made In India, Ahead Of Johnnie Walker And Jim Beam: Whisky Brand With 40 Crore Bottle Sales Caught In India-UK Tariff Dispute",
+   "link": "https://mypunepulse.com/made-in-india-ahead-of-johnnie-walker-and-jim-beam-whisky-brand-with-40-crore-bottle-sales-caught-in-india-uk-tariff-dispute/",
+   "source": "PUNE PULSE",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T07:59:25Z",
+   "summary": "Royal Stag's impressive global sales have drawn attention to India's whisky industry, even as a customs duty dispute leaves more than 80 shipping containers stranded at Indian ports. By Vidhi Lalla When it comes to the world's most popular whisky brands, names such as Johnnie Walker and Jim Beam immediately come to mind. However, an"
   },
   {
    "id": "696d337c95a187f6",
@@ -63,78 +189,6 @@
    "category": "Indirect Tax",
    "published": "2026-12-12T07:08:16Z",
    "summary": "The CBI has arrested two CGST Superintendents in Jammu for allegedly demanding and accepting a bribe of Rs 5.50 lakh to settle a pending GST dispute involving a company. The Central Bureau of Investigation ( CBI ) has apprehended two Central Goods and Services Tax ( CGST ) Superintendents in Jammu in connection with a bribery case . On December 10, 2026 , the CBI registered a case in the present matter."
-  },
-  {
-   "id": "3cb4ba0852f2e50d",
-   "title": "CIT(A)’s Findings Cannot Be Overturned Without Rebuttal Evidence: ITAT Delhi",
-   "link": "https://taxguru.in/income-tax/cit-findings-cannot-overturned-without-rebuttal-evidence-itat-delhi.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-12T07:06:23Z",
-   "summary": "ITAT Delhi upholds relief on TDS disallowance, bad debts, intangible assets and depreciation as Revenue failed to rebut the CIT(A)’s findings. The Income Tax Appellate Tribunal, Delhi Bench , in DCIT v. S Chand and Company Ltd. , ITA No. 5228/Del/2026, Assessment Year 2018-19, dismissed the Revenue’s appeal against relief granted by the Commissioner of Income Tax (Appeals). The dispute covered Section 40(a)(ia) disallowance, bad debts under Sections 36(1)(vii) and 36(2) , an addition under Section 69 for intangible assets and depreciation under Section 32."
-  },
-  {
-   "id": "72d3a5bfe1b75fcd",
-   "title": "Bitcoin down for second straight day, at $47,511 — Key things to watch for amid AI and security concerns",
-   "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-down-for-second-straight-day-at-47-511-key-things-to-watch-for-amid-ai-and-security-concerns-11797052486575.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-12T07:05:07Z",
-   "summary": "Bitcoin price today: The cryptocurrency token fell for a second straight day, briefly dipping back under $46,000 and missing out on a broader stock market rebound as AI security concerns weighed on sentiment."
-  },
-  {
-   "id": "e959b2ecd84de385",
-   "title": "FD interest rates: 15 banks offering up to 8.25%; compare returns across 1, 3, 5 and 10-year deposits in December 2026",
-   "link": "https://www.livemint.com/money/personal-finance/fd-interest-rates-15-banks-offering-up-to-8-25-compare-returns-across-1-3-5-and-10-year-deposits-in-december-2026-11797058195293.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-12T07:03:01Z",
-   "summary": "Compare fixed deposit interest rates offered by 15 banks in December 2026, with returns of up to 8.25%. Check the highest FD rates, tenure-wise returns for one, three, five and ten years, and important factors before investing."
-  },
-  {
-   "id": "f5fe25abd5974028",
-   "title": "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
-   "link": "https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-12T06:56:37Z",
-   "summary": "Vedanta Iron And Steel has approved a proposal to merge subsidiaries ESL Steel, Sesa Resources and Sesa Mining into the listed company. The consolidation aims to integrate mining, logistics and steel manufacturing, with ESL shareholders receiving shares under an exchange ratio."
-  },
-  {
-   "id": "e2b4e1efd4d00d6f",
-   "title": "CEPA could boost India-Canada trade, address regulatory barriers: Ficci",
-   "link": "https://www.business-standard.com/economy/news/cepa-could-unlock-india-s-export-potential-in-canada-s-564-bn-mkt-ficci-126121200308_1.html",
-   "source": "Press Trust of India",
-   "category": "Economy",
-   "published": "2026-12-12T06:53:30Z",
-   "summary": "India has significant untapped export potential in Canada with its share in the country's total imports at just 1.1 per cent, and the proposed CEPA could help domestic businesses tap this opportunity by improving market access, and addressing regulatory barriers, industry body Ficci said on Saturday. India and Canada are expected to announce conclusion of negotiations for the proposed comprehensive economic partnership agreement (CEPA) on Saturday in the presence of Prime Minister Narendra Modi in Ottawa. Commerce and Industry Minister Piyush Goyal has also reached Canada's capital city."
-  },
-  {
-   "id": "1f20bec858cb7117",
-   "title": "6 themes, 20 multibagger stocks with gains of up to 410% in 2026; do you own any?",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/6-themes-20-multibagger-stocks-with-gains-of-up-to-410-in-2026-do-you-own-any/slideshow/136674706.cms",
-   "source": "Economic Times Markets",
-   "category": "Markets",
-   "published": "2026-12-12T06:51:42Z",
-   "summary": "Six investment themes powered Dalal Street in 2026, with 20 stocks delivering multibagger returns of up to 410%. Sigma Advanced Systems led the pack, followed by Sansera Engineering and MTAR Technologies."
-  },
-  {
-   "id": "aa4b89fd1c6e7921",
-   "title": "Placement Fees Do Not Bar Section 12AB Registration: ITAT Delhi",
-   "link": "https://taxguru.in/income-tax/placement-fees-not-bar-section-12ab-registration-itat-delhi.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-12T06:50:11Z",
-   "summary": "ITAT Delhi directs Section 12AB registration of DSE Placement Cell, holding that student contributions and incidental surplus do not make education commercial. The Income Tax Appellate Tribunal, Delhi Bench , in DSE-Economics Placement Cell v. Ward Exemption 1(3) , ITA No. 5723/Del/2026, held that a one-time student contribution and incidental surplus do not, by themselves, turn an educational trust’s activities into trade or business. At the registration stage, the inquiry is directed to the trust’s objects and genuineness of activities ; whether the proviso to Section 2(15) and its 20% receipts limit affect exemption is a question for assessment."
-  },
-  {
-   "id": "a303bd1fcb58d90f",
-   "title": "AE Expense Reimbursements Excluded from Operating Costs: Karnataka HC",
-   "link": "https://taxguru.in/income-tax/ae-expense-reimbursements-excluded-operating-costs-karnataka-hc.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-12T06:41:04Z",
-   "summary": "Karnataka HC excludes actual AE expense reimbursements from operating costs for PLI computation and upholds exclusion of transfer-pricing comparables. The Karnataka High Court , in CIT v. LG Soft India Pvt. Ltd. , ITA No. 458 of 2014, Assessment Year 2008-09, held that actual reimbursements for expenses incurred on behalf of an Associated Enterprise (AE) should not be included in the assessee’s operating costs for computing its Profit Level Indicator (PLI) where those expenses were not the assessee’s responsibility."
   },
   {
    "id": "69b4269b487b88be",
@@ -164,42 +218,6 @@
    "summary": "The Income Tax Appellate Tribunal (ITAT), Delhi Bench, has removed a penalty of Rs 4.17 lakh levied under section 270A of the Income Tax Act, 1961, holding that the reason for the omission of interest income from the ITR was a technical error instead of intentional misreporting of income. In this case, Nitin Grover, an"
   },
   {
-   "id": "91cb1d8dc47bf4bf",
-   "title": "Long-Term Capital Gain Tax on Shares FY 2026-27: Rates and Limit For Stock Market Investor",
-   "link": "https://www.caclubindia.com/articles/longterm-capital-gain-tax-on-shares-fy-202627-rates-and-limit-for-stock-market-investor-56867.asp",
-   "source": "CAclubindia",
-   "category": "Markets",
-   "published": "2026-12-12T05:47:42Z",
-   "summary": ""
-  },
-  {
-   "id": "697ede5914c85d26",
-   "title": "Section 43B(h) at Year-End: How to Read Your Supplier's Udyam Certificate Before 31 March",
-   "link": "https://www.caclubindia.com/articles/section-43bh-at-yearend-how-to-read-your-suppliers-udyam-certificate-before-31-march-56890.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-12T05:21:00Z",
-   "summary": ""
-  },
-  {
-   "id": "87fbf59df56fbf13",
-   "title": "Customs Notification No. 39/2026-Customs - Raw sugar TRQ import timeline extended to 31-03-2027",
-   "link": "https://www.caclubindia.com/notice_circulars/customs-notification-no-39-2026-customs-raw-sugar-trq-import-timeline-extended-to-31-03-2027-11792.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-12T05:20:00Z",
-   "summary": ""
-  },
-  {
-   "id": "5bb59e72a2fc2ed1",
-   "title": "Customs Notification No. 33/2026-Customs (ADD) - Anti-dumping duty on calcined gypsum powder extended to 16-06-2027",
-   "link": "https://www.caclubindia.com/notice_circulars/customs-notification-no-33-2026-customs-add-anti-dumping-duty-on-calcined-gypsum-powder-extended-to-16-06-2027-11794.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-12T05:20:00Z",
-   "summary": ""
-  },
-  {
    "id": "2097799581557736",
    "title": "ITAT Quashes Reassessment Notice Issued Under Section 148 After Limitation Period Expires",
    "link": "https://studycafe.in/itat-quashes-reassessment-notice-issued-under-section-148-after-limitation-period-expires-428037.html",
@@ -218,61 +236,115 @@
    "summary": "Rs 1.09 crore land sale, Rs 68.13 lakh rental income: Why ITAT Agra cancelled landlord’s Rs 53.83 lakh income tax penalty Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 1 crore turned into Rs 13.5 crore in 5 years: India’s 10 fastest wealth creators"
   },
   {
-   "id": "86c0814133c94335",
-   "title": "GSTAT Holds GSTR-2A Mismatch Alone Cannot Justify Denial of Import Credit",
-   "link": "https://studycafe.in/gstat-holds-gstr-2a-mismatch-alone-cannot-justify-denial-of-import-credit-428033.html",
-   "source": "StudyCafe",
-   "category": "Indirect Tax",
-   "published": "2026-12-11T20:42:34Z",
-   "summary": "The GSTAT rules that Import IGST supported by Bills of Entry cannot be disallowed merely due to non-reflection in GSTR-2A M/s Indo German Brakers Pvt. Ltd., engaged in the supply of motor vehicle parts and accessories, was subjected to scrutiny of its GST returns for FY 2018-19. The Department noticed a difference of Rs. 18,15,911 between the ITC reflected in GSTR-2A (Rs. 6,84,71,214) and that declared in GSTR-3B (Rs. 7,02,87,125). The Department alleged wrongful availment of excess ITC and proposed recovery under Section 73(1) of the CGST Act, 2017, along with interest under Section 50 and penalty."
-  },
-  {
-   "id": "d48cc53feb1b0b9b",
-   "title": "Insurers seek clarity on tax treatment of mark-to-market gains under Indian Accounting Standards",
-   "link": "https://m.economictimes.com/industry/banking/finance/insure/insurers-seek-clarity-on-tax-treatment-of-mark-to-market-gains-under-indian-accounting-standards/articleshow/136665957.cms",
-   "source": "The Economic Times",
-   "category": "Business",
-   "published": "2026-12-11T19:02:21Z",
-   "summary": "The representations cover two aspects of the transition. On the liabilities side, changes in the valuation of insurance liabilities could result in one-time adjustments to the opening balance sheet. Insurers are seeking clarity on whether any resulting transition gains should be taxed immediately or whether the tax impact could be spread over a period."
-  },
-  {
-   "id": "9202cb5891d616f4",
-   "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Niphad, Dist. Nashik – Extension of Period",
-   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
-   "source": "RBI Press Releases",
-   "category": "Business",
-   "published": "2026-12-11T05:30:00Z",
-   "summary": ""
-  },
-  {
-   "id": "511b1d610d504164",
-   "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026",
-   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+   "id": "cad6ae9ecfff4824",
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
    "source": "RBI Press Releases",
    "category": "Regulatory",
-   "published": "2026-12-10T12:55:00Z",
-   "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the next due date of premature redemption of the above tranche shall be on December 11, 2026. 2."
+   "published": "2026-12-11T13:40:00Z",
+   "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 14, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 50,000 14 09:30 AM to 10:00 AM December 28, 2026 (Monday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1711"
   },
   {
-   "id": "d59eca2f293289b9",
-   "title": "Final Directions on Concentration Norms of RCBs",
-   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "id": "11263cd44115148e",
+   "title": "Auction of State Government Securities",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
    "source": "RBI Press Releases",
-   "category": "Business",
-   "published": "2026-12-10T12:30:00Z",
-   "summary": "Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft directions seeking feedback from stakeholders: Draft Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) – Directions, 2026 Draft Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 2."
+   "category": "Markets",
+   "published": "2026-12-11T13:10:00Z",
+   "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹30,475 Crore (Face Value). Sr No State Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Andhra Pradesh 1000 Re-issue of 7.56% Andhra Pradesh SGS 2039, issued on July 01, 2026 Price 2. Goa 200 Re-issue of 7.88% Goa SGS 2041, issued on September 23, 2026 Price 3. Gujarat 1000 08 Yield 1000 14 Yield 4. Karnataka 2000 12 Yield 5."
   },
   {
-   "id": "6a569af3db3a1ef9",
-   "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+   "id": "585793aec57a2aa8",
+   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
    "source": "RBI Press Releases",
-   "category": "Economy",
-   "published": "2026-12-10T12:00:00Z",
-   "summary": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table. Major Items of India's Balance of Payments (US$ billion) Item October 2025 PR October 2026 P April-October 2025 PR April-October 2026 P A. Current Account (Net) [A.1 to A.4] -20.0 -18.9 -42.7 -44.5 A.1 Merchandise (Net) [a-b] -43.3 -39.6 -201.3 -216.4 a. Exports 34.4 50.4 255.9 315.1 b. Imports 77.7 90.0 457.2 531.5 A.2 Services (Net) [a-b] 17.4 16.5 116.2 122.3 a. Exports 35.2 37.5 234.2 256.8 b."
+   "category": "Regulatory",
+   "published": "2026-12-11T12:25:00Z",
+   "summary": "The Reserve Bank has, from time to time, issued instructions to Regulated Entities (REs) on various aspects of customer service and grievance redress. An effective grievance redress mechanism is integral to consumer protection and fostering customer confidence in the financial system. With a view to further enhance the effectiveness of internal grievance redress mechanism at the RE level and bringing greater consistency in complaint handling, the Reserve Bank has reviewed, consolidated and strengthened the existing instructions into a comprehensive framework covering the entire complaint lifecycle, from lodgement to resolution and closure. 2."
+  },
+  {
+   "id": "b59afa68725222c3",
+   "title": "RBI cancels Certificate of Registration of 36 NBFCs",
+   "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+   "source": "RBI Press Releases",
+   "category": "Regulatory",
+   "published": "2026-12-11T12:10:00Z",
+   "summary": "The Reserve Bank of India, in exercise of powers conferred on it under Section 45-IA (6) of the Reserve Bank of India Act, 1934, has cancelled the Certificate of Registration of the following companies. Sr. No. Name of the Company Registered Office Address CoR No. CoR Issued on Cancellation Order Date 1 Agarwal Trexim Pvt Ltd B/9/H/1 Rajab Ali Lane, Kolkata, West Bengal, India, 700023 B.05.05263 January 28, 2003 November 02, 2026 2 Bajoria Distributors Pvt Ltd B/9/H/1 Rajab Ali Lane, Kolkata, West Bengal, India, 700023 B.05.02521 May 26, 1998 November 02, 2026 3 Gaganbase Sales Pvt Ltd 92/1, Naskarpara…"
   }
  ],
  "breaking": [
+  {
+   "id": "c74e4a419982e48d",
+   "title": "Tata Trusts, Tata Sons seek legal assessment of RBI's proposed NBFC ownership rules: Report",
+   "link": "https://www.storyboard18.com/brand-marketing/tata-trusts-tata-sons-seek-legal-assessment-of-rbis-proposed-nbfc-ownership-rules-report-116636.htm",
+   "source": "Storyboard18",
+   "category": "Direct Tax",
+   "published": "2026-12-12T09:01:02Z",
+   "summary": "The proposed RBI framework could bring trustee appointments, beneficiary additions and changes in beneficial ownership at trusts holding significant NBFC stakes under closer regulatory oversight. Tata Trusts and Tata Sons have asked their legal teams to assess the implications of the Reserve Bank of India's (RBI) proposed changes to ownership and control norms for non-banking financial companies (NBFCs), The Economic Times reported. The development comes as discussions around Tata Sons' control and a potential listing of the holding company continue."
+  },
+  {
+   "id": "5607207eb727d1aa",
+   "title": "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+   "link": "https://www.business-standard.com/industry/news/rbi-s-draft-nbfc-ownership-rules-what-they-mean-for-investors-and-trusts-126121200454_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-12T08:56:52Z",
+   "summary": "The RBI's proposed NBFC ownership rules seek continued scrutiny of major shareholders, beneficial owners and trustees, with implications for acquisitions, corporate governance and business succession The RBI's 2025 directions mandate prior approval for the takeover or acquisition of control of an NBFC, or a change in shareholding of 26 per cent or more. (Photo: Reuters)"
+  },
+  {
+   "id": "e32aa5956dd49d11",
+   "title": "RBI’s NBFC rules may impact Tata Trusts’ control of Tata Sons",
+   "link": "https://flipit.money/flips/rbis-nbfc-rules-may-impact-tata-trusts-control-of-tata-sons",
+   "source": "FlipItMoney",
+   "category": "Regulatory",
+   "published": "2026-12-12T08:56:24Z",
+   "summary": "The Reserve Bank of India released draft amendments tightening oversight of non-banking financial companies’ ownership and control, specifically impacting Tata Ad 12/12/2026, 2:21:01 pm RBI’s NBFC rules may impact Tata Trusts’ control of Tata Sons The Reserve Bank of India (RBI) on Thursday released draft amendments to its regulations on ownership and control of non-banking financial companies (NBFCs), a move that could have significant implications for Tata Sons and its largest shareholders, the Tata Trusts."
+  },
+  {
+   "id": "c38caea4e95e1d41",
+   "title": "‘Retirees can’t be treated as spent force’: Supreme Court orders banks to revise pension per RBI staff formula—Details",
+   "link": "https://www.livemint.com/money/retirees-cant-be-treated-as-spent-force-supreme-court-orders-banks-iba-revise-pension-rbi-staff-employees-formula-11797063405267.html",
+   "source": "Livemint",
+   "category": "Regulatory",
+   "published": "2026-12-12T08:41:44Z",
+   "summary": "The Supreme Court has directed banks to revise pensions for retirees as per formula applicable for Reserve Bank of India staff, adding that retirees cannot be treated as “spent force” whose contribution to the institution ceases to matter at superannuation."
+  },
+  {
+   "id": "788ef62ef33b98a4",
+   "title": "After sliding to nearly 97 against dollar, rupee could head towards 90 as RBI curbs, narrowing gap betwee",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/after-sliding-to-nearly-97-against-dollar-rupee-could-head-towards-90-as-rbi-curbs-narrowing-gap-between-dollar-purchases-and-sales-and-a-recovery-from-october-lows-raise-hopes-of-a-stronger-rupee-in-2027/articleshow/136650710.cms",
+   "source": "The Times of India",
+   "category": "Regulatory",
+   "published": "2026-12-12T08:24:00Z",
+   "summary": "The Indian rupee could strengthen to as much as 90 against the dollar, overcoming the US dollar’s strength and reversing a depreciation pattern that has been seen for over two years, say experts. During this period, the Indian currency underperformed several Asian peers even as India recorded one of the fastest rates of economic growth globally."
+  },
+  {
+   "id": "d55c416a606caf03",
+   "title": "RBI may resume OMO bond purchases in second half of FY28 as liquidity tightens: Axis Bank",
+   "link": "https://telanganatoday.com/rbi-may-resume-omo-bond-purchases-in-second-half-of-fy28-as-liquidity-tightens-axis-bank",
+   "source": "Telangana Today",
+   "category": "Regulatory",
+   "published": "2026-12-12T08:15:31Z",
+   "summary": "The RBI may resume open market bond purchases in the second half of FY28 to inject durable liquidity, an Axis Bank report said. Strong currency demand, slow foreign exchange reserve accretion and tax collections could tighten banking system liquidity. New Delhi: The Reserve Bank of India (RBI) may have to resume open market operation (OMO) bond purchases in the second half of FY28 to inject durable liquidity into the banking system, Axis Bank said on Saturday. The bank said strong currency demand and slow foreign-exchange reserve accretion could tighten liquidity conditions."
+  },
+  {
+   "id": "bc0dd70f9f4d42a2",
+   "title": "Parsi elders should help resolve Tata dispute internally: Nirmala",
+   "link": "https://www.thehitavada.com/Encyc/2026/12/12/parsi-elders-should-help-resolve-tata-dispute-internally-nirmala.html",
+   "source": "The Hitavada",
+   "category": "Regulatory",
+   "published": "2026-12-12T07:45:55Z",
+   "summary": "NEW DELHI : FINANCE Minister Nirmala Sitharaman on Friday said the ongoing differences within the Tata Group should be resolved internally and expressed apprehension that prolonging the dispute could hurt the brand value of one of I"
+  },
+  {
+   "id": "2be0a72bd9365d17",
+   "title": "Knowledge Nugget | What RBI’s ‘Q-SAFE’ Report reveals and how SETU can help",
+   "link": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/financial-prepared-quantum-rbi-survey-reveal-upsc-11001714/",
+   "source": "The Indian Express",
+   "category": "Regulatory",
+   "published": "2026-12-12T07:36:34Z",
+   "summary": ""
+  },
   {
    "id": "291d9c6f65b935ea",
    "title": "Nirmala Sitharaman arrives in Sikkim ahead of public sector banks review",
@@ -292,6 +364,15 @@
    "summary": "The Securities and Exchange Board of India (SEBI) has initiated a preliminary investigation into cash-strapped airline SpiceJet over suspected lapses in financial disclosures and possible irregularities in the handling of The market regulator is reportedly scrutinising the airline’s financial statements and accounts for the past two years, including the manner in which its funds were utilised. The investigation is at an early stage, and no conclusions have been reached. Delays in submitting important financial information to investors are among the issues that have reportedly drawn the regulator’s attention."
   },
   {
+   "id": "51b9e4dd995b2cce",
+   "title": "Money Manager: Bonus, benefits, and the RBI",
+   "link": "https://www.linkedin.com/pulse/money-manager-bonus-benefits-rbi-cnbc-tv18-mzdqc",
+   "source": "LinkedIn",
+   "category": "Regulatory",
+   "published": "2026-12-12T07:19:50Z",
+   "summary": "Dear reader, Welcome to the first edition of Money Manager, your one-stop place for everything personal finance. Each week we bring you one big story explained simply, one money habit worth fixing and the news that affects your wallet. This week's theme: when rates move, so should your questions. What is my loan costing me? What protects me if my job changes? What is my money earning? Cover story: Bonus in hand and a 9% home loan: prepay or invest? Tip of the week: Why your office health cover may not be enough."
+  },
+  {
    "id": "1b973197a9dd1250",
    "title": "Amid Tata dispute, RBI plans tighter oversight of NBFCs",
    "link": "https://newstodaynet.com/2026/12/12/amid-tata-dispute-rbi-plans-tighter-oversight-of-nbfcs/",
@@ -301,13 +382,13 @@
    "summary": "The Reserve Bank of India (RBI) has proposed stricter regulatory requirements for trusts that exercise control over non-banking financial companies (NBFCs), against the backdrop of the ongoing differences within the Tata The proposed framework seeks to bring changes to the process of appointing trustees and beneficiaries in trusts that hold significant stakes in NBFCs. Under the draft guidelines released on Thursday, prior approval from the RBI would be necessary before appointing new trustees or beneficiaries in a trust that controls an NBFC or holds a substantial shareholding in it."
   },
   {
-   "id": "66c648c78765764f",
-   "title": "Tata Trusts, Tata Sons seek legal opinion on RBI’s proposed NBFC rules: Report",
-   "link": "https://www.moneycontrol.com/news/business/tata-trusts-tata-sons-seek-legal-opinion-on-rbi-s-proposed-nbfc-rules-report-14102211.html/amp",
-   "source": "Moneycontrol.com",
+   "id": "480ff38cf7af5126",
+   "title": "Trust-backed NBFCs: New trustees may need RBI nod | Business Standard - newspaper",
+   "link": "https://www.magzter.com/stories/newspaper/Business-Standard/TRUSTBACKED-NBFCS-NEW-TRUSTEES-MAY-NEED-RBI-NOD",
+   "source": "Magzter",
    "category": "Regulatory",
-   "published": "2026-12-12T06:39:01Z",
-   "summary": "The proposed norms could impact trusts that hold large stakes in NBFCs, especially those involved in changes to trustees, beneficiaries and beneficial ownership. The move comes amid ongoing discussions over control of Tata Sons and preparations for a possible listing of the holding company. Tata Sons is classified as an upper-layer NBFC by the RBI, making the proposed regulatory changes significant for the Tata Group. The RBI on Thursday released draft directions on acquisition of shareholding or control in NBFCs ."
+   "published": "2026-12-12T07:13:28Z",
+   "summary": ""
   },
   {
    "id": "ca302168c4fdbd5d",
@@ -319,13 +400,13 @@
    "summary": "The Reserve Bank of India’s Q-SAFE Committee has recommended the SETU framework to accelerate India’s i Be respectful. Comments are reviewed before publication, and spam or abusive language will be removed."
   },
   {
-   "id": "50f4a987d2a4ce1a",
-   "title": "You may soon find it easier to raise, track and escalate complaints with banks as RBI proposes five key changes",
-   "link": "https://www.livemint.com/money/personal-finance/you-may-soon-find-it-easier-to-raise-track-and-escalate-complaints-with-banks-as-rbi-proposes-five-key-changes-11797050943848.html",
-   "source": "Livemint",
+   "id": "48edc4b7d03c65d9",
+   "title": "‘RBI May Hike Rates By Another 50 BPS…’: Chief Economist at Piramal Finance, Debopam Chaudhuri",
+   "link": "https://www.aninews.in/videos/national/rbi-may-hike-rates-by-another-50-bps-chief-economist-at-piramal-finance-debopam-chaudhuri/",
+   "source": "ANI News",
    "category": "Regulatory",
-   "published": "2026-12-12T06:02:53Z",
-   "summary": "The RBI has proposed stricter rules for banks to handle customer complaints, including a 30-day resolution timeline where no specific deadline exists, complaint tracking, multilingual support, senior-level reviews, and monthly grievance redress days. If you have a failed transaction, an incorrect charge, or a service-related issue with your bank, how long will the bank take to resolve your complaint? What happens if the bank rejects your complaint without a proper explanation?"
+   "published": "2026-12-12T05:33:19Z",
+   "summary": ""
   },
   {
    "id": "85b3ca29d8d3ac12",
@@ -352,15 +433,6 @@
    "source": "tennews.in",
    "category": "Regulatory",
    "published": "2026-12-12T04:54:44Z",
-   "summary": "New Delhi, Dec 12 (IANS) The Reserve Bank of India (RBI) has proposed that banks must allocate at least one day every month for customers to meet senior officials without appointments to resolve their complaints. Under draft amendments to the Responsible Business Conduct Directions, the RBI has proposed a uniform framework covering commercial banks, small …"
-  },
-  {
-   "id": "1af584cf7dbcab34",
-   "title": "RBI proposes simpler complaint system for banks, NBFCs | The Pioneer Bhubaneswar - newspaper",
-   "link": "https://www.magzter.com/stories/newspaper/The-Pioneer-Bhubaneswar/RBI-PROPOSES-SIMPLER-COMPLAINT-SYSTEM-FOR-BANKS-NBFCS",
-   "source": "Magzter",
-   "category": "Regulatory",
-   "published": "2026-12-12T04:30:13Z",
    "summary": ""
   },
   {
@@ -380,152 +452,26 @@
    "category": "Regulatory",
    "published": "2026-12-12T03:48:54Z",
    "summary": "The Supreme Court ruled that eligible public sector bank retirees are entitled to pension updation on the lines of the RBI scheme, setting aside earlier High Court judgments The Court set aside the 2015 order passed by the Punjab and Haryana High Court. In a recent judgment on public sector bank pensions, the Supreme Court ruled that retirees are entitled to pension updation on the lines of the Reserve Bank of India (RBI) pension scheme. Justice Vikram Nath delivered the verdict on December 11, 2026, setting aside a 2015 judgment of the Punjab and Haryana High Court."
-  },
-  {
-   "id": "e96f67123d675ca2",
-   "title": "RBI issues Draft Amendment Directions on Internal Grievance Redress Mechanism",
-   "link": "https://legal.economictimes.indiatimes.com/news/regulators/rbi-issues-draft-amendment-directions-on-internal-grievance-redress-mechanism/136671627",
-   "source": "ETLegalWorld",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:42:22Z",
-   "summary": "The Reserve Bank of India (RBI) issued Draft Amendment Directions on the Internal Grievance Redress Mechanism to strengthen complaint handling across commercial banks."
-  },
-  {
-   "id": "93fbba2fb0eedcf6",
-   "title": "Thousands May Lose Pledged Jewellery As Gold Rates Cause Loan Defaults",
-   "link": "https://www.ndtvprofit.com/business/thousands-may-lose-pledged-jewellery-as-gold-rates-cause-loan-defaults-12452925",
-   "source": "NDTV Profit",
-   "category": "Business",
-   "published": "2026-12-12T03:37:22Z",
-   "summary": "Bajaj Finance has listed gold pledged by more than 8,000 defaulting borrowers for auction, with accounts spread across about 550 branches. Gold was Rs 1,32,275 per 10 grams on December 8, against Rs 1,76,310 on January 29, a fall of roughly a quarter. When prices drop, lenders ask borrowers to repay part of the loan or pledge more gold to stay within loan-to-value limits. Those who cannot do either risk an auction. Credit bureau CRIF puts outstanding gold loans at Rs 23.3 lakh crore as of September 2026, up from Rs 10.7 lakh crore two years earlier."
-  },
-  {
-   "id": "f8aa77f704a3d998",
-   "title": "Sebi flags SpiceJet’s disclosure lapses, opposes trading relief",
-   "link": "https://www.newindianexpress.com/business/2026/Dec/12/sebi-flags-spicejets-disclosure-lapses-opposes-trading-relief",
-   "source": "The New Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:33:42Z",
-   "summary": "MUMBAI: The Securities and Exchange Board of India (Sebi) on Friday questioned SpiceJet’s repeated failure to meet listing disclosure requirements and opposed t A three-member bench comprising presiding officer Justice PS Dinesh Kumar and technical members Meera Swarup and Dheeraj Bhatnagar heard detailed arguments from SpiceJet, the BSE and Sebi before reserving its verdict on interim relief. Opposing SpiceJet’s plea, Sebi flagged that the airline had been operating without a chief financial officer for almost six months and that its statutory auditor had resigned after citing difficulties in obtaining adequate information from the company."
-  },
-  {
-   "id": "9c3e9fca805f3aa3",
-   "title": "NITI Aayog to ask RBI, Sebi and Trai to mandate quantum cyber risk assessments by regulated entities",
-   "link": "https://www.newindianexpress.com/business/2026/Dec/12/niti-aayog-to-ask-rbi-sebi-and-trai-to-mandate-quantum-cyber-risk-assessments-by-regulated-entities",
-   "source": "The New Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:28:37Z",
-   "summary": "The framework will help banks, financial institutions and telecom operators identify vulnerabilities in existing encryption systems and prepare for a transition Updated on : 12 Dec 2026, 3:28 am 1 min read Copied NEW DELHI: NITI Aayog will approach the Reserve Bank of India (RBI), Securities and Exchange Board of India (Sebi) and Telecom Regulatory Authority of India (Trai), seeking directions to their regulated entities to assess their exposure to potential cyber threats from advances in quantum computing using a framework developed by the think tank."
-  },
-  {
-   "id": "e2475885f1be69ce",
-   "title": "RBI Raises Rural Co-operative Banks’ Individual Housing Loan Limit to Rs 3 Crore",
-   "link": "https://www.rprealtyplus.com/news-views/rbi-raises-rural-co-operative-banks-individual-housing-loan-limit-to-rs-3-crore-128110.html",
-   "source": "Realty Plus Magazine",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:24:19Z",
-   "summary": ""
-  },
-  {
-   "id": "9f2c49e18af55d06",
-   "title": "RBI proposes tightening criteria for entities looking to acquire significant stake in NBFCs",
-   "link": "https://investmentguruindia.com/newsdetail/rbi-proposes-tightening-criteria-for-entities-looking-to-acquire-significant-stake-in-nbfcs850181",
-   "source": "Investment Guru",
-   "category": "Regulatory",
-   "published": "2026-12-12T02:38:51Z",
-   "summary": "India has moved beyond image of poor nation, 7.9 pc GDP growth reflects economic st... The Reserve Bank of India (RBI) has proposed tightening the criteria for entities looking to acquire significant shareholding in non-bank finance companies (NBFCs) . Further, it has proposed adherence to a board-approved fit-and-proper guideline framework by the promoter or significant shareholder on a continuing basis. The revised framework defines significant holding as an aggregate holding of 25% or more of an NBFC's paid-up equity capital."
-  },
-  {
-   "id": "9b0e15338d39088b",
-   "title": "RBI cancels registrations of 63 NBFCs, including 27 that surrendered licences | The Daily Guardian - newspaper",
-   "link": "https://www.magzter.com/stories/newspaper/The-Daily-Guardian/RBI-CANCELS-REGISTRATIONS-OF-63-NBFCS-INCLUDING-27-THAT-SURRENDERED-LICENCES",
-   "source": "Magzter",
-   "category": "Regulatory",
-   "published": "2026-12-12T02:32:59Z",
-   "summary": ""
-  },
-  {
-   "id": "35e503dcd404e973",
-   "title": "India’s forex reserves decline despite $4.74 billion jump in gold reserves: RBI | The Daily Guardian - newspaper",
-   "link": "https://www.magzter.com/stories/newspaper/The-Daily-Guardian/INDIAS-FOREX-RESERVES-DECLINE-DESPITE-474-BILLION-JUMP-IN-GOLD-RESERVES-RBI",
-   "source": "Magzter",
-   "category": "Regulatory",
-   "published": "2026-12-12T02:32:59Z",
-   "summary": ""
   }
  ],
  "trending": [
   {
-   "id": "66c648c78765764f",
-   "title": "Tata Trusts, Tata Sons seek legal opinion on RBI’s proposed NBFC rules: Report",
-   "link": "https://www.moneycontrol.com/news/business/tata-trusts-tata-sons-seek-legal-opinion-on-rbi-s-proposed-nbfc-rules-report-14102211.html/amp",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-12-12T06:39:01Z",
-   "summary": "Covered by 8 sources (Moneycontrol.com, TradingView, Business Standard…). The proposed norms could impact trusts that hold large stakes in NBFCs, especially those involved in changes to trustees, beneficiaries and beneficial ownership. The move comes amid ongoing discussions over control of Tata Sons and preparations for a possible listing of the holding company. Tata Sons is classified as an upper-layer NBFC by the RBI, making the proposed regulatory changes significant for the Tata Group. The RBI on Thursday released draft directions on acquisition of shareholding or control in NBFCs ."
+   "id": "c74e4a419982e48d",
+   "title": "Tata Trusts, Tata Sons seek legal assessment of RBI's proposed NBFC ownership rules: Report",
+   "link": "https://www.storyboard18.com/brand-marketing/tata-trusts-tata-sons-seek-legal-assessment-of-rbis-proposed-nbfc-ownership-rules-report-116636.htm",
+   "source": "Storyboard18",
+   "category": "Direct Tax",
+   "published": "2026-12-12T09:01:02Z",
+   "summary": "Covered by 11 sources (Storyboard18, Business Standard, FlipItMoney…). The proposed RBI framework could bring trustee appointments, beneficiary additions and changes in beneficial ownership at trusts holding significant NBFC stakes under closer regulatory oversight. Tata Trusts and Tata Sons have asked their legal teams to assess the implications of the Reserve Bank of India's (RBI) proposed changes to ownership and control norms for non-banking financial companies (NBFCs), The Economic Times reported. The development comes as discussions around Tata Sons' control and a potential listing of the holding company continue."
   },
   {
-   "id": "612af7571efea68f",
-   "title": "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company commits to 180-day timeline",
-   "link": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
-   "source": "Mint Markets",
-   "category": "Regulatory",
-   "published": "2026-12-11T13:12:37Z",
-   "summary": "Covered by 6 sources (TradingView, The Times of India, Mint…). Tata Sons has told the RBI it will meet the IPO listing mandate within 180 days of shareholder approval. Rahul Gandhi calls the move a coerced transfer of control, while Tata Trusts chairman Noel Tata opposes the listing."
-  },
-  {
-   "id": "4b4cbe4ac7672175",
-   "title": "Supreme Court Directs IBA Member Banks To Update Retirees’ Pensions On RBI Lines",
-   "link": "https://www.outlookmoney.com/retirement/supreme-court-directs-iba-member-banks-to-update-retirees-pensions-on-rbi-lines",
-   "source": "Outlook Money",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:48:54Z",
-   "summary": "Covered by 5 sources (Outlook, BusinessLine, Bar and Bench…). The Supreme Court ruled that eligible public sector bank retirees are entitled to pension updation on the lines of the RBI scheme, setting aside earlier High Court judgments The Court set aside the 2015 order passed by the Punjab and Haryana High Court. In a recent judgment on public sector bank pensions, the Supreme Court ruled that retirees are entitled to pension updation on the lines of the Reserve Bank of India (RBI) pension scheme."
-  },
-  {
-   "id": "f8aa77f704a3d998",
-   "title": "Sebi flags SpiceJet’s disclosure lapses, opposes trading relief",
-   "link": "https://www.newindianexpress.com/business/2026/Dec/12/sebi-flags-spicejets-disclosure-lapses-opposes-trading-relief",
-   "source": "The New Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:33:42Z",
-   "summary": "Covered by 5 sources (The New Indian Express, Indian Aviation News Net, Fortune India…). MUMBAI: The Securities and Exchange Board of India (Sebi) on Friday questioned SpiceJet’s repeated failure to meet listing disclosure requirements and opposed t A three-member bench comprising presiding officer Justice PS Dinesh Kumar and technical members Meera Swarup and Dheeraj Bhatnagar heard detailed arguments from SpiceJet, the BSE and Sebi before reserving its verdict on interim relief."
-  },
-  {
-   "id": "390fb5d86722dcb4",
-   "title": "RBI proposes monthly grievance redress days, 30-day complaint deadline",
-   "link": "https://www.business-standard.com/finance/news/rbi-proposes-monthly-grievance-redress-days-30-day-complaint-deadline-126121101178_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-11T14:33:49Z",
-   "summary": "Covered by 5 sources (tennews.in, Magzter, Business Standard…). The RBI has proposed monthly grievance redress days at banks, a 30-day deadline for resolving complaints where no specific timeline exists, and stricter accountability norms."
-  },
-  {
-   "id": "6401edde1f080de4",
-   "title": "NBCC (India) Publishes December 21 HSCC Merger Hearing Notice",
-   "link": "https://www.multibagg.ai/market-pulse/articles/nbcc-hscc-merger-hearing-notice-cmxiqygsh00292wkycsq7qeqx",
-   "source": "Multibagg AI",
-   "category": "Business",
-   "published": "2026-12-11T08:51:36Z",
-   "summary": "Covered by 5 sources (Multibagg AI, Sahi, PSU Connect…). NBCC (India) Limited published notices for the Ministry of Corporate Affairs hearing on its proposed HSCC merger, scheduled for 21 December 2026. The disclosure is specifically about the publication of the hearing notice, rather than an approval of the scheme or completion of the merger. NBCC did not disclose an outcome from the proposed hearing, any objections to the scheme, or a date by which the transaction may be completed. For shareholders, creditors and other stakeholders, the notice places the proposed arrangement before the MCA on a confirmed date."
-  },
-  {
-   "id": "079fefe67888bb6d",
-   "title": "You may soon find it easier to raise, track and escalate complaints with banks as RBI proposes five key changes",
-   "link": "https://www.livemint.com/money/personal-finance/you-may-soon-find-it-easier-to-raise-track-and-escalate-complaints-with-banks-as-rbi-proposes-five-key-changes-11797050943848.html",
+   "id": "7784727528339dbb",
+   "title": "‘Retirees can’t be treated as spent force’: Supreme Court orders banks to revise pension per RBI staff formula—Details",
+   "link": "https://www.livemint.com/money/retirees-cant-be-treated-as-spent-force-supreme-court-orders-banks-iba-revise-pension-rbi-staff-employees-formula-11797063405267.html",
    "source": "Mint Money",
    "category": "Regulatory",
-   "published": "2026-12-12T06:02:53Z",
-   "summary": "Covered by 4 sources (Mint, Livemint, TradingView…). The RBI has proposed stricter rules for banks to handle customer complaints, including a 30-day resolution timeline where no specific deadline exists, complaint tracking, multilingual support, senior-level reviews, and monthly grievance redress days."
-  },
-  {
-   "id": "9c3e9fca805f3aa3",
-   "title": "NITI Aayog to ask RBI, Sebi and Trai to mandate quantum cyber risk assessments by regulated entities",
-   "link": "https://www.newindianexpress.com/business/2026/Dec/12/niti-aayog-to-ask-rbi-sebi-and-trai-to-mandate-quantum-cyber-risk-assessments-by-regulated-entities",
-   "source": "The New Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-12T03:28:37Z",
-   "summary": "Covered by 4 sources (The New Indian Express, Adgully, Storyboard18…). The framework will help banks, financial institutions and telecom operators identify vulnerabilities in existing encryption systems and prepare for a transition Updated on : 12 Dec 2026, 3:28 am 1 min read Copied NEW DELHI: NITI Aayog will approach the Reserve Bank of India (RBI), Securities and Exchange Board of India (Sebi) and Telecom Regulatory Authority of India (Trai), seeking directions to their regulated entities to assess their exposure to potential cyber threats from advances in quantum computing using a framework developed by the think tank."
+   "published": "2026-12-12T08:41:44Z",
+   "summary": "Covered by 9 sources (Mint, Livemint, Outlook…). The Supreme Court has directed banks to revise pensions for retirees as per formula applicable for Reserve Bank of India staff, adding that retirees cannot be treated as “spent force” whose contribution to the institution ceases to matter at superannuation."
   },
   {
    "id": "9b0e15338d39088b",
@@ -537,32 +483,95 @@
    "summary": "Covered by 4 sources (Magzter, TradingView, bfsi.economictimes.indiatimes.com…)."
   },
   {
-   "id": "0e6bba3bcadf03eb",
-   "title": "SEBI examines SpiceJet’s financial disclosures",
-   "link": "https://newstodaynet.com/2026/12/12/sebi-examines-spicejets-financial-disclosures/",
-   "source": "newstodaynet.com",
+   "id": "390fb5d86722dcb4",
+   "title": "RBI proposes monthly grievance redress days, 30-day complaint deadline",
+   "link": "https://www.business-standard.com/finance/news/rbi-proposes-monthly-grievance-redress-days-30-day-complaint-deadline-126121101178_1.html",
+   "source": "Business Standard",
    "category": "Regulatory",
-   "published": "2026-12-12T07:27:53Z",
-   "summary": "Covered by 3 sources (newstodaynet.com, Storyboard18, Kotak Neo). The Securities and Exchange Board of India (SEBI) has initiated a preliminary investigation into cash-strapped airline SpiceJet over suspected lapses in financial disclosures and possible irregularities in the handling of The market regulator is reportedly scrutinising the airline’s financial statements and accounts for the past two years, including the manner in which its funds were utilised. The investigation is at an early stage, and no conclusions have been reached. Delays in submitting important financial information to investors are among the issues that have reportedly drawn the regulator’s attention."
+   "published": "2026-12-11T14:33:49Z",
+   "summary": "Covered by 4 sources (tennews.in, Business Standard, Rediff MoneyWiz…). The RBI has proposed monthly grievance redress days at banks, a 30-day deadline for resolving complaints where no specific timeline exists, and stricter accountability norms."
   },
   {
-   "id": "6f9a4fc36bcbf9b6",
-   "title": "வங்கி",
-   "link": "https://tamil.economictimes.com/news/general/rbi-bank-complaint-draft-guidelines-2026/articleshow/136673618.cms",
-   "source": "The Economic Times Tamil",
+   "id": "612af7571efea68f",
+   "title": "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company commits to 180-day timeline",
+   "link": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
+   "source": "Mint Markets",
+   "category": "Regulatory",
+   "published": "2026-12-11T13:12:37Z",
+   "summary": "Covered by 4 sources (TradingView, The Times of India, Mint…). Tata Sons has told the RBI it will meet the IPO listing mandate within 180 days of shareholder approval. Rahul Gandhi calls the move a coerced transfer of control, while Tata Trusts chairman Noel Tata opposes the listing."
+  },
+  {
+   "id": "91cb1d8dc47bf4bf",
+   "title": "Long-Term Capital Gain Tax on Shares FY 2026-27: Rates and Limit For Stock Market Investor",
+   "link": "https://www.caclubindia.com/articles/longterm-capital-gain-tax-on-shares-fy-202627-rates-and-limit-for-stock-market-investor-56867.asp",
+   "source": "CAclubindia",
+   "category": "Markets",
+   "published": "2026-12-12T08:48:23Z",
+   "summary": "Covered by 3 sources (CAclubindia, Investopedia, Business Standard)."
+  },
+  {
+   "id": "079fefe67888bb6d",
+   "title": "You may soon find it easier to raise, track and escalate complaints with banks as RBI proposes five key changes",
+   "link": "https://www.livemint.com/money/personal-finance/you-may-soon-find-it-easier-to-raise-track-and-escalate-complaints-with-banks-as-rbi-proposes-five-key-changes-11797050943848.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-12-12T06:02:53Z",
+   "summary": "Covered by 3 sources (Mint, TradingView, Moneycontrol.com). The RBI has proposed stricter rules for banks to handle customer complaints, including a 30-day resolution timeline where no specific deadline exists, complaint tracking, multilingual support, senior-level reviews, and monthly grievance redress days."
+  },
+  {
+   "id": "f8aa77f704a3d998",
+   "title": "Sebi flags SpiceJet’s disclosure lapses, opposes trading relief",
+   "link": "https://www.newindianexpress.com/business/2026/Dec/12/sebi-flags-spicejets-disclosure-lapses-opposes-trading-relief",
+   "source": "The New Indian Express",
+   "category": "Regulatory",
+   "published": "2026-12-12T03:33:42Z",
+   "summary": "Covered by 3 sources (The New Indian Express, Indian Aviation News Net, Fortune India). MUMBAI: The Securities and Exchange Board of India (Sebi) on Friday questioned SpiceJet’s repeated failure to meet listing disclosure requirements and opposed t A three-member bench comprising presiding officer Justice PS Dinesh Kumar and technical members Meera Swarup and Dheeraj Bhatnagar heard detailed arguments from SpiceJet, the BSE and Sebi before reserving its verdict on interim relief."
+  },
+  {
+   "id": "9c3e9fca805f3aa3",
+   "title": "NITI Aayog to ask RBI, Sebi and Trai to mandate quantum cyber risk assessments by regulated entities",
+   "link": "https://www.newindianexpress.com/business/2026/Dec/12/niti-aayog-to-ask-rbi-sebi-and-trai-to-mandate-quantum-cyber-risk-assessments-by-regulated-entities",
+   "source": "The New Indian Express",
+   "category": "Regulatory",
+   "published": "2026-12-12T03:28:37Z",
+   "summary": "Covered by 3 sources (The New Indian Express, Adgully, Storyboard18). The framework will help banks, financial institutions and telecom operators identify vulnerabilities in existing encryption systems and prepare for a transition Updated on : 12 Dec 2026, 3:28 am 1 min read Copied NEW DELHI: NITI Aayog will approach the Reserve Bank of India (RBI), Securities and Exchange Board of India (Sebi) and Telecom Regulatory Authority of India (Trai), seeking directions to their regulated entities to assess their exposure to potential cyber threats from advances in quantum computing using a framework developed by the think tank."
+  },
+  {
+   "id": "dc294160e80aeaca",
+   "title": "Scotch whisky duty row blamed on importers' tariff code switch under India-UK trade deal",
+   "link": "https://www.industryodisha.com/business/scotch-whisky-duty-row-blamed-on-importers-tariff-code-switch-under-india-uk-trade-deal",
+   "source": "Industry Odisha",
    "category": "Business",
-   "published": "2026-12-12T06:50:00Z",
-   "summary": "About 500+ searches in India. வங்கிகளில் புகார் கொடுப்பது இனி ஈஸி : RBI புதிய வரைவு விதிகள் - வாடிக்கையாளர்களுக்கான பயன்கள்."
+   "published": "2026-12-11T18:00:05Z",
+   "summary": "Covered by 3 sources (Industry Odisha, Kalinga TV, BusinessLine). India-UK Scotch whisky duty row centres on disputed tariff codes as Customs questions importers' claims for lower duties under the trade deal. Industry Odisha Bureau, 11 December 2026: Importers switching tariff codes caused India's customs row over UK Scotch whisky, sources say. They insist India has not changed any rules under its trade pact with the UK. Importers have accused Indian Customs of unfairly denying them lower duties under the agreement. Sources described that allegation as misleading. The row centres on the India-UK Comprehensive Economic and Trade Agreement, known as CETA."
+  },
+  {
+   "id": "a75cfe3fbfd1b593",
+   "title": "Hdfc Bank Duplicate Sms Alerts",
+   "link": "https://www.telegraphindia.com/business/hdfc-bank-says-duplicate-sms-alerts-for-november-transactions-were-due-to-technical-error/cid/2194013",
+   "source": "Telegraph India",
+   "category": "Business",
+   "published": "2026-12-12T09:10:00Z",
+   "summary": "About 1000+ searches in India. HDFC Bank says duplicate SMS alerts for November transactions were due to technical error."
   }
  ],
  "general": [
+  {
+   "id": "9a9101f5ba359ded",
+   "title": "700 injured as monster blast at Serbia factory rips through industrial area",
+   "link": "https://www.indiatoday.in/world/story/serbia-factory-explosives-baric-monster-blast-rips-through-industrial-area-belgrade-deaths-injured-3059727-2026-12-12?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-12T09:25:02Z",
+   "summary": "A powerful explosion ripped through an explosives factory near Serbia’s capital Belgrade early Saturday, killing a firefighter, injuring around 700 people and leaving homes shattered. The blast occurred around 3.30 am local time at the Prva Iskra Baric factory. Several smaller explosions followed the initial blast, while local media reported a massive fire at the site. Luka Causic, head of the Interior Ministry’s emergency sector, confirmed several deaths, including that of a firefighter, but did not immediately disclose the death toll. He said around 700 people were injured in the blast."
+  },
   {
    "id": "9144cd3f170151c4",
    "title": "iPhone 16 price drops below Rs 59,000: Check the deal",
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T07:35:02Z",
+   "published": "2026-12-12T09:25:02Z",
    "summary": "Amazon is offering the iPhone 16 at an effective price of Rs 58,690. See how the exchange bonus and cashback bring the price down. If you’ve been eyeing the iPhone 16, now could be a good time to buy it. Amazon is offering an attractive deal that brings down the phone’s price. The smartphone is currently listed at Rs 76,990 while the device's retail price is Rs 89,900. That means you’re getting a direct discount of Rs 12,910. And that’s not all. There’s more to the deal."
   },
   {
@@ -571,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T07:35:02Z",
+   "published": "2026-12-12T09:25:02Z",
    "summary": "The iPhone 17 gets a direct price cut on Vijay Sales, and the right bank card can bring its price down further. If you are in the market for a good deal on the iPhone 17, this offer on Vijay Sales might be worth your time. The iPhone 17 (256GB) is currently listed at Rs 93,100 on Vijay Sales, against its original price of Rs 99,900. That is a flat 7 per cent discount on the listed price. The deal gets even better if you have the right bank card."
   },
   {
@@ -580,7 +589,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T07:35:02Z",
+   "published": "2026-12-12T09:25:02Z",
    "summary": "Google Pixel 11 5G drops to Rs 75,020 on Amazon! Check out all offers, exchange & specs. You can trade in your old phone for a big discount. The exchange offer gives you up to Rs 31,800 off. Amazon is offering a Rs 15,000 direct discount on the Google Pixel 11 (256GB), currently listed at Rs 89,999. This brings the price down to Rs 75,020. You can save up to Rs 3,751 on select credit cards. You also get up to Rs 2,250 Amazon Pay cashback. An extra partner offer is available too."
   },
   {
@@ -589,7 +598,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T07:35:02Z",
+   "published": "2026-12-12T09:25:02Z",
    "summary": "The Samsung Galaxy S26 FE is available with a huge discount on Flipkart. Here is how you can save big. The Galaxy S26 series is Samsung’s latest flagship lineup. But the Galaxy S26 FE gives you the premium experience without spending a fortune. The Samsung Galaxy 26 FE is available for Rs 79,999 on Flipkart. Compare this to the Rs.1,09,999 list price, and it translates to a direct discount of Rs 30,000. Now if you have an old phone like the Samsung Galaxy S24 FE, you can get an exchange value of Rs 19,500."
   },
   {
@@ -598,17 +607,269 @@
    "link": "https://www.indiatoday.in/visualstories/technology/whatsapp-sim-binding-rule-from-january-1-what-it-means-for-you-288162-08-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T07:35:02Z",
+   "published": "2026-12-12T09:25:02Z",
    "summary": "2. When does the rule start? The government has set December 31, 2026, as the compliance deadline. The new requirement is expected to take effect from January 1, 2027. 7. Why does the government want this? The aim is to make cybercrime and online fraud harder. Criminals often remove registered SIM cards and continue operating messaging accounts remotely."
   },
   {
-   "id": "f64d1a2c801267a7",
-   "title": "Bengal govt plans metered autos in Kolkata to curb extortion by unions",
-   "link": "https://www.indiatoday.in/cities/kolkata/story/kolkata-autorickshaw-meters-auto-union-extortion-toto-restrictions-3059668-2026-12-12?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-12T07:32:47Z",
-   "summary": "Arjun Singh told the Assembly that West Bengal was considering metered autorickshaw fares in Kolkata. The proposed move seeks to curb alleged union extortion while wider bus and toto rules are revised. He also announced changes to the booking system for seats reserved for women in state-run buses, with only 30 per cent of the seats available for online reservations and the remaining 70 per cent to be booked at counters."
+   "id": "eb79550454ecb2a9",
+   "title": "UDF panel report skips proposal to scrap ‘dry days’, favours freeze on new Bevco outlets",
+   "link": "https://www.thehindu.com/news/national/kerala/udf-panel-report-skips-proposal-to-scrap-dry-days-favours-freeze-on-new-bevco-outlets/article71807282.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T09:19:41Z",
+   "summary": "UDF sub-committee’s liquor policy report recommends freezing new Bevco outlets, maintaining dry days, allowing Horti-wine via designated outlets, and tax/operational reforms. The committee has recommended a scientific analysis of the chemical composition of toddy to ensure the quality of the product sold in the market. (Image used for representational purpose only) | Photo Credit: Getty Images The report also proposes allowing the sale of ‘Horti-wine’, a fruit-based alcoholic beverage, through designated liquor outlets."
+  },
+  {
+   "id": "8d6fb4ae4416015b",
+   "title": "Delimitation Bill: Fewer women MPs spoke during parliamentary debate",
+   "link": "https://www.thehindu.com/data/few-women-mps-speak-as-parliament-debates-delimitation-womens-reservation-bill-analyis-speeches/article71764984.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T09:19:35Z",
+   "summary": "Analysis of Sansad TV speeches shows women MPs spoke 5h51m across Lok Sabha and Rajya Sabha during Delimitation and Women’s Reservation Bill debates. In a debate on a set of three bills that promises to increase the legislature strength in order to give women 33% reservation, 31 women Members of Parliament (MP) spoke for all of 5 hours 51 minutes over four days. The Parliament met on November 30 for a special session to vote on three Bills pertaining to Delimitation. This is the second such meeting, after the legislative package was defeated in April."
+  },
+  {
+   "id": "cc0e14419b1858a0",
+   "title": "Karnataka handicrafts body to showcase live demonstrations of making of traditional handicrafts on December 12 and 13",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-handicrafts-body-to-showcase-live-demonstrations-of-making-of-traditional-handicrafts-on-december-12-and-13/article71805150.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T09:17:52Z",
+   "summary": "The event aims to encourage artisans to take up handicrafts, and introduce it to more people so that more handicrafts can be purchased both offline and online."
+  },
+  {
+   "id": "d3bbd34d2d313f71",
+   "title": "PM Modi four-nation tour LIVE: Future of India-Canada partnership 'promising', says Modi at Toronto rally",
+   "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T09:17:26Z",
+   "summary": "PM Modi’s four-nation tour live updates: Follow The Hindu for the latest on his Canada visit and Toronto rally, and talks to boost trade and bilateral ties. P rime Minister Narendra Modi arrived in Canada on Friday (December 11, 2026) for a crucial two-day visit to further strengthen the partnership across multiple areas, marking a new beginning in bilateral ties that had come under severe strain after a nearly year-and-a-half-long diplomatic row starting in mid-2023. Mr."
+  },
+  {
+   "id": "6ccff0fc5cac8f8a",
+   "title": "OpenAI to explore setting up global AI Centre of Excellence in Telangana",
+   "link": "https://www.thehindu.com/news/national/telangana/openai-to-explore-setting-up-global-ai-centre-of-excellence-in-telangana/article71807294.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T09:11:44Z",
+   "summary": "OpenAI proposes a Global Centre of Excellence in Telangana and a major AI investment roadmap, exploring governance AI, security, and infrastructure partnerships. A high-level team from OpenAI, led by its Chief Technology Officer, Uday Ruddarraju, met Chief Minister A. Revanth Reddy in Hyderabad on Saturday and agreed in principle to partner with the Telangana government to strengthen the State’s artificial intelligence (AI) ecosystem. As part of the proposed partnership, OpenAI will explore establishing a Global Centre of Excellence in Artificial Intelligence at AI City in Bharat Future City."
+  },
+  {
+   "id": "dcf6a4c8570819cd",
+   "title": "\"Delhi-Ottawa Ties Reset, Time To Boost Trade Deal\": Canada Minister To NDTV",
+   "link": "https://www.ndtv.com/world-news/delhi-ottawa-ties-reset-time-to-boost-trade-deal-canada-minister-evan-solomon-to-ndtv-india-canada-relations-12453909#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T09:10:31Z",
+   "summary": "In an interview with NDTV, Canada's Federal Minister for AI and Digital Innovation, Evan Solomon, described the relationship as having undergone a reset, saying both countries now recognise the need to deepen economic engagement"
+  },
+  {
+   "id": "57f01eb89655ed6d",
+   "title": "\"Debt Not A Bad Thing, It's Cheapest Source Of Capital\": Jeet Adani At IIT Bombay Event",
+   "link": "https://www.ndtv.com/india-news/jeet-adani-at-iit-bombay-event-debt-not-a-bad-thing-its-cheapest-source-of-capital-12453901#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T09:09:12Z",
+   "summary": "Regarding how much leverage a company should take, Jeet Adani noted that no single formula applies across industries. He emphasised that taking on debt carries a moral obligation because bank loans originate from public deposits. Adani shared a core principle instilled in the second generation by the group's Chairman regarding financial accountability. \"So, completely from a value system point of view, we need to understand what debt is. Debt is other people's money. When a bank is giving me debt, it is backed by people's deposits."
+  },
+  {
+   "id": "7d655b52101440af",
+   "title": "Catholic church in Keralam raises alarm over reportedly shrinking population share; fears loss of social, political representation",
+   "link": "https://www.thehindu.com/news/national/kerala/catholic-church-in-keralam-raises-alarm-over-reportedly-shrinking-population-share-fears-loss-of-social-political-representation/article71807150.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T09:02:02Z",
+   "summary": "Catholic Church in Kerala warns of shrinking Christian population and potential loss of social and political representation amid declining births and migration. Amid growing concerns over demographic challenges facing the Christian community across the country, the Catholic Church leadership in Keralam has sounded a fresh alarm over its reportedly shrinking population, warning that declining birth rates, outward migration, and delayed marriages could undermine the community’s long-term social and political representation in the State."
+  },
+  {
+   "id": "5f4f89b8bc68d161",
+   "title": "\"If Congress Doesn't Get Votes, What Can We Do\": Ravi Shankar Prasad To NDTV",
+   "link": "https://www.ndtv.com/india-news/if-congress-doesnt-get-votes-what-can-we-do-ravi-shankar-prasad-to-ndtv-12453871#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T09:01:43Z",
+   "summary": "Speaking at NDTV India's Badalta Bihar Summit, Ravi Shankar Prasad questioned why the Congress leader is doing the unimaginable, like sitting on a protest inside the Supreme Court."
+  },
+  {
+   "id": "346658d1edc159ea",
+   "title": "Delhi records highest road fatalities among Indian cities, 1,617 killed in 2025: MoRTH",
+   "link": "https://www.hindustantimes.com/india-news/delhi-records-highest-road-fatalities-among-indian-cities-1-617-killed-in-2025-morth-101797066095058.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T09:01:34Z",
+   "summary": "The increase comes amid a broader rise in urban road fatalities, with deaths across India’s million-plus cities climbing 3.6% to 17,811 in 2025 | India News Share via Copy link Delhi recorded 1,617 road fatalities in 2025 to remain the worst-affected Indian city, also marking a 4.3% increase over the 1,551 deaths reported in 2024, according to road accident data released by ministry of road transport and highways (MoRTH) on Friday night. The national capital also recorded the highest number of pedestrian deaths among these cities, with 649 fatalities in 2025, up from 584 in the previous year."
+  },
+  {
+   "id": "5c965c4a12f343de",
+   "title": "BlackRock, Pictet See European Stocks Trailing in AI Revival",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/blackrock-pictet-see-european-stocks-trailing-in-ai-revival",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-12T09:00:00Z",
+   "summary": ""
+  },
+  {
+   "id": "da631212fce7db7c",
+   "title": "Elon Musk \"Resolves\" Son's Custody Battle With Ex Ashley St Clair",
+   "link": "https://www.ndtv.com/world-news/elon-musk-and-ashley-st-clair-s-custody-battle-resolved-what-we-know-12453598#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T08:57:55Z",
+   "summary": "Elon Musk claimed in January this year that he intended to obtain full custody of Romulus, his son with conservative influencer Ashley St Clair. In a post, the SpaceX boss claimed that St Clair could make their kid go through a gender transition. “I will be filing for full custody today, given her statements implying she might transition a one-year-old boy,” he wrote. Musk's post came soon after Ashley St Clair had apologised to the transgender community over her past remarks."
+  },
+  {
+   "id": "96d3ea19ebacf8d0",
+   "title": "80% drop in child marriage cases in Assam between 2022 to 2025, says CM Sarma",
+   "link": "https://www.hindustantimes.com/india-news/80-drop-in-child-marriage-cases-in-assam-between-2022-to-2025-says-cm-sarma-101797062548224.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T08:54:29Z",
+   "summary": "Sarma cited the figures from a report by Centre for Legal Action and Behaviour Change for Children. | India News Share via Copy link Child marriages among girls below 18 years fell by 84% in Assam between April 2022 and March 2025, while marriages involving boys below 21 declined by 91%, chief minister Himanta Biswa Sarma said on Friday. He said that more than 6,000 people have been arrested in the state government's crackdown on the practice since 2021. The statistics were first shared by Guwahati-based organisation India Child Protection."
+  },
+  {
+   "id": "ba7f6abb1d1f989b",
+   "title": "\"Remove Parties Working With BJP\": VIP Chief Mukesh Sahani's Message To Rahul Gandhi",
+   "link": "https://www.ndtv.com/india-news/ndtv-indias-badalta-bihar-summit-remove-parties-working-with-bjp-vikassheel-insaan-party-vip-chief-mukesh-sahanis-message-to-rahul-gandhi-12453805#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T08:47:39Z",
+   "summary": "Mukesh Sahani's remarks come after three Rashtriya Janata Dal (RJD) MPs voted in favour of the delimitation-linked women's reservation bill, raising questions about unity within the opposition alliance."
+  },
+  {
+   "id": "82becc0feda808dd",
+   "title": "BJP's Manoj Tiwari supports Bharat Ratna for RJD chief Lalu Yadav, cites NDA's ‘big heart’",
+   "link": "https://www.hindustantimes.com/india-news/bjps-manoj-tiwari-supports-bharat-ratna-for-rjd-chief-lalu-yadav-cites-ndas-big-heart-101797060385168.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T08:47:31Z",
+   "summary": "The RJD delegation met Bihar Governor Syed Ata Hasnain on December 9, seeking recognition for Lalu Yadav's contributions to social justice and empowerment. | India News Share via Copy link Bharatiya Janata Party (BJP) MP Manoj Tiwari on Saturday welcomed the demand to confer the Bharat Ratna on Rashtriya Janata Dal (RJD) supremo and former Bihar Chief Minister Lalu Prasad Yadav, stating that he would be happy if the veteran leader were honoured with the country's highest civilian award."
+  },
+  {
+   "id": "f97f79c454000fb7",
+   "title": "Catholic priest booked over alleged sexual assault of former student on marriage promise",
+   "link": "https://www.hindustantimes.com/india-news/catholic-priest-booked-over-alleged-sexual-assault-of-former-student-on-marriage-promise-101797061125795.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T08:47:20Z",
+   "summary": "Fr Ajo Pezhumkattil was serving as the deputy administrator of a private college in Idukki district, according to police. | India News Share via Copy link Police have registered a case against a Catholic priest for allegedly sexually assaulting a former student of a private college on the promise of marriage, officials said on Saturday. Police said that the woman alleged that the priest took her to a resort at Ulupooni near Vagamon on several occasions between 2025 and 2026 and sexually assaulted her."
+  },
+  {
+   "id": "6789569cc9ba22e1",
+   "title": "Abhishek Banerjee’s Car Attacked In Kolkata's Joka, Protesters Hurl Eggs, Sticks And Stones",
+   "link": "https://www.news18.com/india/abhishek-banerjees-car-surrounded-by-protesters-in-joka-eggs-hurled-at-vehicle-ws-l-10463803.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T08:45:24Z",
+   "summary": "Abhishek Banerjee was travelling to the SP’s office in connection with the Sebaashray health camp case. Quick Answers Trinamool Congress MP Abhishek Banerjee’s car was surrounded by protesters in Joka on Saturday as he was on his way to the Diamond Harbour Superintendent of Police’s office. Eggs were also hurled at his vehicle during the protest. Locals alleged that a car in Abhishek Banerjee’s convoy hit a woman during the incident. She has been admitted to a hospital, they said."
+  },
+  {
+   "id": "9dcb845dce23575d",
+   "title": "Tiger On The Run, Park Closed, Tamil Nadu Zoo Suffers Rs 35 Lakh Loss",
+   "link": "https://www.ndtv.com/india-news/tiger-on-the-run-park-closed-tamil-nadu-vandalur-zoo-suffers-rs-35-lakh-loss-12453319#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T08:42:08Z",
+   "summary": "The attention of the zoo authorities and forest department has been focused on capturing the tiger which was shot with a tranquiliser dart on Friday morning."
+  },
+  {
+   "id": "7f7db835330c85e0",
+   "title": "'Had Khan Abdul Ghaffar Khan In Mind': Congress Leader Issues Fresh Apology Over Jinnah Remark",
+   "link": "https://www.news18.com/india/had-khan-abdul-ghaffar-khan-in-mind-congress-leader-issues-fresh-apology-over-jinnah-remark-ws-l-10463934.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T08:30:11Z",
+   "summary": "In a video message, Congress leader Rajendra Pal Gautam described it as a slip of the tongue and apologised again. Quick Answers Congress leader Rajendra Pal Gautam issued a fresh apology over his “Jinnah ji ko naman\" remark, saying he had intended to refer to Khan Abdul Ghaffar Khan but “something else came out of my mouth inadvertently\". The controversy erupted when Rajendra Pal Gautam, the Congress general secretary in charge of Uttar Pradesh, began his speech at a party rally in Mathura by paying tribute to several prominent figures, including Muhammad Ali Jinnah."
+  },
+  {
+   "id": "84e651678b40d278",
+   "title": "India sees 506 road deaths every day in 2025, highest annual toll on record: MoRTH",
+   "link": "https://www.hindustantimes.com/india-news/india-sees-506-road-deaths-every-day-in-2025-highest-annual-toll-on-record-morth-101797063993980.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T08:26:33Z",
+   "summary": "Uttar Pradesh recorded the highest number of road deaths among states, at 27,205, up 12.8% from 24,118 in 2024 | India News Share via Copy link India recorded 1,84,769 road fatalities in 2025, the highest annual toll on record, marking a 4.3% increase over the previous year, according to the latest annual report by the ministry of road transport and highways (MoRTH) released on Friday night."
+  },
+  {
+   "id": "583986db751aaedf",
+   "title": "India, EU To Sign ‘Mother Of All Deals’ Next Week, Confirms EU Chief Ahead Of PM Modi’s Brussels Visit",
+   "link": "https://www.news18.com/world/india-eu-to-sign-mother-of-all-deals-next-week-says-eu-chief-ahead-of-pm-modis-brussels-visit-ws-l-10463891.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T08:13:44Z",
+   "summary": "European Commission President Ursula von der Leyen confirmed that the India-European Union Free Trade Agreement will be signed next week during PM Modi's visit to Brussels"
+  },
+  {
+   "id": "de7a2dcdbd4ebd67",
+   "title": "Rohini Acharya slams Misha Bharti over RJD cross-voting row, recalls ‘confrontation’ on call",
+   "link": "https://www.hindustantimes.com/india-news/rohini-acharya-slams-misha-bharti-over-cross-voting-row-recalls-confrontation-on-call-rjd-delimitation-bill-parliament-lalu-yadav-101797061864506.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T08:13:05Z",
+   "summary": "Misha Bharti had initially denied voting for the bills. However, Lok Sabha records later confirmed that the Pataliputra MP had supported them. | India News Share via Copy link Rashtriya Janata Dal ( RJD ) leader Rohini Acharya on Saturday accused her sister and party MP Misha Bharti of putting on a \"drama\" for three days to cover up her decision to vote in favour of the government on the delimitation-linked bills in Parliament. Three RJD MPs, including Misha Bharti, daughter of party chief Lalu Prasad , voted in favour of the bills in the Lok Sabha ."
+  },
+  {
+   "id": "9cb9080d79812df9",
+   "title": "Powerful explosion rips through industrial area in Serbia",
+   "link": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-12T08:10:27Z",
+   "summary": ""
+  },
+  {
+   "id": "4c78b991c6a4d737",
+   "title": "HPV Infection and Cardiovascular Risk: A Possible Link in Women",
+   "link": "https://www.emjreviews.com/cardiology/news/hpv-infection-and-cardiovascular-risk-a-possible-link-in-women/",
+   "source": "EMJ",
+   "category": "Top Stories",
+   "published": "2026-12-12T08:05:40Z",
+   "summary": "HPV infection and cardiovascular risk may be linked in women, a new review finds. Read more on what the evidence shows. HPV is the most common sexually transmitted infection worldwide, and it is best known for causing cancers of the anogenital area. Some researchers have suggested it may also be a nontraditional risk factor for heart disease . To test that idea, a team searched five major medical databases for studies that compared heart and blood vessel outcomes in women with and without HPV. Only four reports qualified."
+  },
+  {
+   "id": "71eea2a9c88de3c5",
+   "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "link": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump",
+   "source": "Al Jazeera",
+   "category": "Top Stories",
+   "published": "2026-12-12T07:55:41Z",
+   "summary": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate. Lawmakers voted 82-14 to approve the bill after an hours-long delay brought on by Republican Senator Rick Scott of Florida, who unsuccessfully sought to attach legislation that would make daylight saving time permanent. The bill, which passed the House of Representatives earlier this week , now heads to President Donald Trump for his signature. The bill would also give Trump control over the US Copyright Office, a boon to AI companies seeking more permissive intellectual-property policies."
+  },
+  {
+   "id": "d558123e70630bd6",
+   "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-12T07:54:00Z",
+   "summary": ""
+  },
+  {
+   "id": "922dfbeb01b37dc3",
+   "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-12T07:42:08Z",
+   "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety. Musician Gotye has sued Doechii for copyright infringement, claiming he has not \"received a single dollar\" from the rapper whose hit Anxiety samples his song Somebody That I Used To Know. The lawsuit filed on Friday in Los Angeles is seeking at least $10m, claiming that Anxiety, which relies heavily on Gotye's 2012 hit, has made millions of dollars. Doechii thanked Gotye at the Grammys for allowing her to sample Somebody That I Used To Know."
+  },
+  {
+   "id": "647687d407f08951",
+   "title": "China Arrests 26 People in Chemical Trade Crackdown, Xinhua Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-arrests-26-people-in-chemical-trade-crackdown-xinhua-says?srnd=phx-india",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-12T07:40:00Z",
+   "summary": ""
+  },
+  {
+   "id": "e8e0c96d4ee7a7d3",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-12T07:37:42Z",
+   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised. Low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed, it said. Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\"."
   },
   {
    "id": "57bb7bd35b4dfe04",
@@ -620,69 +881,6 @@
    "summary": "Remarks by NCP(SP) MP Supriya Sule have sparked speculation that Sharad Pawar may explore a non-Congress, non-BJP regional political front to retain national relevance In a video recorded at yesterday’s meeting, which has gone viral on social networking websites (the authenticity of the same video can’t be individually established by News18), Supriya Sule is heard referring to the Congress on one side and the BJP on the other, while pointing to a group of parties positioned between the two political poles ."
   },
   {
-   "id": "e7bca423ffe369bf",
-   "title": "Abhishek Banerjee's Convoy Attacked, Trinamool Congress Blames BJP",
-   "link": "https://www.ndtv.com/india-news/abhishek-banerjees-convoy-attacked-trinamool-congress-blames-bjp-12453498#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-12T07:28:32Z",
-   "summary": "According to Abhishek Banerjee, the alleged attack took place in Kolkata's Joka area while he was travelling to the Superintendent of Police's office in Diamond Harbour."
-  },
-  {
-   "id": "9c454a936e463cf6",
-   "title": "India and Canada share dream and way forward: Modi in Toronto",
-   "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T07:24:47Z",
-   "summary": "Mr. Modi’s public appearance was preceded by criticism in the Canadian media and by several observers who questioned the propriety of a public rally being addressed by a foreign PM"
-  },
-  {
-   "id": "72246b659d8424b3",
-   "title": "Two girls killed, 20 injured as school bus returning from picnic overturns in Chhattisgarh",
-   "link": "https://www.thehindu.com/news/national/chhattisgarh/several-injured-killed-as-school-bus-returning-from-picnic-overturns-in-chhattisgarh/article71807127.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T07:22:12Z",
-   "summary": "The incident occurred on the intervening night of December 11 and December 12 near Agarpani valley under Kukdur police station area, a police official said"
-  },
-  {
-   "id": "effc68d14c5c6509",
-   "title": "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents, including PM Modi’s",
-   "link": "https://www.thehindu.com/news/national/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents-including-pm-modis/article71803437.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T07:20:35Z",
-   "summary": "Nigerian authorities confirm a 2025 cyberattack exposing world leaders’ passports and high-profile biodata across six countries. The British government said it has launched an investigation into a large-scale data breach of six countries that exposed passport documents of world leaders and high-profile personalities. (Image used for representational purpose only) | Photo Credit: Getty Images/iStockphoto The Nigerian government late Thursday (December 10, 2026) confirmed a large-scale data breach of its migration database after a report reportedly exposed high-profile passports across six countries. The West African nation said the “cyberattack” occurred in 2025 while it was updating and maintaining its immigration system."
-  },
-  {
-   "id": "232ece00774c1b71",
-   "title": "Four Bengaluru dental college students killed, one injured, as car collides with KSRTC bus near in Tumkuru",
-   "link": "https://www.thehindu.com/news/national/karnataka/four-bengaluru-dental-college-students-killed-one-injured-as-car-collides-with-ksrtc-bus-near-in-tumkuru/article71806985.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T07:19:27Z",
-   "summary": "Four Bengaluru dental college students die and one injured in a car–bus collision near Tumkuru while en route to a friend's family function. The accident occurred near Siddapura Gate when the driver reportedly lost control of the car. The vehicle first rammed into the road divider before colliding head-on with an oncoming KSRTC bus. | Photo Credit: Special arrangement Four students of a Bengaluru-based dental college were killed and another sustained serious injuries after the car in which they were travelling collided with a KSRTC bus near Siddapura Gate in the outskirts of Tumkuru in the early hours of Saturday…"
-  },
-  {
-   "id": "13bd870e37b51b84",
-   "title": "Wayanad Literature Festival: Instagram restricts post on sessions featuring Priyanka Gandhi, John Brittas and Sourav Das, say organisers",
-   "link": "https://www.thehindu.com/news/national/kerala/wayanad-literature-festival-instagram-post-priyanka-gandhi-cjp-saurav-das-john-brittas-restricted/article71807042.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T07:17:31Z",
-   "summary": "Wayanad Literature Festival organizers say Instagram removed a post announcing sessions with notable speakers; festival to proceed December 19-23 in Mananthavady. The festival, said to be the largest rurally held literature festival in India, is slated to be held from December 19 to 23 at Mananthavady in Wayanad. #WayanadLiteratureFestival Director Vinod K. Jose says Instagram's restriction of a festival-related post in India will be legally challenged. Video: Special Arrangement https://t.co/7Y1UPatn2N The festival hosts nearly 300 speakers biennially from all walks of life, they said, adding that it will go ahead as per schedule. Ms."
-  },
-  {
-   "id": "a0d6e732c01155b7",
-   "title": "Haryana steps up surveillance after three deaths among people returning from Telangana",
-   "link": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T07:15:23Z",
-   "summary": "There is no confirmation yet that the deaths were caused by Nipah; Health Ministry has stepped up surveillance and contact tracing after Nipah infections have been reported in three States this year—West Bengal, Kerala, and Telangana"
-  },
-  {
    "id": "19a78b3b02a7301a",
    "title": "Bihar Alliance Crisis: Sonia Gandhi Calls Lalu Prasad Yadav, Surjewala Heads To Patna | News18",
    "link": "https://www.news18.com/videos/breaking-news/bihar-alliance-crisis-sonia-gandhi-calls-lalu-prasad-yadav-surjewala-heads-to-patna-news18-10463851.html",
@@ -690,33 +888,6 @@
    "category": "News18",
    "published": "2026-12-12T07:13:23Z",
    "summary": "Is the Congress–RJD alliance in Bihar heading for a split? Political tensions between the two INDIA bloc partners are mounting, with the Congress leadership preparing to reassess its long-standing partnership with Lalu Prasad Yadav’s party.Congress leader Sonia Gandhi has spoken with Lalu Prasad Yadav amid the uncertainty, even as senior Congress leader Randeep Singh Surjewala arrives in Patna to assess the political situation and gather feedback from state leaders. The move comes after three of the RJD’s four Lok Sabha MPs, including Misa Bharti, voted in favour of the delimitation-linked legislation, triggering discontent within the Congress."
-  },
-  {
-   "id": "5ea9c25ddc10c7e1",
-   "title": "2 Indian Ship Recycling Facilities Added To European List In 'Historic' Moment",
-   "link": "https://www.ndtv.com/world-news/2-indian-ship-recycling-facilities-added-to-european-list-in-historic-moment-12453400#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-12T07:12:14Z",
-   "summary": "The Commission said it had conducted an independent and comprehensive assessment of both facilities with the support of an external company. A historic moment for India's maritime sector under the visionary leadership of Hon'ble PM Shri @narendramodi ji! After years of sustained efforts, two Indian ship recycling facilities at Alang-Sosiya, Gujarat — YSI Recyclers LLP and Shree Ram Vessel Scrap Pvt. Ltd. — have received the backing of EU Member States for inclusion in the European List of Approved Ship Recycling Facilities. This is a landmark recognition of India's growing capabilities and commitment to global standards."
-  },
-  {
-   "id": "9cb9080d79812df9",
-   "title": "Powerful explosion rips through industrial area in Serbia",
-   "link": "https://www.reuters.com/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-12T07:09:54Z",
-   "summary": ""
-  },
-  {
-   "id": "6789569cc9ba22e1",
-   "title": "Abhishek Banerjee’s Car Attacked In Kolkata's Joka, Protesters Hurl Eggs, Sticks And Stones",
-   "link": "https://www.news18.com/india/abhishek-banerjees-car-surrounded-by-protesters-in-joka-eggs-hurled-at-vehicle-ws-l-10463803.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-12T07:05:40Z",
-   "summary": "Abhishek Banerjee was travelling to the SP’s office in connection with the Sebaashray health camp case. Quick Answers Trinamool Congress MP Abhishek Banerjee’s car was surrounded by a group of protesters in Joka on Saturday while he was on his way to the Diamond Harbour Superintendent of Police’s office. Eggs were hurled at his vehicle during the protest. The protesters alleged that a car in Abhishek Banerjee’s convoy had hit them, prompting them to gather around his vehicle and stage a demonstration."
   },
   {
    "id": "94f580e88ffd05d8",
@@ -728,196 +899,28 @@
    "summary": "Union Home Minister Amit Shah reached out to Nationalist Congress Party (NCP) founder Sharad Pawar on his birthday, extending his greetings and enquiring about the veteran leader’s health. The phone call comes as Pawar marks his birthday amid continued attention on his health following a recent hospitalisation.The birthday outreach adds to the greetings extended to the veteran Maharashtra politician by leaders across the political spectrum. Prime Minister Narendra Modi and several other political leaders have also wished Pawar a long and healthy life. -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
   },
   {
-   "id": "e3b370150bf5d578",
-   "title": "Will BJP, RJD Join Hands? Rituraj Sinha Replies With Bihar Assembly Numbers",
-   "link": "https://www.ndtv.com/india-news/will-bjp-rjd-join-hands-delimitation-rituraj-sinha-replies-with-bihar-assembly-numbers-ndtv-india-badalta-bihar-summit-12453521#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-12T07:03:35Z",
-   "summary": "Speaking on thedelimitation, the BJP leader said the entire process will be done with the established guidelines and nothing will be done that could lead anyone to feel they have been treated unfairly."
-  },
-  {
-   "id": "780da2ad80cc9727",
-   "title": "Bricks, sticks and eggs hurled at Abhishek Banerjee’s convoy in Bengal; TMC alleges ‘life threatening' attack",
-   "link": "https://www.hindustantimes.com/india-news/abhishek-banerjee-s-convoy-hurled-with-eggs-bricks-tmc-alleges-life-threatening-attack-101797058821973.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T07:03:15Z",
-   "summary": "Abhishek was on way to Diamond Harbour SP's office for questioning in connection with the alleged irregularities in medical camps under his 'Sebashray' scheme. | India News Share via Copy link Trinamool Congress MP Abhishek Banerjee's convoy was allegedly attacked with bricks, sticks and eggs in Kolkata's Joka area on Saturday as the Mamata Banerjee-led party alleged a ‘life threatening' attack . Abhishek was en route the Diamond Harbour SP's office, less than a kilometre from the spot, to face questioning in connection with alleged irregularities in medical camps organised under his 'Sebashray' initiative."
-  },
-  {
-   "id": "bacf90361823ba33",
-   "title": "Sule urges party leaders to question Cong, BJP both",
-   "link": "https://m.rediff.com/news/commentary/2026/dec/12/sule-urges-party-leaders-to-question-cong-bjp-both/c746ae5dad753b14e348cf6e5d052871",
-   "source": "Rediff.com",
+   "id": "c07f7758fabd8d3c",
+   "title": "Huge blasts at Serbian explosives factory force evacuation of residents",
+   "link": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+   "source": "Al Jazeera",
    "category": "Top Stories",
-   "published": "2026-12-12T06:57:29Z",
-   "summary": "A video of Nationalist Congress Party-Sharadchandra Pawar MP Supriya Sule has gone viral on social media, in which she is purportedly heard urging party leaders and workers to A 19-year-old man, armed and wearing ballistic armor with a swastika, carried out a targeted attack on a Milwaukee mosque, killing one person and injuring another. The assailant, who had planned the attack for months due to race-based... Prime Minister Narendra Modi addressed the Indian diaspora in Toronto, praising their significant contributions to Canada's growth across various sectors. He highlighted their determination to achieve dreams and linked it to India's own..."
+   "published": "2026-12-12T06:55:52Z",
+   "summary": "Serbian Interior Ministry official confirms deaths, including a fire fighter; says about 700 injured. The blast struck at about 3:30am (02:30 GMT) on Saturday at the Prva Iskra-Namenska Proizvodnja plant, roughly 20km (12 miles) southwest of Belgrade in the suburb of Baric, and was followed by several smaller explosions. Luka Causic, head of the Ministry of Interior’s department for emergency situations, did not give a death toll. “I can confirm that there are fatalities. A member of the firefighting unit died a hero. So far, about 700 people have been injured,” he said."
   },
   {
-   "id": "2011f60243905434",
-   "title": "Badalta Bihar Summit | \"Bihar Never Chose Samrat Choudhary\": RJD's Rohini Acharya Jabs Chief Minister",
-   "link": "https://www.ndtv.com/india-news/badalta-bihar-summit-bihar-never-chose-samrat-choudhary-rjds-rohini-acharya-jabs-chief-minister-12453434#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-12T06:57:20Z",
-   "summary": "Speaking to NDTV at the Badalta Bihar Summit, Acharya questioned which Chief Minister quits the chair on his own and goes to Rajya Sabha. \"Have you ever heard any Chief Minister say that joining the Rajya Sabha was their childhood dream? Think about it,\" she told NDTV. Asked about whether Samrat Chaudhury can be a youth icon and role model for the state, Acharya had scoffed. \"Samrat Chaudhry has been put on the hot seat forcibly. The people of Bihar did not elect him the Chief Minister,\" she said. \"The mandate was given to Nitish uncle."
-  },
-  {
-   "id": "ec01b1527c6c1042",
-   "title": "Massive Explosion In Serbia's Belgrade, Residents Told To Evacuate",
-   "link": "https://www.ndtv.com/world-news/massive-explosion-in-serbias-belgrade-residents-told-to-evacuate-12453480#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-12T06:50:12Z",
-   "summary": "There were no immediate reports of casualties from the explosion in Baric, a southwestern suburb of Serbia's capital. Municipal authorities urged Baric's residents to evacuate due to fears of secondary explosions, warning others to remain indoors, N1 TV reported. Firefighters, rescuers and police were seen rushing to the area, which appeared to have suffered extensive damage. Serbia's Interior Ministry, which is in charge of firefighters, could not immediately be reached for comment. (Except for the headline, this story has not been edited by NDTV staff and is published from a syndicated feed.)"
-  },
-  {
-   "id": "0baa344eecdaad0d",
-   "title": "Yogi Tables Women's Quota, Delimitation Bills In UP Assembly; SP Leads Opposition Protest | News18",
-   "link": "https://www.news18.com/videos/breaking-news/yogi-tables-women-s-quota-delimitation-bills-in-up-assembly-sp-leads-opposition-protest-news18-10463819.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-12T06:45:40Z",
-   "summary": "The Uttar Pradesh Legislative Assembly witnessed protests by Opposition lawmakers, led by the Samajwadi Party, as Chief Minister Yogi Adityanath’s government sought support for the Constitution (132nd Amendment) Bill, 2026, linked to women’s reservation and delimitation.The winter session opened on December 11 amid political tensions, with SP legislators raising objections to the proposed legislation. Chief Minister Yogi Adityanath appealed to members across party lines to support the constitutional amendment, arguing that concerns surrounding the proposal had been addressed. -newsn18oc_india CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
-  },
-  {
-   "id": "8da9911328446b05",
-   "title": "Amid Family Feud, Rohini Acharya Opens Up On Donating Kidney To Father Lalu Yadav",
-   "link": "https://www.ndtv.com/india-news/ndtv-bihar-samvaad-amid-family-feud-rjd-leader-rohini-acharya-opens-up-on-donating-kidney-to-father-lalu-yadav-rjd-chief-12453384#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-12T06:43:34Z",
-   "summary": "Speaking at the NDTV Bihar Samvaad, RJD leader Rohini Acharya described her father's declining health, the circumstances that led to the transplant and the support she received after donating her kidney."
-  },
-  {
-   "id": "f558a7724c618ef6",
-   "title": "Congress deputes Surjewala to Bihar as ties with RJD come under strain",
-   "link": "https://www.hindustantimes.com/india-news/congress-deputes-surjewala-to-bihar-as-ties-with-rjd-come-under-strain-101797057370697.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T06:40:37Z",
-   "summary": "Surjewala’s role, people aware of the details said, will not be limited to gathering feedback from party workers. | India News Share via Copy link The All India Congress Committee (AICC) has sent general secretary Randeep Singh Surjewala to Bihar for extensive consultations with party leaders and workers, amid speculation over the Congress's alliance with the Rashtriya Janata Dal (RJD). The development comes against the backdrop of three RJD MPs, including party chief Lalu Prasad’s daughter Misha Bharti’s support to the delimitation-linked bills in Parliament recently."
-  },
-  {
-   "id": "97ed89fa9a285373",
-   "title": "IMA questions AYUSH ministry's authority to chair joint meeting of medical regulators",
-   "link": "https://www.hindustantimes.com/india-news/ima-questions-ayush-ministry-s-authority-to-chair-joint-meeting-of-medical-regulators-101797057182180.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T06:33:01Z",
-   "summary": "Share via Copy link New Delhi, The Indian Medical Association has questioned the AYUSH ministry's authority to chair a joint meeting of medical regulators and sought withdrawal of the minutes of the meeting held in May. In a letter to the Minister of State for AYUSH dated December 11, the IMA said the three commissions - National Medical Commission , National Commission for Indian System of Medicine and National Commission for Homoeopathy - were autonomous statutory regulatory bodies and their deliberations should remain free from government interference."
-  },
-  {
-   "id": "ccc00ff94c79b344",
-   "title": "Six Sightings, No Capture: Forest Officials Gear Up To Dart Man-Eating Tiger Again In Tamil Nadu",
-   "link": "https://www.news18.com/india/six-sightings-no-capture-forest-officials-gear-up-to-dart-man-eating-tiger-again-in-tamil-nadu-ws-lrt-10463744.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-12T06:30:55Z",
-   "summary": "The Forest Department can administer another tranquillising dose to the elusive tiger at any time, officials said on Saturday Chief Conservator of Forests, Rajkumar, said the tiger had been spotted six times on live cameras between 10:15 PM on Friday and 5:15 AM on Saturday, after it was tranquilised on Friday morning. However, the team did not get an opportunity to administer another dart. He said the tiger was moving in a zig-zag manner and disappearing into dense bushes, making it difficult for the team to get a clear shot despite being prepared for the operation."
-  },
-  {
-   "id": "297017fd85e67a77",
-   "title": "India-EU FTA to be signed next week, confirms Ursula von der Leyen ahead of Modi’s Brussels visit",
-   "link": "https://www.hindustantimes.com/india-news/india-eu-free-trade-pact-to-be-signed-next-week-during-pm-modi-visit-to-brussels-european-commission-president-ursula-von-der-leyen-101797054324441.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T06:20:14Z",
-   "summary": "PM Modi will travel to Brussels on December 16. The visit will be the final leg of his four-nation tour, scheduled from December 10 to December 17."
-  },
-  {
-   "id": "f815b50121ec885c",
-   "title": "Amit Shah to lay foundation stone for revival of two sugar mills during two-day Bihar visit",
-   "link": "https://www.hindustantimes.com/india-news/amit-shah-to-lay-foundation-stone-of-two-sugar-mills-in-bihar-during-two-day-visit-to-state-101797052874185.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T06:10:59Z",
-   "summary": "The two sugar mills have reportedly been defunct for nearly three decades now and would now be run by the cooperative department after revival. | India News Share via Copy link Union home minister Amit Shah , who arrived in Patna on Friday evening for a two-day visit to Bihar, will lay the foundation stone for two sugar mills being revived at Raiyam and Sakri on Saturday, officials said."
-  },
-  {
-   "id": "e8b5b48c62570301",
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-12T06:02:14Z",
-   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals. Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump. Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal."
-  },
-  {
-   "id": "7584e944c20662f0",
-   "title": "Girl, 10, dead, father missing as car plunges into crocodile-infested river in UP",
-   "link": "https://www.hindustantimes.com/india-news/father-daughter-missing-as-car-plunges-into-crocodile-infested-river-in-up-101797054608063.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T06:00:35Z",
-   "summary": "The father-daughter duo were returning from a family function when the car plunged into the river just 3 kilometers away from their home. | India News Share via Copy link A 10-year-old girl died, while her father is still missing after their car plunged nearly 30 feet into the Jauraha river from a bridge in Lakhimpur Kheri district of Uttar Pradesh on Saturday morning. The incident came to light at around 8 am when passers-by spotted a Hyundai Creta in the river near Sidhauna village under the Singahi police station area, about 80 km from the district headquarters."
-  },
-  {
-   "id": "00b2a2d098b341c5",
-   "title": "'He just kept calling himself Roger Federer': Nathan Lyon on Virat Kohli's Adelaide masterclass",
-   "link": "https://timesofindia.indiatimes.com/sports/cricket/news/he-just-kept-calling-himself-roger-federer-nathan-lyon-on-virat-kohlis-adelaide-masterclass/articleshow/136673291.cms",
-   "source": "The Times of India",
+   "id": "a9ca9b59aa635d1d",
+   "title": "GTA 6 steals the show with eight wins at The Game Awards 2026",
+   "link": "https://indiantelevision.com/iworld/gta-6-steals-the-show-with-eight-wins-at-the-game-awards-2026/",
+   "source": "Indian Television Dot Com",
    "category": "Top Stories",
-   "published": "2026-12-12T05:56:00Z",
-   "summary": "Australia's experienced off-spinner Australian spin great Nathan Lyon has recalled his memorable battles with Virat Kohli and revealed how the former India captain once compared himself to tennis legend Roger Federer while facing him during the 2014 Adelaide Test."
-  },
-  {
-   "id": "9c9dfd04ab10db76",
-   "title": "'Avengers: Doomsday' advance booking: Robert Downey Jr starrer crosses Rs 175 crore mark; eyes 'Dhurandha",
-   "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-advance-booking-robert-downey-jr-starrer-crosses-rs-175-crore-mark-eyes-dhurandhar-opening-day-record/articleshow/136673560.cms",
-   "source": "The Times of India",
-   "category": "Top Stories",
-   "published": "2026-12-12T05:52:00Z",
-   "summary": "Doomsday' is continuing its impressive advance-booking run in India, with the Robert Downey Jr starrer crossing the Rs 175 crore mark in gross ticket sales and showing no signs of slowing down."
-  },
-  {
-   "id": "6da1192b5088538c",
-   "title": "For angry Gen Z, only one thing seems certain: more trouble ahead",
-   "link": "https://www.reuters.com/world/americas/angry-gen-z-only-one-thing-seems-certain-more-trouble-ahead-2026-12-12/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-12T05:44:55Z",
-   "summary": ""
-  },
-  {
-   "id": "66ee550cc081cd0a",
-   "title": "US Senate passes funding bill that also gives Trump control over Copyright Office",
-   "link": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-12T05:40:44Z",
-   "summary": ""
-  },
-  {
-   "id": "c5bd2e7eaff5939d",
-   "title": "Harry and Meghan among millions whose passport data may have been breached",
-   "link": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-12T05:40:27Z",
-   "summary": ""
-  },
-  {
-   "id": "b379d88c9d88af16",
-   "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
-   "link": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-12T05:31:26Z",
-   "summary": ""
-  },
-  {
-   "id": "8733e4142806144f",
-   "title": "Quote of the Day by Stephen Hawking: 'God not only plays dice, but sometimes throws them where they canno",
-   "link": "https://timesofindia.indiatimes.com/science/quote-of-the-day-by-stephen-hawking-god-not-only-plays-dice-but-sometimes-throws-them-where-they-cannot-be-seen/articleshow/136673014.cms",
-   "source": "The Times of India",
-   "category": "Top Stories",
-   "published": "2026-12-12T05:16:00Z",
-   "summary": "\"God not only plays dice. He also sometimes throws the dice where they cannot be seen.\" The statement offers a fascinating perspective on the limits of human knowledge and the unpredictable nature of the universe."
+   "published": "2026-12-12T06:17:45Z",
+   "summary": "Rockstar Games' blockbuster bags Game of the Year, takes its overall trophy tally to 10 and sets a new record LOS ANGELES: Grand Theft Auto VI has hit the jackpot. Rockstar Games’ blockbuster swept The Game Awards 2026, collecting eight trophies, including Game of the Year, and becoming the most decorated title in the ceremony’s history with 10 wins. At the ceremony held in Los Angeles on 10 December, GTA 6 converted eight of its nine nominations into wins, missing out only on Best Art Direction, which went to The Legend of Zelda: Ocarina of Time."
   }
  ],
  "skipped_sources": [
-  "Business Standard Latest (ParseError: undefined entity: line 1606, column 112)"
+  "Moneycontrol Business (ParseError: mismatched tag: line 18, column 5)",
+  "Moneycontrol Economy (ParseError: mismatched tag: line 18, column 5)",
+  "Moneycontrol Latest (ParseError: mismatched tag: line 18, column 5)",
+  "Business Standard Latest (ParseError: undefined entity: line 1810, column 112)"
  ]
 }

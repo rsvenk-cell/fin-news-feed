@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T01:39:30Z",
+ "generated": "2026-12-12T03:31:49Z",
  "daily": [
   {
    "id": "da97217e3c50c1fa",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T01:39:30Z",
+   "published": "2026-12-12T03:31:49Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T01:39:30Z",
+   "published": "2026-12-12T03:31:49Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T01:39:30Z",
+   "published": "2026-12-12T03:31:49Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,44 +34,98 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7181-of-2026-filed-by-abhishek-kumar-shaw_106225.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-12T01:39:30Z",
+   "published": "2026-12-12T03:31:49Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "2cdf41edb1cf07a3",
-   "title": "Pros and cons of investing in Afcons Infrastructure",
-   "link": "https://www.livemint.com/market/stock-market-news/pros-and-cons-of-investing-in-afcons-infrastructure-11796986985739.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-12T01:31:00Z",
-   "summary": "Should investors consider the stock of Afcons Infra? Shares of infrastructure engineering and construction company Afcons Infrastructure Ltd have been in the news recently. After a sharp jump at the start of the month, Afcons Infra gave up its gains rather quickly. Investors in this stock have not had anything to celebrate over the last two years. The stock is down over 60% from its January 2025 peak. In this editorial, we will discuss the pros and cons of investing in the stock of Afcons Infra."
+   "id": "d591e4d69f328ebe",
+   "title": "₹75 lakh retirement corpus: How to split your money across SCSS, MIS and bank FDs for regular income: Experts explain",
+   "link": "https://www.livemint.com/money/personal-finance/rs-75-lakh-retirement-corpus-how-to-split-your-money-across-scss-mis-and-bank-fds-for-regular-income-experts-explain-11797043961881.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-12T03:28:23Z",
+   "summary": "A ₹75 lakh retirement corpus can generate regular income through SCSS, Post Office MIS and senior citizen fixed deposits. Financial experts explain how retirees can distribute their savings, balance liquidity and capital safety, and assess the risks of adding mutual funds."
   },
   {
-   "id": "cb1fcd8903fccdd6",
-   "title": "Landlord earns Rs 1.09 crore from land sale but pays no tax under Section 54F; Income Tax Dept imposes Rs 53.83 lakh penalty, ITAT Agra overturns it",
-   "link": "https://m.economictimes.com/wealth/legal/will/landlord-earns-rs-1-09-crore-from-land-sale-but-pays-no-tax-under-section-54f-income-tax-dept-imposes-rs-53-83-lakh-penalty-itat-agra-overturns-it/articleshow/136656166.cms",
+   "id": "868982dc3fead010",
+   "title": "Indirect Transfer of Indian Assets: When an Offshore Share Sale Is Taxable in India",
+   "link": "https://www.caclubindia.com/articles/indirect-transfer-of-indian-assets-when-an-offshore-share-sale-is-taxable-in-india-56708.asp",
+   "source": "CAclubindia",
+   "category": "Accounting",
+   "published": "2026-12-12T03:25:00Z",
+   "summary": ""
+  },
+  {
+   "id": "b00171bbe6dba1e2",
+   "title": "Can a GSTR-2A Mismatch Alone Justify Denial of Input Tax Credit?",
+   "link": "https://www.caclubindia.com/articles/can-a-gstr-2a-mismatch-alone-justify-denial-of-input-tax-credit-56873.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T03:21:00Z",
+   "summary": ""
+  },
+  {
+   "id": "8a7ae225b4cba735",
+   "title": "FY 2025-26 GSTR-9 & GSTR-9C: 10 Essential Rules & Disclosures to Prevent GST Notices",
+   "link": "https://www.caclubindia.com/articles/fy-2025-26-gstr-9-gstr-9c-10-essential-rules-disclosures-to-prevent-gst-notices-56884.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-12T03:21:00Z",
+   "summary": ""
+  },
+  {
+   "id": "fe4866f6baa4b9a3",
+   "title": "8th Pay Commission: Why it was set up, which employees it covers and timeline of salary revisions since 1st CPC in 1947",
+   "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-it-was-set-up-which-employees-it-covers-and-timeline-of-salary-revisions-since-1st-cpc-in-1947-11797041000390.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-12T02:59:45Z",
+   "summary": "The 8th Pay Commission is expected to revise salaries, allowances and pensions of central government employees from January 2026. Here's what the ICRA report reveals about its role, employees covered, key considerations and the history of pay revisions since Independence."
+  },
+  {
+   "id": "1a90582847824da0",
+   "title": "India, Canada target $70 billion bilateral trade by 2030, says PM Modi",
+   "link": "https://www.business-standard.com/economy/news/india-canada-target-70-billion-bilateral-trade-by-2030-says-pm-modi-126121200092_1.html",
+   "source": "ANI",
+   "category": "Economy",
+   "published": "2026-12-12T02:46:18Z",
+   "summary": "PM Modi noted that the two countries were finalising a Comprehensive Economic Partnership Agreement (CEPA), just a year after he and Canadian Prime Minister Mark Carney agreed to pursue the pact."
+  },
+  {
+   "id": "094cd85dd140c549",
+   "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/70-billion-india-canada-trade-target-by-2030-says-pm-modi-during-toronto-address/articleshow/136671060.cms",
+   "source": "Economic Times Economy",
+   "category": "Business",
+   "published": "2026-12-12T02:41:49Z",
+   "summary": "Narendra Modi said India and Canada had set a 70-billion-dollar trade target for 2030 while pursuing a trade agreement. He said the proposed agreement would expand cooperation in energy, critical minerals, artificial intelligence, agriculture, investment, and employment. Canadian investment in India had risen from 500 million dollars to nearly five billion dollars over twelve years, Modi said."
+  },
+  {
+   "id": "6c58e54a540dbe7d",
+   "title": "Ancestral gold in Delhi locker: Why ITAT deleted ₹63.93 lakh tax addition despite missing purchase bills or invoices too",
+   "link": "https://www.livemint.com/money/personal-finance/ancestral-gold-in-delhi-locker-why-itat-deleted-63-93-lakh-tax-addition-despite-missing-purchase-bills-or-invoices-too-11797040712593.html",
+   "source": "Mint Money",
+   "category": "Direct Tax",
+   "published": "2026-12-12T02:13:15Z",
+   "summary": "Delhi ITAT deleted a ₹63.93 lakh tax addition on ancestral gold found in a bank locker, despite missing purchase bills. Old valuation reports, family inheritance claims and CBDT jewellery guidelines helped establish the taxpayer's case."
+  },
+  {
+   "id": "d58ab4df45dbab35",
+   "title": "Bank holiday today: Are SBI, HDFC branches closed today for second Saturday on 12 Dec? Check week ahead, RBI calendar",
+   "link": "https://www.livemint.com/money/jbank-holiday-today-sbi-hdfc-icici-branch-closed-second-saturday-12-dec-shillong-pa-togan-nengmingja-sagma-rbi-calender-11797039144405.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-12-12T02:12:12Z",
+   "summary": "Bank holiday today: SBI, HDFC Bank, ICICI Bank, Axis Bank, Canara Bank and Punjab National Bank branches will be closed on 17 days this month, including regional holidays and weekend offs, as per the RBI calendar."
+  },
+  {
+   "id": "ae55be3bffa233c8",
+   "title": "Landlord earns Rs 1.09 crore from land sale but pays no tax under Section 54F; Income Tax Dept imposes Rs",
+   "link": "https://m.economictimes.com/wealth/tax/landlord-earns-rs-1-09-crore-from-land-sale-but-pays-no-tax-under-section-54f-income-tax-dept-imposes-rs-53-83-lakh-penalty-itat-agra-overturns-it/articleshow/136655813.cms",
    "source": "The Economic Times",
    "category": "Direct Tax",
    "published": "2026-12-12T01:30:00Z",
    "summary": "Rs 1.09 crore land sale, Rs 68.13 lakh rental income: Why ITAT Agra cancelled landlord’s Rs 53.83 lakh income tax penalty Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns Rs 1 crore turned into Rs 13.5 crore in 5 years: India’s 10 fastest wealth creators"
-  },
-  {
-   "id": "5899cd6413b53999",
-   "title": "Gold, silver prices today, 12 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "link": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-12-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11797036409313.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-12T01:19:35Z",
-   "summary": "Gold and silver prices today, 12 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates."
-  },
-  {
-   "id": "8b689388cd849b33",
-   "title": "Best 3 stocks to buy under ₹200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
-   "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-12T01:00:59Z",
-   "summary": "Stock market prediction: Mehul Kothari of Anand Rathi believes that Dalal Street bias is cautiously positive MAHABANK Asit Manohar Published 12 Dec 2026, 06:30 AM IST Prefer Livemint on Google Stocks to buy under ₹ 200 | Mehul Kothari, Anand Rathi: The key benchmark indices of the Indian stock market ended the week (Dec 7–11, 2026) on a positive note, with the Nifty 50 gaining around 0.9% and the Sensex rising nearly 1%. Markets witnessed a strong start led by IT stocks, followed by a sharp mid-week correction amid global weakness and concerns over the US Fed's hawkish stance."
   },
   {
    "id": "b90cb20060ca3695",
@@ -182,60 +236,6 @@
    "summary": "The proposed policy seeks to bring Bhutanese Beer at par with Indian-made Beer to ensure fair competition and protect government revenue The Delhi Government's new Excise Policy proposes bringing beer imported from Bhutan under the same excise duty structure applicable to Indian-made beer. The recommendation was made by a high-level committee of ministers and subsequently approved by the Delhi Cabinet, chaired by Chief Minister Rekha Gupta . At present, Delhi imposes concessional excise duty at 65% of the wholesale price on beer imported from foreign countries, whereas domestically manufactured beer attracts excise duty at 150% of the wholesale price."
   },
   {
-   "id": "3530eb4a428a5dfa",
-   "title": "Customs: SEZ pass-through of CP coke to group DTA unit valid; joint duty demand on two assessees set aside - CESTAT Kolkata",
-   "link": "https://www.caclubindia.com/judiciary/customs-sez-pass-through-of-cp-coke-to-group-dta-unit-valid-joint-duty-demand-on-two-assessees-set-aside-cestat-kolkata-12403.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-11T14:39:00Z",
-   "summary": ""
-  },
-  {
-   "id": "fa3b85b9eb097c7d",
-   "title": "Service Tax: Museum exemption benefits the institution, not its security contractor; extended demand set aside - CESTAT Kolkata",
-   "link": "https://www.caclubindia.com/judiciary/service-tax-museum-exemption-benefits-the-institution-not-its-security-contractor-extended-demand-set-aside-cestat-kolkata-12401.asp",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-11T14:38:00Z",
-   "summary": ""
-  },
-  {
-   "id": "8682249e71f021df",
-   "title": "Customs: Broker licence revocation set aside where shipping bills filed by unauthorised person, no mens rea - CESTAT Mumbai",
-   "link": "https://www.caclubindia.com/judiciary/customs-broker-licence-revocation-set-aside-where-shipping-bills-filed-by-unauthorised-person-no-mens-rea-cestat-mumbai-12394.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-11T14:35:00Z",
-   "summary": ""
-  },
-  {
-   "id": "697cca67a581a385",
-   "title": "MCA Amends CSR Rules on 27 May 2026: ZCZP Instruments on the Social Stock Exchange Now a Permissible CSR Activity",
-   "link": "https://thetaxcorp.in/article/mca-amends-csr-rules-on-27-may-2026-zczp-instruments-on-the-social-stock",
-   "source": "TaxCorp AI",
-   "category": "Regulatory",
-   "published": "2026-12-11T13:25:03Z",
-   "summary": ""
-  },
-  {
-   "id": "c320d62c090ddf69",
-   "title": "ICAI Issues Guidance Note on Tax Audit Under Section 63 of Income-tax Act, 2025",
-   "link": "https://studycafe.in/icai-issues-guidance-note-on-tax-audit-under-section-63-of-income-tax-act-2025-428032.html",
-   "source": "StudyCafe",
-   "category": "Direct Tax",
-   "published": "2026-12-11T13:10:11Z",
-   "summary": "The New Form No. 26 consolidates Forms 3CA, 3CB and 3CD with detailed audit and explained reporting framework The Institute of Chartered Accountants of India (ICAI) has issued the Guidance Note on Tax Audit under Section 63 of the Income Tax Act, 2025, providing a comprehensive framework for chartered accountants and taxpayers regarding the revised tax audit provisions applicable from Tax Year 2026-27. Section 63 of the Income Tax Act, 2025, corresponding to Section 44AB of the Income Tax Act, 1961, requires persons carrying on business or profession to get their accounts audited if they satisfy the prescribed conditions."
-  },
-  {
-   "id": "5228e79d0bdd887d",
-   "title": "CBDT Simplifies Reporting Requirements for New Development Bank to Claim Income-tax Exemption under Schedule VII",
-   "link": "https://a2ztaxcorp.net/cbdt-simplifies-reporting-requirements-for-new-development-bank-to-claim-income-tax-exemption-under-schedule-vii/",
-   "source": "A2Z Taxcorp LLP",
-   "category": "Direct Tax",
-   "published": "2026-12-11T12:41:34Z",
-   "summary": ""
-  },
-  {
    "id": "9202cb5891d616f4",
    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Niphad, Dist. Nashik – Extension of Period",
    "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
@@ -274,13 +274,13 @@
  ],
  "breaking": [
   {
-   "id": "263f0ee16fde85c7",
-   "title": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
-   "link": "https://indianexpress.com/article/explained/explained-economics/rbi-draft-nbfc-rules-tata-sons-trusts-11001962/",
-   "source": "The Indian Express",
+   "id": "e2475885f1be69ce",
+   "title": "RBI Raises Rural Co-operative Banks’ Individual Housing Loan Limit to Rs 3 Crore",
+   "link": "https://www.rprealtyplus.com/news-views/rbi-raises-rural-co-operative-banks-individual-housing-loan-limit-to-rs-3-crore-128110.html",
+   "source": "Realty Plus Magazine",
    "category": "Regulatory",
-   "published": "2026-12-12T01:06:37Z",
-   "summary": "RBI draft NBFC rules could bring Tata Sons and Tata Trusts under greater regulatory scrutiny, including approval requirements for trustee appointments and ownership changes. Listen 00:00 0.5x 0.75x 1x 1.25x 1.5x 2x AI Translation The Reserve Bank of India (RBI) on Thursday (December 10) released draft amendments to its regulations governing the ownership and control of non-banking financial companies (NBFCs), which could have significant implications for Tata Sons and its principal shareholders, the Tata Trusts. The new rules could bring the trust’s composition, the trustees, and changes in beneficial ownership under closer regulatory scrutiny."
+   "published": "2026-12-12T03:24:19Z",
+   "summary": ""
   },
   {
    "id": "3d7459074cb71e1f",
@@ -288,8 +288,17 @@
    "link": "https://indianexpress.com/article/opinion/columns/india-rbi-inflation-targeting-framework-review-11002090/",
    "source": "The Indian Express",
    "category": "Economy",
-   "published": "2026-12-12T00:50:33Z",
-   "summary": "It is difficult for banks, financial markets and businesses to plan for the future unless they clearly know what the central bank’s outlook on inflation and the interest rate is Listen 00:00 0.5x 0.75x 1x 1.25x 1.5x 2x Written by: Rajeswari Sengupta 6 min read Dec 12, 2026 06:20 AM IST First published on: Dec 12, 2026 at 06:20 AM IST Add to Favourite on Google Share Comments Bookmark Bookmark Print The Indian economy weathered a rough storm in 2026."
+   "published": "2026-12-12T02:09:57Z",
+   "summary": ""
+  },
+  {
+   "id": "263f0ee16fde85c7",
+   "title": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
+   "link": "https://indianexpress.com/article/explained/explained-economics/rbi-draft-nbfc-rules-tata-sons-trusts-11001962/",
+   "source": "The Indian Express",
+   "category": "Regulatory",
+   "published": "2026-12-12T01:06:37Z",
+   "summary": ""
   },
   {
    "id": "ec68d72d5ff6e683",
@@ -299,6 +308,15 @@
    "category": "Regulatory",
    "published": "2026-12-12T00:17:00Z",
    "summary": "Maharashtra Assembly passes bill linking land acquisition compensation interest to RBI repo+1%, scrapping fixed 9% and 15% penalty; needs Centre, President assent."
+  },
+  {
+   "id": "bd5af427c4b08c80",
+   "title": "Tata Trusts, Tata Sons seek legal opinion on NBFC control proposal",
+   "link": "https://m.economictimes.com/news/company/corporate-trends/tata-trusts-tata-sons-seek-legal-opinion-on-nbfc-control-proposal/articleshow/136666349.cms",
+   "source": "The Economic Times",
+   "category": "Business",
+   "published": "2026-12-12T00:00:00Z",
+   "summary": "The Tata Trusts will consider writing to RBI to share views on the draft policy, executives said. Legal experts said the proposed rules effectively give the RBI a say in who is nominated to the Tata Sons board and veto power over the process."
   },
   {
    "id": "8f23c18032be9d21",
@@ -361,7 +379,7 @@
    "source": "PropNewsTime",
    "category": "Regulatory",
    "published": "2026-12-11T21:30:36Z",
-   "summary": ""
+   "summary": "Omaxe, Manglam and Mt. K. Kapital voiced concern over mid-income demand and long-gestation project financing. Real estate and hospitality developers have said the Reserve Bank of India's decision to raise the repo rate by 50 basis points to 6% could slow housing bookings, particularly in the mid-income segment, and raise financing costs for long-gestation projects. Omaxe Managing Director Mohit Goel said developers would need to phase launches carefully and keep construction on schedule. Manglam Group's Amrita Gupta said maintaining the status quo would have better suited industry, while Mt. K."
   },
   {
    "id": "611c343503c3fee7",
@@ -434,36 +452,9 @@
    "category": "Regulatory",
    "published": "2026-12-11T17:20:07Z",
    "summary": "Sammaan Capital appoints Anil Kumar Sharma and Matam Venkata Rao as Additional Independent Directors. Both appointments are for a three-year term ending December 10, 2029. Sharma is former RBI Executive Director; Rao is former Central Bank of India MD & CEO. Board approves AOA amendments to allow non-independent directors to serve as Chairperson. Changes subject to shareholder approval via postal ballot."
-  },
-  {
-   "id": "800cefbdeeb50291",
-   "title": "SEBI probes SpiceJet as airline fights for survival",
-   "link": "https://www.thehindu.com/business/sebi-probes-spicejet-as-airline-fights-for-survival/article71805557.ece",
-   "source": "The Hindu",
-   "category": "Regulatory",
-   "published": "2026-12-11T16:58:54Z",
-   "summary": "SEBI probes SpiceJet’s finances amid mis/disclosure worries as trading is suspended and the airline seeks revival funds. India’s markets ‌regulator is investigating SpiceJet over possible disclosure violations and financial irregularities, two people familiar with the matter said, ​piling pressure on the cash-strapped airline as it fights for its survival. “SpiceJet ‌has repeatedly failed to make key disclosures to investors on time, which is a serious issue for the regulator,” one of the people said."
-  },
-  {
-   "id": "624ae403e28a8637",
-   "title": "Legal experts flag RBI’s proposed trust norms for NBFCs as regulatory overreach",
-   "link": "https://www.thehindubusinessline.com/money-and-banking/legal-experts-flag-rbis-proposed-trust-norms-for-nbfcs-as-regulatory-overreach/article71804948.ece",
-   "source": "BusinessLine",
-   "category": "Regulatory",
-   "published": "2026-12-11T16:55:00Z",
-   "summary": "Legal experts warn RBI’s proposed directive would intrude on trust governance by demanding prior consent for appointing trustees/beneficiaries in NBFC-controlling trusts. The provision forms part of the RBI’s draft NBFC-Acquisition of Shareholding or Control Amendment Directions, 2026. Clause 10H stipulates that where a trust controls an NBFC or is a significant shareholder, prior RBI approval will be required for the addition of new trustees or beneficiaries. The central bank would also retain the power to reassess the “fit and proper” status of persons with significant holding or control following such changes."
   }
  ],
  "trending": [
-  {
-   "id": "612af7571efea68f",
-   "title": "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company commits to 180-day timeline",
-   "link": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
-   "source": "Mint Markets",
-   "category": "Regulatory",
-   "published": "2026-12-11T13:12:37Z",
-   "summary": "Covered by 7 sources (Mint, The Federal, The Hindu…). Tata Sons has told the RBI it will meet the IPO listing mandate within 180 days of shareholder approval. Rahul Gandhi calls the move a coerced transfer of control, while Tata Trusts chairman Noel Tata opposes the listing."
-  },
   {
    "id": "cbedb135ad11324a",
    "title": "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?",
@@ -472,6 +463,24 @@
    "category": "Markets",
    "published": "2026-12-11T11:55:21Z",
    "summary": "Covered by 7 sources (Indian Aviation News Net, Economic Times, Storyboard18…). BSE has suspended trading in SpiceJet shares, leaving over 4.3 lakh shareholders unable to sell through regular exchange channels. Here's what happens to their demat holdings and what lies ahead."
+  },
+  {
+   "id": "263f0ee16fde85c7",
+   "title": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
+   "link": "https://indianexpress.com/article/explained/explained-economics/rbi-draft-nbfc-rules-tata-sons-trusts-11001962/",
+   "source": "The Indian Express",
+   "category": "Regulatory",
+   "published": "2026-12-12T01:06:37Z",
+   "summary": "Covered by 6 sources (The Indian Express, The Economic Times, Fortune India…)."
+  },
+  {
+   "id": "612af7571efea68f",
+   "title": "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company commits to 180-day timeline",
+   "link": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
+   "source": "Mint Markets",
+   "category": "Regulatory",
+   "published": "2026-12-11T13:12:37Z",
+   "summary": "Covered by 6 sources (Mint, The Federal, The Hindu…). Tata Sons has told the RBI it will meet the IPO listing mandate within 180 days of shareholder approval. Rahul Gandhi calls the move a coerced transfer of control, while Tata Trusts chairman Noel Tata opposes the listing."
   },
   {
    "id": "4bcb742c0b8d24ac",
@@ -501,15 +510,6 @@
    "summary": "Covered by 5 sources (Multibagg AI, Sahi, PSU Connect News…). NBCC (India) Limited published notices for the Ministry of Corporate Affairs hearing on its proposed HSCC merger, scheduled for 21 December 2026. The disclosure is specifically about the publication of the hearing notice, rather than an approval of the scheme or completion of the merger. NBCC did not disclose an outcome from the proposed hearing, any objections to the scheme, or a date by which the transaction may be completed. For shareholders, creditors and other stakeholders, the notice places the proposed arrangement before the MCA on a confirmed date."
   },
   {
-   "id": "263f0ee16fde85c7",
-   "title": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
-   "link": "https://indianexpress.com/article/explained/explained-economics/rbi-draft-nbfc-rules-tata-sons-trusts-11001962/",
-   "source": "The Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-12T01:06:37Z",
-   "summary": "Covered by 4 sources (The Indian Express, Fortune India, NDTV Profit…). RBI draft NBFC rules could bring Tata Sons and Tata Trusts under greater regulatory scrutiny, including approval requirements for trustee appointments and ownership changes. Listen 00:00 0.5x 0.75x 1x 1.25x 1.5x 2x AI Translation The Reserve Bank of India (RBI) on Thursday (December 10) released draft amendments to its regulations governing the ownership and control of non-banking financial companies (NBFCs), which could have significant implications for Tata Sons and its principal shareholders, the Tata Trusts."
-  },
-  {
    "id": "10d6f4f76e4ccc90",
    "title": "RBI AI Rules: Banks Must Ensure Board Oversight",
    "link": "https://www.businessworld.in/article/rbi-ai-rules-banks-must-ensure-board-oversight-637790",
@@ -537,87 +537,321 @@
    "summary": "Covered by 4 sources (Industry Odisha, DD News, Kalinga TV…). India-UK Scotch whisky duty row centres on disputed tariff codes as Customs questions importers' claims for lower duties under the trade deal. Industry Odisha Bureau, 11 December 2026: Importers switching tariff codes caused India's customs row over UK Scotch whisky, sources say. They insist India has not changed any rules under its trade pact with the UK. Importers have accused Indian Customs of unfairly denying them lower duties under the agreement. Sources described that allegation as misleading."
   },
   {
-   "id": "a98eda91a4b41f26",
-   "title": "Gold heads for weekly drop as Fed signals more rate hikes",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms",
-   "source": "Economic Times Markets",
-   "category": "Economy",
-   "published": "2026-12-11T02:30:57Z",
-   "summary": "Covered by 4 sources (Business Standard, Mint, Moneycontrol.com…). Gold prices have witnessed a downturn for the second day in a row, pointing towards a possible weekly loss. Spot gold prices dropped by 0.8% to $3,650.79 per ounce, the lowest recorded since early December. Following the Federal Reserve's recent rate hike of a quarter percentage point, there are expectations of further increases aimed at controlling inflation."
+   "id": "094cd85dd140c549",
+   "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/70-billion-india-canada-trade-target-by-2030-says-pm-modi-during-toronto-address/articleshow/136671060.cms",
+   "source": "Economic Times Economy",
+   "category": "Business",
+   "published": "2026-12-12T02:41:49Z",
+   "summary": "Covered by 3 sources (ANI, Economic Times, BusinessLine). Narendra Modi said India and Canada had set a 70-billion-dollar trade target for 2030 while pursuing a trade agreement. He said the proposed agreement would expand cooperation in energy, critical minerals, artificial intelligence, agriculture, investment, and employment. Canadian investment in India had risen from 500 million dollars to nearly five billion dollars over twelve years, Modi said."
+  },
+  {
+   "id": "47f18b433767fb7e",
+   "title": "પેન્શન",
+   "link": "https://www.gstv.in/news/india/pension-is-not-a-donation-it-is-an-employees-right-supreme-courts-historic-verdict",
+   "source": "GSTV Gujarati news",
+   "category": "Business",
+   "published": "2026-12-12T02:50:00Z",
+   "summary": "About 200+ searches in India. \"પેન્શન એ દાન નથી, કર્મચારીનો હક છે...\", સુપ્રીમ કોર્ટનો ઐતિહાસિક ચુકાદો: હવે RBI જેટલું જ મળશે પેન્શન, જાણો ક્યારથી થશે વધારો!."
   }
  ],
  "general": [
   {
-   "id": "cd318e3367808b62",
-   "title": "When he speaks, the world listens: PM's big praise for Carney at Toronto rally",
-   "link": "https://www.indiatoday.in/india/story/pm-modi-praises-mark-carney-during-toronto-address-to-canada-indian-diaspora-3059556-2026-12-12?utm_source=rss",
+   "id": "5084050dcc50b2c4",
+   "title": "Navpancham Yoga 2027: जनवरी 2027 में 4 राशियों पर जमकर बरसेगी गुरु-शनि की कृपा, पैसों से भर जाएगी तिजोरी!",
+   "link": "https://www.aajtak.in/religion/news/story/guru-shani-navpancham-yog-january-2027-lucky-zodiac-signs-january-ki-lucky-rashiya-tviss-dskc-2719952-2026-12-12?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T01:36:46Z",
-   "summary": "Prime Minister Narendra Modi praised Canadian counterpart Mark Carney while addressing the Indian diaspora in Toronto. His remarks highlighted renewed momentum in bilateral ties after nearly eighteen months of diplomatic tensions. Addressing the Indian diaspora at Toronto's Rogers Centre during his ongoing second visit to Canada , PM Modi expressed gratitude to Carney and credited him with helping take the bilateral partnership forward. \"Grateful to PM Carney. Today we have infused new energy and momentum in India-Canada ties. And huge credit goes to PM Carney's leadership,\" PM Modi said."
+   "published": "2026-12-12T03:30:06Z",
+   "summary": "Navpancham Yoga 2027: जनवरी 2027 में गुरु और शनि की युति से नवपंचम योग बनेगा. ज्योतिष के अनुसार, इस शुभ योग से मिथुन, कर्क समेत 4 राशियों को करियर, कारोबार और आर्थिक मामलों में लाभ मिल सकता है. मिथुन राशि के जातकों के लिए गुरु-शनि का यह संयोग कामकाज और पैसों से जुड़े मामलों में राहत देने वाला साबित हो सकता है. गुरु आपकी कुंडली के दूसरे भाव में और शनि दसवें भाव में रहेंगे. इस स्थिति के चलते नौकरीपेशा लोगों को अपने काम का अच्छा परिणाम मिल सकता है."
   },
   {
-   "id": "9144cd3f170151c4",
-   "title": "iPhone 16 price drops below Rs 59,000: Check the deal",
-   "link": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss",
+   "id": "1d5798c391867e74",
+   "title": "मेडिकल इमरजेंसी पर कनाडा में PM मोदी ने रुकवा दिया अपना काफिला, एंबुलेंस को दिया रास्ता",
+   "link": "https://www.aajtak.in/world/story/pm-narendra-modi-stops-motorcade-canadian-personnel-medical-emergency-ntc-mnrd-smsr-2719935-2026-12-12?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T01:35:03Z",
-   "summary": "Amazon is offering the iPhone 16 at an effective price of Rs 58,690. See how the exchange bonus and cashback bring the price down. If you’ve been eyeing the iPhone 16, now could be a good time to buy it. Amazon is offering an attractive deal that brings down the phone’s price. The smartphone is currently listed at Rs 76,990 while the device's retail price is Rs 89,900. That means you’re getting a direct discount of Rs 12,910. And that’s not all. There’s more to the deal."
+   "published": "2026-12-12T03:30:06Z",
+   "summary": "टोरंटो में भारतीय समुदाय को संबोधित करने पहुंचे प्रधानमंत्री नरेंद्र मोदी ने काफिले में तैनात एक कनाडाई कर्मी की तबीयत बिगड़ने पर संवेदनशीलता दिखाई. उन्होंने मेडिकल मदद पहुंचने तक इंतजार किया और उसका हालचाल भी जाना. प्रधानमंत्री मोदी कनाडा ई समय के मुताबिक, शुक्रवार को कनाडा पहुंचे थे. उन्होंने टोरंटो के रोजर्स सेंटर में भारतीय समुदाय के करीब 30 हजार लोगों को संबोधित किया. अपने भाषण में उन्होंने भारत और कनाडा के रिश्तों में आई नई ऊर्जा का जिक्र किया. पीएम मोदी ने इसके लिए कनाडा के प्रधानमंत्री मार्क कार्नी के नेतृत्व की तारीफ की."
   },
   {
-   "id": "805d3f015956fb6b",
-   "title": "iPhone 17 gets big price drop on Vijay Sales, details inside",
-   "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss",
+   "id": "430528fd30551810",
+   "title": "IND vs SL: ईशान किशन या श्रेयस अय्यर... व‍िशाखापत्तनम वनडे में टीम इंडिया के नंबर-4 पर सस्पेंस? स‍िराज-जडेजा-नीतीश का क्या होगा",
+   "link": "https://www.aajtak.in/sports/cricket/story/india-vs-sri-lanka-1st-odi-ishan-kishan-shreyas-iyer-number-4-playing-xi-debate-siraj-jadeja-tspok-dskc-2719932-2026-12-12?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T01:35:03Z",
-   "summary": "The iPhone 17 gets a direct price cut on Vijay Sales, and the right bank card can bring its price down further. If you are in the market for a good deal on the iPhone 17, this offer on Vijay Sales might be worth your time. The iPhone 17 (256GB) is currently listed at Rs 93,100 on Vijay Sales, against its original price of Rs 99,900. That is a flat 7 per cent discount on the listed price. The deal gets even better if you have the right bank card."
+   "published": "2026-12-12T03:30:06Z",
+   "summary": "श्रीलंका के खिलाफ पहले वनडे से पहले ईशान किशन ने विराट कोहली के साथ करीब एक घंटे तक बल्लेबाजी का अभ्यास किया. नेट्स में उनका क्रम श्रेयस अय्यर से पहले रहा. न्यूजीलैंड के खिलाफ खराब प्रदर्शन के बाद श्रेयस की जगह पर सवाल हैं. वहीं, सिराज, जडेजा और नीतीश रेड्डी भी प्लेइंग-11 में जगह बनाने की दौड़ में हैं."
   },
   {
-   "id": "54bc40824b2dfc90",
-   "title": "Google Pixel 11 gets Rs 50,000 discount, details here",
-   "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026?utm_source=rss",
+   "id": "8a65081bbaf9bc2f",
+   "title": "न पीने को मिलेगा, न हाथ धोने को... हजारों ट्रेनों में पानी का संकट, अधिकारी ने खुद बताया",
+   "link": "https://www.aajtak.in/india/maharashtra/story/mumbai-jalgaon-central-railway-water-crisis-summer-trains-passengers-drinking-toilet-paani-shortage-maharashtra-news-lcly-strc-2719929-2026-12-12?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T01:35:03Z",
-   "summary": "Google Pixel 11 5G drops to Rs 75,020 on Amazon! Check out all offers, exchange & specs. You can trade in your old phone for a big discount. The exchange offer gives you up to Rs 31,800 off. Amazon is offering a Rs 15,000 direct discount on the Google Pixel 11 (256GB), currently listed at Rs 89,999. This brings the price down to Rs 75,020. You can save up to Rs 3,751 on select credit cards. You also get up to Rs 2,250 Amazon Pay cashback. An extra partner offer is available too."
+   "published": "2026-12-12T03:30:06Z",
+   "summary": "मध्य रेलवे के GM राजीव श्रीवास्तव ने पानी के संकट पर चिंता जताते हुए कहा कि इस बार हालात बेहद खराब हैं. रेलवे प्रशासन को जिन जगहों से पहले पानी मिलता था, वहां अब पानी की उपलब्धता प्रभावित हुई है. कई जगहों पर पानी की आपूर्ति करने वाले पंप बंद पड़े हैं. उन्हें दोबारा शुरू करने के लिए करोड़ों रुपये खर्च करने की जरूरत होगी. उन्होंने कहा कि रेलवे के सामने सिर्फ ट्रेनों में पानी भरने की चुनौती नहीं है, बल्कि अपने स्टेशनों, रेलवे कॉलोनियों और अन्य जरूरी व्यवस्थाओं तक पानी पहुंचाना भी मुश्किल हो रहा है."
   },
   {
-   "id": "56252232dbf3d586",
-   "title": "Samsung Galaxy 26 FE price drops below Rs 55,000, details here",
-   "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026?utm_source=rss",
+   "id": "b5302d269236fceb",
+   "title": "Flipkart New Sale : सस्ते में फोन-TV और गीजर, फ्लिपकार्ट पर शुरू हुई बड़ी सेल, मिलेगा 90% तक का ऑफ",
+   "link": "https://www.aajtak.in/technology/tech-news/story/flipkart-grwm-grwm-sale-live-now-get-upto-90-percent-off-ttecr-dskc-2719928-2026-12-12?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T01:35:03Z",
-   "summary": "The Samsung Galaxy S26 FE is available with a huge discount on Flipkart. Here is how you can save big. The Galaxy S26 series is Samsung’s latest flagship lineup. But the Galaxy S26 FE gives you the premium experience without spending a fortune. The Samsung Galaxy 26 FE is available for Rs 79,999 on Flipkart. Compare this to the Rs.1,09,999 list price, and it translates to a direct discount of Rs 30,000. Now if you have an old phone like the Samsung Galaxy S24 FE, you can get an exchange value of Rs 19,500."
+   "published": "2026-12-12T03:30:06Z",
+   "summary": "Flipkart पर एक नई सेल की शुरुआत हो चुकी है, जिसका नाम GRWM -GRWM Sale है. यहां GRWM का मतलब गेट रेडी विद मी है. सेल के दौरान स्मार्टफोन, स्मार्ट टीवी, होम अप्लायंस, किचन आइटम को खरीदा जा सकेगा. सेल पेज पर लिस्ट डिटेल्स में बताया है कि मैक्सिमम 90 परसेंट तक का ऑफ हासिल किया जा सकेगा. आइए इनके बारे में डिटेल्स में जानते हैं."
   },
   {
-   "id": "66d4a7d05af77b1f",
-   "title": "WhatsApp SIM binding rule explained in 10 points",
-   "link": "https://www.indiatoday.in/visualstories/technology/whatsapp-sim-binding-rule-from-january-1-what-it-means-for-you-288162-08-12-2026?utm_source=rss",
+   "id": "b570147932fe166e",
+   "title": "राजस्थान की इस शाही शादी में 14 करोड़ की Rolls-Royce, Ferrari और हेलिकॉप्टर... आखिर कौन है दूल्हा",
+   "link": "https://www.aajtak.in/information/story/rajasthan-viral-royal-wedding-pukhraj-kulariya-family-bikaner-4-crore-rolls-royce-ferrari-helicopter-rttw-dskc-2719927-2026-12-12?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-12T01:35:03Z",
-   "summary": "2. When does the rule start? The government has set December 31, 2026, as the compliance deadline. The new requirement is expected to take effect from January 1, 2027. 7. Why does the government want this? The aim is to make cybercrime and online fraud harder. Criminals often remove registered SIM cards and continue operating messaging accounts remotely."
+   "published": "2026-12-12T03:30:06Z",
+   "summary": "राजस्थान के बीकानेर में पुखराज कुलरिया की शाही शादी सोशल मीडिया पर वायरल है. जानिए कौन हैं पुखराज कुलरिया, कौन है उनका परिवार और क्यों 14 करोड़ की रोल्स-रॉयस, फरारी और हेलिकॉप्टर की हो रही चर्चा. कौन हैं पुखराज कुलरिया और उनका परिवार? पुखराज कुलरिया, कारोबारी धरम कुलरिया के बेटे हैं. धरम कुलरिया पदम ग्रुप के मैनेजिंग डायरेक्टर हैं. उनका परिवार बीकानेर के सीलवा-मूलवास गांव से जुड़ा हुआ है. इस परिवार की पहचान कारोबार के साथ-साथ सामाजिक और धार्मिक कामों से भी रही है. पुखराज के दादा पदमाराम जी कुलरिया गोसेवा और सामाजिक कार्यों के लिए जाने जाते हैं."
+  },
+  {
+   "id": "3622e8f10b40e1d9",
+   "title": "Religious prayers cannot obstruct public roads: Maharashtra Human Rights Commission",
+   "link": "https://www.thehindu.com/news/national/maharashtra/religious-prayers-cannot-obstruct-public-roads-maharashtra-human-rights-commission/article71805669.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T03:26:05Z",
+   "summary": "Commission recommends that police and civic authorities prevent unauthorised road blockages for religious prayers outside a mosque in Malad; says freedom of religion is subject to the fundamental rights of other citizens"
   },
   {
    "id": "f744e617a0aabcde",
-   "title": "PM Modi four-nation tour LIVE: At Toronto rally, Modi credits Carney for 'momentum' in India-Canada ties",
+   "title": "PM Modi four-nation tour LIVE: Future of India-Canada partnership 'promising', says Modi at Toronto rally",
    "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-12T01:33:09Z",
-   "summary": "PM Modi’s four-nation tour live updates: Follow The Hindu for the latest on his Canada visit and Toronto rally, and talks to boost trade and bilateral ties. P rime Minister Narendra Modi arrived in Canada on Friday (December 11, 2026) for a crucial two-day visit to further strengthen the partnership across multiple areas, marking a new beginning in bilateral ties that had come under severe strain after a nearly year-and-a-half-long diplomatic row starting in mid-2023."
+   "published": "2026-12-12T03:13:57Z",
+   "summary": "PM Modi’s four-nation tour live updates: Follow The Hindu for the latest on his Canada visit and Toronto rally, and talks to boost trade and bilateral ties. P rime Minister Narendra Modi arrived in Canada on Friday (December 11, 2026) for a crucial two-day visit to further strengthen the partnership across multiple areas, marking a new beginning in bilateral ties that had come under severe strain after a nearly year-and-a-half-long diplomatic row starting in mid-2023. Mr."
   },
   {
-   "id": "329a0888acde004c",
-   "title": "Vandalur tiger: Expression ‘hunt’ doesn’t necessarily mean shooting down, Madras High Court told",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/vandalur-tiger-expression-hunt-doesnt-necessarily-mean-shooting-down-madras-high-court-told/article71805231.ece",
+   "id": "ae34c1b1213e8e29",
+   "title": "Wordle today: The answer and hints for December 12, 2026",
+   "link": "https://mashable.com/entertainment/wordle-today-answer-december-12-2026",
+   "source": "Mashable",
+   "category": "Top Stories",
+   "published": "2026-12-12T03:12:57Z",
+   "summary": "Here's the answer for \"Wordle\" #2002 on December 12 as well as a few hints, tips, and clues to help you solve it yourself. Can't get enough of Wordle? Try Mashable's free version now Today's Wordle answer should be easy to solve if you're a botanist. If you just want to be told today's word, you can jump to the bottom of this article for today's Wordle solution revealed. But if you'd rather solve it yourself, keep reading for some clues, tips, and strategies to assist you."
+  },
+  {
+   "id": "11f78164da9b252e",
+   "title": "Khalistan Row, Protest Rights & PM Modi’s Visit: Indo-Canadian Voices | India–Canada Ties | News18",
+   "link": "https://www.news18.com/videos/breaking-news/khalistan-row-protest-rights-pm-modi-s-visit-indo-canadian-voices-india-canada-ties-news18-10463510.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T03:11:20Z",
+   "summary": "Prime Minister Narendra Modi’s visit to Canada has sparked a wider conversation about the state of India–Canada relations, with members of the Indo-Canadian community weighing in on security concerns, the Khalistan issue, the right to protest and the role of the diaspora in bringing the two countries closer.Indo-Canadian community leader Ruchi Wali raises concerns over what she describes as the political reluctance to address the Khalistan issue. Referring to the community’s difficult history, she argues that the concerns surrounding Khalistani elements cannot simply be ignored by Canadian politicians."
+  },
+  {
+   "id": "b0f8c3795edb2d00",
+   "title": "PM Modi’s Toronto Pitch: Stronger India–Canada Ties, Trade And New Opportunities | Canada | News18",
+   "link": "https://www.news18.com/videos/breaking-news/pm-modi-s-toronto-pitch-stronger-india-canada-ties-trade-and-new-opportunities-canada-news18-10463508.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T03:04:49Z",
+   "summary": "Prime Minister Narendra Modi delivered the message “We dream, we deliver” to a 32,000-strong Indian diaspora gathering in Toronto, placing India’s growth story and the future of India–Canada relations at the centre of his address. Highlighting the importance of people-to-people connections, Modi pitched for stronger cooperation between the two countries as negotiations on the Comprehensive Economic Partnership Agreement (CEPA) approach a key milestone.The Toronto event comes amid efforts to build fresh momentum in bilateral ties, with trade, investment and economic cooperation among the key areas of focus."
+  },
+  {
+   "id": "fcdad092b4d87a44",
+   "title": "Government Shutdown Averted, Milwaukee Mosque Shooting, More",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-12/government-shutdown-averted-milwaukee-mosque-shooting-more",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-12T02:59:32Z",
+   "summary": ""
+  },
+  {
+   "id": "3ab9dc5238d2e352",
+   "title": "Connecting Young Indians Abroad to Their Roots: The Bharatvarsh App Initiative | Canada | News18",
+   "link": "https://www.news18.com/videos/breaking-news/connecting-young-indians-abroad-to-their-roots-the-bharatvarsh-app-initiative-canada-news18-10463501.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T02:59:07Z",
+   "summary": "Strengthening India–Canada relations is not just about diplomatic meetings, trade agreements and economic partnerships. It is also about building meaningful people-to-people connections, especially among younger generations of the Indian diaspora.A new initiative is encouraging children in Canada to explore their Indian heritage, understand the importance of their mother tongue and discover the country's remarkable cultural and linguistic diversity. The idea is to help young people stay connected to their roots while growing up in a multicultural society. n18oc_breaking-newsn18oc_india News18 Mobile App - https://onelink.to/desc-youtube"
+  },
+  {
+   "id": "004abb9fb752f2ba",
+   "title": "ED arrests Punjab doctor for turning rehab centres into ₹417 crore drug racket",
+   "link": "https://www.thehindu.com/news/national/ed-arrests-punjab-doctor-for-turning-rehab-centres-into-417-crore-drug-racket/article71806787.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-12T01:26:38Z",
-   "summary": "The Principal Chief Conservator of Forests-cum-Chief Wildlife Warden says he had used the expression ‘hunt’ in his December 8, 2026 proceedings in the statutory sense, which includes live capture of the animal"
+   "published": "2026-12-12T02:56:56Z",
+   "summary": "ED has arrested Dr. Amit Bansal, a radiologist by qualification, for his alleged involvement in generating and laundering proceeds of crime through the illegal sale of Buprenorphine-Naloxone (BNX) tablets"
+  },
+  {
+   "id": "7ec72bc233a3ce2a",
+   "title": "At least 2 of 12 ‘fake universities’ in Delhi still offering admissions",
+   "link": "https://www.hindustantimes.com/india-news/at-least-2-of-12-fake-universities-in-delhi-still-offering-admissions-ugc-honorary-degrees-101797042857789.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T02:55:19Z",
+   "summary": "Only UGC-recognised central or state educational institutions can issue any type of degrees, even honorary ones. | India News Share via Copy link At least two of the 12 “fake universities” in Delhi flagged by the University Grants Commission (UGC) continue to offer admissions and charge fees of up to ₹ 1.5 lakh, a spot check by HT has found, exposing students and parents to the risk of invalid qualifications and financial losses despite repeated regulatory warnings. In February, UGC released a state-wise list of 32 fake universities across India."
+  },
+  {
+   "id": "f60b6826a162c488",
+   "title": "Two dead as security guard opens fire outside Mumbai residential society",
+   "link": "https://www.hindustantimes.com/india-news/dead-injured-as-security-guard-opens-fire-outside-mumbai-residential-society-dombivali-east-101797043738125.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T02:55:17Z",
+   "summary": "The firing was allegedly carried out by a private bodyguard hired by a man identified as Mhatre. | India News Share via Copy link Two people were killed and three others injured in a firing incident outside a residential society in the Gaondevi area of Dombivli East on Saturday around 5 am. The firing was allegedly carried out by a private bodyguard hired by a man identified as Mhatre. Atul Zende, DCP, Zone 3, told HT, \"Two persons died and three were injured in a firing incident in Dombivli."
+  },
+  {
+   "id": "e666c190946db1e5",
+   "title": "Decentralising the ECI, a case for electoral federalism",
+   "link": "https://www.thehindu.com/opinion/lead/decentralising-the-eci-a-case-for-electoral-federalism/article71805304.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T02:54:23Z",
+   "summary": "Centralisation makes it easier for an executive intent on manipulating elections across the board to do so quickly and deceptively The result of the recent local body elections in Rajasthan is significant. The Congress party trounced the Bharatiya Janata Party (BJP), sending shock waves through the dispensation in the BJP-ruled State. The election result has been reported as the BJP’s worst performance in recent years. In general, there have been no serious allegations about the conduct of elections in the State."
+  },
+  {
+   "id": "455a1c89ab168bae",
+   "title": "In career of political twists, Pawar ensures he’s still in the reckoning",
+   "link": "https://www.hindustantimes.com/india-news/in-career-of-political-twists-pawar-ensures-he-s-still-in-the-reckoning-101797042951619.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T02:51:38Z",
+   "summary": "Pawar’s faction won 8 of the 10 Lok Sabha seats it contested in 2024, but its strength fell to just 10 seats in the subsequent Maharashtra assembly elections."
+  },
+  {
+   "id": "497b53b2bb17330f",
+   "title": "PM Modi’s Toronto Address: How India Is Betting on UPI and Domestic Manufacturing | News18",
+   "link": "https://www.news18.com/videos/breaking-news/pm-modi-s-toronto-address-how-india-is-betting-on-upi-and-domestic-manufacturing-news18-10463503.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T02:51:11Z",
+   "summary": "“From aspiring to be among the top 10 economies to entering the top five, India is now working towards the third spot.” Prime Minister Narendra Modi delivered this message while addressing the Indian diaspora at Toronto’s Rogers Centre, placing India’s economic transformation at the centre of his “We Dream, We Deliver” pitch.Modi highlighted India’s GDP growth, the expansion of digital payments through UPI and the country’s growing domestic manufacturing capabilities. He described India’s economic journey as one driven by ambition, innovation and delivery, while pointing to the country’s rising global economic profile."
+  },
+  {
+   "id": "334105d63cf2c52f",
+   "title": "Congress committed to Ladakh’s special status, safeguards, says Rajya Sabha MP Hussain",
+   "link": "https://www.thehindu.com/news/national/ladakh/congress-committed-to-ladakhs-special-status-safeguards-says-rajya-sabha-mp-hussain/article71805520.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T02:50:56Z",
+   "summary": "Syed Naseer Hussain termed the recent uptick in Congress tally in Municipal and Hill Council elections, where it won 50 of the 100 Hill Council seats, “a verdict against neglect, betrayal and exploitation, and against broken promises”."
+  },
+  {
+   "id": "9c454a936e463cf6",
+   "title": "PM Modi lauds Carney at Toronto rally; says new energy, momentum in India-Canada ties",
+   "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-12T02:45:22Z",
+   "summary": "Saskatchewan Premier Scott Moe, former Canadian prime minister Stephen Harper, National Security Advisor Ajit Doval and External Affairs Minister S. Jaishankar were among the 30,000 gathered at Rogers Centre"
+  },
+  {
+   "id": "ff32be30157e08e2",
+   "title": "HT Morning News Brief December 12: PM Modi in Canada; Lalu reaches out to Sonia, Rahul amid RJD cross-voting row and more",
+   "link": "https://www.hindustantimes.com/india-news/ht-morning-news-brief-december-12-pm-modi-in-canada-lalu-reaches-out-to-sonia-rahul-amid-rjd-cross-voting-row-and-more-101797041910425.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T02:44:53Z",
+   "summary": "Today’s big headlines in 5 minutes: Your quick brief on politics, national and global events, entertainment, and sports. | India News Share via Copy link Good morning, readers! Here are the top headlines from the day that you need to know - from politics and world news to sports and entertainment. Prime Minister Narendra Modi arrived in Canada for an official state visit as New Delhi and Ottawa look to bolster their bilateral ties. This visit marks PM Modi's first since 2015, the ministry of external affairs said."
+  },
+  {
+   "id": "da04f5a56db7ca14",
+   "title": "PM Modi in Canada: ‘We Dream, We Deliver’ as India-Canada Relationship Gains Momentum | News18",
+   "link": "https://www.news18.com/videos/breaking-news/pm-modi-in-canada-we-dream-we-deliver-as-india-canada-relationship-gains-momentum-news18-10463491.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T02:44:05Z",
+   "summary": "Prime Minister Narendra Modi’s “We Dream, We Deliver” message has taken centre stage in Canada, as India and Canada look to turn a diplomatic reset into a deeper strategic and economic partnership. Addressing the Indian diaspora at Toronto’s Rogers Centre, Modi highlighted the community’s contribution to Canada’s economy across technology, healthcare, finance, science and other sectors. The visit comes at a significant moment in bilateral relations. After years of diplomatic strain, ties have gained fresh momentum under Canadian Prime Minister Mark Carney, who visited India in March 2026."
+  },
+  {
+   "id": "b7ba4ddbe182da6e",
+   "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+   "link": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-12T02:42:52Z",
+   "summary": ""
+  },
+  {
+   "id": "b379d88c9d88af16",
+   "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead",
+   "link": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-12T02:32:08Z",
+   "summary": ""
+  },
+  {
+   "id": "81a24b269560a714",
+   "title": "India-Canada deal buzz grows as Union minister Piyush Goyal set to join PM Modi in Ottawa",
+   "link": "https://www.hindustantimes.com/india-news/indiacanada-deal-buzz-grows-as-goyal-set-to-join-modi-101797041650771.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T02:28:39Z",
+   "summary": "The proposed agreement could include provisions on digital trade, government procurement, intellectual property rights, fair competition and anti-corruption. | India News Share via Copy link India and Canada may announce a breakthrough on a comprehensive free trade deal on Saturday, along with fresh commitments on investments, defence cooperation, mobility, and a resilient supply chain for energy, critical minerals and food security, people familiar with the matter said."
+  },
+  {
+   "id": "f267dc5675499972",
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-12T02:16:56Z",
+   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump. The US Senate has voted to approve a spending package, helping avert a government shutdown ahead of the holidays. In an 82-14 vote hours before the deadline, senators late on Friday approved legislation already passed by the House of Representatives. The package will fund most federal agencies until 19 March, giving lawmakers more time to negotiate a longer-term spending agreement. President Donald Trump is now expected to sign the bill into law."
+  },
+  {
+   "id": "15767f7f8acf8e3e",
+   "title": "Goa Assembly ratifies 132nd constitutional amendment bill amid Opposition protest",
+   "link": "https://www.hindustantimes.com/india-news/goa-assembly-ratifies-132nd-constitutional-amendment-bill-amid-opposition-protest-101797040883925.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-12T02:15:46Z",
+   "summary": "Thirty members voted in favour of the Bill while all seven members of the opposition voted against it. | India News Share via Copy link The Goa Legislative Assembly ratified the 132nd Constitutional Amendment Bill late late on Friday evening despite protests from the opposition benches making it the 15th state assembly to do so. Goa chief minister Pramod Sawant said it was a proud moment for him that Goa could communicate its support for the 132nd constitutional amendment bill, which he said would help bring in 33% reservation for women in both Parliament and state assemblies."
+  },
+  {
+   "id": "958ff0e39fa52a88",
+   "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+   "link": "https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-12T02:12:07Z",
+   "summary": ""
+  },
+  {
+   "id": "160d5c8858724d20",
+   "title": "\"We Dream, We Deliver\": PM Modi's Mantra To Indian Community In Canada",
+   "link": "https://www.ndtv.com/world-news/pm-narendra-modi-in-canada-we-dream-we-deliver-pm-modis-mantra-to-indian-community-in-canada-mark-carney-pm-modi-12452716#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T02:03:30Z",
+   "summary": "Prime Minister Narendra Modi arrived in Canada on Friday, marking a significant moment in relations between the two countries after nearly two years of diplomatic tensions."
+  },
+  {
+   "id": "8aba1b72f805f727",
+   "title": "PM Modi Showcases India's Rise: Chandrayaan, Space Startups & Clean Energy Revolution | News18",
+   "link": "https://www.news18.com/videos/india/pm-modi-showcases-india-s-rise-chandrayaan-space-startups-clean-energy-revolution-news18-10463472.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-12T02:02:35Z",
+   "summary": "From Chandrayaan's historic Moon landing to thriving space startups and expanding solar power, Prime Minister Narendra Modi highlights India's remarkable progress in science, technology and clean energy.PM Modi showcases how India's ambition, innovation and determination are turning big dreams into real achievements, reflecting the rise of a confident and self-reliant Bharat.Watch the highlights from PM Modi's address at Toronto's Rogers Centre. n18oc_indian18oc_WorldNews18 Mobile App - https://onelink.to/desc-youtube"
+  },
+  {
+   "id": "7813cd58f2e9d7c8",
+   "title": "\"New Energy In India-Canada Ties, Thank Carney For That\": PM Modi In Toronto",
+   "link": "https://www.ndtv.com/world-news/pm-modi-in-toronto-we-can-feel-new-energy-in-india-canada-ties-thank-pm-mark-carney-for-it-12452721#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T01:58:46Z",
+   "summary": "Prime Minister Modi drew the analogy of Canada's maple syrup and Indian 'chashni' to reflect the sweetness in India-Canada relations. Engaging with thousands of Indians at Toronto's Rogers Centre, PM Modi said when the Canadian Prime Minister speaks, \"the world listens\". He thanked the people of Canada and Mark Carney for putting the India-Canada relations on a new path amid the present global uncertainty. \"As I stand among you today, I express my heartfelt gratitude to the people of Canada, and especially to Prime Minister Mark Carney."
+  },
+  {
+   "id": "c1ba014a303b32fe",
+   "title": "10 Killed In Gaza As Gadi Eisenkot Takes Over As Israeli PM",
+   "link": "https://www.ndtv.com/world-news/10-killed-in-gaza-as-gadi-eisenkot-takes-over-as-israeli-pm-12452693#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-12T01:25:49Z",
+   "summary": "Gaza's civil defence agency, which provides rescue services under Hamas authority, reported 10 deaths in total across the territory on Friday with all of them confirmed by hospitals."
   },
   {
    "id": "aa10e84e66713808",
@@ -629,49 +863,31 @@
    "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it. A 19-year-old gunman wearing body armour with a swastika on it fatally shot one person dead and wounded another at an Islamic centre in the US state of Wisconsin. The suspect emerged from a vehicle outside the Milwaukee mosque on Friday afternoon and began shooting, before he was shot dead by a \"heroic\" armed individual, said police. Worshippers were gathered at the Islamic Dawah Center for a prayer service when gunfire rang out."
   },
   {
-   "id": "9c1ead20428524e1",
-   "title": "Keralam student held for selling stolen SBI customer data on dark web; 3,500 customers affected",
-   "link": "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T01:23:23Z",
-   "summary": "Kerala student arrested for selling SBI customer data on the dark web, affecting about 3,500 customers and 3.75 lakh records. The accused, identified as Mohammed Ansil, is a third-year Bachelor of Computer Applications (BCA) student and a resident of Aluva in Keralam’s Ernakulam district. He allegedly operated under the dark web alias ‘drazexx’ and had developed an Application Programming Interface (API) to facilitate access to and the sale of the compromised data. Addressing a press conference on Friday (December 11), Additional Director-General of Police (Maharashtra Cyber) Yashasvi Yadav said the stolen data had also been sold overseas."
+   "id": "054f0ef5f027b9a4",
+   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "link": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-12T01:16:40Z",
+   "summary": ""
   },
   {
-   "id": "726cd091d98fb1d2",
-   "title": "PM Narendra Modi Begins Toronto Speech With 'Bharat Mata Ki Jai' Chants | Rogers Centre | News18",
-   "link": "https://www.news18.com/videos/world/pm-narendra-modi-begins-toronto-speech-with-bharat-mata-ki-jai-chants-rogers-centre-news18-10463448.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-12T01:22:54Z",
-   "summary": "Prime Minister Narendra Modi begins his address to the Indian diaspora at Toronto's Rogers Centre with chants of \"Bharat Mata Ki Jai\". The massive community gathering marks a key moment in PM Modi's Canada visit amid efforts to reset India-Canada relations.Watch the latest visuals from Toronto. -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world. CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date. Subscribe Now and join our community of informed and engaged viewers."
+   "id": "e1147a8757f529c6",
+   "title": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
+   "link": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5",
+   "source": "WSJ",
+   "category": "Top Stories",
+   "published": "2026-12-12T00:52:44Z",
+   "summary": ""
   },
   {
-   "id": "40d3f09e67c0d18b",
-   "title": "Modi thanks Carney for 'new energy, new momentum' in India-Canada ties",
-   "link": "https://www.hindustantimes.com/india-news/pm-narendra-modi-toronto-canada-indian-diaspora-speech-rogers-stadium-india-latest-news-rogers-stadium-trade-deal-101797034850565.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-12T01:22:52Z",
-   "summary": "“Amid today's global uncertainty, clear thinking is essential for a better world order. Fortunately, PM Carney walks this path with great clarity,” he said. | India News Share via Copy link India-Canada ties have received a new momentum and the credit goes to Canadian Prime Minister Mark Carney's visionary leadership, Prime Minister Narendra Modi said in Toronto on Saturday. He made the remarks as he arrived for his first bilateral visit to the country since 2015. “As I stand among you today, I express my heartfelt gratitude to the people of Canada, and especially to Prime Minister Mark Carney."
-  },
-  {
-   "id": "9a7ea8319676f6b3",
-   "title": "What next after lapse of Ganga Water Treaty? | Explained",
-   "link": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T01:00:04Z",
-   "summary": "Though the agreement is no longer in force, water will not stop flowing to Bangladesh, but India will be free of its treaty commitments that it adhered to for the past three decades"
-  },
-  {
-   "id": "1fc661359ee0a32f",
+   "id": "495b346b338d5ba8",
    "title": "1 Killed In Shooting At US' Milwaukee Mosque, Teen Suspect Also Dead",
-   "link": "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429",
+   "link": "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429#publisher=newsstand",
    "source": "NDTV",
    "category": "NDTV",
    "published": "2026-12-12T00:52:00Z",
-   "summary": "The shooting that killed one person at a Milwaukee mosque on Friday was a \"targeted attack\" on the Muslim community carried out by 19-year-old man, police said at a news conference. The suspect wounded one person and fatally shot another in a parking lot outside the Milwaukee Islamic Dawah Center before he was shot by an observer and died of his injuries, Milwaukee Police Chief Jeffrey Norman said."
+   "summary": "The shooting that killed one person at a Milwaukee mosque on Friday was a \"targeted attack\" on the Muslim community carried out by 19-year-old man, police said at a news conference."
   },
   {
    "id": "aaf2d7506b083776",
@@ -683,31 +899,13 @@
    "summary": ""
   },
   {
-   "id": "fff1750a9fd9bede",
-   "title": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
-   "link": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-12T00:30:06Z",
-   "summary": "\"The visit will provide an opportunity to further strengthen the India- Canada Strategic Partnership and advance cooperation across key areas of mutual interest,\" Ministry of External Affairs Spokesperson Randhir Jaiswal said on X."
-  },
-  {
-   "id": "b379d88c9d88af16",
-   "title": "Two dead as gunman bearing a swastika opens fire at Milwaukee Islamic center, police say",
-   "link": "https://www.reuters.com/world/us/police-respond-shooting-milwaukee-islamic-center-ap-reports-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-12T00:21:19Z",
-   "summary": ""
-  },
-  {
-   "id": "0be662d1ada4de17",
-   "title": "PM Modi's Toronto Diaspora Event: Can People-to-People Ties Reset India-Canada Relations? | News18",
-   "link": "https://www.news18.com/videos/india/pm-modi-s-toronto-diaspora-event-can-people-to-people-ties-reset-india-canada-relations-news18-10463429.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-12T00:10:57Z",
-   "summary": "Prime Minister Narendra Modi's Toronto diaspora event marks an important moment in the evolving India-Canada relationship. As New Delhi and Ottawa work towards rebuilding ties, experts discuss how India's diaspora can strengthen diplomatic engagement, enhance India's soft power and open new avenues for trade, investment and security cooperation.Can people-to-people connections help build lasting strategic partnerships? How does diaspora diplomacy influence global geopolitics? Watch the discussion on News18. n18oc_indian18oc_worldn18oc_breaking-newsNews18 Mobile App - https://onelink.to/desc-youtube"
+   "id": "46c9ce02dd5b5791",
+   "title": "Prehistoric ‘Dawn Turtle’ fossil shows India’s wandering subcontinent created unique wildlife",
+   "link": "https://researchmatters.in/news/prehistoric-dawn-turtle-fossil-shows-indias-wandering-subcontinent-created-unique-wildlife",
+   "source": "Research Matters",
+   "category": "Top Stories",
+   "published": "2026-12-12T00:30:00Z",
+   "summary": "An international team of palaeontologists has unearthed a well-preserved fossil skull of a previously unknown species of ancient turtle in southern India. The discovery sheds fresh light on an era whe... Scientists have identified a new prehistoric side-necked turtle species in Karnataka, providing rare, vital evidence that ancient India was an isolated volcanic haven teeming with unique creatures. The exceptionally complete skull, measuring roughly 6.5 centimetres in length, was found alongside several complete and partial fossilised turtle shells embedded between ancient lava layers near the village of Upparhatti in Karnataka."
   },
   {
    "id": "7ba886a2dffac385",
@@ -717,198 +915,9 @@
    "category": "NDTV",
    "published": "2026-12-12T00:05:03Z",
    "summary": "Brazil's navy was informed about the missing ship by its owner on Thursday morning, but the sinking happened the day before, Rio Grande do Sul Port Captain Gutemberg da Silva Ferreira told Reuters."
-  },
-  {
-   "id": "1dc6ecba68b95344",
-   "title": "Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident",
-   "link": "https://www.ndtv.com/world-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-12452633#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-11T23:54:08Z",
-   "summary": "Deloitte said the incident involved certain personal information relating to internal personnel payroll records. The incident comes as companies worldwide grapple with increasingly sophisticated cyber threats, raising concerns about the security of sensitive corporate and employee data. (Except for the headline, this story has not been edited by NDTV staff and is published from a syndicated feed.)"
-  },
-  {
-   "id": "d4b353a120a087ee",
-   "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-11T23:53:57Z",
-   "summary": ""
-  },
-  {
-   "id": "4b83d4181a30f1d5",
-   "title": "Mary Millben: Modi A Globally Respected Leader | 'Looking Forward To Welcoming PM To Miami' | News18",
-   "link": "https://www.news18.com/videos/india/mary-millben-modi-a-globally-respected-leader-looking-forward-to-welcoming-pm-to-miami-news18-10463424.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-11T23:43:34Z",
-   "summary": "American singer Mary Millben praises Prime Minister Narendra Modi's global popularity, calling him a respected leader whose influence extends beyond India. Millben says Modi's leadership reflects India's growing global standing and looks forward to welcoming him to Miami for the G20 Summit.Watch her speak about PM Modi's global appeal and India's growing influence. n18oc_indian18oc_Worldn18oc_breaking-newsNews18 Mobile App - https://onelink.to/desc-youtube"
-  },
-  {
-   "id": "b137d6d7e1ce5c30",
-   "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-   "link": "https://www.bbc.com/news/articles/cxq6e15l223vo",
-   "source": "BBC",
-   "category": "BBC",
-   "published": "2026-12-11T23:37:14Z",
-   "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade. India denied the accusations, the two countries expelled each other's diplomats, traded barbs routinely and abruptly suspended trade talks that had been making steady progress. But under Prime Minister Mark Carney, relations between Ottawa and Delhi now appear to be on the mend at a remarkable pace."
-  },
-  {
-   "id": "c5bd2e7eaff5939d",
-   "title": "Harry and Meghan among millions whose passport data may have been breached",
-   "link": "https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-11T23:28:50Z",
-   "summary": ""
-  },
-  {
-   "id": "9891489c5df875a0",
-   "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
-   "link": "https://www.reuters.com/legal/litigation/us-fda-approves-lillys-foundayo-pill-adults-with-type-2-diabetes-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-11T23:23:05Z",
-   "summary": ""
-  },
-  {
-   "id": "2df8fd2ea59434aa",
-   "title": "Nirmala Sitharaman Arrives In Sikkim For Public Sector Banks Review Meeting",
-   "link": "https://www.ndtv.com/india-news/finance-minister-nirmala-sitharaman-in-sikkim-for-public-sector-banks-review-meeting-12452605",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-11T23:19:19Z",
-   "summary": "During her official visit to the state, Nirmala Sitharaman is scheduled to attend a Public Sector Banks (PSBs) Review Meeting in Gangtok on Saturday, December 12, 2026. Union Minister for Finance and Corporate Affairs, Nirmala Sitharaman, paid a courtesy visit to Chief Minister Shri Prem Singh Tamang at his official residence, Mintokgang, in Gangtok this evening, shortly after her arrival in the state, the Government of Sikkim said. \"During the visit, Smt. Sitharaman offered her heartfelt condolences to the Chief Minister on the passing of his mother, Late Smt."
-  },
-  {
-   "id": "958ff0e39fa52a88",
-   "title": "Modi arrives in Canada for first visit in a decade as protesters gather outside Toronto rally",
-   "link": "https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-11T23:12:25Z",
-   "summary": ""
-  },
-  {
-   "id": "7492a91043ef8e5e",
-   "title": "Mumbai school transport operators threaten December 18 strike; 2,000 vehicles likely to be affected",
-   "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-school-transport-operators-threaten-december-18-strike-2000-vehicles-likely-to-be-affected/article71803574.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-11T22:55:34Z",
-   "summary": "Federation seeks extension of vehicle age limit, relaxation of mandatory sprinkler requirements in smaller school vans; Transport Commissioner Rajesh Narvekar says demands will be examined"
-  },
-  {
-   "id": "5b0972861371b7b0",
-   "title": "\"Would Like To Avoid Returning To War\": Zelensky Backs 'Holiday Ceasefire'",
-   "link": "https://www.ndtv.com/world-news/ukraine-president-volodymyr-zelensky-backs-holiday-ceasefire-after-trump-putin-call-12452563#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-11T22:41:34Z",
-   "summary": "In a statement posted on X following a phone call which he said lasted more than 50 minutes with US President Donald Trump, Zelensky noted three separate truce periods spanning nine days are currently under discussion."
-  },
-  {
-   "id": "cecb4cfd7f20c776",
-   "title": "Principal Halts Pension Plan Access at Amex, McCormick",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-11T22:36:24Z",
-   "summary": ""
-  },
-  {
-   "id": "6e234ec1eabcd029",
-   "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
-   "link": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-11T22:30:06Z",
-   "summary": ""
-  },
-  {
-   "id": "ca9a7cd206d450f4",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-11T22:21:56Z",
-   "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
-  },
-  {
-   "id": "ddc08c346bf6b733",
-   "title": "World's Oldest Person, Ethel Caterham, Dies In UK At 117",
-   "link": "https://www.ndtv.com/world-news/worlds-oldest-person-ethel-caterham-dies-in-uk-at-117-12452534#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-11T22:15:22Z",
-   "summary": "Ethel Caterham from Britain died \"peacefully in her sleep\" on Thursday at the English care home where she lived, aged 117 years and 111 days, LongeviQuest said."
-  },
-  {
-   "id": "8a1ebc41000c3fc4",
-   "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
-   "link": "https://www.reuters.com/business/aerospace-defense/ai-targeting-by-russian-drones-puts-ukrainians-greater-peril-experts-warn-2026-12-11/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-11T22:13:26Z",
-   "summary": ""
-  },
-  {
-   "id": "e8b5b48c62570301",
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-11T22:08:16Z",
-   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals. Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period, after the countries' leaders held separate phone calls with US President Donald Trump. Trump said Russia's President Vladimir Putin had agreed to two ceasefire periods in late December and early January, while the Kremlin said Putin had suggested the proposal."
-  },
-  {
-   "id": "4685aad79b70c4f0",
-   "title": "India-Canada Trade Reset: What’s at Stake in the SEPA Deal?",
-   "link": "https://www.news18.com/videos/india/india-canada-trade-reset-what-s-at-stake-in-the-sepa-deal-10463408.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-11T21:31:07Z",
-   "summary": "Prime Minister Narendra Modi's Canada visit puts the proposed India-Canada Comprehensive Economic Partnership Agreement (CEPA) in the spotlight. With both countries looking to expand bilateral trade, the proposed pact could open new opportunities across energy, critical minerals, artificial intelligence, technology, investment and professional mobility.But can the diplomatic reset translate into a lasting strategic partnership? As India and Canada explore deeper economic cooperation, security concerns, intelligence-sharing and lingering diplomatic tensions remain key challenges.CNN-News18 examines what CEPA could mean for businesses, investors and workers in both countries, the opportunities on the table and the hurdles New Delhi and Ottawa must overcome.Can India…"
-  },
-  {
-   "id": "ea46f0c859c7cda0",
-   "title": "Watch Senate Moves Closer to Avoiding Shutdown",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-11/balance-of-power-early-edition-12-11-2026-video",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-11T21:27:55Z",
-   "summary": ""
-  },
-  {
-   "id": "4e86eb113fd1027f",
-   "title": "Watch Must-Read Coffee Table Books",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-11/must-read-coffee-table-books-video",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-11T21:25:05Z",
-   "summary": ""
-  },
-  {
-   "id": "f04a5675fac6a4e5",
-   "title": "US Stock Index Futures Drop as AI Selloff Extends Into Friday",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-11T21:21:28Z",
-   "summary": ""
-  },
-  {
-   "id": "85cd401033acfe5a",
-   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-11T20:56:01Z",
-   "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
   }
  ],
  "skipped_sources": [
-  "Business Standard Latest (ParseError: undefined entity: line 964, column 112)"
+  "Business Standard Latest (ParseError: undefined entity: line 1123, column 112)"
  ]
 }

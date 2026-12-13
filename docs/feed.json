@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T06:06:16Z",
+ "generated": "2026-12-13T08:06:21Z",
  "daily": [
   {
    "id": "da97217e3c50c1fa",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-13T06:06:16Z",
+   "published": "2026-12-13T08:06:21Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-13T06:06:16Z",
+   "published": "2026-12-13T08:06:21Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-13T06:06:16Z",
+   "published": "2026-12-13T08:06:21Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,107 +34,179 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7181-of-2026-filed-by-abhishek-kumar-shaw_106225.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-13T06:06:16Z",
+   "published": "2026-12-13T08:06:21Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "e6f2cb93c555ec4a",
-   "title": "Section 152(3) Applies to Reassessment Arising From Third-Party Searches: Gujarat HC",
-   "link": "https://taxguru.in/income-tax/section-152-3-applies-reassessment-arising-party-searches-gujarat-hc.html",
+   "id": "87c71d6423696f61",
+   "title": "ITAT Chennai Orders Fresh Verification of 43B GST Disallowance & Reimbursements",
+   "link": "https://taxguru.in/income-tax/itat-chennai-orders-fresh-verification-43b-gst-disallowance-reimbursements.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-13T06:05:56Z",
-   "summary": "Gujarat HC quashes reassessment involving Rs.11.85 lakh, holding that Section 152(3) preserves earlier limitation rules for third-party search cases. The petitioner furnished detailed submissions on 14 April 2025, specifically objecting to the assumption of reassessment jurisdiction. It was contended that the three-year limitation period for Assessment Year 2021-22 expired on 31 March 2025 and that the alleged escapement of Rs.11,85,000 was below the monetary threshold of Rs.50 lakh prescribed for reopening beyond three years under the applicable earlier provisions."
+   "published": "2026-12-13T08:05:36Z",
+   "summary": "Summary: The Chennai Bench of the Income Tax Appellate Tribunal (ITAT), in S H Logistics Private Limited Vs ITO, restored the issues concerning disallowance of GST payments under Section 43B of the Income Tax Act, 1961, and an addition of Rs. 10,70,398 arising from differences between Form 26AS and the financial statements to the Commissioner of Income Tax (Appeals) for fresh adjudication. The assessee, a private limited company engaged in clearing and forwarding, freight forwarding, shipping and related services, originally filed its return for Assessment Year 2018-19 on 31 October 2018, declaring total income of Rs. 16,99,050."
   },
   {
-   "id": "369f6870428e1554",
-   "title": "Section 148 Notice Uploaded After March 2021 Invalid: Calcutta HC",
-   "link": "https://taxguru.in/income-tax/section-148-notice-uploaded-march-2021-invalid-calcutta-hc.html",
+   "id": "cbb1149a1920a0fa",
+   "title": "Incorrect Portal Code Cannot Alone Justify Trust Registration Rejection: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/incorrect-portal-code-cannot-justify-trust-registration-rejection-itat-mumbai.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-13T06:05:15Z",
-   "summary": "Calcutta HC quashes Section 148 notice signed on 31 March 2021 but uploaded on 1 April 2021 without complying with mandatory Section 148A. Petitioner in this writ petition is aggrieved by the issuance of impugned notice under section 148 of the Income Tax Act, 1961 on the grounds that the same is barred by limitation and that the respondent-income tax authority concerned, before issuing the impugned notices under section 148 of the 1961 Act, has not observed the statutory formalities under section 148A of the 1961 Act as prescribed by the Finance Act, 2021 which are applicable with effect from…"
+   "published": "2026-12-13T08:04:51Z",
+   "summary": "ITAT Mumbai restores Sections 10(23C), 12AB and 80G applications, directing consideration of portal errors, delay condonation and statutory transition provision Summary: The Income Tax Appellate Tribunal, Mumbai Bench, considered two connected appeals filed by Chetana, a public charitable trust established in 1969 and engaged principally in educational activities. The trust had held approval under Section 10(23C)(vi) since 8 May 2008. While migrating to the new approval regime, it filed Form 10A on 28 March 2022 but reportedly selected the portal category intended for a new institution."
   },
   {
-   "id": "6a1269283834e168",
-   "title": "ITBA Portal Issuance Date Overrides Internal Notice Generation Timestamp: ITAT Chennai",
-   "link": "https://taxguru.in/income-tax/itba-portal-issuance-date-overrides-internal-notice-generation-timestamp-itat-chennai.html",
+   "id": "617b2e2f79172ff7",
+   "title": "Section 72A Does Not Apply to Current-Year Amalgamation Losses: ITAT Panaji",
+   "link": "https://taxguru.in/income-tax/section-72a-not-apply-current-year-amalgamation-losses-itat-panaji.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-13T06:05:06Z",
-   "summary": "ITAT Chennai quashes Rs.2.03 crore reassessment addition as notice issued on 1 April 2021 violated Section 148A and the Rs.50 lakh threshold. The Tribunal concluded that the notice under Section 148 dated 31 March 2021 had actually been issued on 1 April 2021, as reflected on the ITBA portal. Consequently, the reassessment was governed by the amended provisions introduced by the Finance Act, 2021."
+   "published": "2026-12-13T08:04:17Z",
+   "summary": "ITAT Panaji allows ₹2,470.72 crore current-year loss set-off following amalgamation, holding that Section 72A applies only to accumulated losses. Summary: The Income Tax Appellate Tribunal (ITAT), Panaji, partly allowed the appeal filed by Vedanta Limited, formerly known as Sesa Goa Limited, for Assessment Year 2012-13 against the assessment order passed under Section 143(3) read with Section 144C(13) of the Income Tax Act, 1961. The dispute concerned the set-off of current-year business losses arising from amalgamation and demerger, disallowance under Section 14A, provision for copper concentrate purchases, additional depreciation , unexplained stock, computation of book profits and transfer pricing adjustments The…"
   },
   {
-   "id": "35468bc3f1d02fb4",
-   "title": "Carlsberg India IPO timeline revealed: Tuborg maker gears up for D-Street debut next week - Check key dates, OFS details",
-   "link": "https://www.livemint.com/market/ipo/carlsberg-india-ipo-timeline-revealed-tuborg-maker-gears-up-for-d-street-debut-next-week-check-key-dates-ofs-details-11797138479210.html",
+   "id": "5143f0fae864cebe",
+   "title": "Relevant Segment Financials Must Be Considered for Transfer Pricing: Karnataka HC",
+   "link": "https://taxguru.in/income-tax/relevant-segment-financials-considered-transfer-pricing-karnataka-hc.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-13T08:03:19Z",
+   "summary": "Karnataka HC upholds relevant segmental financials, exclusion of comparables, 15% related-party transaction filter and reimbursement treatment in transfer prici Summary: The Karnataka High Court, in CIT Vs LG Soft India Pvt. Ltd., dismissed the Revenue’s appeal under Section 260A of the Income Tax Act, 1961, concerning transfer pricing adjustments for Assessment Year 2007-08. The Revenue challenged the Income Tax Appellate Tribunal’s order dated 22 March 2013, raising six substantial questions of law relating to the exclusion of comparable companies , application of the related party transaction filter at 15% of total revenue, exclusion of Lucid Software Limited, consideration of segmental…"
+  },
+  {
+   "id": "71771f67376d42ef",
+   "title": "India secures Canada FDI commitment significantly above EFTA's $100 billion",
+   "link": "https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html",
+   "source": "Press Trust of India",
+   "category": "Economy",
+   "published": "2026-12-13T07:46:46Z",
+   "summary": "India has secured an unilateral FDI commitment under the India-Canada Comprehensive Economic Partnership Agreement that is significantly higher than the USD 100 billion investment pledged by the EFTA bloc under its trade pact with New Delhi, an official said. India and Canada on Saturday announced that they have concluded negotiations for the CEPA, which will roll out next year. Without giving exact numbers, the official said this commitment is \"significantly higher\" than the one India secured from the European Free Trade Association (EFTA - Switzerland, Norway, Iceland, and Liechtenstein) bloc. It came into force on October 1, 2025."
+  },
+  {
+   "id": "76c322114e86d6c2",
+   "title": "Knam Foods to focus on offering pesticide-free basmati rice in the global market",
+   "link": "https://www.thehindubusinessline.com/economy/agri-business/knam-foods-to-focus-on-offering-pesticide-free-basmati-rice-in-the-global-market/article71810193.ece",
+   "source": "BusinessLine Economy",
+   "category": "Business",
+   "published": "2026-12-13T07:41:37Z",
+   "summary": "The Noida-based firm is considering backward integration to source rice free of chemica,s says its CEO Amit Goel Noida-based Knam Foods, a unit of Knam Group, will focus on offering pesticide-free basmati rice in the global market and is mulling backward integration for this, its chief executive officer (CEO) Aman Goel said. The pesticide-free basmati rice is compliant with the European Union and United States regulations, he told businessline in an online interaction. Rice, which is either pesticide-free or uses fewer chemicals, is procured mainly from the north-west region of Uttar Pradesh."
+  },
+  {
+   "id": "34ae6c2e6c75c661",
+   "title": "Adani Power, Oil India among 10 fastest midcap wealth creators over 5 years",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms",
+   "source": "Economic Times Markets",
+   "category": "Markets",
+   "published": "2026-12-13T07:41:18Z",
+   "summary": "Motilal Oswal Financial Services' latest annual wealth creation study identifies 10 stocks that emerged as the fastest midcap wealth creators between 2021 and 2026. Bharat Electronics topped the list with a 58% total return CAGR, followed by Solar Industries at 57%. Adani Power and Oil India also featured prominently."
+  },
+  {
+   "id": "924921df567bd357",
+   "title": "Bonus shares bonanza: Ranbir Kapoor's Ramayana producer to give extra shares - 100% return in 3 years - Do you own it?",
+   "link": "https://www.livemint.com/market/stock-market-news/bonus-shares-bonanza-ranbir-kapoors-ramayana-producer-to-give-extra-shares-100-return-in-3-years-do-you-own-it-11797144555948.html",
    "source": "Mint Markets",
    "category": "Markets",
-   "published": "2026-12-13T05:57:35Z",
-   "summary": "Carlsberg India plans an IPO opening December 17 and closing December 21, 2026, with a tentative December 24 listing on NSE and BSE. The offering is entirely an offer for sale, with promoter South Asian Breweries set to sell up to 8.64 crore shares; the company will receive no proceeds."
+   "published": "2026-12-13T07:33:03Z",
+   "summary": "Prime Focus approved a 3:1 bonus share issue, subject to shareholder and other required approvals. The company has not announced a record date. Its shares rose 4.95% to ₹242.75 on Friday, while Prime Focus Studios is producing Ramayana, starring Ranbir Kapoor and Sai Pallavi."
   },
   {
-   "id": "364c26e154f30219",
-   "title": "SC Dismisses Revenue SLP Against Reassessment Notices Quashed for Limitation",
-   "link": "https://taxguru.in/income-tax/sc-dismisses-revenue-slp-against-reassessment-notices-quashed-limitation.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-13T05:55:55Z",
-   "summary": "SC dismisses Revenue SLP against Telangana HC ruling quashing Section 148 notices dispatched through the ITBA portal beyond the limitation period. The petitioners contended that the actual date of dispatch, rather than the date appearing on a reassessment notice , was decisive for determining compliance with the statutory limitation period. They submitted that the Income Tax Business Application portal maintained electronic records capable of establishing when notices were dispatched and delivered. Discrepancies between different screenshots generated from the Department’s systems could not justify treating the printed date of a notice as conclusive evidence of issuance."
+   "id": "a26926b498e0181f",
+   "title": "SIP in 2026: Equity, gold, silver and crypto compared – Which asset delivered the highest returns over one year?",
+   "link": "https://www.livemint.com/money/personal-finance/sip-in-2026-equity-gold-silver-and-crypto-compared-which-asset-delivered-the-highest-returns-over-one-year-11797145295100.html",
+   "source": "Mint Money",
+   "category": "Markets",
+   "published": "2026-12-13T07:27:17Z",
+   "summary": "A ₹10,000 monthly SIP comparison reveals how equity, gold, silver and cryptocurrencies performed in 2026. Nifty 50 delivered the highest illustrative SIP value, while Bitcoin and Ethereum suffered steep losses. Here is a comparison of one-year returns across six assets."
   },
   {
-   "id": "9846dee044cca830",
-   "title": "ITAT Holds Jewellery Found in Previously Operated Lockers Cannot Be Taxed in Year of Search Without Proof of Acquisition",
-   "link": "https://studycafe.in/itat-holds-jewellery-found-in-previously-operated-lockers-cannot-be-taxed-in-year-of-search-without-proof-of-acquisition-428034.html",
-   "source": "StudyCafe",
-   "category": "Direct Tax",
-   "published": "2026-12-13T05:38:22Z",
-   "summary": "The ITAT Delhi held that bank records establishing earlier locker operations cannot be ignored while making addition under Section 69A. The assessee is an individual who filed her return of income for Assessment Year 2021-22 under Section 139(1) of the Income Tax Act, 1961, declaring a total income of Rs. 87,21,040. On October 14, 2020, a search and seizure operation was conducted at her residential premises and two bank lockers maintained with HDFC Bank, Gurugram, and UCO Bank, Malviya Nagar, Delhi. Jewellery valued at Rs."
+   "id": "9b51e54cd7bd6cab",
+   "title": "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks",
+   "link": "https://www.livemint.com/market/stock-market-news/nifty-50-to-hit-29-000-macquarie-flags-two-key-drivers-bullish-on-banks-autos-and-power-stocks-11797145888223.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-13T07:25:47Z",
+   "summary": "Macquarie expects India’s market rally to continue, setting a Nifty 50 target of 29,000 on earnings growth, improving economic conditions and stronger financial-sector performance. It favors large-cap banks, capital-market firms, automobiles, power, industrials and consumer-discretionary stocks."
   },
   {
-   "id": "5fd2ba16d8769ebe",
-   "title": "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI",
-   "link": "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html",
-   "source": "ANI",
+   "id": "444638c587591eab",
+   "title": "Long Term Capital Gain Tax Free Limit For FY 2026-27",
+   "link": "https://www.caclubindia.com/articles/long-term-capital-gain-tax-free-limit-for-fy-202627-56739.asp",
+   "source": "CAclubindia",
    "category": "Business",
-   "published": "2026-12-13T05:36:32Z",
-   "summary": "The trade deal is expected to benefit labour-intensive sectors such as textiles, jewellery, leather, footwear and toys, with 97.77 per cent of Canadian tariff lines for Indian goods eliminated"
+   "published": "2026-12-13T07:17:41Z",
+   "summary": ""
   },
   {
-   "id": "edd9d575a03307ee",
-   "title": "8th Pay Commission: Why central government employees could get 18 months of salary arrears, triple the 7th CPC period",
-   "link": "https://www.livemint.com/money/personal-finance/8th-pay-commission-why-central-government-employees-could-get-18-months-of-salary-arrears-triple-the-7th-cpc-period-11797087639660.html",
+   "id": "9579e1ef9c0cd101",
+   "title": "Liberty granted by Supreme Court to reapproach NCLAT cannot extend IBC appeal limitation period",
+   "link": "https://economictimes.indiatimes.com/news/economy/policy/liberty-granted-by-supreme-court-to-reapproach-nclat-cannot-extend-ibc-appeal-limitation-period/articleshow/136695568.cms",
+   "source": "Economic Times Economy",
+   "category": "Regulatory",
+   "published": "2026-12-13T07:04:01Z",
+   "summary": "The NCLAT dismissed Sumiran Foods’ plea to restore its appeal, holding that liberty granted by the Supreme Court could not override statutory time limits. Under Section 61(2), appeals must be filed within 30 days, with only 15 extra days allowed for condonation. Filed 63 days late on August 2, 2024, the appeal exceeded that cap. Counsel delays and flooding could not expand the tribunal’s jurisdiction."
+  },
+  {
+   "id": "8c02cf15c7bcd4c1",
+   "title": "India and Canada Conclude Comprehensive Economic Partnership Agreement Talks",
+   "link": "https://english.ratopati.com/story/90730/india-canada-trade-agreement-what-will-be-cheaper-in-the-indian-market-who-will-benefit-the-most",
+   "source": "Ratopati",
+   "category": "Economy",
+   "published": "2026-12-13T07:01:48Z",
+   "summary": "New Delhi. Talks on the Comprehensive Economic Partnership Agreement (CEPA) between India and Canada have been concluded. Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney announced this on December 12. After seven rounds of talks, both countries have agreed on 18 chapters. The agreement aims to expand trade in goods and services, investment, and business cooperation between the two countries. The target is to reach bilateral trade of 50 billion US dollars by 2030.Under the agreement, Canada will remove duties on nearly 97.77 percent of Indian exports in tariff categories. This is expected to benefit the textile,..."
+  },
+  {
+   "id": "5a47fc4c9eadf593",
+   "title": "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+   "link": "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal-126121300223_1.html",
+   "source": "Press Trust of India",
+   "category": "Markets",
+   "published": "2026-12-13T06:49:03Z",
+   "summary": "OYO-parent PRISM will prioritise organic expansion and reducing debt over pursuing further acquisitions in the near term, Founder and Group CEO Ritesh Agarwal said, as the hospitality technology company seeks to strengthen its balance sheet through a Rs 3,350 crore IPO. In an interview with PTI, Agarwal said the company generated around Rs 2,500 crore in cash flow from operations last year but incurred finance costs of nearly Rs 1,400 crore, limiting cash available for reinvestment."
+  },
+  {
+   "id": "5a54c1c31bcb4443",
+   "title": "Gold bullion on track for worst performance since 2013, price fell 31%, another 15% dip likely—What should investors do?",
+   "link": "https://www.livemint.com/money/gold-bullion-prices-fell-31-pc-from-peak-in-year-wgc-warn-15-pc-correction-worst-performance-2013-what-investors-outlook-11797135006517.html",
    "source": "Mint Money",
    "category": "Business",
-   "published": "2026-12-13T05:35:21Z",
-   "summary": "The 8th Pay Commission could result in 18 months of salary and pension arrears for central government employees and pensioners, three times the period under the 7th CPC. ICRA estimates that the retrospective pay revision could increase the Centre's fiscal burden by up to ₹2.8 trillion in FY2028."
+   "published": "2026-12-13T06:40:51Z",
+   "summary": "Gold bullion remains on track for its worst annual performance since 2013. The yellow metal has slumped 31% from peak this year and the World Gold Council warns of another 15% correction. Amid the weak performance, is the asset still attractive for investors?"
   },
   {
-   "id": "1305985ba269243f",
-   "title": "Modi, Carney hail ‘historic’ free trade pact, set C$70 billion trade goal",
-   "link": "https://www.thehindubusinessline.com/economy/modi-carney-hail-historic-free-trade-pact-set-c70-billion-trade-goal/article71810051.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-13T05:32:09Z",
-   "summary": "CEPA to be signed and implemented in first half of 2027; tariff cuts expected to boost Indian exports across labour-intensive, MSME sectors India and Canada have concluded negotiations for a Comprehensive Economic Partnership Agreement (CEPA), setting an ambitious target of more than doubling bilateral trade in goods and services to C$70 billion ($50 billion) by 2030, as the two countries seek to diversify trade partnerships amid growing global economic uncertainties and unpredictable US trade policies."
+   "id": "7adcd6e503ec8aeb",
+   "title": "Senior Citizen Tax Rates For Tax Year 2026-27: With Example on Different Income Levels",
+   "link": "https://www.caclubindia.com/articles/senior-citizen-tax-rates-for-tax-year-202627-with-example-on-different-income-levels-56688.asp",
+   "source": "CAclubindia",
+   "category": "Business",
+   "published": "2026-12-13T06:35:33Z",
+   "summary": ""
   },
   {
-   "id": "d82c40c8021fa0ca",
-   "title": "Govt allows duty-free raw sugar imports without volume cap until July 2027",
-   "link": "https://www.thehindubusinessline.com/economy/govt-allows-duty-free-raw-sugar-imports-without-volume-cap-until-july-2027/article71810052.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-13T05:28:03Z",
-   "summary": "India allows duty-free raw sugar imports without volume caps until July 2027 to boost supply and stabilize prices, with registration required. In a notification, the Directorate General of Foreign Trade (DGFT) said the import policy for raw sugar was now \"Free\". Importers will, however, need to obtain registration certificates to bring in the commodity. The government had earlier permitted duty-free imports of 1 million tonne of raw sugar under a tariff rate quota (TRQ). Around 400,000 tonnes are estimated to have been shipped so far."
+   "id": "7dc443f430277b10",
+   "title": "GPay Limit Per Day: Daily Amount, Number of Transactions and Latest Rules",
+   "link": "https://www.caclubindia.com/articles/gpay-limit-per-day-daily-amount-number-of-transactions-and-latest-rules-56841.asp",
+   "source": "CAclubindia",
+   "category": "Accounting",
+   "published": "2026-12-13T06:35:33Z",
+   "summary": ""
   },
   {
-   "id": "59875e4a47c2c017",
-   "title": "India, Canada build frameworks to speed up CEPA rollout in 2027: MEA",
-   "link": "https://www.business-standard.com/economy/news/india-canada-build-frameworks-to-speed-up-cepa-rollout-in-2027-mea-126121300182_1.html",
+   "id": "30c38d9df075a98e",
+   "title": "Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms",
+   "source": "Economic Times Markets",
+   "category": "Business",
+   "published": "2026-12-13T06:22:35Z",
+   "summary": "GE Vernova T&D, Mazagon Dock and Hitachi Energy feature among India's fastest wealth creators over the five-year period from 2021 to 2026. According to Motilal Oswal's 31st Annual Wealth Creation Study, these 10 companies delivered five-year total return CAGRs ranging from 54% to 99%, outperforming broader market benchmarks."
+  },
+  {
+   "id": "203e1b7bf47bf8b0",
+   "title": "MSEDCL's IPO could pave way for more state power utility listings: Experts",
+   "link": "https://www.business-standard.com/markets/ipo/msedcl-s-ipo-could-pave-way-for-more-state-power-utility-listings-experts-126121300233_1.html",
    "source": "Press Trust of India",
-   "category": "Indirect Tax",
-   "published": "2026-12-13T05:12:21Z",
-   "summary": "India and Canada signed a number of enabling agreements to ensure the speedier implementation of the Comprehensive Economic Partnership Agreement (CEPA), the Ministry of External Affairs said on Saturday. Speaking at a special briefing, Rudrendra Tandon, the Secretary (East) in the Ministry of External Affairs, explained that the two governments focused on signing these enabling agreements, such as the India-Canada mobility and mutual professional arrangement (MMPA), the agreement on customs mutual administrative assistance and the authorised economic operator-mutual recognition agreement (AEO-MRA) as a part of the larger aim of ensuring a faster implementation of the CEPA once it is signed…"
+   "category": "Markets",
+   "published": "2026-12-13T06:21:11Z",
+   "summary": "The proposed Rs 10,000-crore initial public offering (IPO) of Maharashtra State Electricity Distribution Company Ltd (MSEDCL) could pave the way for more state-owned power utilities to tap the capital markets, setting a benchmark for similar listings and improving financial discipline in the sector, experts said. The proposed issue comes amid the government's efforts to encourage financially viable state-owned power generation, transmission and distribution companies to explore stock market listings to mobilise long-term capital, enhance transparency and strengthen operational efficiency."
   },
   {
    "id": "8c28c4f7d58d8431",
@@ -143,60 +215,6 @@
    "source": "CAclubindia",
    "category": "Accounting",
    "published": "2026-12-13T05:09:10Z",
-   "summary": ""
-  },
-  {
-   "id": "26e65f74f842fbe0",
-   "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
-   "link": "https://www.business-standard.com/markets/news/india-s-814-billion-stock-market-comeback-faces-fresh-tests-in-2027-126121300194_1.html",
-   "source": "Bloomberg",
-   "category": "Markets",
-   "published": "2026-12-13T04:59:44Z",
-   "summary": "Nifty 50 has recovered to within 1.5% of erasing its 2026 losses, but rich valuations, earnings growth and state elections could test the rally, despite global banks forecasting double-digit returns"
-  },
-  {
-   "id": "f327d3e1c970f35c",
-   "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
-   "link": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html",
-   "source": "Reuters",
-   "category": "Markets",
-   "published": "2026-12-13T04:52:41Z",
-   "summary": "Investors will track results from Oracle and Micron, key economic data and testimony on export controls, as concerns over interest rates and the AI investment boom weigh on technology stocks"
-  },
-  {
-   "id": "2d0fb385e71412c6",
-   "title": "Five agri-tech trends that will define Indian agriculture in 2027",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/five-agri-tech-trends-that-will-define-indian-agriculture-in-2027/article71807148.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-13T04:45:56Z",
-   "summary": "Five tech-driven trends—controlled farming, AI/IoT precision farming, climate-resilient irrigation, farm-to-fork traceability, and farming as an investable asset—will redefine Indian agriculture by 2027. This isn’t an idea for a new sci-fi story, but something happening in real time in plain sight… I would say inside a controlled polyhouse setup. Farmers across India are working with smaller holdings, falling water tables, and unpredictable monsoons. Meanwhile, consumers are asking harder questions about what reaches their plate, and how. Technology is rapidly moving from pilot plots into mainstream farming to meet these pressures. And these five trends will shape how India farms in 2027."
-  },
-  {
-   "id": "4093eed54dbb3be0",
-   "title": "Pond silt: An overlooked resource for sustainable agriculture",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/pond-silt-an-overlooked-resource-for-sustainable-agriculture/article71807141.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-13T04:42:41Z",
-   "summary": "Pond silt offers a sustainable, low-cost, nutrient-rich alternative fertiliser linking rural water-body restoration with resilient, productive farming. The question is particularly relevant as Indian agriculture faces the challenge of sustaining productivity while addressing the consequences of intensive chemical fertiliser use. Although inorganic fertilisers have significantly increased food production, their prolonged application has raised concerns about soil degradation, nutrient imbalance and environmental sustainability. Affordable alternatives that support soil health without compromising farmers’ livelihoods are therefore essential. One such opportunity lies in pond silt. Naturally accumulated sediment contains organic matter and essential plant nutrients, including nitrogen, phosphorus and potassium."
-  },
-  {
-   "id": "8ba559159a830386",
-   "title": "Gold crashes 29% from 2026 peak of ₹1.8 lakh to ₹1.27 lakh: Is worst behind or will 2027 bring a golden comeback?",
-   "link": "https://www.livemint.com/market/commodities/gold-crashes-29-from-2026-peak-of-rs-1-8-lakh-to-rs-1-27-lakh-is-worst-behind-or-will-2027-bring-a-golden-comeback-11797088751453.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-13T04:42:20Z",
-   "summary": "Gold rebounded Friday as a weaker dollar and lower Treasury yields supported prices, though expectations of further Federal Reserve rate hikes remain a risk. Gold prices staged a recovery on Friday, December 11, 2026, after witnessing a steep correction over the past few weeks. With the precious metal still down nearly 29% from its 2026 peak, the latest rebound has left investors wondering: Is the worst behind gold, or is this merely a short-lived respite before another leg of correction? The recent recovery in gold rates was supported by a softer dollar and a fall in Treasury yields."
-  },
-  {
-   "id": "444638c587591eab",
-   "title": "Long Term Capital Gain Tax Free Limit For FY 2026-27",
-   "link": "https://www.caclubindia.com/articles/long-term-capital-gain-tax-free-limit-for-fy-202627-56739.asp",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-13T04:14:57Z",
    "summary": ""
   },
   {
@@ -216,24 +234,6 @@
    "category": "Accounting",
    "published": "2026-12-13T03:00:11Z",
    "summary": "Officials reiterated the target at the ICAI GCC international conference. The information contained in this Site has been provided by Prop News Time for information purposes only. This information does not constitute legal, professional or commercial advice. Communication, content and material within the Site may include photographs and conceptual representations of projects under development. All computer-generated images shown on the Site are only indicative of actual designs and are sourced from third party sites. The information on this Site may contain certain technical inaccuracies and typographical errors."
-  },
-  {
-   "id": "cac9295a63e13f5a",
-   "title": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More",
-   "link": "https://www.shiksha.com/news/accounting-commerce-ca-admit-card-january-2027-for-foundation-intermediate-exams-releasing-soon-at-eservices-icai-org-know-more-blogId-248918",
-   "source": "Shiksha.com",
-   "category": "Accounting",
-   "published": "2026-12-13T02:02:44Z",
-   "summary": ""
-  },
-  {
-   "id": "266a87d75c579bdf",
-   "title": "Travel Expense Book [Resolved] | Accounts",
-   "link": "https://www.caclubindia.com/experts/travel-expense-book--2963984.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-13T01:49:00Z",
-   "summary": ""
   },
   {
    "id": "cad6ae9ecfff4824",
@@ -274,6 +274,114 @@
  ],
  "breaking": [
   {
+   "id": "f7a812d4488f6bf1",
+   "title": "Mutual Fund Lite faces tax hurdle as industry seeks clarity from CBDT",
+   "link": "https://www.business-standard.com/industry/news/mutual-fund-lite-tax-clarity-cbdt-scheme-migration-capital-gains-126121300343_1.html",
+   "source": "Business Standard",
+   "category": "Direct Tax",
+   "published": "2026-12-13T07:59:41Z",
+   "summary": "Fund houses and tax experts have approached the CBDT seeking tax-neutral migration and mergers of Mutual Fund Lite schemes to prevent unintended capital gains liabilities for investors"
+  },
+  {
+   "id": "e5d2acfd115d593e",
+   "title": "AI bust fears grab Xi's attention as China braces for US spending fallout",
+   "link": "https://www.business-standard.com/world-news/ai-bust-fears-grab-xi-s-attention-as-china-braces-for-us-spending-fallout-126121300328_1.html",
+   "source": "Bloomberg",
+   "category": "Economy",
+   "published": "2026-12-13T07:44:56Z",
+   "summary": "Beijing is increasingly concerned that a potential slowdown in US AI investment could hit Chinese electronics exports, financial markets and manufacturing"
+  },
+  {
+   "id": "3641f7387be7f51f",
+   "title": "SC liberty to reapproach NCLAT cannot extend IBC appeal beyond 45 days",
+   "link": "https://www.business-standard.com/companies/news/sc-liberty-to-reapproach-nclat-cannot-extend-ibc-appeal-beyond-45-days-126121300272_1.html",
+   "source": "Press Trust of India",
+   "category": "Regulatory",
+   "published": "2026-12-13T07:28:38Z",
+   "summary": "The National Company Law Appellate Tribunal (NCLAT) has held that the liberty granted by the Supreme Court to approach it again cannot be treated as an extension of the limitation period for filing appeals under the Insolvency and Bankruptcy Code (IBC). While dismissing a plea by Sumiran Foods Pvt Ltd and its five directors to restore their time-barred appeal, a two-member Principal Bench of NCLAT clarified that such liberty could not override the statutory limitation prescribed under Section 61(2) of the IBC."
+  },
+  {
+   "id": "b38791e3990b8f09",
+   "title": "Maruti Suzuki flags potential production disruption after fire incident",
+   "link": "https://www.business-standard.com/industry/auto/maruti-suzuki-flags-potential-production-disruption-after-fire-incident-126121300299_1.html",
+   "source": "Press Trust of India",
+   "category": "Direct Tax",
+   "published": "2026-12-13T07:25:02Z",
+   "summary": "India's largest carmaker Maruti Suzuki has flagged potential disruption in vehicle production at its factories in Haryana following a fire incident at the premises of one of its suppliers. \"A fire incident occurred on 12th December 2026 at the premises of one of the company's suppliers, resulting in disruption of component supplies,\" the automaker said in an exchange filing. Consequently, production operations at the company's manufacturing facilities in Haryana are likely to be impacted. The company is assessing the extent of the impact on production and will make a further disclosure as and when the assessment is completed."
+  },
+  {
+   "id": "16849b173276d0f5",
+   "title": "Syrian central bank, Finance Ministry join Islamic finance body",
+   "link": "https://sana.sy/en/economic/2367753/",
+   "source": "سانا",
+   "category": "Business",
+   "published": "2026-12-13T07:22:35Z",
+   "summary": "Damascus, Dec. 13 (SANA) The Central Bank of Syria and the Ministry of Finance have been admitted as associate members of the Islamic Financial Services Board Raslan said on X that the membership would expand international cooperation, facilitate the exchange of expertise and help develop the country’s banking sector and enhance financial stability through international standards. The board approved the admission of both institutions during its 49th meeting in Bahrain’s capital, Manama, on December 9. The admission follows talks in Washington in April in connection with the IMF and World Bank Spring Meetings."
+  },
+  {
+   "id": "eb4b3e5559ae56fa",
+   "title": "From election-day petition to settlement: ONGC's 13 yr gas dispute ends",
+   "link": "https://www.business-standard.com/companies/news/from-election-day-petition-to-settlement-ongc-s-13-yr-gas-dispute-ends-126121300287_1.html",
+   "source": "Press Trust of India",
+   "category": "Business",
+   "published": "2026-12-13T07:09:34Z",
+   "summary": "Thirteen years ago, on the eve of the 2014 Lok Sabha election results, state-owned Oil and Natural Gas Corporation (ONGC) filed a writ petition in the Delhi High Court against the government, the upstream regulator and Reliance Industries, alleging that natural gas from its Krishna-Godavari basin fields was migrating into an adjoining block operated by the private-sector major. The unusual move - which saw ONGC name its own majority shareholder, the Union government, as the first respondent - triggered questions within the petroleum ministry, with the then oil minister M Veerappa Moily describing it as an \"extremely serious matter\", ordering…"
+  },
+  {
+   "id": "7f144154c86e1949",
+   "title": "RBI's New NBFC Rules: Tata Trusts Under Scrutiny",
+   "link": "https://vajiramandravi.com/current-affairs/rbis-new-nbfc-rules/",
+   "source": "Vajiram & Ravi",
+   "category": "Regulatory",
+   "published": "2026-12-13T07:04:40Z",
+   "summary": "‹ › Key Provision: Trustees May Need RBI’s Nod If a trust is a significant shareholder or exercises control over an NBFC, prior RBI approval would be mandatory for appointing new trustees or beneficiaries. This is significant given ongoing internal differences within Tata Trusts over governance, trustee appointments, and Tata Sons’ future. The draft does not directly resolve the internal Tata Group dispute or determine listing status, but gives RBI a more direct regulatory role in Tata Sons’ ownership matters. It does not automatically invalidate existing trustee appointments; it only establishes an approval and monitoring framework going forward."
+  },
+  {
+   "id": "5b8a2cceff612a49",
+   "title": "RBI Proposes Five Measures to Speed Up Bank Grievance Redressal; Draft Rules Open for Public Feedback",
+   "link": "https://english.deshabhimani.com/deshabhimani-english-/national-76192/rbi-draft-guidelines-bank-customer-complaints-five-key-changes-pi1",
+   "source": "Deshabhimani",
+   "category": "Regulatory",
+   "published": "2026-12-13T06:46:53Z",
+   "summary": "The draft guidelines include a 30-day resolution deadline where no specific timeline applies, digital tracking and acknowledgement receipts, regional language support, stricter scrutiny of rejected complaints and a monthly Grievance Redress Day. New Delhi : Complaints related to banking services, including failed transactions, excessive charges and service deficiencies, could soon be resolved more quickly under proposed Reserve Bank of India (RBI) guidelines. The central bank has outlined five key measures to improve transparency and accountability in the way financial institutions handle customer grievances."
+  },
+  {
+   "id": "aa7a80e138a481b7",
+   "title": "ITC takes Dark Fantasy beyond metros, taps quick commerce for growth",
+   "link": "https://www.business-standard.com/companies/news/itc-takes-dark-fantasy-beyond-metros-taps-quick-commerce-for-growth-126121300222_1.html",
+   "source": "Press Trust of India",
+   "category": "Indirect Tax",
+   "published": "2026-12-13T06:45:01Z",
+   "summary": "ITC Ltd is expanding Sunfeast Dark Fantasy beyond metros into smaller towns, widening its lineup and tapping quick commerce to ride rising demand for premium indulgences, a senior company executive said. With Sunfeast Dark Fantasy, ITC is riding the fast lane of premiumisation in India's biscuit market, estimated at Rs 12,000 crore by value, with premium cream biscuits accounting for nearly 60 per cent of the category. The premium biscuit category grew faster than the broader category, driven by rising consumer aspirations, changing preferences, and evolving consumption habits."
+  },
+  {
+   "id": "167c346251770434",
+   "title": "India to make big splash at WEF meet with CMs, ministers, 100-plus CEOs",
+   "link": "https://www.business-standard.com/india-news/india-to-make-big-splash-at-wef-meet-with-cms-ministers-100-plus-ceos-126121300241_1.html",
+   "source": "Press Trust of India",
+   "category": "Economy",
+   "published": "2026-12-13T06:40:23Z",
+   "summary": "Several chief ministers, from Assam to Andhra Pradesh and from Tamil Nadu to Maharashtra, will go to Davos next month along with a handful of union ministers and over 100 CEOs to mark a huge India presence at the annual meeting of the world's most influential figures in the Swiss ski resort town. The Indian delegation at the five-day World Economic Forum Annual Meeting, starting January 18, is likely to comprise senior union ministers Ashwini Vaishnaw and Jitendra Singh, along with K Ram Mohan Naidu, Anupriya Singh Patel and Jitin Prasada."
+  },
+  {
+   "id": "e2ecafd218766967",
+   "title": "1,165 Fake Currency Notes Worth ₹3.98 Lakh Found in 15 Ahme…",
+   "link": "https://english.gujaratsamachar.com/news/ahmedabad/1165-fake-currency-notes-worth-rs-398-lakh-found-in-15-ahmedabad-banks-including-rbi-12666799885",
+   "source": "Gujarat Samachar",
+   "category": "Regulatory",
+   "published": "2026-12-13T06:35:28Z",
+   "summary": "Ahmedabad police launched an investigation after 1,165 fake currency notes worth Rs 3.98 lakh were discovered across 15 banks, including the RBI, between July… button]:!flex [&>button]:!items-center [&>button]:!justify-center [&>button]:!w-8 [&>button]:!h-8 [&>button]:!p-0 [&>button]:!rounded-full [&>button]:!bg-transparent [&>button]:hover:!bg-transparent [&>button]:!border-0 [&>button]:!shadow-none [&>button]:!min-w-0\"> (AI-image) A total of 1,165 fake currency notes with a face value of ₹3.98 lakh have been found in 15 banks across Ahmedabad, including the Reserve Bank of India (RBI). The notes were deposited in different banks between July and September 2025. The highest number of fake notes was found in HDFC Bank (408), followed by ICICI Bank (311)."
+  },
+  {
+   "id": "632f886e97e40091",
+   "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm Pharma for $10 bn",
+   "link": "https://www.business-standard.com/companies/news/astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-pharma-for-10-bn-126121300277_1.html",
+   "source": "Reuters",
+   "category": "Business",
+   "published": "2026-12-13T06:30:09Z",
+   "summary": "The British drugmaker is discussing a slightly sweetened offer after proposing a $10 billion deal in October, though there is no guarantee the talks will lead to an agreement"
+  },
+  {
    "id": "41f7e78d7b6f2e6f",
    "title": "William Grant's India FY26 profit up twofold to ₹96 cr, revenue rises 29%",
    "link": "https://www.business-standard.com/companies/news/william-grant-s-india-fy26-profit-up-twofold-to-96-cr-revenue-rises-29-126121300198_1.html",
@@ -281,6 +389,15 @@
    "category": "Regulatory",
    "published": "2026-12-13T05:40:59Z",
    "summary": "The India unit of Scotch whisky and premium spirits maker William Grant & Sons has reported a nearly twofold jump in net profit to Rs 96.46 crore for FY26, with revenue from operations at Rs 448.24 crore, according to Registrar of Companies (RoC) filings. Total revenue rose 26 per cent to Rs 456.73 crore for the financial year ended March 31, 2026, according to financial data accessed via business intelligence platform Tofler. William Grant & Sons India Pvt Ltd had posted revenue from operations of Rs 347.88 crore and a profit of Rs 48.90 crore in FY25."
+  },
+  {
+   "id": "5fd2ba16d8769ebe",
+   "title": "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI",
+   "link": "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html",
+   "source": "ANI",
+   "category": "Business",
+   "published": "2026-12-13T05:36:32Z",
+   "summary": "The trade deal is expected to benefit labour-intensive sectors such as textiles, jewellery, leather, footwear and toys, with 97.77 per cent of Canadian tariff lines for Indian goods eliminated"
   },
   {
    "id": "a46e5b8dbdeec608",
@@ -335,123 +452,6 @@
    "category": "Regulatory",
    "published": "2026-12-13T05:13:06Z",
    "summary": "The Reserve Bank of India (RBI) has proposed a comprehensive grievance redress framework for Urban Co-operative Banks (UCBs) and Rural Co-operative Banks (RCBs), introducing defined complaint resolution timelines, mandatory tracking... Home From States RBI Proposes 30-Day Complaint Resolution Timeline for Co-op Banks Draft norms mandate centralised complaint tracking, 15-day updates on delays by Staff Reporter December 13, 2026 in From States 0 Share on Facebook Share on Twitter The Reserve Bank of India (RBI) has proposed a comprehensive grievance redress framework for Urban Co-operative Banks (UCBs) and Rural Co-operative Banks (RCBs), introducing defined complaint resolution timelines, mandatory tracking systems and…"
-  },
-  {
-   "id": "2c4ad830b3514a71",
-   "title": "Amway India loss widens to ₹85 crore in FY26 despite 2.3% revenue growth",
-   "link": "https://www.business-standard.com/companies/quarterly-results/amway-india-loss-widens-to-85-crore-in-fy26-despite-2-3-revenue-growth-126121300170_1.html",
-   "source": "Press Trust of India",
-   "category": "Regulatory",
-   "published": "2026-12-13T05:06:33Z",
-   "summary": "Direct-selling company Amway India Enterprises' loss widened to Rs 85 crore in FY26, even as its revenue from operations grew modestly by 2.28 per cent to Rs 1,174.45 crore, according to the company's RoC filings. Its total income, which includes other income, rose 2.35 per cent to Rs 1,202.46 crore during the financial year ended March 31, 2026, according to financial data accessed through the business intelligence platform Tofler. Amway India Enterprises had reported a loss of Rs 74.25 crore in FY25, while its revenue from operations stood at Rs 1,148.16 crore in the previous fiscal."
-  },
-  {
-   "id": "37f20e814d4379d7",
-   "title": "Who's guarding your digital gold? Weigh the risks before investing in the yellow metal",
-   "link": "https://m.economictimes.com/industry/banking/finance/whos-guarding-your-digital-gold-weigh-the-risks-before-investing-in-the-yellow-metal/articleshow/136694095.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-13T05:02:35Z",
-   "summary": "Who were the six people killed in Russia’s nuclear plant blast? Two scientists worked on military technology, youngest victim died with 97% burns"
-  },
-  {
-   "id": "5d489d49e57c88e2",
-   "title": "Netflix wins US broadcast rights for 2030, 2034 Fifa World Cups",
-   "link": "https://www.business-standard.com/sports/fifa-world-cup/netflix-wins-us-broadcast-rights-for-2030-2034-fifa-world-cups-126121300196_1.html",
-   "source": "Reuters",
-   "category": "Business",
-   "published": "2026-12-13T05:00:37Z",
-   "summary": "The reported $3.75 billion-$4 billion deal would put the men's football tournaments behind a paywall in the US, ending Fox Sports' run as the English-language broadcaster"
-  },
-  {
-   "id": "228042119c8ada59",
-   "title": "Kia Sales November 2026 – Seltos Leads with 74% Growth, Syros Surges 383%",
-   "link": "https://www.autopunditz.com/post/kia-sales-november-2026",
-   "source": "Autopunditz",
-   "category": "Economy",
-   "published": "2026-12-13T04:37:40Z",
-   "summary": "Kia India registered domestic dispatches of 27,402 units in November 2026, recording an 8% year-on-year (YoY) growth against 25,489 units in November 2025. However, sales declined by 18% month-on-month (MoM) compared to 33,462 units dispatched in October 2026. The Seltos emerged as Kia's best-selling model, while the Syros registered impressive triple-digit annual growth. The Sonet and Carens, however, witnessed a decline in both yearly and monthly dispatches.Kia Model-Wise Sales – November 2026"
-  },
-  {
-   "id": "fdf3a782eaef3719",
-   "title": "Vedanta aims to become India's largest critical materials maker in 2 yrs",
-   "link": "https://www.business-standard.com/companies/news/vedanta-aims-to-become-india-s-largest-critical-materials-maker-in-2-yrs-126121200772_1.html",
-   "source": "Press Trust of India",
-   "category": "Economy",
-   "published": "2026-12-13T04:32:07Z",
-   "summary": "Vedanta Group aims to become India's largest critical materials manufacturer in the next one to two years and is working to develop domestic capabilities in critical minerals and rare earth elements for which the country remains dependent on imports, its chairman Anil Agarwal has said. The group has outlined plans for investments across critical minerals, metals, fertilisers and oil and gas in Rajasthan, including an Rs 80,000 crore expansion of Hindustan Zinc to double its production capacity over the next three to five years, according to a release."
-  },
-  {
-   "id": "25d153400538d1aa",
-   "title": "Tata Sons IPO explained: Three legal and regulatory hurdles the holding company must overcome",
-   "link": "https://www.livemint.com/companies/news/tata-sons-ipo-explained-three-legal-and-regulatory-hurdles-the-holding-company-must-overcome-11797134679008.html",
-   "source": "Livemint",
-   "category": "Markets",
-   "published": "2026-12-13T04:29:44Z",
-   "summary": "Tata Sons has told the RBI it plans to list its shares within 180 days of shareholder approval, but the IPO faces opposition from Tata Trusts and an unresolved court case. The RBI’s proposed rules could also increase scrutiny of trusts controlling non-bank lenders."
-  },
-  {
-   "id": "e6b0005d75541534",
-   "title": "Hiring in SaaS sector falls 7%; focus shifts to specialised skills: Report",
-   "link": "https://www.business-standard.com/industry/news/hiring-in-saas-sector-falls-7-focus-shifts-to-specialised-skills-report-126121200747_1.html",
-   "source": "Press Trust of India",
-   "category": "Economy",
-   "published": "2026-12-13T04:18:41Z",
-   "summary": "Even as hiring in the SaaS sector declined 7 per cent year-on-year in 2026, demand for specialised skills, particularly in artificial intelligence, is gaining traction, with nearly a quarter of job postings mentioning AI-related capabilities, according to a report. While SaaS hiring declined 7 per cent year-on-year in 2026, compared to 14 per cent growth in 2025, the sector's share of overall technology jobs increased to 23 per cent from 22 per cent, according to the foundit Insights Tracker (fit) report."
-  },
-  {
-   "id": "60316432404beefb",
-   "title": "Gold price fall puts 5.6 crore families at risk of auctions",
-   "link": "https://hyderabadmail.com/gold-price-fall-gold-loan-auction-notices-rbi-rules/",
-   "source": "Hyderabad Mail",
-   "category": "Markets",
-   "published": "2026-12-13T04:17:28Z",
-   "summary": "Gold prices fall below ₹1.30 lakh per 10 grams, prompting banks and NBFCs to issue gold loan shortfall notices and auction warnings HYDERABAD: A sharp fall in gold prices has put nearly 5.6 crore gold loan borrowers across the country under financial pressure, with banks and non-banking financial companies (NBFCs) issuing auction warnings over shortfalls in the value of pledged jewellery. A few months ago, when the price of 10 grams of 24-carat gold touched ₹1.80 lakh in the domestic market, many families pledged their jewellery to secure loans for various needs."
-  },
-  {
-   "id": "4c4fe98fceea7c66",
-   "title": "SBI expects RBI to hold rates through FY27 after 50-bps hike; sees rupee at 90-92",
-   "link": "https://www.fortuneindia.com/economy/sbi-expects-rbi-to-hold-rates-through-fy27-after-50-bps-hike-sees-rupee-at-90-92/175397",
-   "source": "Fortune India",
-   "category": "Regulatory",
-   "published": "2026-12-13T04:02:25Z",
-   "summary": "SBI projects RBI to maintain a steady repo rate at 6% through FY27 after a 50-bps hike, citing inflation concerns. Rupee expected to appreciate to ₹90-92 against the US dollar by FY27, with global economic uncertainty shaping monetary policy trends."
-  },
-  {
-   "id": "35f0cd12aa2987cd",
-   "title": "Google Shows Wrong Stock Market Data? Why Investors Must Double-Check The Numbers",
-   "link": "https://www.ndtv.com/business-news/google-shows-wrong-stock-market-data-why-investors-must-double-check-the-numbers-12450507",
-   "source": "NDTV",
-   "category": "Markets",
-   "published": "2026-12-13T03:51:05Z",
-   "summary": "Stock Market News: Google Finance explicitly states that Google does not verify the data and disclaims responsibility for its accuracy, completeness and timeliness. But there is a catch. The number staring back at you may not always tell the complete story. A recent exercise by financial research firm Decimal Point Analytics has raised questions about the reliability of financial information displayed by popular data aggregators, including Google Finance and Yahoo Finance. Its findings suggest that investors could encounter differences in reported earnings, cash balances, share counts and even company classifications across platforms."
-  },
-  {
-   "id": "3e38b727a4b2ed4b",
-   "title": "Nirmala Sitharaman reviews performance of public sector banks in Sikkim, SBI extends CSR support",
-   "link": "https://www.telegraphindia.com/west-bengal/union-finance-minister-nirmala-sitharaman-reviews-performance-of-public-sector-banks-in-sikkim-prnt/cid/2194125",
-   "source": "Telegraph India",
-   "category": "Business",
-   "published": "2026-12-13T03:50:58Z",
-   "summary": "Chief minister P.S. Tamang (Golay) was present at the meeting, along with senior officials of the state government, the department of financial services in the central finance ministry and PSBs Union finance minister Nirmala Sitharaman chaired a meeting in Gangtok on Saturday to review the performance of public sector banks (PSBs) in financial inclusion schemes and priority sector lending (PSL) in Sikkim. According to sources, it was noted during the meeting that the state currently has 1.13 lakh PM Jan Dhan accounts."
-  },
-  {
-   "id": "db4f9ca7d08a6d96",
-   "title": "Sebi probing SpiceJet over possible disclosure violations, sources say",
-   "link": "https://legal.economictimes.indiatimes.com/news/regulators/sebi-probing-spicejet-over-possible-disclosure-violations-sources-say/136647109",
-   "source": "ETLegalWorld",
-   "category": "Regulatory",
-   "published": "2026-12-13T03:50:11Z",
-   "summary": "India's markets regulator is investigating SpiceJet over possible disclosure violations and financial irregularities, two people familiar with the matter said, piling pressure on the cash-strapped airline that has"
-  },
-  {
-   "id": "2cdeda512b249f34",
-   "title": "Oil prices slump 6% to lowest since August on easing Iran war concerns",
-   "link": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html",
-   "source": "Reuters",
-   "category": "Economy",
-   "published": "2026-12-13T03:48:06Z",
-   "summary": "Brent crude settled at $84.77 a barrel and US WTI at $77.20, with rising inventories, concerns over US economic growth and political developments weighing on prices"
   }
  ],
  "trending": [
@@ -465,13 +465,13 @@
    "summary": "Covered by 8 sources (Telegraph India, Indian Masterminds, Hindusthan Samachar English…). Union Finance Minister Nirmala Sitharaman on Saturday asked public sector banks to improve Sikkim's credit-deposit (CD) ratio by accelerating lending to agriculture, animal husbandry, fisheries, tourism and micro-enterprises to boost economic activities and generate livelihoods. Chairing a review meeting on the performance of public sector banks here, Sitharaman stressed the need for greater institutional credit flow to youth, women and first-time entrepreneurs, with a targeted and time-bound approach to expanding financial inclusion. According to a press statement, she directed banks to maximise enrolment under flagship financial inclusion schemes."
   },
   {
-   "id": "25d153400538d1aa",
-   "title": "Tata Sons IPO explained: Three legal and regulatory hurdles the holding company must overcome",
-   "link": "https://www.livemint.com/companies/news/tata-sons-ipo-explained-three-legal-and-regulatory-hurdles-the-holding-company-must-overcome-11797134679008.html",
-   "source": "Livemint",
-   "category": "Markets",
-   "published": "2026-12-13T04:29:44Z",
-   "summary": "Covered by 6 sources (Livemint, Inshorts, Business Today…). Tata Sons has told the RBI it plans to list its shares within 180 days of shareholder approval, but the IPO faces opposition from Tata Trusts and an unresolved court case. The RBI’s proposed rules could also increase scrutiny of trusts controlling non-bank lenders."
+   "id": "fba3aa28c4efe4c1",
+   "title": "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+   "link": "https://www.business-standard.com/industry/news/rbi-s-draft-nbfc-ownership-rules-what-they-mean-for-investors-and-trusts-126121200454_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-12T08:56:52Z",
+   "summary": "Covered by 7 sources (Vajiram & Ravi, Business Today, Inshorts…). The RBI's proposed NBFC ownership rules seek continued scrutiny of major shareholders, beneficial owners and trustees, with implications for acquisitions, corporate governance and business succession"
   },
   {
    "id": "d2b9cac52277125d",
@@ -492,22 +492,22 @@
    "summary": "Covered by 4 sources (Rediff MoneyWiz, Mint, Press Trust of India…). NBFC firm Bajaj Finance on Saturday raised interest rates on its Fixed Deposits (FDs) by up to 35 basis points. The biggest increase is on the 31-60 month tenure, which goes up by 35 bps (0.35 percentage point) to 8.10 per cent per annum for all depositors and 8.50 per cent per annum for senior citizens, Bajaj Finance said in a statement. These are among the most attractive FD rates in the industry, it claimed."
   },
   {
-   "id": "fb570557bb7408cd",
-   "title": "Good news for IBA member-bank pensioners: Supreme Court orders pension revision on RBI formula — what did it say?",
-   "link": "https://www.livemint.com/money/good-news-for-iba-member-bank-pensioners-supreme-court-orders-pension-revision-on-rbi-formula-what-did-it-say-11797073659449.html",
-   "source": "Mint Money",
+   "id": "5b8a2cceff612a49",
+   "title": "RBI Proposes Five Measures to Speed Up Bank Grievance Redressal; Draft Rules Open for Public Feedback",
+   "link": "https://english.deshabhimani.com/deshabhimani-english-/national-76192/rbi-draft-guidelines-bank-customer-complaints-five-key-changes-pi1",
+   "source": "Deshabhimani",
    "category": "Regulatory",
-   "published": "2026-12-12T12:12:26Z",
-   "summary": "Covered by 4 sources (Mint, Livemint, Live Law…). The SC directed banks that belonged to the Indian Banks’ Association during 1993 negotiations to update eligible retirees’ pensions using the formula applied to RBI pensioners. Revised payments & arrears are due from March 1, 2019, subject to waived periods, & must be completed within three months."
+   "published": "2026-12-13T06:46:53Z",
+   "summary": "Covered by 3 sources (Deshabhimani, MLQ.ai, Thekanal). The draft guidelines include a 30-day resolution deadline where no specific timeline applies, digital tracking and acknowledgement receipts, regional language support, stricter scrutiny of rejected complaints and a monthly Grievance Redress Day. New Delhi : Complaints related to banking services, including failed transactions, excessive charges and service deficiencies, could soon be resolved more quickly under proposed Reserve Bank of India (RBI) guidelines. The central bank has outlined five key measures to improve transparency and accountability in the way financial institutions handle customer grievances."
   },
   {
-   "id": "e2b4e1efd4d00d6f",
-   "title": "CEPA could boost India-Canada trade, address regulatory barriers: Ficci",
-   "link": "https://www.business-standard.com/economy/news/cepa-could-unlock-india-s-export-potential-in-canada-s-564-bn-mkt-ficci-126121200308_1.html",
-   "source": "Press Trust of India",
+   "id": "51ca5ecc5360c11b",
+   "title": "India-Canada trade pact to boost potash imports, ensure reliable supply for agri: Piyush Goyal",
+   "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-to-boost-potash-imports-ensure-reliable-supply-for-agri-piyush-goyal/articleshow/136692727.cms",
+   "source": "Economic Times Economy",
    "category": "Economy",
-   "published": "2026-12-12T06:53:30Z",
-   "summary": "Covered by 4 sources (Business Standard, Economic Times, Mint…). India has significant untapped export potential in Canada with its share in the country's total imports at just 1.1 per cent, and the proposed CEPA could help domestic businesses tap this opportunity by improving market access, and addressing regulatory barriers, industry body Ficci said on Saturday. India and Canada are expected to announce conclusion of negotiations for the proposed comprehensive economic partnership agreement (CEPA) on Saturday in the presence of Prime Minister Narendra Modi in Ottawa. Commerce and Industry Minister Piyush Goyal has also reached Canada's capital city."
+   "published": "2026-12-13T02:07:02Z",
+   "summary": "Covered by 3 sources (Business Standard, Economic Times, Mint). India’s CEPA with Canada is expected to improve potash access, energy cooperation, investment and services. Commerce Minister Piyush Goyal said Canadian supplies could diversify imports as India sources potash overseas. The agreement provides for potash research, information-sharing and technical exchanges, while encouraging Canada’s energy investment. It expands access for Indian service providers and establishes pathways for professionals serving Canada’s market."
   },
   {
    "id": "f81e5f33a79feaf1",
@@ -517,6 +517,15 @@
    "category": "Regulatory",
    "published": "2026-12-13T02:06:15Z",
    "summary": "Covered by 3 sources (Mint, Livemint, Rediff.com). Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…"
+  },
+  {
+   "id": "fb570557bb7408cd",
+   "title": "Good news for IBA member-bank pensioners: Supreme Court orders pension revision on RBI formula — what did it say?",
+   "link": "https://www.livemint.com/money/good-news-for-iba-member-bank-pensioners-supreme-court-orders-pension-revision-on-rbi-formula-what-did-it-say-11797073659449.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-12-12T12:12:26Z",
+   "summary": "Covered by 3 sources (Mint, Livemint, Live Law). The SC directed banks that belonged to the Indian Banks’ Association during 1993 negotiations to update eligible retirees’ pensions using the formula applied to RBI pensioners. Revised payments & arrears are due from March 1, 2019, subject to waived periods, & must be completed within three months."
   },
   {
    "id": "7cdf8dbd727f29b0",
@@ -534,62 +543,26 @@
    "source": "Press Trust of India",
    "category": "Markets",
    "published": "2026-12-12T10:42:49Z",
-   "summary": "Covered by 3 sources (BusinessLine, The Economic Times, Press Trust of India). US hospitality major Marriott International has bid for shares worth around Rs 50 crore in the ongoing initial public offering (IPO) of PRISM, the parent company of OYO, according to people familiar with the transaction. Marriott's interest in PRISM is understood to be driven by the company's hospitality technology platform, the scale of its international operations and its growing presence in the midscale and upscale hotel segments through its Sunday portfolio, particularly in Europe and North America, the sources said. Marriott International declined to comment on the development."
+   "summary": "Covered by 3 sources (BusinessLine, Moneycontrol.com, Press Trust of India). US hospitality major Marriott International has bid for shares worth around Rs 50 crore in the ongoing initial public offering (IPO) of PRISM, the parent company of OYO, according to people familiar with the transaction. Marriott's interest in PRISM is understood to be driven by the company's hospitality technology platform, the scale of its international operations and its growing presence in the midscale and upscale hotel segments through its Sunday portfolio, particularly in Europe and North America, the sources said. Marriott International declined to comment on the development."
   },
   {
-   "id": "fba3aa28c4efe4c1",
-   "title": "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
-   "link": "https://www.business-standard.com/industry/news/rbi-s-draft-nbfc-ownership-rules-what-they-mean-for-investors-and-trusts-126121200454_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-12T08:56:52Z",
-   "summary": "Covered by 3 sources (Business Today, India Business Trade, Business Standard). The RBI's proposed NBFC ownership rules seek continued scrutiny of major shareholders, beneficial owners and trustees, with implications for acquisitions, corporate governance and business succession"
-  },
-  {
-   "id": "c2c6e18add19d5a3",
-   "title": "Tax",
-   "link": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
-   "source": "MLB Trade Rumors",
+   "id": "c844ccbd39d2fe0a",
+   "title": "Arvind Krishna",
+   "link": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+   "source": "The Guardian",
    "category": "Business",
-   "published": "2026-12-13T05:10:00Z",
-   "summary": "About 200+ searches in India. Nine Teams Combine For Record $502.9MM In Luxury Tax Bills."
-  },
-  {
-   "id": "f06e6cc655649760",
-   "title": "Unicorn",
-   "link": "https://www.instagram.com/p/Dg2Mb4RFivv/",
-   "source": "Instagram",
-   "category": "Business",
-   "published": "2026-12-13T05:00:00Z",
-   "summary": "About 100+ searches in India. Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the country's 144th unicorn overall. The startup designs and man."
+   "published": "2026-12-13T07:00:00Z",
+   "summary": "About 200+ searches in India. JD Vance warns CEOs that growing economic inequality will lead to US socialism."
   }
  ],
  "general": [
-  {
-   "id": "b153c7522e3fe4bf",
-   "title": "Sridhar Vembu says AI will make software cheaper, good cow and buffalo milk will gain value",
-   "link": "https://www.indiatoday.in/technology/news/story/sridhar-vembu-says-ai-will-make-software-cheaper-good-cow-and-buffalo-milk-will-gain-value-3060197-2026-12-13?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-13T06:04:08Z",
-   "summary": "Zoho founder Sridhar Vembu believes AI could make software and other forms of intellectual work cheaper, while natural products such as good-quality cow and buffalo milk gain value. He explains why the technology may change how we value manufactured goods and knowledge-based work."
-  },
-  {
-   "id": "61f10686f8bde336",
-   "title": "Bhim Army leader booked for dragging Rahul Gandhi's effigy behind car",
-   "link": "https://www.thehindu.com/news/national/bhim-army-leader-booked-for-dragging-rahul-gandhis-effigy-behind-car/article71810103.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-13T06:03:34Z",
-   "summary": "Bhim Army leader in Hardoi booked for dragging Rahul Gandhi’s effigy behind his car amid threats to lock the Congress office. The Hardoi district president of the Bhim Army was booked for allegedly dragging an effigy of Congress leader Rahul Gandhi tied to his car, a police official said late on Sunday. Bhim Army district president Karan Verma Pasi allegedly threatened to lock the district Congress office. Acting on a written complaint filed by Youth Congress district president Mohan Singh, police registered a case against Mr. Pasi late Saturday night and initiated an investigation. According to the complaint, Mr."
-  },
   {
    "id": "9144cd3f170151c4",
    "title": "iPhone 16 price drops below Rs 59,000: Check the deal",
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-16-price-drops-below-rs-59000-check-the-deal-288196-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-13T06:00:05Z",
+   "published": "2026-12-13T08:05:03Z",
    "summary": "Amazon is offering the iPhone 16 at an effective price of Rs 58,690. See how the exchange bonus and cashback bring the price down. If you’ve been eyeing the iPhone 16, now could be a good time to buy it. Amazon is offering an attractive deal that brings down the phone’s price. The smartphone is currently listed at Rs 76,990 while the device's retail price is Rs 89,900. That means you’re getting a direct discount of Rs 12,910. And that’s not all. There’s more to the deal."
   },
   {
@@ -598,7 +571,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-13T06:00:05Z",
+   "published": "2026-12-13T08:05:03Z",
    "summary": "The iPhone 17 gets a direct price cut on Vijay Sales, and the right bank card can bring its price down further. If you are in the market for a good deal on the iPhone 17, this offer on Vijay Sales might be worth your time. The iPhone 17 (256GB) is currently listed at Rs 93,100 on Vijay Sales, against its original price of Rs 99,900. That is a flat 7 per cent discount on the listed price. The deal gets even better if you have the right bank card."
   },
   {
@@ -607,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-13T06:00:05Z",
+   "published": "2026-12-13T08:05:03Z",
    "summary": "Google Pixel 11 5G drops to Rs 75,020 on Amazon! Check out all offers, exchange & specs. You can trade in your old phone for a big discount. The exchange offer gives you up to Rs 31,800 off. Amazon is offering a Rs 15,000 direct discount on the Google Pixel 11 (256GB), currently listed at Rs 89,999. This brings the price down to Rs 75,020. You can save up to Rs 3,751 on select credit cards. You also get up to Rs 2,250 Amazon Pay cashback. An extra partner offer is available too."
   },
   {
@@ -616,7 +589,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-26-fe-price-drops-below-rs-55000-details-here-288182-09-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-13T06:00:05Z",
+   "published": "2026-12-13T08:05:03Z",
    "summary": "The Samsung Galaxy S26 FE is available with a huge discount on Flipkart. Here is how you can save big. The Galaxy S26 series is Samsung’s latest flagship lineup. But the Galaxy S26 FE gives you the premium experience without spending a fortune. The Samsung Galaxy 26 FE is available for Rs 79,999 on Flipkart. Compare this to the Rs.1,09,999 list price, and it translates to a direct discount of Rs 30,000. Now if you have an old phone like the Samsung Galaxy S24 FE, you can get an exchange value of Rs 19,500."
   },
   {
@@ -625,62 +598,80 @@
    "link": "https://www.indiatoday.in/visualstories/technology/whatsapp-sim-binding-rule-from-january-1-what-it-means-for-you-288162-08-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-13T06:00:05Z",
+   "published": "2026-12-13T08:05:03Z",
    "summary": "2. When does the rule start? The government has set December 31, 2026, as the compliance deadline. The new requirement is expected to take effect from January 1, 2027. 7. Why does the government want this? The aim is to make cybercrime and online fraud harder. Criminals often remove registered SIM cards and continue operating messaging accounts remotely."
   },
   {
-   "id": "be6ea0852362f2bf",
-   "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
-   "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+   "id": "904510ee754d2217",
+   "title": "Google Pixel 10 gets a massive Rs 26,000 discount, check details",
+   "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-gets-rs-11000-discount-details-here-copy-288159-08-12-2026?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-13T08:05:03Z",
+   "summary": "You can get a massive Rs 26,000 discount on Goole Pixel 10. Here is a closer look at deal and what the phone offers. If you were planning to buy one of the latest Google pixel phone then this deal might just be the answer you are looking for. The google pixel 10 with 256 GB in currently available for Rs 68,999 on amazon, you get 14 per cent against its listed price of Rs 79,999. You can save even more with up to Rs 3,449 off on select credit cards and up to Rs 2,069 as Amazon Pay cashback."
+  },
+  {
+   "id": "5603c0e90cb1a81b",
+   "title": "Putin Set Out to Capture Ukraine, Now He's Trying to Destroy It",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/putin-set-out-to-capture-ukraine-now-he-s-trying-to-destroy-it",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-13T08:00:17Z",
+   "summary": ""
+  },
+  {
+   "id": "6eb0a25f87a032d7",
+   "title": "Congress will make aid to women a right; AAP ‘allowed narcotics to proliferate’: Pargat Singh",
+   "link": "https://www.thehindu.com/news/national/congress-will-make-aid-to-women-a-right-aap-allowed-narcotics-to-proliferate-pargat-singh/article71810106.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-13T05:59:11Z",
-   "summary": "Follow The Hindu LIVE updates as PM Modi arrives in Miami for the G20 Leaders’ Summit (Dec 13–15), with U.S. President Donald Trump confirming bilateral talks and progress on India-U.S. trade negotiations P rime Minister Narendra Modi on Sunday (December 13, 2026) is scheduled to reach Miami, United States, for a three-day visit to attend the G20 Leaders’ Meeting. U.S. President Donald Trump said he will meet Mr. Modi for a bilateral meeting on the sidelines of the G20 meet. Mr. Modi on Saturday (December 12, 2026) met his Canadian counterpart, Mark Carney. Mr."
+   "published": "2026-12-13T07:56:47Z",
+   "summary": "Congress poised to challenge AAP in Punjab, pledging legal rights for women’s schemes and tougher drug-free governance. As the 2027 Punjab Assembly elections draw near, the Congress party is working to position itself as the principal challenger to the ruling Aam Aadmi Party. In October this year, the party appointed Pargat Singh, a legislator, former minister, and former captain of the Indian men’s hockey team, to head its Punjab unit. As he leads the election campaign across the State, Mr."
   },
   {
-   "id": "c88b625db5f58c98",
-   "title": "Naga students threaten to boycott govt functions over Vande Mataram row",
-   "link": "https://www.hindustantimes.com/india-news/naga-students-threaten-to-boycott-govt-functions-over-vande-mataram-row-101797141307332.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-13T05:55:06Z",
-   "summary": "Share via Copy link Kohima, The Naga Students' Federation has threatened to intensify its agitation, boycott government functions and the Republic Day celebrations if the state fails to adopt a strong resolution opposing the imposition of Vande Mataram. The NSF's statement came after the Nagaland Assembly on Saturday withdrew the report of its committee and its proposed recommendations on compulsory singing and playing of Vande Mataram, citing \"prevailing circumstances\"."
+   "id": "a935f48448956136",
+   "title": "Man City’s title hopes take another hit in chaotic Chelsea draw",
+   "link": "https://www.reuters.com/sports/soccer/man-citys-title-hopes-take-another-hit-chaotic-chelsea-draw-2026-12-12/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-13T07:56:05Z",
+   "summary": ""
   },
   {
-   "id": "f6af33e8aebebe11",
-   "title": "Jaishankar, Canadian FM Anita Anand sign defence security pact, discuss talent mobility, innovation",
-   "link": "https://www.hindustantimes.com/india-news/jaishankar-canadian-fm-anita-anand-sign-defence-security-pact-discuss-talent-mobility-innovation-101797141293413.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-13T05:54:53Z",
-   "summary": "Jaishankar and Canadian foreign minister Anita Anand signed the GSOIA security pact and discussed talent mobility, innovation and the future of India-Canada ties. | India News Share via Copy link Canadian foreign minister Anita Anand and India’s external affairs minister S Jaishankar met in Ottawa on Saturday to advance the renewed bilateral partnership, signing a key security agreement and discussing cooperation in higher education, talent mobility and innovation, as Prime Minister Narendra Modi and his Canadian counterpart Mark Carney held talks to deepen ties between the two countries."
-  },
-  {
-   "id": "f11b526d64b4ccee",
-   "title": "India and Australia must build their own way into global technology supply chains, says Australian Minister Tim Ayres",
-   "link": "https://www.thehindu.com/news/national/india-and-australia-must-build-their-own-way-into-global-technology-supply-chains-says-australian-minister-tim-ayres/article71808538.ece",
+   "id": "62aa9eca37a43e41",
+   "title": "Just-concluded Keralam Assembly session ‘weakened democracy': LoP Pinarayi Vijayan",
+   "link": "https://www.thehindu.com/news/national/kerala/just-concluded-keralam-assembly-session-weakened-democracy-lop-pinarayi-vijayan/article71810147.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-13T05:54:43Z",
-   "summary": "The lesson of the last decade, Tim Ayres said, is that 'it’s unwise to have all of your eggs in one basket’. For both countries, that means diverse and secure supply chains, building production capabilities that partners cannot do without, and feeding into each other’s supply chains 'in a complex and mutually supportive way’"
+   "published": "2026-12-13T07:53:40Z",
+   "summary": "Opposition leader Vijayan decries Kerala Assembly session as democracy-weakened, accusing the government of sidelining issues and railroading bills. Describing the just-concluded third session of the 16th Keralam Legislative Assembly as one that “weakened democracy,” Leader of Opposition Pinarayi Vijayan on Sunday (December 13, 2026) accused the V.D. Satheesan government of avoiding discussions on critical public issues and imposing the government will in the House on the strength of its majority. The government opted to run away from discussing public issues that demanded urgent attention, the Opposition Leader said in a statement."
   },
   {
-   "id": "79845dfbe13b96c8",
-   "title": "Cane coalition: Inside RLD chief Jayant Chaudhary’s balancing act in West Uttar Pradesh",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/cane-coalition-inside-rld-chief-jayant-chaudharys-balancing-act-in-west-uttar-pradesh/article71809932.ece",
+   "id": "6f2c23b1c4bcbe5d",
+   "title": "Delhi High Court allows Vinesh Phogat to participate in Haryana wrestling trials amid WFI suspension",
+   "link": "https://www.thehindu.com/news/cities/Delhi/vinesh-phogat-wfi-suspension-stay-plea-hearing-delhi-high-court/article71810111.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-13T05:53:36Z",
-   "summary": "By foregrounding sugarcane and reaching out to extremely backward communities among farm workers even in Jat strongholds, the RLD chief is attempting to rebuild an agrarian alliance that offsets the drift of Muslim voters."
+   "published": "2026-12-13T07:49:37Z",
+   "summary": "The WFI suspended the two-time World Championships medallist for six months, dealing a fresh blow to her efforts to return to competitive wrestling after a prolonged absence following the Paris Olympics heartbreak"
   },
   {
-   "id": "412c67b5f6cef640",
-   "title": "El Niño impact: Drought-hit Telangana sees 44% fall in tractor sales",
-   "link": "https://www.thehindu.com/news/national/telangana/el-nino-impact-drought-hit-telangana-sees-44-fall-in-tractor-sales/article71808903.ece",
+   "id": "b4a6cacc197a42fb",
+   "title": "Gujarat gurdwara row: Mann meets Punjab Guv, seeks punishment in 'sacrilege' incident",
+   "link": "https://www.thehindu.com/news/national/gujarat-gurdwara-row-mann-meets-punjab-guv-seeks-punishment-in-sacrilege-incident/article71810196.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-13T05:51:39Z",
-   "summary": "El Niño drought slashes Telangana tractor sales by 44% year-on-year in Nov 2026, signaling farm-income strain despite overall auto market growth. Telangana recorded sales of 2,033 tractors in November this year, against 3,656 in November 2025, according to vehicle retail data. | Photo Credit: Nagara Gopal The El Niño-induced drought appears to have taken a toll on Telangana’s agricultural economy, with tractor sales plunging 44.39% in November 2026 compared with the corresponding month last year. The decline in the State was sharper than the national average of 39.68%, reflecting the strain on farm incomes and rural demand."
+   "published": "2026-12-13T07:48:36Z",
+   "summary": "Punjab CM Mann seeks action on Gujarat gurdwara demolition sacrilege, meets Governor, urges Home Ministry intervention and SGPC accountability. Punjab Chief Minister Bhagwant Mann on Sunday (December 13, 2026) met Governor Gulab Chand Kataria over the alleged sacrilege of Guru Granth Sahib during the demolition of a gurdwara in Gujarat, urging him to speak with the Union Home Ministry so it could take up this matter with the Gujarat government. Mr. Mann's meeting followed a political row that erupted in poll-bound Punjab over the demolition of a gurdwara in Gujarat's Mehsana district."
+  },
+  {
+   "id": "39d6909322599aa4",
+   "title": "‘U.P. CM evading accountability on Ram temple donation theft’, says Congress",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-cm-evading-accountability-on-ram-temple-donation-theft-says-congress/article71810148.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-13T07:46:15Z",
+   "summary": "Congress demands CM Adityanath table report on Ram temple donation theft and audit in UP Assembly, alleging accountability evasion. The Congress on Sunday (December 13, 2026) accused Uttar Pradesh Chief Minister Yogi Adityanath of evading accountability over the Ram temple donation theft case and demanded that he should present a report in the Legislative Assembly, initiate an audit, and provide an account for every single rupee in the matter."
   },
   {
    "id": "33454d3f00403356",
@@ -688,152 +679,170 @@
    "link": "https://www.thehindu.com/news/national/cross-border-tunnel-detected-along-international-border-amid-intensified-search-operation-in-jks-samba/article71810080.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-13T05:51:06Z",
-   "summary": "A 150-metre cross-border tunnel used for terrorism infiltration and weapon/narcotics smuggling was found during a Samba district search operation along the International Border. A 150-metre cross-border tunnel was detected during an ongoing search operation in a forward area in Samba district of Jammu and Kashmir early Sunday (December 13, 2026), officials said. The search operation was launched by the Border Security Force (BSF) in the Sadde Check area of the Gaghwal sector late Saturday night after a major infiltration attempt by suspected terrorists was foiled along the International Border, they said."
+   "published": "2026-12-13T07:44:29Z",
+   "summary": "A 150-metre cross-border tunnel used for terrorism infiltration and weapon/narcotics smuggling was found during a Samba district search operation along the International Border. A 150-metre cross-border tunnel was detected during an ongoing search operation in a forward area in Samba district of Jammu and Kashmir early on Sunday (December 13, 2026), officials said. The search operation was launched by the Border Security Force (BSF) in the Sadde Check area of the Gaghwal sector late on Saturday (December 12, 2026) night after a major infiltration attempt by suspected terrorists was foiled along the International Border, they said."
   },
   {
-   "id": "7fbce67efdcd01cd",
-   "title": "India-Canada trade pact: 5 key takeaways from the landmark deal",
-   "link": "https://www.hindustantimes.com/india-news/indiacanada-trade-pact-5-key-takeaways-from-the-landmark-deal-101797136617272.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-13T05:22:49Z",
-   "summary": "While the agreement offers tariff concessions across several sectors, India has kept sensitive agricultural and industrial products outside its commitments. | India News Share via Copy link India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement (CEPA) that aims to more than double bilateral trade to $50 billion by 2030, giving Indian exporters significantly greater access to the Canadian market while opening up opportunities in services, professional mobility and investment."
-  },
-  {
-   "id": "9b96a4acc139cb1f",
-   "title": "Trade, Energy To Defence And Space: 20 Big Outcomes Of PM Modi's Canada Visit",
-   "link": "https://www.ndtv.com/world-news/trade-deal-energy-defence-india-canada-announce-20-outcomes-during-pm-modi-visit-full-list-12456717#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-13T05:21:19Z",
-   "summary": "The announcements cover several areas, including trade, defence, energy, nuclear cooperation, security, space, education and aviation. The biggest development was the conclusion of negotiations on the proposed Comprehensive Economic Partnership Agreement (CEPA). The agreement is expected to support the two countries' target of increasing bilateral trade to $50 billion by 2030. It is likely to be formally signed next year during Canadian Prime Minister Mark Carney's proposed visit to India. 1. Comprehensive Economic Partnership Agreement (CEPA) Elimination and reduction of tariff and non-tariff barriers to trade in goods."
-  },
-  {
-   "id": "91122f5ae2649936",
-   "title": "PM Modi, Carney agree on annual summits, 21 deals across key sectors, joint security task force",
-   "link": "https://www.hindustantimes.com/india-news/pm-modi-carney-agree-on-annual-summits-21-deals-across-key-sectors-joint-security-task-force-101797139253249.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-13T05:20:52Z",
-   "summary": "India and Canada announced 21 agreements covering trade, defence, energy and security, including a joint security task force and annual summits between the prime ministers."
-  },
-  {
-   "id": "d87bf8d9c77b5aa2",
-   "title": "AstraZeneca nears deal to buy rare disease biotech Rhythm for $10 billion, FT reports",
-   "link": "https://www.reuters.com/legal/transactional/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-10-billion-ft-reports-2026-12-13/",
+   "id": "a3940bf2912ffc84",
+   "title": "Russia says it struck three cargo ships near Ukraine's Odesa",
+   "link": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-13T05:17:43Z",
+   "published": "2026-12-13T07:40:22Z",
    "summary": ""
   },
   {
-   "id": "52673025fa9cba5d",
-   "title": "India-Canada Trade Partnership: Manoj Pant Decodes The Big Economic Opportunity | CEPA | News18",
-   "link": "https://www.news18.com/videos/breaking-news/india-canada-trade-partnership-manoj-pant-decodes-the-big-economic-opportunity-cepa-news18-10464664.html",
+   "id": "46fa2188a41d748e",
+   "title": "Bharat Ratna For Lalu Yadav? BJP’s Manoj Tiwari Backs Demand, INDIA Bloc Faces Debate | News18",
+   "link": "https://www.news18.com/videos/breaking-news/bharat-ratna-for-lalu-yadav-bjp-s-manoj-tiwari-backs-demand-india-bloc-faces-debate-news18-10464827.html",
    "source": "News18",
    "category": "News18",
-   "published": "2026-12-13T05:13:46Z",
-   "summary": "India and Canada have concluded negotiations on a landmark Comprehensive Economic Partnership Agreement (CEPA), marking a significant step in the effort to rebuild bilateral relations. But what does the agreement mean for trade, investment and India's wider economic ambitions?In this conversation, economist Manoj Pant breaks down the potential gains for Indian businesses across services, textiles, manufacturing and other labour-intensive sectors. The agreement could improve access to the Canadian market, create new opportunities for exporters and MSMEs, and encourage greater investment flows between the two economies. -newsn18oc_indiaNews18 Mobile App - https://onelink.to/desc-youtube"
+   "published": "2026-12-13T07:36:10Z",
+   "summary": "The demand to confer the Bharat Ratna on Rashtriya Janata Dal (RJD) chief Lalu Prasad Yadav is gaining attention, with voices of support emerging from across the political spectrum. BJP MP Manoj Tiwari has backed the proposal, saying he would be happy if the former Bihar Chief Minister received the country’s highest civilian honour. NCP (Sharadchandra Pawar) leader Raj Rajapurkar has also supported the demand, citing Lalu’s role in the implementation of the Mandal Commission recommendations and his contribution to social justice. -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
   },
   {
-   "id": "e79faca13f2aebfb",
-   "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered",
-   "link": "https://www.hindustantimes.com/india-news/indiacanada-trade-pact-faqs-from-tariff-cuts-to-jobs-and-market-access-101797137953927.html",
+   "id": "94eb66eb149dfc5e",
+   "title": "MK Stalin compares Rahul Gandhi to a ‘broken record’, says repeating the same false allegations",
+   "link": "https://www.hindustantimes.com/india-news/mk-stalin-compares-rahul-gandhi-to-a-broken-record-says-repeating-the-same-false-allegations-101797146863752.html",
    "source": "Hindustan Times",
    "category": "Hindustan Times",
-   "published": "2026-12-13T05:11:45Z",
-   "summary": "What the pact means for India's businesses, workers and consumers and how it safeguards sensitive domestic sectors: A look at key questions answered in detail."
+   "published": "2026-12-13T07:32:48Z",
+   "summary": "MK Stalin said Congress leaders continued to “slander” the DMK, even as it had supported the delimitation bills to safeguard representation of southern states. | India News Share via Copy link Former Tamil Nadu chief minister MK Stalin on Sunday hit back at Lok Sabha Leader of Opposition Rahul Gandhi, comparing him to a “broken record” and accusing him of repeatedly levelling false allegations of “betrayal” against the DMK. “Rahul Gandhi — much like a broken record — keeps repeating the same accusation of betrayal against us."
   },
   {
-   "id": "aed79c6506f60db9",
-   "title": "'Idea Born In Waterloo, Shape In Bengaluru': PM Modi To Canadian Businesses",
-   "link": "https://www.ndtv.com/world-news/pm-modi-india-canada-deal-canadian-businesses-idea-born-in-waterloo-shape-in-bengaluru-12456332#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-13T05:07:17Z",
-   "summary": "Reassuring weary delegates after intensive negotiations, PM Modi joked that he would not introduce fresh memoranda of understanding over dinner. Addressing leaders from business, technology, education, and other sectors on Saturday night following two days of high-level engagements and the conclusion of Comprehensive Economic Partnership Agreement (CEPA) negotiations, PM Modi blended light-hearted remarks with a call to expand economic and research ties. \"Before coming to Canada, I was told a lot about the cold here."
-  },
-  {
-   "id": "c8a4b224616fc6e0",
-   "title": "India-Canada Trade Deal: What It Means For MSMEs, Jobs & Investment | Diplomatic Reset | News18",
-   "link": "https://www.news18.com/videos/breaking-news/india-canada-trade-deal-what-it-means-for-msmes-jobs-investment-diplomatic-reset-news18-10464668.html",
+   "id": "bcc1cce8eb085add",
+   "title": "Avalanche Hits Zojila Pass In Ladakh, Police Personnel, Trucks Trapped Under Snow; Rescue Underway",
+   "link": "https://www.news18.com/india/zojila-pass-avalanche-ladakh-trucks-police-rescue-operation-ws-l-10464794.html",
    "source": "News18",
    "category": "News18",
-   "published": "2026-12-13T05:06:57Z",
-   "summary": "India and Canada have concluded negotiations on a landmark Comprehensive Economic Partnership Agreement (CEPA), marking a major step towards rebuilding ties after a prolonged diplomatic freeze. The agreement aims to deepen economic integration, expand market access and create fresh opportunities for businesses, workers and investors in both countries.For Indian MSMEs and startups, the deal could open doors to the Canadian market and strengthen access to international supply chains. Labour-intensive sectors such as textiles, leather, footwear, gems and jewellery, alongside manufacturing, agriculture, seafood and services, are among the areas expected to benefit. n18oc_breaking-newsn18oc_indiaNews18 Mobile App - https://onelink.to/desc-youtube"
+   "published": "2026-12-13T07:28:10Z",
+   "summary": "An avalanche hit Ladakh's Zojila Pass, trapping several trucks and police personnel, including an SHO and three jawans. Rescue teams rushed to the spot. Quick Answers An avalanche hit Zojila Pass in Ladakh amid heavy snowfall, leaving several trucks trapped under the snow and triggering a rescue operation. Police personnel, including a Station House Officer (SHO) and three jawans, were also caught in the avalanche, according to the initial information shared about the incident. Rescue teams rushed to the spot after the avalanche struck the high-altitude mountain pass."
   },
   {
-   "id": "63e1e87bc3464cda",
-   "title": "Police Complaint Filed Against Mamata Banerjee, Party Leaders Over Blockade",
-   "link": "https://www.ndtv.com/kolkata-news/police-complaint-filed-against-mamata-banerjee-party-leaders-over-blockade-12456791#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-13T05:06:54Z",
-   "summary": "Mamata Banerjee, who had left her Kalighat home after learning of the incident, was held up in New Alipore and subsequently intercepted at Majerhat The complaint was filed by a resident, Amit Das. The police also registered a suo motu case following an accident in Thakurpukur. The cases follow hours of street drama after Trinamool MP Abhishek Banerjee's convoy came under attack while he was heading to the Diamond Harbour police chief office for questioning in a corruption case."
-  },
-  {
-   "id": "17a5e855953a4678",
-   "title": "'Gaddars': Kiren Rijiju Targets PM Modi Critics, Calls Out Those Opposing Women's Quota And Supporting Maoists",
-   "link": "https://www.news18.com/india/kiren-rijiju-slams-gaddar-remark-pm-modi-critics-delimitation-women-quota-ws-l-10464626.html",
+   "id": "89466196639cfbb5",
+   "title": "Will Vandalur Tiger Captured After 9-Day Search Be Put On Display? Forest Official Answers",
+   "link": "https://www.news18.com/india/will-vandalur-tiger-captured-after-9-day-search-be-put-on-display-forest-official-answers-ws-l-10464797.html",
    "source": "News18",
    "category": "News18",
-   "published": "2026-12-13T05:01:59Z",
-   "summary": "Kiren Rijiju attacked Modi critics in two X posts, calling them envious of the PM's popularity and describing who he considers 'Gaddars'. Rijiju’s remarks come amid a political controversy over the use of the word ‘ Gaddar ‘ by Indian Youth Congress (IYC) workers, who allegedly defaced the official residences of DMK MPs Kanimozhi Karunanidhi and A Raja in Delhi after the two parliamentarians supported the Centre’s delimitation legislation in the Lok Sabha. In his first post, Rijiju targeted those who criticise PM Modi and question the people’s mandate, defending the Prime Minister’s popularity and leadership."
+   "published": "2026-12-13T07:25:07Z",
+   "summary": "The tiger, identified as T-37, had escaped from the facility on December 5, triggering a massive search operation that continued for nine days. Quick Answers The 12-year-old tiger that was captured alive near Vandalur in Tamil Nadu early on Sunday will spend the rest of its life at the Arignar Anna Zoological Park’s (AAZP) Rescue and Rehabilitation Centre and will not be shifted to an enclosure for public viewing, a senior Forest Department official said."
   },
   {
-   "id": "754c00811a3cd9df",
-   "title": "‘India has emerged from the shadows and is well poised to take the benefit of global trade’: Piyush Goyal hails India-Canada CEPA",
-   "link": "https://www.hindustantimes.com/india-news/india-has-emerged-from-the-shadows-and-is-well-poised-to-take-the-benefit-of-global-trade-piyush-goyal-hails-india-canada-cepa-101797137251774.html",
+   "id": "8802ad3c05047235",
+   "title": "BJP plans yatras, outreach to obtain manifesto suggestions ahead of UP assembly elections",
+   "link": "https://www.hindustantimes.com/india-news/bjp-plans-yatras-outreach-to-obtain-manifesto-suggestions-ahead-of-up-assembly-elections-101797145627326.html",
    "source": "Hindustan Times",
    "category": "Hindustan Times",
-   "published": "2026-12-13T05:01:45Z",
-   "summary": "India and Canada have concluded negotiations on a comprehensive economic partnership agreement, aiming to expand trade to $50 billion by 2030. | India News Share via Copy link Union Commerce and Industry Minister Piyush Goyal has hailed the formal conclusion of negotiations on the India-Canada Comprehensive Economic Partnership Agreement (CEPA) as a reflection of global confidence in New Delhi, affirming that the pact safeguards sensitive agricultural and dairy sectors while unlocking major export avenues for Indian micro, small and medium enterprises (MSMEs), artisans and high-tech industries."
+   "published": "2026-12-13T07:16:22Z",
+   "summary": "Party members will participate in the yatras and hold meetings to reach out to people, highlight the achievements of the BJP government. | India News Share via Copy link The Bharatiya Janata Party (BJP) has drawn up an extensive outreach programme ahead of the 2027 assembly elections in Uttar Pradesh. It plans Vijay Sankalp Yatras, possibly from December 25 as well as Thanksgiving Yatras to mark the passage of the women's reservation bill by Parliament and its ratification by the UP legislature."
   },
   {
-   "id": "3cae0d2ebcc0960e",
-   "title": "AI Bust Threat Gets Xi’s Attention as China Faces Off Against US",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+   "id": "1bf90112bc03f9a8",
+   "title": "Marsh retiring from IPL for family reasons",
+   "link": "https://www.reuters.com/sports/cricket/marsh-retiring-ipl-family-reasons-2026-12-13/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-13T07:16:18Z",
+   "summary": ""
+  },
+  {
+   "id": "6c5881ff4a0da022",
+   "title": "India-Canada Trade Deal Protects Farmers, Doesn’t Touch Dairy Products: Piyush Goyal To News18",
+   "link": "https://www.news18.com/india/india-canada-cepa-doesnt-touch-dairy-products-protects-farmers-interests-says-piyush-goyal-ws-klrt-10464737.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-13T07:13:24Z",
+   "summary": "\"I can assure you that whether it is cereals, millets, flowers, or dairy, all of these have been protected...we have ensured that farmers' interests are safe,\" says Piyush Goyal"
+  },
+  {
+   "id": "e8edb0e551d784ce",
+   "title": "Recaptured Chennai tiger won’t be exhibited in zoo, to remain at rescue centre for life: Forest department official",
+   "link": "https://www.hindustantimes.com/india-news/recaptured-chennai-tiger-t37-won-t-be-exhibited-in-zoo-to-remain-at-rescue-centre-for-life-forest-department-official-101797143710529.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-13T07:09:04Z",
+   "summary": "The tiger, which escaped from the facility on December 5, was eventually tranquillised and secured in a cage in the early hours of Sunday. | India News Share via Copy link The 12-year-old tiger that was captured alive near Vandalur early on Sunday will remain at the Arignar Anna Zoological Park's (AAZP) Rescue and Rehabilitation Centre for the rest of its life and will not be shifted to an enclosure for public viewing, a senior Forest Department official said."
+  },
+  {
+   "id": "02ad5a0ac75d74ce",
+   "title": "BJP Mocks TVK With AI Tiger Video | Tiger Captured, But Questions Over Response Remain | News18",
+   "link": "https://www.news18.com/videos/breaking-news/bjp-mocks-tvk-with-ai-tiger-video-tiger-captured-but-questions-over-response-remain-news18-10464791.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-13T07:07:46Z",
+   "summary": "The escape of tiger Kumar (T-37) from the Vandalur Zoo rescue and rehabilitation centre has turned into a political flashpoint in Tamil Nadu. The BJP has taken a swipe at the ruling Tamilaga Vettri Kazhagam (TVK) government led by Chief Minister Vijay, releasing an AI-generated video that uses the runaway tiger to mock the state administration.The political jibe comes amid controversies involving TVK leaders and criticism over the government's handling of the tiger's escape. -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
+  },
+  {
+   "id": "691759ed36111699",
+   "title": "EXCLUSIVE: India-Canada Trade: Piyush Goyal Reveals What India Gains & What Farmers Get | News18",
+   "link": "https://www.news18.com/videos/breaking-news/exclusive-india-canada-trade-piyush-goyal-reveals-what-india-gains-what-farmers-get-news18-10464790.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-13T07:01:39Z",
+   "summary": "India and Canada have concluded negotiations on a landmark Comprehensive Economic Partnership Agreement (CEPA), opening a new chapter in bilateral trade and economic cooperation. But what does the agreement actually deliver for Indian businesses, farmers, workers and investors?In this conversation, Commerce and Industry Minister Piyush Goyal explains the negotiations, India's priorities and the opportunities created by improved access to the Canadian market. Indian exporters in textiles, footwear, leather, gems and jewellery, manufacturing and other labour-intensive industries could benefit from reduced tariffs and greater market access. -newsn18oc_indiaNews18 Mobile App - https://onelink.to/desc-youtube"
+  },
+  {
+   "id": "4d798bb47d12c6ff",
+   "title": "YS Sharmila Releases 2019 Family Deal, Accuses Jagan Reddy Of Denying Property Share",
+   "link": "https://www.ndtv.com/south/ys-sharmila-releases-2019-family-deal-accuses-brother-jagan-reddy-of-denying-property-share-12457091#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-13T06:57:09Z",
+   "summary": "In a detailed statement on Saturday, Sharmila presented what she described as documentary evidence of an agreement reached between family members on August 19, 2019"
+  },
+  {
+   "id": "7cbdb92c92e7387c",
+   "title": "BSF busts trans-border terror tunnel dug 150 meters into Indian territory in J&K's Samba",
+   "link": "https://www.hindustantimes.com/india-news/bsf-busts-trans-border-terror-tunnel-dug-150-meters-into-indian-territory-in-j-ks-samba-101797143728239.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-13T06:53:43Z",
+   "summary": "The tunnel was busted following the foiled infiltration bid last night by three to four suspected terrorists in the same area. | India News Share via Copy link The Border Security Force (BSF) has allegedly busted a trans-border terror tunnel dug 150 metres inside Indian territory in J&K's Samba from Pakistan. The tunnel originated from Sukmal area tehsil of Pakistan's Narowal district towards Chak Sadda village in Samba and was being dug by rat miners to push armed terrorists, officials familiar with the development said."
+  },
+  {
+   "id": "4b61d1552474f108",
+   "title": "Virtual-Q manipulation probe extended to other states also: ADGP Vijayan",
+   "link": "https://www.hindustantimes.com/india-news/virtualq-manipulation-probe-extended-to-other-states-also-adgp-vijayan-101797144555147.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-13T06:49:14Z",
+   "summary": "Share via Copy link Sabarimala, ADGP P Vijayan on Sunday said cases have been registered in connection with the alleged forgery and manipulation of virtual-Q bookings for the Sabarimala pilgrimage and the probe into it has been extended to other states also. Additional Director General of Police Vijayan said that the intelligence wing of the Special Branch has been directed to look into such instances of alleged manipulation across the state. He further said that the Cyber Wing of the police have been directed to collect more details regarding such offences that are taking place online."
+  },
+  {
+   "id": "30656de9f6328b23",
+   "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says",
    "source": "Bloomberg.com",
    "category": "Bloomberg",
-   "published": "2026-12-13T05:00:00Z",
+   "published": "2026-12-13T06:45:00Z",
    "summary": ""
   },
   {
-   "id": "de34c92e28eb061e",
-   "title": "India-Canada Trade Breakthrough: Farmers, Tariffs And Investment On The Table | Modi-Trump | News18",
-   "link": "https://www.news18.com/videos/breaking-news/india-canada-trade-breakthrough-farmers-tariffs-and-investment-on-the-table-modi-trump-news18-10464641.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-13T04:55:24Z",
-   "summary": "Can the G20 summit in Miami deliver a breakthrough in India-US trade negotiations? Prime Minister Narendra Modi and US President Donald Trump are expected to discuss the long-awaited trade agreement as both countries attempt to resolve outstanding differences over tariffs, market access, agriculture and investment.The negotiations have made progress, but key challenges remain. Washington is seeking greater access to India's markets and changes to trade barriers, while New Delhi is determined to protect sensitive agricultural sectors."
-  },
-  {
-   "id": "83d60fd6ec414582",
-   "title": "Anura Kumara Dissanayake, Sri Lankan President, To Join India's Republic Day Celebrations As Chief Guest",
-   "link": "https://www.news18.com/world/anura-kumara-dissanayake-sri-lankan-president-to-join-indias-republic-day-celebrations-as-chief-guest-ws-l-10464575.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-13T04:52:04Z",
-   "summary": "The last time a Sri Lankan leader was invited as the Chief Guest was in 1988, when then President Junius Richard Jayewardene attended India's Republic Day celebrations."
-  },
-  {
-   "id": "8cefcc0a170ba5ad",
-   "title": "India And Canada Join Hands Against Terror, Crime And Narcotics Smuggling | News18",
-   "link": "https://www.news18.com/videos/breakingnews/india-and-canada-join-hands-against-terror-crime-and-narcotics-smuggling-news18-10464671.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-13T04:50:34Z",
-   "summary": "India and Canada are taking steps to rebuild their bilateral relationship, with security cooperation emerging as a key priority. During Prime Minister Narendra Modi’s visit to Canada, the two countries agreed to establish a Joint Security Task Force focused on transnational organised crime, countering terrorism and narcotics smuggling. The announcement forms part of a wider package of agreements and initiatives aimed at strengthening ties.In this conversation, former Indian High Commissioner to Canada Sanjay Kumar Verma weighs in on the significance of the new security mechanism and the road ahead for India-Canada relations."
-  },
-  {
-   "id": "bcbda4cbec8af31d",
-   "title": "5 Killed After Car Speeding On Wrong Side Collides With Bus In Andhra",
-   "link": "https://www.ndtv.com/andhra-pradesh-news/5-die-2-injured-as-car-being-driven-on-wrong-side-of-highway-collides-head-on-with-bus-in-andhra-pradesh-12456702#publisher=newsstand",
+   "id": "813e86b6bf14e88c",
+   "title": "Video: Israel's Ben Gvir Sprayed With Water Cannon During Tel Aviv Protest",
+   "link": "https://www.ndtv.com/world-news/ben-gvir-joins-netanyahu-supporters-protest-gets-sprayed-with-water-cannon-as-police-disperse-crowd-watch-12456845",
    "source": "NDTV",
    "category": "NDTV",
-   "published": "2026-12-13T04:46:56Z",
-   "summary": "According to police, the car was travelling on the wrong side of the highway when it collided with an oncoming APSRTC Super Luxury bus carrying around 30 Ayyappa devotees"
+   "published": "2026-12-13T06:40:20Z",
+   "summary": "Thousands of Israelis took part in two separate rallies in Tel Aviv. While one group protested against the new government, another gathered to celebrate the end of Benjamin Netanyahu's government. Ben Gvir, who served as Israel's National Security Minister in the previous government, was also seen among the protesters. Former Prime Minister Netanyahu had called on his supporters to gather at Kaplan Street and raise their voices against the new government."
+  },
+  {
+   "id": "074d3e80e85ed8ac",
+   "title": "Saudi firm Kingdom Holding plans to buy 17% stake in Riyad Bank for $3.8 billion",
+   "link": "https://www.reuters.com/world/middle-east/saudi-firm-kingdom-holding-plans-buy-17-stake-riyad-bank-38-billion-2026-12-13/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-13T06:38:59Z",
+   "summary": ""
+  },
+  {
+   "id": "1617ac86cb9c8d10",
+   "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-13T06:38:00Z",
+   "summary": ""
   },
   {
    "id": "778fca1d25bd6763",
@@ -841,92 +850,72 @@
    "link": "https://www.reuters.com/business/environment/tiger-that-escaped-indian-zoo-safely-recaptured-forest-minister-says-2026-12-13/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-13T04:37:43Z",
+   "published": "2026-12-13T06:35:43Z",
    "summary": ""
   },
   {
-   "id": "120884ad681400e5",
-   "title": "O'Rourke strikes to limit Australia to 260-6 at lunch on final day",
-   "link": "https://www.reuters.com/sports/cricket/orourke-strikes-limit-australia-260-6-lunch-final-day-2026-12-13/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-13T04:35:01Z",
-   "summary": ""
+   "id": "9d9d5ea276497822",
+   "title": "What we know about the deadly Serbia factory blast",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-13T06:34:05Z",
+   "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds. Investigators in Serbia are looking into a deadly blast at an explosives factory near the capital Belgrade which has killed 11 people and injured more than 1,700 others. Hundreds have been evacuated from their homes following the massive explosion at Barič early on Saturday. There was a series of explosions in the early hours of Saturday morning, destroying most of the Prva Iskra factory and causing considerable damage to surrounding residential areas."
   },
   {
-   "id": "d75b9731d054599c",
-   "title": "India Invites Sri Lankan President Anura Dissanayake To Be 2027 Republic Day Chief Guest",
-   "link": "https://www.ndtv.com/india-news/india-invites-sri-lankan-president-anura-dissanayake-to-be-2027-republic-day-chief-guest-12456650#publisher=newsstand",
+   "id": "b0c5e53070f60da0",
+   "title": "Over 1,000 Stranded In J&K's Zoji La Rescued Amid Heavy Snowfall",
+   "link": "https://www.ndtv.com/india-news/over-1-000-stranded-in-jammu-and-kashmirs-zoji-la-pass-rescued-amid-heavy-snowfall-12457026#publisher=newsstand",
    "source": "NDTV",
    "category": "NDTV",
-   "published": "2026-12-13T04:14:40Z",
-   "summary": "This will be the third occasion on which a Sri Lankan leader has been invited as chief guest for India's Republic Day celebrations. India traditionally invites a foreign leader as chief guest for its Republic Day celebrations. The choice is often seen as a reflection of New Delhi's diplomatic priorities and the state of its bilateral relations. For the 77th Republic Day celebrations in January 2026, European Council President Antonio Costa and European Commission President Ursula von der Leyen were the chief guests, highlighting the growing India-European Union partnership."
+   "published": "2026-12-13T06:32:24Z",
+   "summary": "The operation was carried out jointly with the State Disaster Response Force (SDRF) and Border Roads Organisation (BRO), which facilitated snow clearance. On Saturday, a joint rescue operation was launched by the police and other agencies to clear the stranded vehicles. Police said the rescue teams braved strong icy winds and sub-zero temperatures and completed the mission late last night. \"341 light motor vehicles (LMVs) and 36 heavy motor vehicles (HMVs), carrying over 1,000 persons, were successfully rescued from Zoji La pass ,\" police said."
   },
   {
-   "id": "ac65014f11521bc3",
-   "title": "Republicans win Louisiana runoffs to settle final balance in US House",
-   "link": "https://www.reuters.com/world/us/louisiana-runoffs-settle-final-balance-us-house-2026-12-12/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-13T04:13:49Z",
-   "summary": ""
+   "id": "c8b91877826c7c65",
+   "title": "Congress leader Udit Raj appeals to Mamata Banerjee to rejoin party after Abhishek convoy attack",
+   "link": "https://www.hindustantimes.com/india-news/congress-leader-udit-raj-appeals-to-mamata-banerjee-to-rejoin-party-after-abhishek-convoy-attack-101797142239537.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-13T06:29:30Z",
+   "summary": "Udit Raj said Mamata Banerjee should retain her political influence in Bengal while joining forces with the Congress for a national-level fight. | India News Share via Copy link Congress leader Udit Raj on Sunday urged former West Bengal Chief Minister Mamata Banerjee to return to the Congress to wage a united political battle at the national level, following the alleged attack on TMC MP Abhishek Banerjee's convoy in West Bengal. Speaking to reporters, Raj acknowledged that leaders are facing harassment, urging Mamata Banerjee to merge her efforts with the Congress while maintaining her regional stronghold."
   },
   {
-   "id": "4001dfd2b8069c76",
-   "title": "\"Daughter's Instagram Account Hacked, Will Take Action\": Bihar MLA Anant Singh",
-   "link": "https://www.ndtv.com/india-news/daughter-shivangi-singh-instagram-account-hacked-will-take-action-says-bihar-mla-anant-kumar-singh-12456652#publisher=newsstand",
+   "id": "289247355157d17b",
+   "title": "'Looking Forward To A Win-Win Deal': Piyush Goyal On India-US Trade Pact",
+   "link": "https://www.ndtv.com/india-news/looking-forward-to-a-win-win-deal-piyush-goyal-on-india-us-trade-pact-12456970#publisher=newsstand",
    "source": "NDTV",
    "category": "NDTV",
-   "published": "2026-12-13T04:13:17Z",
-   "summary": "\"The Instagram ID of Bitiya Shivangi has been hacked and misleading and offensive propaganda is being carried out through it,\" Bihar MLA Anant Kumar Singh said"
+   "published": "2026-12-13T06:27:10Z",
+   "summary": "\"I have always been an optimist, in fact, even with the US. I think the relationship is very important for both countries,\" Piyush Goyal told NDTV"
   },
   {
-   "id": "cec4d2989d08c6c6",
-   "title": "India Clears Parliament Expansion Law in Political Win for Modi",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
-   "source": "Bloomberg.com",
-   "category": "Bloomberg",
-   "published": "2026-12-13T03:53:00Z",
-   "summary": ""
+   "id": "739bf0ef66b8023d",
+   "title": "Mitchell Marsh retires from IPL to play PSL",
+   "link": "https://www.cricinfo.com/story/ipl-2027-australia-s-mitchell-marsh-retires-from-ipl-to-play-in-psl-1566803",
+   "source": "Cricinfo",
+   "category": "Top Stories",
+   "published": "2026-12-13T06:11:04Z",
+   "summary": "\"The 11 weeks of the IPL has become too much for me to commit to at this stage of my career,\" Mitchell Marsh says about the reason for his decision"
   },
   {
-   "id": "3f33cbbacb06d435",
-   "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says",
-   "link": "https://www.reuters.com/world/china/family-chinese-immigrant-killed-new-york-subway-has-arrived-us-trump-says-2026-12-12/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-13T03:16:52Z",
-   "summary": ""
+   "id": "8704c325e5dd9e4a",
+   "title": "Watch: Moment Escaped Chennai Tiger Was Tranquillised And Caught",
+   "link": "https://www.ndtv.com/chennai-news/vandalur-tiger-caught-watch-moment-escaped-chennai-vandalur-tiger-was-tranquillised-and-caught-12456951#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-13T06:00:06Z",
+   "summary": "The male tiger, identified by its tag T37, was captured following a coordinated operation involving forest officials, veterinary teams and police. Rescue teams used a dart gun to tranquilise the injured tiger before capturing it, taking precautions to ensure the safety of both the animal and nearby residents. புலி நல்ல உடல்நலத்துடன் உள்ளது.. வண்டலூரில் மீட்கப்பட்ட புலி நல்ல உடல்நலத்துடன் உள்ளது. கால்நடை மருத்துவக் குழுவினர் புலியைத் தொடர்ந்து தீவிரமாகக் கண்காணித்து வருகின்றனர். The Tiger Is in Good Health.. The rescued tiger is in good health and remains under the close observation of our veterinary team."
   },
   {
-   "id": "10677a95095f0b86",
-   "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
-   "link": "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-13T03:10:58Z",
-   "summary": ""
-  },
-  {
-   "id": "5fbc41cc066e7547",
-   "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
-   "source": "Bloomberg.com",
-   "category": "Bloomberg",
-   "published": "2026-12-13T02:46:00Z",
-   "summary": ""
-  },
-  {
-   "id": "61f455873f05f6ce",
-   "title": "China Shale Oil Output to Top 10 Million Tons ‘Soon,’ CCTV Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-shale-oil-output-to-top-10-million-tons-soon-cctv-says",
-   "source": "Bloomberg.com",
-   "category": "Bloomberg",
-   "published": "2026-12-13T02:38:00Z",
-   "summary": ""
+   "id": "9532c5346e7f746e",
+   "title": "Beyond Trade Deal, AI And High-Tech Core To India-US Ties: Envoy To NDTV",
+   "link": "https://www.ndtv.com/world-news/beyond-trade-deal-ai-and-high-tech-core-to-india-us-ties-envoy-vinay-mohan-kwatra-to-ndtv-12456940#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-13T05:57:26Z",
+   "summary": "India's Ambassador to the US Vinay Mohan Kwatra said AI is an important part of the high-tech and semiconductor collaboration between India and the US, calling it a \"strategic technology ecosystem\""
   }
  ],
- "skipped_sources": [
-  "Google News Top Stories (India) (HTTPError: HTTP Error 429: Too Many Requests)"
- ]
+ "skipped_sources": []
 }

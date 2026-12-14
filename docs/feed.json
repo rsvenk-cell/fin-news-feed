@@ -1,13 +1,22 @@
 {
- "generated": "2026-12-14T12:47:38Z",
+ "generated": "2026-12-14T14:59:27Z",
  "daily": [
+  {
+   "id": "1ef7211e4322be2e",
+   "title": "Settlement Order in the matter of Axis Securities Limited",
+   "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
+   "source": "SEBI",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:59:27Z",
+   "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+  },
   {
    "id": "a601e9c06de75bf1",
    "title": "Appeal No. 7186 of 2026 filed by Keshav",
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-14T12:47:38Z",
+   "published": "2026-12-14T14:59:27Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-14T12:47:38Z",
+   "published": "2026-12-14T14:59:27Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,20 +34,173 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-14T12:47:38Z",
+   "published": "2026-12-14T14:59:27Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "da97217e3c50c1fa",
-   "title": "Final Order in respect of Oro Financial Consultants Private Limited",
-   "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-   "source": "SEBI",
+   "id": "80d68a576c1cac8b",
+   "title": "Service Tax: Extended period not invokable on Income Tax data alone; non-filing is not wilful suppression - CESTAT Hyderabad",
+   "link": "https://www.caclubindia.com/judiciary/service-tax-extended-period-not-invokable-on-income-tax-data-alone-non-filing-is-not-wilful-suppression-cestat-hyderabad-12435.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-14T14:43:00Z",
+   "summary": ""
+  },
+  {
+   "id": "c81361163ffdd15e",
+   "title": "Customs: Absolute confiscation of foreign currency eased to redemption; Customs cannot impose a FEMA penalty - CESTAT Hyderabad",
+   "link": "https://www.caclubindia.com/judiciary/customs-absolute-confiscation-of-foreign-currency-eased-to-redemption-customs-cannot-impose-a-fema-penalty-cestat-hyderabad-12434.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:42:00Z",
+   "summary": ""
+  },
+  {
+   "id": "ae5d14017e36a028",
+   "title": "Central Excise: Rule 9(1)(bb) bar not attracted without fraud; refund of service tax on ocean freight allowed - CESTAT Ahmedabad",
+   "link": "https://www.caclubindia.com/judiciary/central-excise-rule-9-1-bb-bar-not-attracted-without-fraud-refund-of-service-tax-on-ocean-freight-allowed-cestat-ahmedabad-12432.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:42:00Z",
+   "summary": ""
+  },
+  {
+   "id": "b341e7b1c364cbd8",
+   "title": "Customs: Adjudicating authority cannot ignore a binding advance ruling; only Section 28K or 28KA can set it aside - CESTAT Mumbai",
+   "link": "https://www.caclubindia.com/judiciary/customs-adjudicating-authority-cannot-ignore-a-binding-advance-ruling-only-section-28k-or-28ka-can-set-it-aside-cestat-mumbai-12433.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:42:00Z",
+   "summary": ""
+  },
+  {
+   "id": "32abdfb5478b7898",
+   "title": "Siemens Energy India sets TDS rates for ₹12 per share FY26 dividend",
+   "link": "https://scanx.trade/stock-market-news/companies/siemens-energy-india-sets-tds-rates-12-per-share-fy26-dividend/58804658",
+   "source": "scanx.trade",
+   "category": "Direct Tax",
+   "published": "2026-12-14T14:41:40Z",
+   "summary": "Siemens Energy India recommends ₹12 per share dividend for FY ended Sep 30, 2026. TDS at 10% applies to resident shareholders with valid PAN under Income-tax Act, 2025. Non-resident investors face 20% TDS unless DTAA benefits are claimed with proper documentation. Deadline for submitting tax declarations and documents is January 15, 2027."
+  },
+  {
+   "id": "eeb35b4526a42006",
+   "title": "Bombay HC dismisses Skoda Volkswagen’s USD 1.4 bn customs dispute plea",
+   "link": "https://thefederal.com/category/business/bombay-hc-dismisses-skoda-volkswagen-customs-dispute-plea-266187",
+   "source": "The Federal",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:10:57Z",
+   "summary": "The ruling marks a setback for the automaker in a long-running dispute over the classification of imported vehicle components, with potential implications for customs duties, manufacturing costs and investment certainty across the automobile sector Timsy Jaipuria 14 Dec 2026 7:40 PM IST (Updated: 2026-12-14 14:11:42 ) The Bombay High Court on Monday (December 14) dismissed a writ petition filed by Skoda Auto Volkswagen in a long-running customs dispute involving the classification of imported automobile components, dealing a significant setback to the German automotive group's Indian operations and potentially opening a wider debate over the treatment of component imports by automobile…"
+  },
+  {
+   "id": "81300ba9fbcd92f6",
+   "title": "Bombay High Court Dismisses Volkswagen Rs 12,000 Crore Customs Duty Plea",
+   "link": "https://www.cartoq.com/car-news/volkswagen-customs-duty-bombay-high-court-verdict/",
+   "source": "Cartoq",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:03:56Z",
+   "summary": "Bombay High Court dismissed Volkswagen's writ petition challenging a Rs 12,000 crore Customs duty demand over alleged CKD misclassification. A six-week stay was granted. Volkswagen India has faced a massive setback as the Bombay High Court today, on December 14, dismissed a writ petition filed by Skoda Auto Volkswagen India. This petition was filed by the company to challenge a $1.4 billion, or over Rs 12,000 crore, Customs duty demand raised by Indian Customs authorities."
+  },
+  {
+   "id": "bc4b914f4eb8b592",
+   "title": "Volkswagen Loses Rs. 11,526 Crore Customs Tax Case in India, Bombay HC Rejects Plea",
+   "link": "https://autoindiadaily.in/auto-news/volkswagen-india-tax-case-bombay-hc/",
+   "source": "Auto India Daily",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T13:50:27Z",
+   "summary": "Volkswagen India faces a major setback as Bombay HC rejects its challenge to the Rs. 11,526 crore customs duty demand. The dispute relates to the classification of imported components for Audi, Skoda, and Volkswagen cars. In this case, the Customs Department has alleged that the company declared completely knocked down (CKD) vehicle kits as separate components to avoid higher customs duty. International reports put the demand at approximately $1.2 billion, while Indian reports put its value at around $1.4 billion. However, the court has not given a final decision on the actual merits of the dispute."
+  },
+  {
+   "id": "6a74f4b8d63b6c4f",
+   "title": "Volkswagen’s Rs 11,526 Crore Customs Case: Why Other Car Makers Should Be Worried",
+   "link": "https://www.cartoq.com/car-news/volkswagen-customs-case-car-prices-impact/",
+   "source": "Cartoq",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T13:48:56Z",
+   "summary": "The Bombay High Court dismissed Volkswagen's petition against a Rs 11,526 crore customs duty demand. Here's why other car makers and buyers should worry. On December 14, the court rejected the company's challenge to a customs demand of around Rs 11,526 crore, or $1.2 billion. The ruling allows the authorities to proceed with the case. It does not mean that the court has established that Volkswagen evaded taxes or that the entire disputed amount is now finally payable."
+  },
+  {
+   "id": "e732adac1ff31c6e",
+   "title": "Auction of Government of India Dated Securities",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+   "source": "RBI Press Releases",
    "category": "Regulatory",
-   "published": "2026-12-14T12:47:38Z",
-   "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+   "published": "2026-12-14T13:45:00Z",
+   "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 6.53% GS 2031 Sep 07, 2031 19,000 F.No.4(1)-B(W&M)/2026 dated December 14, 2026 December 18, 2026 (Friday) December 21, 2026 (Monday) 2 7.71% GS 2066 May 18, 2066 14,000 Total 33,000 2. GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above. 3."
   },
   {
-   "id": "6bdcf6bc4ee46bd4",
+   "id": "f245913681035eb2",
+   "title": "Mutual Fund Lite faces tax hurdle as industry seeks clarity from CBDT",
+   "link": "https://a2ztaxcorp.net/mutual-fund-lite-faces-tax-hurdle-as-industry-seeks-clarity-from-cbdt/",
+   "source": "A2Z Taxcorp LLP",
+   "category": "Direct Tax",
+   "published": "2026-12-14T13:44:39Z",
+   "summary": "Moving your passive or index funds from your mutual funds (MFs) to Mutual Fund Lite (MF Lite) schemes may land you a tax bill even if you never sold a unit. They, along with tax experts, approached the Central Board of Direct Taxes (CBDT) seeking tax relief and greater clarity for MF Lite schemes. Their proposals include tax-neutral migration, merger of schemes and extending existing mutual fund tax exemptions to these structures, according to people in the know."
+  },
+  {
+   "id": "416e34a6b1f50040",
+   "title": "Section 12AB Registration Rejection Unsustainable When Sole Objection Ceases: ITAT Jaipur",
+   "link": "https://taxguru.in/income-tax/section-12ab-registration-rejection-unsustainable-sole-objection-ceases-itat-jaipur.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-14T13:29:16Z",
+   "summary": "ITAT Jaipur restores Section 12AB application after subsequent State trust registration and holds that a Section 253 appeal is not a civil suit. Summary: The Income Tax Appellate Tribunal (ITAT), Jaipur Bench, in the case of Marian Charitable Association vs. CIT (Exemption) , ITA No. 402/JPR/2026, vide its order dated 8th December 2026, held that an order rejecting registration under Section 12AB of the Income Tax Act, 1961, cannot be sustained when the factual foundation on which such rejection was based subsequently ceases to exist."
+  },
+  {
+   "id": "1e8165347030c06f",
+   "title": "Bombay High Court rejects Skoda Volkswagen India's plea against $1.4 billion customs demand",
+   "link": "https://auto.economictimes.indiatimes.com/news/industry/bombay-high-court-rejects-skoda-volkswagen-indias-plea-against-1-4-billion-customs-demand/136718168",
+   "source": "ET Auto",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T13:22:45Z",
+   "summary": "The automaker had challenged a September 2024 notice alleging misclassification of imported car components to avoid higher customs duties."
+  },
+  {
+   "id": "27d138380725a525",
+   "title": "NFRA chair flags audit gaps, says management assurances not sufficient",
+   "link": "https://www.business-standard.com/industry/news/nfra-chair-flags-audit-gaps-says-management-assurances-not-sufficient-126121401090_1.html",
+   "source": "Business Standard",
+   "category": "Accounting",
+   "published": "2026-12-14T13:11:37Z",
+   "summary": "NFRA Chairperson Nitin Gupta urged auditors to scrutinise promoter-linked loans, question management assumptions and seek corroborative evidence before issuing audit opinions"
+  },
+  {
+   "id": "ddcdd5500d462680",
+   "title": "State Trust Non-Registration Cannot Bar Statutory Appeal Before ITAT Jaipur",
+   "link": "https://taxguru.in/income-tax/state-trust-non-registration-cannot-bar-statutory-appeal-itat-jaipur.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-14T13:00:32Z",
+   "summary": "ITAT Jaipur holds Section 253 appeals are not civil suits and restores Section 12AB registration application for fresh consideration of subsequent developments. Summary: The Income Tax Appellate Tribunal (ITAT), Jaipur Bench, in the case of Mayaram Foundation vs. ITO (Exemption) , ITA No. 1608/JPR/2026, vide its order dated 8th December 2026, held that an appeal under Section 253 of the Income Tax Act, 1961, cannot be regarded as a suit and, therefore, the restrictions imposed under Section 29 of the Rajasthan Public Trust Act, 1959, cannot render such an appeal inadmissible."
+  },
+  {
+   "id": "c907ff6328314a67",
+   "title": "Dishonoured Cheques and Explained Bank Credits Cannot Attract Section 68: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/dishonoured-cheques-explained-bank-credits-cannot-attract-section-68-itat-delhi.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-14T12:53:05Z",
+   "summary": "ITAT Delhi rejects taxation of dishonoured cheques under Section 68 in principle and grants relief for FD proceeds, cash redeposits and insurance receipts. Summary: The Income Tax Appellate Tribunal (ITAT), Delhi Bench, in the case of Sanjay Ghosh vs. Deputy Commissioner of Income Tax , ITA No. 3281/DEL/2026, for Assessment Year 2014-15, vide its order pronounced on 10th September 2026 and dated 8th December 2026, held that dishonoured cheques cannot, in principle, be treated as unexplained cash credits under Section 68 of the Income Tax Act, 1961."
+  },
+  {
+   "id": "fe55aa7b601250d5",
+   "title": "ITAT Remands TDS Default Case Against TDI Realcon to CIT(A) for Fresh Adjudication on Merits",
+   "link": "https://studycafe.in/itat-remands-tds-default-case-against-tdi-realcon-to-cit-a-for-fresh-adjudication-on-merits-428047.html",
+   "source": "StudyCafe",
+   "category": "Direct Tax",
+   "published": "2026-12-14T12:43:27Z",
+   "summary": "The ITAT Delhi has condoned a delay of 29 days in an appeal filed by TDI Realcon Private Limited after accepting the explanation TDI Realcon Private Limited had filed an appeal before the Tribunal against an order passed by the CIT(A) under Section 250 of the Income Tax Act, 1961 . The appeal arose from an assessment order dated March 28, 2024, passed under Sections 201(1) and 201(1A) of the Act for AY 2017-18, treating the assessee as an assessee in default for alleged failure to deduct tax at source on External Development Charges (EDC) paid to Haryana Urban Development…"
+  },
+  {
+   "id": "f7cb8effce318f11",
+   "title": "Charitable Registration Remains Valid Until Statutorily Cancelled: ITAT Jaipur",
+   "link": "https://taxguru.in/income-tax/charitable-registration-remains-valid-statutorily-cancelled-itat-jaipur.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-14T12:40:04Z",
+   "summary": "ITAT Jaipur holds subsisting Section 12AB registration cannot be invalidated without statutory cancellation and restores renewal and 80G applications. Summary: The Income Tax Appellate Tribunal (ITAT), Jaipur Bench, in the case of Delphic Council of Rajasthan vs. CIT (Exemption) , ITA Nos. 1657 and 1658/JPR/2026, vide its order dated 8th December 2026, held that a subsisting registration cannot be treated as invalid while considering an application for renewal unless it has been cancelled in accordance with the procedure prescribed under the Income Tax Act, 1961."
+  },
+  {
+   "id": "8f3552f034007fda",
    "title": "AI will not replace chartered accountants: ICAI president",
    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ai-will-not-replace-chartered-accountants-icai-president/article71813645.ece",
    "source": "The Hindu",
@@ -65,33 +227,6 @@
    "summary": "Ruling could delay planned joint venture with JSW Group; experts warn ruling could lead to increased customs scrutiny across the automobile industry, impacting investment plans The Bombay High Court on Monday dismissed Skoda Auto Volkswagen India’s challenge to a customs duty demand of Rs 11,526 crore ($1.4 billion), a dispute the German carmaker has called a matter of “life and death” for its India operations. The court did not rule on the merits of the demand. It dismissed the writ petition on maintainability grounds, according to legal news website Bar and Bench."
   },
   {
-   "id": "7986dbaa35d6f97b",
-   "title": "CIT(A) Must Decide Assessment Validity Before Examining Merits: ITAT Raipur",
-   "link": "https://taxguru.in/income-tax/cit-decide-assessment-validity-examining-merits-itat-raipur.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-14T12:10:35Z",
-   "summary": "ITAT Raipur holds that CIT(A) must adjudicate legal grounds challenging assessment validity before deciding merits and must pass a speaking order. Summary: The Income Tax Appellate Tribunal (ITAT), Raipur Bench, in the case of G.T. Homes vs. Deputy Commissioner of Income Tax , ITA No. 789/RPR/2026, for Assessment Year 2017-18, vide its order dated 8th December 2026, held that it is the foremost duty of the first appellate authority to adjudicate the legal grounds challenging the validity of the assessment order before proceeding to decide the issues on merits."
-  },
-  {
-   "id": "d5615f91af3e3674",
-   "title": "Bombay High Court Rejects VW Group’s Plea Against $1.4 Billion Customs Demand",
-   "link": "https://www.carandbike.com/news/bombay-high-court-rejects-vw-groups-plea-against-14-billion-customs-demand-4654923",
-   "source": "CarAndBike",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T12:06:49Z",
-   "summary": ""
-  },
-  {
-   "id": "313ceb3eb2e4aeff",
-   "title": "A landlord in Mathura sells land and claims Section 54F tax exemption on Rs 1.09 crore capital gains desp",
-   "link": "https://timesofindia.indiatimes.com/business/india-business/a-landlord-in-mathura-sells-land-and-claims-section-54f-tax-exemption-on-rs-1-09-crore-capital-gains-despite-owning-3-other-properties-income-tax-department-imposes-200-penalty-but-itat-agra-cancels-it-after-finding-no-deliberate-misreporting/articleshow/136719726.cms",
-   "source": "The Times of India",
-   "category": "Direct Tax",
-   "published": "2026-12-14T12:05:00Z",
-   "summary": "Selling land and claiming an income tax exemption on the capital gains can lead to disputes if the tax department believes the taxpayer has not met the conditions prescribed under the law."
-  },
-  {
    "id": "422015e757da284d",
    "title": "Bombay High Court dismisses Skoda Volkswagen plea in Rs 11,526.5 crore tax case",
    "link": "https://munsifdaily.com/bombay-high-court-dismisses-skoda-volkswagen-plea/",
@@ -101,87 +236,6 @@
    "summary": "The Bombay High Court on Monday dismissed Skoda Auto Volkswagen India's writ petition challenging a Rs 11,526.5 crore (about $1.4 billion) customs duty ... The Indian Customs authorities had made a case against the auto manufacturer, alleging that components for Audi, Skoda and Volkswagen cars were being imported as individual parts to pay lower duties, rather than classifying them as complete or semi-knocked down kits (CKD and SKD), which attract a higher tariff. A division bench comprising Justice M.S."
   },
   {
-   "id": "83635bd1000a1ec7",
-   "title": "Business Excess Stock Taxable at Normal Rates With Telescoping: ITAT Jaipur",
-   "link": "https://taxguru.in/income-tax/business-excess-stock-taxable-normal-rates-telescoping-itat-jaipur.html",
-   "source": "TaxGuru",
-   "category": "Direct Tax",
-   "published": "2026-12-14T12:00:44Z",
-   "summary": "ITAT Jaipur rules that excess jewellery stock is business income, rejects Section 115BBE, permits telescoping and remands ₹4.12 crore valuation dispute. Summary: The Income Tax Appellate Tribunal (ITAT), Jaipur Bench, in the case of Diagold vs. ACIT , ITA No. 583/JPR/2026, for Assessment Year 2022-23, vide its order dated 8th December 2026, held that excess stock acquired out of undisclosed business income must be assessed as business income at normal tax rates and not under Section 115BBE of the Income Tax Act, 1961."
-  },
-  {
-   "id": "8ba9e6570df78659",
-   "title": "Government Doctor’s Section 44AD Claim Requires Verification of Business Permissibility: ITAT Raipur",
-   "link": "https://taxguru.in/income-tax/government-doctors-section-44ad-claim-requires-verification-business-permissibility-itat-raipur.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-14T11:42:14Z",
-   "summary": "ITAT Raipur remands a government surgeon’s Section 44AD versus 44ADA dispute for verification of permissions to undertake independent commercial activities. The assessee was employed as a salaried surgeon in a Government hospital. During the assessment year under consideration, he earned salary income of Rs. 3,09,316, which was duly disclosed in his return of income. Apart from his employment, the assessee claimed to have undertaken independent commercial activities involving the supply of manpower to hospitals and other allied services. The assessee declared gross receipts of Rs. 34,95,225 and net profit of Rs. 6,09,141, opting for presumptive taxation under Section 44AD."
-  },
-  {
-   "id": "d2f7a52d7a4c5dc9",
-   "title": "Denial of Section 11 Exemption Cannot Justify Taxing Gross Receipts: ITAT Jodhpur",
-   "link": "https://taxguru.in/income-tax/denial-section-11-exemption-cannot-justify-taxing-gross-receipts-itat-jodhpur.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-14T11:35:53Z",
-   "summary": "ITAT Jodhpur directs deduction of admissible revenue expenditure from ₹50.62 lakh gross receipts despite denial of Sections 11 and 12 exemption. Summary: The Income Tax Appellate Tribunal (ITAT), Jodhpur Bench, in the case of Ideal Group of Knowledge to Improve and Develop Society vs. ITO , ITA No. 1110/Jodh/2026, for Assessment Year 2022-23, vide its order dated 8th December 2026, held that even where exemption under Sections 11 and 12 of the Income Tax Act, 1961, is denied to a charitable institution , its entire gross receipts cannot be subjected to taxation without allowing admissible revenue expenditure."
-  },
-  {
-   "id": "8c28c4f7d58d8431",
-   "title": "8th Pay Commission Salary Hike: Latest Update",
-   "link": "https://www.caclubindia.com/articles/8th-pay-commission-salary-hike-latest-update-56882.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-14T11:19:12Z",
-   "summary": ""
-  },
-  {
-   "id": "81300ba9fbcd92f6",
-   "title": "Bombay High Court Dismisses Volkswagen Rs 12,000 Crore Customs Duty Plea",
-   "link": "https://www.cartoq.com/car-news/volkswagen-customs-duty-bombay-high-court-verdict/",
-   "source": "Cartoq",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T11:15:00Z",
-   "summary": "Bombay High Court dismissed Volkswagen's writ petition challenging a Rs 12,000 crore Customs duty demand over alleged CKD misclassification. A six-week stay was granted. Volkswagen India has faced a massive setback as the Bombay High Court today, on December 14, dismissed a writ petition filed by Skoda Auto Volkswagen India. This petition was filed by the company to challenge a $1.4 billion, or over Rs 12,000 crore, Customs duty demand raised by Indian Customs authorities. However, the company will not have to immediately pay this massive amount as the Bombay High Court has granted it a six-week stay."
-  },
-  {
-   "id": "a4554574ebdd38cd",
-   "title": "Bombay High Court leaves $1.4 billion customs notice against Skoda Auto Volkswagen in place",
-   "link": "https://www.nyoooz.com/mumbai/bombay-high-court-leaves-14-billion-customs-notice-against-2026-12-14",
-   "source": "NYOOOZ",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T10:58:54Z",
-   "summary": "The Bombay High Court dismissed Skoda Auto Volkswagen India’s challenge to a $1.4 billion customs notice over imported car parts. The notice remains in place. The company said customs officials had accepted its import practices from 2011 to 2024 and argued that seeking higher duties on past imports was arbitrary and unlawful. The company had paid duty of 5 percent to 15 percent on the parts; customs officials argued that complete knocked-down kits were subject to rates of 30 percent to 35 percent. These reports do not establish the final customs duty the company will have to pay."
-  },
-  {
-   "id": "3efd4b621d2d3f7a",
-   "title": "Bombay High Court dismisses Skoda Auto Volkswagen India's customs duty plea",
-   "link": "https://www.autocarindia.com/industry/bombay-high-court-dismisses-skoda-auto-volkswagen-indias-customs-duty-plea-441578",
-   "source": "Autocar India",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T10:45:12Z",
-   "summary": "Skoda Auto Volkswagen India's 1.4 billion dollar tax pleas has been rejected by the Bombay High Court. tap the link for more info. In challenging the demand, Skoda Auto Volkswagen India called it \"arbitrary and illegal,\" contending that Customs officials should not revisit multi-year import assessments after previously clearing shipments as individual parts. The company contended that the relevant duties were paid under the classification authorities had accepted from 2011 to 2024. The court has provided six weeks for the automaker to respond to the notice and possibly challenge the ruling before the Supreme Court."
-  },
-  {
-   "id": "02e2d7689e131db7",
-   "title": "Income Tax: Cancellation of trust registration for earlier years and without any specified violation under section 12AB(4) quashed - ITAT Delhi",
-   "link": "https://www.caclubindia.com/judiciary/income-tax-cancellation-of-trust-registration-for-earlier-years-and-without-any-specified-violation-under-section-12ab-4-quashed-itat-delhi-12427.asp",
-   "source": "CAclubindia",
-   "category": "Direct Tax",
-   "published": "2026-12-14T10:41:00Z",
-   "summary": ""
-  },
-  {
-   "id": "4e3932d6236a81db",
-   "title": "Big blow for Volkswagen India, Bombay HC rejects plea over Rs 11526 crore customs demand",
-   "link": "https://news24online.com/auto/big-blow-for-volkswagen-india-bombay-hc-rejects-plea-over-rs-11526-crore-customs-demand/963124/",
-   "source": "News24Online",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T10:39:05Z",
-   "summary": "Bombay High Court rejects Volkswagen India's plea against a Rs 11,526 crore customs demand over alleged misclassification of imported car parts. Supreme Court appeal remains an option. Skoda Auto Volkswagen India has suffered a major setback after the Bombay High Court dismissed its petition challenging a customs duty demand of Rs 11,526.5 crore (around $1.2 billion). The case concerns allegations that the automaker imported components for Audi, Skoda and Volkswagen vehicles as individual parts to pay lower customs duties, instead of declaring them as completely knocked down (CKD) kits."
-  },
-  {
    "id": "54b970c9822af49b",
    "title": "Bombay HC rejects Skoda Volkswagen's plea: What is the $1.4 bn tax row?",
    "link": "https://www.business-standard.com/companies/news/bombay-hc-rejects-skoda-volkswagen-s-plea-what-is-the-1-4-bn-tax-row-126121400773_1.html",
@@ -189,51 +243,6 @@
    "category": "Business",
    "published": "2026-12-14T10:32:15Z",
    "summary": "The dispute centres on how Skoda Volkswagen India classified imported car parts and the customs duties it paid The Bombay HC has rejected Skoda Volkswagen India's plea in a $1.4 billion tax dispute (Credit - Wikimedia Commons)"
-  },
-  {
-   "id": "9366baf9aec4d4ad",
-   "title": "Volkswagen India faces setback as Bombay HC rejects plea in $1.4 billion customs duty case",
-   "link": "https://www.zeebiz.com/automobile/news-volkswagen-india-faces-setback-as-bombay-high-court-rejects-plea-in-14-billion-dollars-customs-duty-case-on-audi-volswagen-406989",
-   "source": "Zee Business",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T10:16:13Z",
-   "summary": "Skoda Auto Volkswagen India had approached the Bombay High Court seeking to quash the show-cause notice and prevent customs authorities from proceeding with the case. A division bench comprising Justice Makarand Karnik and Justice Sandesh Patil refused to interfere with the show-cause notice issued by customs authorities in September 2024. The detailed court order is awaited. Customs authorities have alleged that the automaker imported components for its Audi, Skoda and Volkswagen vehicles as individual parts instead of declaring them as completely knocked down (CKD) units, which attract higher import duties."
-  },
-  {
-   "id": "8cc964ebfcd27ea8",
-   "title": "HC upholds customs notice to Škoda Auto Volkswagen India for over ₹12,000 crore in duty",
-   "link": "https://www.hindustantimes.com/india-news/hc-upholds-customs-notice-to-koda-auto-volkswagen-india-for-over-12-000-crore-in-duty-101797243012055.html",
-   "source": "Hindustan Times",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T10:10:11Z",
-   "summary": "The court allowed the request to continue the status quo for six weeks for the company to move the Supreme Court | India News Share via Copy link The Bombay high court on Monday rejected a Škoda Auto Volkswagen India plea against a customs department notice for over ₹ 12,000 crore in duty over misclassification of auto parts imports between 2012 and 2024. A bench of Justices Makarand S Karnik and Sandesh S Patil said all contentions on the merits were left open."
-  },
-  {
-   "id": "5560ee22520bceeb",
-   "title": "Bombay High Court Rejects Skoda Volkswagen’s Plea, $1.4 Billion Customs Duty Notice Stays",
-   "link": "https://www.freepressjournal.in/business/bombay-high-court-rejects-skoda-volkswagens-plea-14-billion-customs-duty-notice-stays",
-   "source": "Free Press Journal",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T10:07:19Z",
-   "summary": "The Bombay High Court dismissed Skoda Auto Volkswagen India’s challenge to a USD 1.4 billion customs notice over whether imported car parts should have attracted higher duty in India. The decision leaves the September 2024 show-cause notice in place. Customs officials have asked the company to explain why it should not pay additional duty. Volkswagen had earlier described the dispute as a matter of “life and death” for its business in India. Justices MS Karnik and Sandeep Patil heard the case. Customs officials alleged that the company brought in car parts in separate shipments and declared them as individual components."
-  },
-  {
-   "id": "b57bef554cfdb2e4",
-   "title": "Basics of Taxation Recorded Mastery Programme",
-   "link": "https://www.caclubindia.com/academy/basics-of-taxation-recorded-mastery-programme",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-14T09:43:01Z",
-   "summary": ""
-  },
-  {
-   "id": "867bc9a6439c8827",
-   "title": "ITAT Bangalore Quashes Income Tax Assessment Over Delayed Service of Section 143(2) Notice",
-   "link": "https://blog.saginfotech.com/itat-bangalore-quashes-income-tax-assessment-delayed-service-section-143-2-notice",
-   "source": "SAG Infotech Official Tax Blog",
-   "category": "Direct Tax",
-   "published": "2026-12-14T09:35:24Z",
-   "summary": "The Income Tax Appellate Tribunal (ITAT), Bangalore Bench, has set aside an entire income tax assessment after discovering that the statutory notice u/s 143(2) of the Income-tax Act, 1961, was given to the taxpayer after the stipulated limitation period. The Tribunal observed that although the Assessing Officer claimed to have issued a notice on July"
   },
   {
    "id": "f1cad8ddc0f8002b",
@@ -261,208 +270,217 @@
    "category": "Accounting",
    "published": "2026-12-14T08:50:54Z",
    "summary": "* Rental is a small share of a large market: ~1.0% of furniture and ~1.4% of appliance purchase volumes. Redseer sizes the rental market at INR15.5b in CY25 (~2% of an INR695b TAM), growing at ~31% CAGR to INR60.3b by CY30E. Average urban tenancy has shortened to ~1.6 years (~1.3 years in metros), while renting stays cheaper than buying for up to ~33 months. * The business is profitable and cash generative at scale: The company’s FY26 pre-IND AS EBITDA was INR1.4b (~36% of revenue), PBT was INR677m, and operating cash flow stood at INR1.73b."
-  },
-  {
-   "id": "e30d2e82eb2abd73",
-   "title": "Union Law Minister Inaugurates State-of-the-Art ITAT Building in Ahmedabad, Paving the Way for Speedy and Accessible Tax Justice",
-   "link": "https://a2ztaxcorp.net/union-law-minister-inaugurates-state-of-the-art-itat-building-in-ahmedabad-paving-the-way-for-speedy-and-accessible-tax-justice/",
-   "source": "A2Z Taxcorp LLP",
-   "category": "Direct Tax",
-   "published": "2026-12-14T08:44:57Z",
-   "summary": "The Hon’ble Union Minister of State (Independent Charge) for Law and Justice, Shri Arjun Ram Meghwal today inaugurated the new state-of-the-art building of The Ahmedabad Zone of the ITAT, comprising Ahmedabad, Surat, Rajkot and Indore Benches, which had hitherto been functioning from rented premises, has now been relocated to a spacious and modern facility equipped with state-of-the-art infrastructure and technological facilities. The new premises are designed to facilitate both online and physical hearings, thereby enhancing convenience and accessibility for litigants, representatives and other stakeholders."
   }
  ],
  "breaking": [
   {
-   "id": "684c53dc46ba907b",
-   "title": "India's retail inflation at 6.17%, breaches RBI's upper limit for second straight month in November",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november/136728450",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:41:03Z",
-   "summary": "India's overall retail inflation stood at 6.17 per cent year-on-year (YoY) in November 2026. At the same time, food inflation, based on the Consumer Food Price Index, stood at 9.04 per cent, according to data from the Ministry of Statistics & Programme Implementation."
-  },
-  {
-   "id": "05fbc15ccc3192aa",
-   "title": "SEBI takes up Stockal issue with US regulator",
-   "link": "https://www.moneycontrol.com/news/business/companies/sebi-takes-up-stockal-issue-with-us-regulator-14103620.html",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:39:49Z",
-   "summary": "SEBI sources say that while investors have been warned about investing in overseas equities, the regulator has taken up the Stockal issue with the US Securities and Exchange Commission. Sources in the finance ministry said that the ministry has internally discussed the issue of regulation of investments in overseas equities."
-  },
-  {
-   "id": "4c1d07de142e1f95",
-   "title": "India's imports jump 45% to $91.7 bn in Nov, driven by higher oil imports",
-   "link": "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html",
+   "id": "c7c6bfff4e8314bc",
+   "title": "States flag MMDR revenue loss, seek easier Sasci funding at Budget meet",
+   "link": "https://www.business-standard.com/budget/news/states-flag-mmdr-revenue-loss-seek-easier-sasci-funding-at-budget-meet-126121401285_1.html",
    "source": "Business Standard",
    "category": "Economy",
-   "published": "2026-12-14T12:32:01Z",
-   "summary": "India's merchandise exports rose 11.2 per cent year-on-year to $42.08 billion in November, while the trade deficit widened to $49.63 billion from $25 billion a year ago"
+   "published": "2026-12-14T14:50:00Z",
+   "summary": "States flag potential annual revenue losses of ₹5,000 crore to ₹13,000 crore each due to the MMDR amendment and seek greater flexibility in accessing Sasci funds"
   },
   {
-   "id": "1838d7813196e4d3",
-   "title": "SEBI weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
-   "link": "https://www.thehindubusinessline.com/markets/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/article71813659.ece",
-   "source": "BusinessLine",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:24:47Z",
-   "summary": "SEBI weighs a regulated pre-IPO trading framework to curb grey-market activity while preserving listing incentives and investor protection. Markets regulator SEBI is working on a framework to facilitate trading in pre-IPO shares, while ensuring that such platforms do not become an alternative to listing on recognised stock exchanges, sources said on Monday. Last month, SEBI Chairman Tuhin Kanta Pandey hinted at introducing a regulated platform for pre-IPO share trading, potentially replacing existing grey market practices. The move, if implemented, may also allow investors to trade shares in a transparent environment during the three-day gap between allotment and listing."
+   "id": "8826f7d9722cd85d",
+   "title": "PM Modi, Trump to meet on G20 margins amid hectic talks on trade deal",
+   "link": "https://www.business-standard.com/external-affairs-defence-security/news/pm-modi-trump-to-meet-on-g20-margins-amid-hectic-talks-on-trade-deal-126121401220_1.html",
+   "source": "Press Trust of India",
+   "category": "Business",
+   "published": "2026-12-14T14:48:34Z",
+   "summary": "Prime Minister Narendra Modi is meeting US President Donald Trump in this beach resort city as the two countries are engaged in tough negotiations to finalise a bilateral trade agreement. Trump and Modi are scheduled to meet at 3:30 pm (local time) on Monday (2:00 am IST Tuesday) on the sidelines of the G20 Leaders' Meeting at the Trump National Doral golf resort here, officials from both the delegations said. This will be the second meeting between the two leaders this year after their deliberations on the sidelines of the G-7 Summit in Evian in France."
   },
   {
-   "id": "17ac4357587fc0f5",
-   "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report",
-   "link": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html",
-   "source": "Livemint",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:24:10Z",
-   "summary": "SEBI is not planning to extend stock market trading hours, prioritising better liquidity in the domestic cash market. The regulator is also reviewing margin trading rules and the securities lending and borrowing framework, with possible changes intended to improve participation and manage risks."
-  },
-  {
-   "id": "45863d1502093f57",
-   "title": "Sebi's plan to scrap additional disclosure norms for FPIs gets massive support from stakeholders",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/sebis-plan-to-scrap-additional-disclosure-norms-for-fpis-gets-massive-support-from-stakeholders/136727695",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:20:08Z",
-   "summary": "New Delhi, Markets regulator Sebi's proposal to abolish additional disclosure requirements for foreign portfolio investors has received an overwhelming response from stakeholders, sources said on Monday."
-  },
-  {
-   "id": "a54ad6624b40ce85",
-   "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike",
-   "link": "https://lufkindailynews.com/news_reuters/business/indias-inflation-stays-above-tolerance-band-backing-rbi-s-steep-rate-hike/article_b9e2912c-5d75-56a4-896d-8fc6d6a2dc89.html",
-   "source": "The Lufkin Daily News",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:10:15Z",
-   "summary": "NEW DELHI, Dec 14 (Reuters) - India's retail inflation breached the central bank's upper tolerance limit for the second consecutive month under the new series, government data showed on Monday, In November, retail inflation accelerated to 6.17%, remaining above the central bank's 4% medium-term target for the sixth straight month, data showed. It was still lower than the 6.3% forecast by a Reuters poll of economists. Indian government bonds gained after the data revived hopes that the central bank could take a more measured approach to further rate hikes."
-  },
-  {
-   "id": "1b4748aa915d2e4c",
-   "title": "Kumiai's weak sales outlook to weigh on PI Industries' revenue, earnings",
-   "link": "https://www.business-standard.com/markets/news/kumiai-s-weak-sales-outlook-to-weigh-on-pi-industries-revenue-earnings-126121400957_1.html",
+   "id": "bd4552af990b534c",
+   "title": "Bima Sugam likely to launch motor insurance with 18-19 insurers on Dec 15",
+   "link": "https://www.business-standard.com/finance/insurance/bima-sugam-likely-to-launch-motor-insurance-with-18-19-insurers-on-dec-15-126121401266_1.html",
    "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-14T12:05:47Z",
-   "summary": "Weak sales guidance from Kumiai Chemical, pricing pressure on pyroxasulfone and rising input costs have led to earnings downgrades, weighing on PI Industries' stock PI Industries faces earnings downgrades as weak sales guidance from key client Kumiai Chemical, pricing pressure on pyroxasulfone and rising input costs weigh on its revenue and profit outlook."
-  },
-  {
-   "id": "83d219c1c0d6d42a",
-   "title": "Sebi FPI Disclosure Norms: Stakeholders Support Scrapping",
-   "link": "https://money.rediff.com/news/market/sebi-fpi-disclosure-norms-stakeholders-support-scrapping/60009320261214",
-   "source": "Rediff MoneyWiz",
    "category": "Regulatory",
-   "published": "2026-12-14T12:05:29Z",
-   "summary": ""
+   "published": "2026-12-14T14:44:37Z",
+   "summary": "Around 18-19 insurers are expected to offer motor insurance policies through Bima Sugam's Bima Vahan platform in compliance with the new four-tier motor insurance framework."
   },
   {
-   "id": "cfe6b5c22532a602",
-   "title": "Retail inflation stays above RBI's 6 percent limit for second straight month",
-   "link": "https://www.forbesindia.com/business/economy/retail-inflation-stays-above-rbis-6-percent-limit-for-second-straight-month-article/3001613",
-   "source": "Forbes India",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:02:06Z",
-   "summary": "Food inflation rose to 9.04 percent in November, while wholesale inflation eased. Weak monsoon conditions and low reservoir levels pose further risks India’s retail inflation, measured by the Consumer Price Index (CPI), rose to 6.17 percent in November 2026 from 6.09 percent in October, remaining above the Reserve Bank of India’s (RBI) upper tolerance limit of 6 percent for a second consecutive month, according to data released by the Ministry of Statistics and Programme Implementation (MoSPI) on Monday. Price pressures remained higher in rural areas, where inflation rose to 6.74 percent from 6.63 percent in October."
-  },
-  {
-   "id": "1a7d1c23a9bdf3f7",
-   "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-14-december-2026/article71810419.ece",
-   "source": "BusinessLine",
-   "category": "Markets",
-   "published": "2026-12-14T11:56:44Z",
-   "summary": "Sensex Today, Nifty 50 | Stock Market Highlights: Find here all the highlights related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 14th December 2026. The 30-share BSE Sensex slipped 2.64 points to settle at 84,602.55. Late-session buying in financial and healthcare shares helped the index pare losses after it had dropped 506.87 points, or 0.59 per cent, to 84,098.32 during the day’s trade. The CTS VWAP (Continuous Trading Session Volume Weighted Average Price) of Sensex was 84,350.42 points. The 50-share NSE Nifty edged up 9.70 points, or 0.04 per cent, to close at 25,931.50."
-  },
-  {
-   "id": "99417a8d14ea1291",
-   "title": "SEBI clears IPO papers of Tablespace Technologies, TC Terrytex",
-   "link": "https://www.moneycontrol.com/news/business/ipo/sebi-clears-ipo-papers-of-tablespace-technologies-tc-terrytex-14103518.html",
+   "id": "931d5f842ef1000c",
+   "title": "SEBI to bring out consultation paper on regulated pre-IPO trading platform",
+   "link": "https://www.moneycontrol.com/news/economy-2/sebi-to-bring-out-consultation-paper-on-regulated-pre-ipo-trading-platform-14103739.html",
    "source": "Moneycontrol.com",
    "category": "Regulatory",
-   "published": "2026-12-14T11:56:14Z",
-   "summary": "Workspace solutions provider Tablespace Technologies filed its draft red herring prospectus (DRHP) with SEBI in August, while textile company TC Terrytex submitted its IPO papers in March 2026. SEBI issued its observations on the draft offer documents of Tablespace Technologies on December 7 and TC Terrytex on December 10. The issuance of observations by SEBI allows the companies to file their red herring prospectuses with the Registrar of Companies and launch their IPOs to raise funds within the next year."
+   "published": "2026-12-14T14:44:26Z",
+   "summary": "The consultation paper is expected soon. A key concern for the regulator is that companies should not be able to meet their shareholders' liquidity requirements through pre-IPO platforms indefinitely SEBI is also exploring whether regulated trading platforms can be permitted for certain unlisted companies with large shareholder bases. However, the facility is expected to come with enhanced disclosure requirements and investor safeguards to ensure that trading in these shares does not undermine the benefits of a full-fledged listing."
   },
   {
-   "id": "4b934b47761c3b59",
-   "title": "ED warns Walmart unit Myntra, Tiger Global of penalties in ecom probe",
-   "link": "https://www.business-standard.com/companies/news/ed-warns-walmart-unit-myntra-tiger-global-of-penalties-in-ecom-probe-126121400933_1.html",
-   "source": "Reuters",
-   "category": "Business",
-   "published": "2026-12-14T11:51:30Z",
-   "summary": "Enforcement Directorate warned Myntra and its early foreign investors, including Tiger Global and Accel Partners, of hefty penalties over alleged violations of foreign investment rules in e-commerce"
+   "id": "0264f2f1b4c1a82a",
+   "title": "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+   "link": "https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-14T14:39:52Z",
+   "summary": "Carlsberg India is betting on rising beer consumption among younger consumers, premiumisation and disciplined spending to drive profitable growth ahead of its ₹3,672.80 crore IPO"
   },
   {
-   "id": "30007045202ec297",
-   "title": "AI PCs and smartphones in 2026: What delivered and what fell short",
-   "link": "https://www.business-standard.com/technology/tech-news/ai-pcs-and-smartphones-in-2026-what-delivered-and-what-fell-short-126121400925_1.html",
+   "id": "5299c9515dc8f696",
+   "title": "Melento acquires AI startup OneCap to expand finance automation offerings",
+   "link": "https://www.business-standard.com/companies/start-ups/melento-acquires-ai-startup-onecap-to-expand-finance-automation-offerings-126121401257_1.html",
    "source": "Business Standard",
    "category": "Business",
-   "published": "2026-12-14T11:46:02Z",
-   "summary": "Tech companies packed smartphones, PCs and wearables with AI features. But delayed releases, limited availability and questions over utility exposed a gap between the promise and the experience"
+   "published": "2026-12-14T14:39:52Z",
+   "summary": "The contract automation platform, formerly SignDesk, will integrate OneCap's AI agents, which have processed over 1.8 million transactions worth more than ₹21,000 crore."
   },
   {
-   "id": "c7a753427e68a5d3",
-   "title": "India’s retail inflation hits 6.17% in November, above RBI limit",
-   "link": "https://www.investing.com/news/economic-indicators/indias-retail-inflation-hits-617-in-november-above-rbi-limit-93CH-5084909",
-   "source": "Investing.com",
-   "category": "Regulatory",
-   "published": "2026-12-14T11:36:16Z",
-   "summary": ""
+   "id": "0743cf232f77d7e0",
+   "title": "REMAI urges PM to extend ALMM List-II exemption for C&I segment till 2027",
+   "link": "https://www.business-standard.com/india-news/remai-urges-pm-to-extend-almm-list-ii-exemption-for-c-i-segment-till-2027-126121401241_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-14T14:33:09Z",
+   "summary": "The renewable energy industry body has sought an extension of the exemption until December 2027, citing a shortage of domestic solar cells and risks to standalone module makers"
   },
   {
-   "id": "6d26b62552cb7348",
-   "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
-   "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93",
+   "id": "78a7773e3059bef2",
+   "title": "Exclusive | PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
+   "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a",
    "source": "WSJ",
-   "category": "Markets",
-   "published": "2026-12-14T11:32:00Z",
+   "category": "Business",
+   "published": "2026-12-14T14:30:51Z",
    "summary": ""
   },
   {
-   "id": "40b60ce34bca4b24",
-   "title": "India’s Inflation Quickens to 6.17% After Jumbo RBI Hike",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-s-inflation-quickens-to-6-17-after-jumbo-rbi-hike",
-   "source": "Bloomberg",
+   "id": "0e6edfc703d1c77c",
+   "title": "Sebi developing AI tools for early detection and curbing pump-and-dump scams",
+   "link": "https://m.economictimes.com/markets/stocks/news/sebi-developing-ai-tools-for-early-detection-and-curbing-pump-and-dump-scams/articleshow/136731781.cms",
+   "source": "The Economic Times",
    "category": "Regulatory",
-   "published": "2026-12-14T11:31:40Z",
-   "summary": ""
+   "published": "2026-12-14T14:29:06Z",
+   "summary": "SEBI is developing AI-powered surveillance to detect pump-and-dump schemes before investors suffer losses, while prioritising cash-market liquidity, corporate bond trading and securities lending. The regulator is unlikely to extend trading hours, citing manipulation risks from thin liquidity."
   },
   {
-   "id": "853942f2f931e720",
-   "title": "Nirmala Sitharaman Holds Pre-Budget Consultations with States and UTs for Union Budget 2027-28",
-   "link": "https://english.hindusthansamachar.in/Encyc/2026/12/14/Sitharaman-held-discussions-st.php",
-   "source": "Hindusthan Samachar English",
-   "category": "Economy",
-   "published": "2026-12-14T11:29:59Z",
-   "summary": "New Delhi, 14 December (H.S.): Union Finance Minister Nirmala Sitharaman on Monday chaired a pre-Budget consultation meeting with the Finance Ministers of various states and Union Territories in New Delhi to seek their suggestions and recommendati Deputy Chief Ministers from Arunachal Pradesh, Rajasthan and Telangana, along with Finance Ministers of states and Union Territories having legislatures, were also present at the meeting. Senior officials from the Ministry of Finance, including the Secretaries of the Departments of Economic Affairs, Expenditure and Revenue, also attended the consultation."
+   "id": "05cf4eb6e2e4322a",
+   "title": "Retail inflation breaches RBI’s 6 per cent ceiling as food prices bite",
+   "link": "https://www.nationalheraldindia.com/business/india-retail-inflation-november-2026-food-prices-breach-rbi-limit",
+   "source": "National Herald",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:19:53Z",
+   "summary": "Food inflation climbs to 9.04 per cent, with onion prices more than doubling; RBI faces tougher fight to contain price pressures Food inflation climbs to 9.04 per cent, led by sharp increases in onion, garlic and lemon prices. The weekly grocery bill is getting harder to manage. The price of some essentials has risen sharply over the past year, pushing India’s retail inflation to 6.17 per cent in November — above the Reserve Bank of India’s (RBI) upper tolerance limit of 6 per cent for the second month in a row."
   },
   {
-   "id": "c3a915b4b3fe32a3",
-   "title": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov",
-   "link": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html",
+   "id": "b6170614cd0100db",
+   "title": "Retail inflation rises again in November to remain above RBI tolerance range",
+   "link": "https://scroll.in/latest/1097744/retail-inflation-rises-again-in-november-to-remain-above-rbi-tolerance-range",
+   "source": "Scroll.in",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:17:00Z",
+   "summary": "This was led by food inflation, which climbed to 9.04% in November from 8.94% in October. India’s retail inflation, measured by the Consumer Price Index , rose to 6.17% in November from 6.09% in October , showed data released by the Ministry of Statistics and Programme Implementation on Monday. November was the 13th consecutive month when retail inflation accelerated. This was led by rising food prices, with food inflation climbing to 9.04% in November from 8.94% in October."
+  },
+  {
+   "id": "7ccd26d93731e14b",
+   "title": "Rupee closes at 9-month high, emerges as best-performing Asian currency",
+   "link": "https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-14T14:14:50Z",
+   "summary": "The rupee appreciated 0.27 per cent against the dollar on Monday, supported by easing commodity prices and expectations of fresh inflows, despite a record trade deficit"
+  },
+  {
+   "id": "37816e2e5c84768a",
+   "title": "SecureKloud Technologies promoter shares sold by SEBI for penalty recovery",
+   "link": "https://scanx.trade/stock-market-news/companies/securekloud-technologies-promoter-shares-sold-sebi-penalty-recovery/58802826",
+   "source": "scanx.trade",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:11:31Z",
+   "summary": "SEBI sold promoter shares to recover penalties linked to a SAT order dated March 6, 2026. Promoters Suresh Venkatachari and R S Ramani saw reduced holdings due to the sale. No direct impact on SecureKloud's financial or operational activities reported. Management and control of the company remain unchanged following the transaction."
+  },
+  {
+   "id": "7c4030a2144d9426",
+   "title": "Sebi looks to ease friction in MF distribution, widen scope of products",
+   "link": "https://www.business-standard.com/markets/news/sebi-looks-to-ease-friction-in-mf-distribution-widen-scope-of-products-126121401206_1.html",
    "source": "Business Standard",
    "category": "Regulatory",
-   "published": "2026-12-14T11:24:43Z",
-   "summary": "Retail inflation rose to 6.17 per cent in November from 6.09 per cent in October, driven by higher food prices and a broad-based increase across 10 of 12 CPI divisions"
+   "published": "2026-12-14T14:11:26Z",
+   "summary": "Sebi is open to allowing mutual fund distributors to offer pension and insurance products, subject to investor protection, product segregation and grievance redressal."
   },
   {
-   "id": "5037edf78758ff1d",
-   "title": "SpiceJet’s auditor exits draw Sebi scrutiny amid financial oversight concerns",
-   "link": "https://www.livemint.com/companies/news/spicejet-auditor-exits-draw-sebi-scrutiny-amid-financial-oversight-concerns-11797244957808.html",
-   "source": "Livemint",
-   "category": "Accounting",
-   "published": "2026-12-14T11:24:14Z",
-   "summary": "The latest exit came on 5 December, when Kalyaniwalla & Mistry LLP resigned as SpiceJet's statutory auditor, 14 months after it was appointed. “We will definitely look into this issue of auditors resigning. It is quite serious,” the person said, requesting anonymity as the matter is confidential. “These matters, individually and collectively, have materially constrained the scope of our audit,” the firm said. Over 16 months, five companies linked to SpiceJet and its promoter Ajay Singh have seen their auditors resign, raising questions about the quality of financial oversight across companies owned by Singh."
+   "id": "bfe69137f4d9f040",
+   "title": "‘Urban families squeezed as costs rise faster than incomes’: RBI",
+   "link": "https://madhyamamonline.com/business/urban-families-squeezed-as-costs-rise-faster-than-incomes-rbi-1581953",
+   "source": "Madhyamam",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:09:17Z",
+   "summary": "The survey, conducted among 6,069 respondents, found that 83.8% reported higher household spending over the past year New Delhi: Rising essential expenses are squeezing urban Indian households, with incomes failing to keep pace, according to the Reserve Bank of India’s latest Urban Consumer Confidence Survey, India Today reported. The pressure is concentrated on necessities. As many as 90.1% reported higher spending on essential items such as groceries and bills, up from 85.2% in November 2025. By contrast, only 35.1% said expenditure on non-essential items, including shopping and holidays, had risen, indicating how little room families have for discretionary spending."
+  },
+  {
+   "id": "3efdb01d70cc0538",
+   "title": "Longer equity market hours not a priority for Sebi, focus is on deepening cash market liquidity",
+   "link": "https://www.moneycontrol.com/news/business/economy/longer-equity-market-hours-not-a-priority-for-sebi-focus-is-on-deepening-cash-market-liquidity-14103703.html",
+   "source": "Moneycontrol.com",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:08:37Z",
+   "summary": "Sebi will come out with a consultation paper on Securities Lending and Borrowing (SLB) framework. Active securities lending and borrowing mechanism was important for improving price discovery and strengthening the link between the cash and derivatives markets. The regulator believes the potential benefits of longer trading sessions need to be weighed against the costs of extending operations across the entire market ecosystem, including stock exchanges, brokers and intermediaries. Longer sessions could also spread existing trading activity over a wider window, affecting liquidity and the quality of price discovery, Sebi sources said on December 14."
+  },
+  {
+   "id": "3f841026207c1918",
+   "title": "New pipeline networks, easing gas prices offer positive triggers for GAIL",
+   "link": "https://www.business-standard.com/markets/news/new-pipeline-networks-easing-gas-prices-offer-positive-triggers-for-gail-126121401198_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-14T14:06:28Z",
+   "summary": "Proposed pipeline regulations, expanding transmission networks and a potential recovery in petrochemical and LPG margins could support GAIL's earnings, despite geopolitical risks premium GAIL could see earnings support from proposed pipeline regulatory changes, expanding gas transmission networks and improving petrochemical and LPG margins, though weak gas demand and geopolitical risks remain concerns."
+  },
+  {
+   "id": "404cf6a9fc4a02dc",
+   "title": "Inflation rises for 10th straight month, breaches RBI band again; rural-urban gap at its widest",
+   "link": "https://theprint.in/economy/inflation-rises-for-10th-straight-month-breaches-rbi-band-again-rural-urban-gap-at-its-widest/3126382/",
+   "source": "ThePrint",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:03:25Z",
+   "summary": "Monthly price increases have slowed since June but continue to outpace last year’s. Food inflation reaches 9.04%, while rural households face sharper price increases across most categories. November marked the tenth consecutive month of rising inflation since January, with the rate breaching the Reserve Bank of India’s (RBI) upper tolerance limit of 6 percent for the second month in a row."
+  },
+  {
+   "id": "2292d4469980a503",
+   "title": "Union Budget 2027 GST expectations: Reforms have eased compliance. What more can Nirmala Sitharaman do to",
+   "link": "https://m.economictimes.com/news/economy/indicators/union-budget-2027-gst-expectations-reforms-have-eased-compliance-what-more-can-nirmala-sitharaman-do-to-make-life-easier-for-indian-businesses/articleshow/136729811.cms",
+   "source": "The Economic Times",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:02:37Z",
+   "summary": "Budget 2027: Nirmala Sitharaman GST Announcement: The Council recommended tax cuts, exemptions and procedural changes after GST 2.0, while businesses seek further Budget 2027 relief. Recommendations include quicker refunds, wider input tax credits, simpler returns for eligible small businesses and new options for online sellers. Industry groups are seeking lower battery-storage taxes, data-centre credit changes, GST inclusion for natural gas, and clearer real-estate rules."
+  },
+  {
+   "id": "94f48083c5a92c3b",
+   "title": "#MCDecodes 🚨 | Stockal case: Why SEBI has taken the issue to the US regulator and what it means for Indian investors Nearly ₹100 crore worth of US blue-chip stocks were allegedly replaced with Chinese penny stocks in the Stockal episode. Now, SEBI has",
+   "link": "https://www.linkedin.com/posts/moneycontrol_mcdecodes-mcdecodes-stockal-activity-7538241813397188608-Xku-",
+   "source": "LinkedIn",
+   "category": "Regulatory",
+   "published": "2026-12-14T14:01:42Z",
+   "summary": ""
   }
  ],
  "trending": [
   {
-   "id": "be252b340eb00cd4",
-   "title": "Skoda Volkswagen loses $1.4 billion tax demand case in Bombay HC",
-   "link": "https://www.forbesindia.com/business/automobile/skoda-volkswagen-loses-1-4-billion-tax-demand-case-in-bombay-hc-article/3001619",
-   "source": "Forbes India",
-   "category": "Business",
-   "published": "2026-12-14T12:19:46Z",
-   "summary": "Covered by 33 sources (Forbes India, CarAndBike, Munsif News 24x7…). Ruling could delay planned joint venture with JSW Group; experts warn ruling could lead to increased customs scrutiny across the automobile industry, impacting investment plans The Bombay High Court on Monday dismissed Skoda Auto Volkswagen India’s challenge to a customs duty demand of Rs 11,526 crore ($1.4 billion), a dispute the German carmaker has called a matter of “life and death” for its India operations. The court did not rule on the merits of the demand."
+   "id": "eeb35b4526a42006",
+   "title": "Bombay HC dismisses Skoda Volkswagen’s USD 1.4 bn customs dispute plea",
+   "link": "https://thefederal.com/category/business/bombay-hc-dismisses-skoda-volkswagen-customs-dispute-plea-266187",
+   "source": "The Federal",
+   "category": "Indirect Tax",
+   "published": "2026-12-14T14:10:57Z",
+   "summary": "Covered by 37 sources (The Federal, Cartoq, Auto India Daily…). The ruling marks a setback for the automaker in a long-running dispute over the classification of imported vehicle components, with potential implications for customs duties, manufacturing costs and investment certainty across the automobile sector Timsy Jaipuria 14 Dec 2026 7:40 PM IST (Updated: 2026-12-14 14:11:42 ) The Bombay High Court on Monday (December 14) dismissed a writ petition filed by Skoda Auto Volkswagen in a long-running customs dispute involving the classification of imported automobile components, dealing a significant setback to the German automotive group's Indian operations and potentially opening a…"
+  },
+  {
+   "id": "76f3c72bf3a6a1b6",
+   "title": "Family-based income-tax rebate idea reaches FM Sitharaman for Budget 2027",
+   "link": "https://a2ztaxcorp.net/family-based-income-tax-rebate-idea-reaches-fm-sitharaman-for-budget-2027/",
+   "source": "A2Z Taxcorp LLP",
+   "category": "Direct Tax",
+   "published": "2026-12-14T11:39:20Z",
+   "summary": "Covered by 8 sources (A2Z Taxcorp LLP, CAclubindia, The Economic Times…). A national policy proposal recommending family-based income-tax rebates of up to ₹30,000 annually for eligible taxpayers with one or two children has been The proposal was submitted by S Mohanadass Hegde, a member of the Karnataka State Policy and Planning Commission, for national-level consideration. Titled the National Family Welfare, Child Development and Family-Based Income-Tax Incentive Policy (NFW-CDITIP), 2027–2037, the proposal seeks targeted tax relief to recognise the growing financial responsibilities of parenthood and strengthen household financial security."
+  },
+  {
+   "id": "7ad23c041446b376",
+   "title": "Retail inflation rises to 6.17% in November as food inflation hits 9.04%",
+   "link": "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-14T10:33:13Z",
+   "summary": "Covered by 8 sources (National Herald, BusinessLine, PRESS Insider…). Retail inflation remained above 6 per cent for the second consecutive month, with onion prices surging 117.87 per cent year-on-year and garlic prices rising 65.84 per cent"
   },
   {
    "id": "046d05c845cf990b",
@@ -471,34 +489,7 @@
    "source": "BusinessLine Economy",
    "category": "Economy",
    "published": "2026-12-14T08:36:52Z",
-   "summary": "Covered by 10 sources (bfsi.economictimes.indiatimes.com, Forbes India, Investing.com…). India’s WPI inflation eased to 11.9% in November, but economists warn high input costs and food supply risks could put upward pressure on retail prices. Wholesale inflation, based on the Wholesale Price Index (WPI), cooled to 11.9 per cent in November from 12.3 per cent in October, the Commerce & Industry Ministry reported on Monday. However, experts still see the current print as a major concern as this high inflation is likely to impact retail inflation in the coming months."
-  },
-  {
-   "id": "81300ba9fbcd92f6",
-   "title": "Bombay High Court Dismisses Volkswagen Rs 12,000 Crore Customs Duty Plea",
-   "link": "https://www.cartoq.com/car-news/volkswagen-customs-duty-bombay-high-court-verdict/",
-   "source": "Cartoq",
-   "category": "Indirect Tax",
-   "published": "2026-12-14T11:15:00Z",
-   "summary": "Covered by 8 sources (Cartoq, Hindustan Times, BusinessLine…). Bombay High Court dismissed Volkswagen's writ petition challenging a Rs 12,000 crore Customs duty demand over alleged CKD misclassification. A six-week stay was granted. Volkswagen India has faced a massive setback as the Bombay High Court today, on December 14, dismissed a writ petition filed by Skoda Auto Volkswagen India. This petition was filed by the company to challenge a $1.4 billion, or over Rs 12,000 crore, Customs duty demand raised by Indian Customs authorities."
-  },
-  {
-   "id": "d33ddbd24c504a8a",
-   "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
-   "source": "Economic Times Markets",
-   "category": "Regulatory",
-   "published": "2026-12-14T08:22:40Z",
-   "summary": "Covered by 7 sources (bfsi.economictimes.indiatimes.com, Rediff MoneyWiz, BusinessLine…). SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations into evasion of minimum public shareholding rules."
-  },
-  {
-   "id": "ba3853c986e740c9",
-   "title": "SEBI not keen on extending Indian stock market trading hours like Nasdaq; cash liquidity remains priority: Report",
-   "link": "https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html",
-   "source": "Mint Markets",
-   "category": "Regulatory",
-   "published": "2026-12-14T12:24:10Z",
-   "summary": "Covered by 6 sources (Mint, Livemint, LinkedIn…). SEBI is not planning to extend stock market trading hours, prioritising better liquidity in the domestic cash market. The regulator is also reviewing margin trading rules and the securities lending and borrowing framework, with possible changes intended to improve participation and manage risks."
+   "summary": "Covered by 8 sources (Scroll.in, Investing.com, Investing.com India…). India’s WPI inflation eased to 11.9% in November, but economists warn high input costs and food supply risks could put upward pressure on retail prices. Wholesale inflation, based on the Wholesale Price Index (WPI), cooled to 11.9 per cent in November from 12.3 per cent in October, the Commerce & Industry Ministry reported on Monday. However, experts still see the current print as a major concern as this high inflation is likely to impact retail inflation in the coming months."
   },
   {
    "id": "249d2436211e9345",
@@ -507,25 +498,34 @@
    "source": "Press Trust of India",
    "category": "Accounting",
    "published": "2026-12-14T09:01:04Z",
-   "summary": "Covered by 6 sources (Livemint, CNBC TV18, Business Standard…). Markets regulator Sebi is looking into the resignation of SpiceJet Ltd's statutory auditor, who quit earlier this month, citing repeated failures by the cash-strapped airline to provide adequate information and supporting documents needed to complete the audit, sources said. Kalyaniwalla & Mistry LLP had stepped down as auditor of the airline company after it gave a disclaimer of opinion on the airline's financial statements for the year ended March 31, 2026, highlighting material uncertainties relating to its ability to continue as a going concern."
+   "summary": "Covered by 7 sources (Moneycontrol.com, BusinessLine, Livemint…). Markets regulator Sebi is looking into the resignation of SpiceJet Ltd's statutory auditor, who quit earlier this month, citing repeated failures by the cash-strapped airline to provide adequate information and supporting documents needed to complete the audit, sources said. Kalyaniwalla & Mistry LLP had stepped down as auditor of the airline company after it gave a disclaimer of opinion on the airline's financial statements for the year ended March 31, 2026, highlighting material uncertainties relating to its ability to continue as a going concern."
   },
   {
-   "id": "6ea00826c76de501",
-   "title": "Sebi not to challenge SAT order on document disclosure in Jane Street case",
-   "link": "https://www.business-standard.com/markets/news/sebi-not-to-challenge-sat-order-on-document-disclosure-in-jane-street-case-126121400551_1.html",
-   "source": "Press Trust of India",
+   "id": "21e68ef00c77387b",
+   "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+   "source": "Economic Times Markets",
    "category": "Regulatory",
-   "published": "2026-12-14T08:33:11Z",
-   "summary": "Covered by 6 sources (TradingView, ETCFO.com, BusinessLine…). Markets regulator Sebi will not challenge the Securities Appellate Tribunal's order in the Jane Street case, as it adequately addresses the regulator's key arguments regarding document disclosure at the interim stage of proceedings, sources said. They said the order reinforces Sebi's position that entities under investigation cannot seek all documents the regulator relied upon at the interim stage, even as the investigation goes on. According to sources, the regulator was satisfied that the ruling had adequately addressed its principal legal position and reiterated that the investigation was still underway."
+   "published": "2026-12-14T12:55:07Z",
+   "summary": "Covered by 6 sources (Moneycontrol.com, Economic Times, Mint…). SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be weighed against expenses. Sources warned that extended hours could dilute liquidity, weaken price discovery and raise manipulation risks. Sebi said improving cash-market liquidity remains its immediate priority, although activity doubled in three years."
   },
   {
-   "id": "5f10bbb3d6e29489",
-   "title": "Income Tax Rebate Proposed to FM for Families with One or Two Children Ahead of Union Budget 2027-28",
-   "link": "https://www.caclubindia.com/news/income-tax-rebate-proposed-to-fm-for-families-with-one-or-two-children-ahead-of-union-budget-2027-28-27017.asp",
-   "source": "CAclubindia",
-   "category": "Direct Tax",
-   "published": "2026-12-14T03:49:00Z",
-   "summary": "Covered by 6 sources (CAclubindia, Business Standard, Hindusthan Samachar English…)."
+   "id": "71f0ca5073582082",
+   "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing",
+   "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-weighs-rules-for-pre-ipo-trading-platform-to-ensure-they-dont-become-substitute-for-listing/articleshow/136729115.cms",
+   "source": "Economic Times Markets",
+   "category": "Regulatory",
+   "published": "2026-12-14T12:53:15Z",
+   "summary": "Covered by 5 sources (Moneycontrol.com, Economic Times, BusinessLine…). Sebi is exploring a pre-IPO trading platform that would complement, not replace, public listings. It is assessing models, including multiple platforms, and expects public consultation after finalizing its framework. The system could make trading transparent during the three-day gap between share allotment and listing, while safeguarding investors, supporting orderly markets, and preventing companies from using it to avoid going public."
+  },
+  {
+   "id": "d33ddbd24c504a8a",
+   "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
+   "source": "Economic Times Markets",
+   "category": "Regulatory",
+   "published": "2026-12-14T08:22:40Z",
+   "summary": "Covered by 5 sources (bfsi.economictimes.indiatimes.com, Rediff MoneyWiz, BusinessLine…). SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations into evasion of minimum public shareholding rules."
   },
   {
    "id": "37f5376fcf5ccc5c",
@@ -534,7 +534,7 @@
    "source": "BusinessLine Markets",
    "category": "Markets",
    "published": "2026-12-14T11:56:44Z",
-   "summary": "Covered by 4 sources (BusinessLine, Mint, Business Standard…). Sensex, Nifty, Share Prices Highlights: Benchmark equity indices Sensex and Nifty ended largely unchanged on Monday amid profit-taking in IT, PSU banks and FMCG shares after Friday's rally, as investors turned cautious ahead of retail inflation data released after market hours"
+   "summary": "Covered by 4 sources (BusinessLine, Mint, Economic Times…). Sensex, Nifty, Share Prices Highlights: Benchmark equity indices Sensex and Nifty ended largely unchanged on Monday amid profit-taking in IT, PSU banks and FMCG shares after Friday's rally, as investors turned cautious ahead of retail inflation data released after market hours"
   },
   {
    "id": "c64681a7160be0f4",
@@ -544,53 +544,80 @@
    "category": "Regulatory",
    "published": "2026-12-14T11:20:47Z",
    "summary": "Covered by 4 sources (Mint, Livemint, NDTV Profit…). Reserve Bank of India announced its second hike recently, raising the policy repo rate by 50 basis points from 5.50% to 6.00%. Following the change, NBFCs increased their fixed deposit (FD) interest rates by 35–40 basis point."
-  },
-  {
-   "id": "3aee07c1997f41ff",
-   "title": "Court",
-   "link": "https://www.reuters.com/world/china/india-court-dismisses-volkswagen-appeal-against-12-billion-tax-demand-2026-12-14/",
-   "source": "Reuters",
-   "category": "Business",
-   "published": "2026-12-14T12:30:00Z",
-   "summary": "About 500+ searches in India. Volkswagen loses Indian court challenge over $1.2 billion tax bill in a major setback."
-  },
-  {
-   "id": "b266a1512beb091c",
-   "title": "ক্যারেট",
-   "link": "https://bengali.abplive.com/district/gold-price-today-silver-price-kolkata-14-december-2026-1202086",
-   "source": "ABP Ananda",
-   "category": "Business",
-   "published": "2026-12-14T12:30:00Z",
-   "summary": "About 200+ searches in India. Gold Price Today : সপ্তাহের শুরুতে তরতরিয়ে নামল সোনার দাম, আজ কত দামে গড়াতে পারবেন গয়নাগাটি?."
   }
  ],
  "general": [
   {
-   "id": "a94bf9271ed4771d",
-   "title": "Stop sexist dialogues: IT minister Nara Lokesh's message to makers at Nandi Awards",
-   "link": "https://www.indiatoday.in/movies/regional-cinema/story/stop-sexist-dialogues-it-minister-nara-lokeshs-message-to-makers-at-nandi-awards-3061008-2026-12-14?utm_source=rss",
+   "id": "d4cce8c74c33532d",
+   "title": "'खाकी वर्दी पहन ली है तो खुदा मत समझो...', आगरा में अमित शाह के काफिले से पहले भिड़े BJP विधायक, पुलिस से बोले- क्या हम VIP नहीं हैं?",
+   "link": "https://www.aajtak.in/uttar-pradesh/story/agra-bjp-mla-babulal-chaudhary-police-argument-amit-shah-convoy-lcln-strc-2721770-2026-12-14?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-14T12:46:52Z",
-   "summary": "Nara Lokesh urged Telugu filmmakers at the Nandi Awards to stop using sexist dialogues. He said femininity should not be portrayed as weakness or used as an insult. Speaking at the Nandi Awards ceremony in Vijayawada on December 14, Lokesh called out dialogues such as \"Are you wearing bangles?\", \"Are you wearing a saree?\" and \"Don't cry like a girl\". He urged directors and dialogue writers to stop using such lines, which use femininity as an insult and portray women as weak."
+   "published": "2026-12-14T14:57:02Z",
+   "summary": "आगरा में अमित शाह के दौरे के दौरान BJP विधायक बाबूलाल चौधरी की पुलिस से तीखी बहस हो गई. गाड़ी हटाने पहुंचे पुलिसकर्मियों से बोले- क्या हम VIP नहीं हैं? बताया गया कि विधायक की गाड़ी करीब दो मिनट तक होटल के मुख्य गेट पर खड़ी रही. इस दौरान वह गाड़ी के अंदर बैठकर फोन पर बात कर रहे थे. अमित शाह के काफिले के आने की सूचना पर सुरक्षाकर्मी और पुलिसकर्मी सक्रिय हो गए. पुलिसकर्मियों ने विधायक से तत्काल गाड़ी हटाने और नीचे उतरने को कहा."
   },
   {
-   "id": "7a44e590e01552f8",
-   "title": "If you could swap lives for 24 hours",
-   "link": "https://www.indiatoday.in/newsmo/short-videos/if-you-could-swap-lives-for-24-hours-3061090-2026-12-14?utm_source=rss",
+   "id": "3bb5aaec90ea08bc",
+   "title": "गिरगिट वेश में राहुल, खाकी निकर में स्टालिन... परिसीमन की लड़ाई AI वीडियो पर आई",
+   "link": "https://www.aajtak.in/india/news/story/congress-dmk-ai-video-war-delimitation-rahul-gandhi-stalin-ntcppl-dskc-2721769-2026-12-14?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-14T12:45:08Z",
-   "summary": "Supriya Shrinate talks about swapping lives for 24 hours, choosing between a Delhi college student, a traffic policeman, a sanitation worker and a street vendor, and seeing the city through their experiences."
+   "published": "2026-12-14T14:57:02Z",
+   "summary": "तमिलनाडु में कभी साथ चुनाव लड़ने वाले कांग्रेस और डीएमके के बीच अब खुली राजनीतिक जंग छिड़ गई है. परिसीमन विधेयक पर दोनों दलों के अलग-अलग रुख ने रिश्तों में ऐसी दरार डाली कि मामला सोशल मीडिया तक पहुंच गया."
   },
   {
-   "id": "974a7fcd5fe08eaa",
-   "title": "Nagenthran criticises Congress over TVK's absence from conference on delimitation",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/nagenthran-criticises-congress-over-tvks-absence-from-conference-on-delimitation/article71813570.ece",
+   "id": "20ca846fa088414e",
+   "title": "Airport Crowd Relief: फ्लाइट्स कैंसिल... तुरंत रेलवे ने दिल्ली, मुंबई, पटना के लिए चलाईं ये स्पेशल ट्रेनें, आज ही रवाना",
+   "link": "https://www.aajtak.in/business/news/story/indian-railways-announces-6-special-trains-to-ease-airport-rush-on-delhi-mumbai-and-patna-routes-tuta-dskc-2721768-2026-12-14?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-14T14:57:02Z",
+   "summary": "Special Trains: एयरपोर्ट पर भीड़भाड़ और फ्लाइट रद्द या लेट होने की स्थिति में हजारों यात्रियों को वैकल्पिक साधनों की तलाश थी. इसी को ध्यान में रखते हुए रेलवे ने तुरंत प्रभाव से तीन जोड़ी (कुल 6 ट्रेनें) विशेष रेलगाड़ियों की समय-सारणी जारी की है."
+  },
+  {
+   "id": "72c16dc28d28ff9d",
+   "title": "'जिंदा है या नहीं, बस इतना बता दो...', आसनसोल खदान के बाहर अपनों की तलाश के लिए तड़पते परिवार",
+   "link": "https://www.aajtak.in/india/news/story/asansol-coal-mine-explosion-57-miners-trapped-rescue-operation-ongoing-ntc-acwi-rptc-2721765-2026-12-14?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-14T14:57:02Z",
+   "summary": "आसनसोल के चिनाकुड़ी नंबर 3 इनक्लाइन कोयला खदान में हुए विस्फोट के 22 घंटे बाद भी 57 मजदूर फंसे हुए हैं. हादसे में एक मजदूर की मौत हो गई है और रेस्क्यू ऑपरेशन लगातार जारी है. कड़ाके की ठंड में भी परिवार के लोग अपनों की सलामती की दुआ कर रहे हैं. किसी की आंखे आंसुओं से भरी हैं तो कोई खदान के मुहाने पर टकटकी लगाए अपने घरवालों के बाहर आने का इंतजार कर रहा है. इन परिवारों के लिए सबसे बड़ा सवाल यही है कि खदान के अंदर फंसे उनके अपने जिंदा हैं या नहीं."
+  },
+  {
+   "id": "8ebb5bf1d47746be",
+   "title": "Shani Guru Gochar 2026: 4 महीने तक इन 6 राशियों पर रहेगी शनि-गुरु की खास कृपा, पैसा भी आएगा और प्रमोशन भी!",
+   "link": "https://www.aajtak.in/religion/news/story/shani-guru-gochar-2026-lucky-zodiac-signs-next-120-days-shani-margi-lucky-rashi-tviss-dskc-2721762-2026-12-14?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-14T14:57:02Z",
+   "summary": "दरअसल, 11 दिसंबर 2026 से शनि वक्री अवस्था छोड़कर मार्गी हो चुके हैं. वे 9 अगस्त 2027 तक इसी स्थिति में रहेंगे. वहीं, गुरु 13 दिसंबर 2026 से वक्री हुए हैं और 13 अप्रैल 2027 तक इसी चाल में रहेंगे. ऐसे में अगले करीब 120 दिनों का समय ज्योतिष के लिहाज से काफी अहम रहने वाला है. ऐसे में जानते हैं कि शनि और गुरु की इस बदली चाल का किन 6 राशियों को अच्छा लाभ मिल सकता है. वृषभ राशि वालों के लिए आने वाला समय कई मामलों में अनुकूल रह सकता है."
+  },
+  {
+   "id": "380ef4ad690f8c5a",
+   "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+   "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-14T14:56:59Z",
+   "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa. Nigerians paraded dogs, cats, birds, horses and even snakes at a festival celebrating their love for animals, while attempting to set a Guinness World Record for Africa's largest gathering of pets. The annual Lagos carnival, which traditionally focuses on dogs, was expanded this year to include other animals in a bid to set the record, tapping into Nigeria's enthusiasm for record-breaking attempts."
+  },
+  {
+   "id": "8cef65bd8ab1d16a",
+   "title": "Actor Anjali Verma's Sister Questioned By Cops After She Sent FIR Copy In Firearms Case To Pakistan",
+   "link": "https://www.news18.com/india/actor-anjali-vermas-sister-questioned-by-cops-after-she-sent-fir-copy-in-firearms-case-to-pakistan-ws-l-10466838.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-14T14:56:58Z",
+   "summary": "Quick Answers The investigation into the alleged arms-smuggling network involving actress Anjali Verma has taken a new turn, with the Mumbai Crime Branch telling a court that the FIR registered against her was allegedly shared with a Pakistan-based individual by her own sister. Anjali Verma’s sister, Preeti, was questioned by the police on Monday over her alleged role in the case, including the sharing of her sister’s FIR with a contact based in Pakistan, amid the ongoing investigation into the pistol-smuggling case."
+  },
+  {
+   "id": "68e61006470223a9",
+   "title": "Poor public toilets, inadequate charging infrastructure pose challenges for Bengaluru’s women auto drivers",
+   "link": "https://www.thehindu.com/news/national/karnataka/poor-public-toilets-inadequate-charging-infrastructure-pose-challenges-for-bengalurus-women-auto-drivers/article71814342.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-14T12:45:07Z",
-   "summary": "BJP leader Nainar Nagenthran criticizes Congress for TVK's absence at a delimitation conference, accusing allies of betrayal. BJP State president Nainar Nagenthran on Monday (December 14, 2026) criticised the Congress over the absence of the TVK from a conference organised by the Congress against the proposed delimitation exercise, alleging that the party had suffered an embarrassment. In a social media post, Mr. Nagenthran said all other alliance partners of the Congress had attended the conference, while the TVK, which was in power in Tamil Nadu, was conspicuous by its absence."
+   "published": "2026-12-14T14:55:52Z",
+   "summary": "Several women auto drivers said they were often denied access to toilets inside malls and restaurants, while poorly maintained public facilities forced them to restrict water consumption or return home to use the toilet, disrupting their work."
   },
   {
    "id": "230cf81a2c8897a7",
@@ -598,71 +625,98 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-under-rs-62000-details-here-288282-14-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-14T12:45:05Z",
+   "published": "2026-12-14T14:55:02Z",
    "summary": "The Samsung Galaxy S25 Ultra prices drop below Rs 62,00 with combined offers. Here is a closer look at the deal and what the phone offers. If you were on the hunt to buy a Samsung Galaxy S series phone, the current deal on the Samsung Galaxy S25 Ultra might be worth checking out. On Flipkart, the Galaxy S25 Ultra (256 GB ) is available for Rs 89,135 against the listed price of Rs. 1,29,999."
   },
   {
-   "id": "8ca9ef6e1f46f652",
-   "title": "iPhone 17 Pro price drops below Rs 76,000, check deal here",
-   "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-price-drops-below-rs-76000-check-deal-here-288275-14-12-2026?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-14T12:45:05Z",
-   "summary": "The iPhone 17 Pro just got a huge discount on Flipkart. Here is how you can save big on the flagship iPhone. Are you someone who wants to buy Apple's iPhone 17 Pro without spending over 1 lakh? There is a way to bring its price down below Rs 76,000 on Flipkart. The iPhone 17 Pro (256 GB) is currently listed at Rs 1,30,900 on Flipkart against the original price of Rs 1,34,900. That's a flat Rs 4,000 off. But wait, there is more."
-  },
-  {
-   "id": "805d3f015956fb6b",
-   "title": "iPhone 17 gets big price drop on Vijay Sales, details inside",
-   "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-14T12:45:05Z",
-   "summary": "The iPhone 17 gets a direct price cut on Vijay Sales, and the right bank card can bring its price down further. If you are in the market for a good deal on the iPhone 17, this offer on Vijay Sales might be worth your time. The iPhone 17 (256GB) is currently listed at Rs 93,100 on Vijay Sales, against its original price of Rs 99,900. That is a flat 7 per cent discount on the listed price. The deal gets even better if you have the right bank card."
-  },
-  {
-   "id": "54bc40824b2dfc90",
-   "title": "Google Pixel 11 gets Rs 50,000 discount, details here",
-   "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-rs-50000-discount-details-here-288184-09-12-2026?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-14T12:45:05Z",
-   "summary": "Google Pixel 11 5G drops to Rs 75,020 on Amazon! Check out all offers, exchange & specs. You can trade in your old phone for a big discount. The exchange offer gives you up to Rs 31,800 off. Amazon is offering a Rs 15,000 direct discount on the Google Pixel 11 (256GB), currently listed at Rs 89,999. This brings the price down to Rs 75,020. You can save up to Rs 3,751 on select credit cards. You also get up to Rs 2,250 Amazon Pay cashback. An extra partner offer is available too."
-  },
-  {
-   "id": "46f12bd9e4b42038",
-   "title": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
-   "link": "https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece",
+   "id": "b675aa48663c8287",
+   "title": "Revised design for Bandipalya flyover to ease traffic congestion",
+   "link": "https://www.thehindu.com/news/national/karnataka/revised-design-for-bandipalya-flyover-to-ease-traffic-congestion/article71814393.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-14T12:41:10Z",
-   "summary": "While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs"
+   "published": "2026-12-14T14:54:54Z",
+   "summary": "The flyover being constructed by the National Highways Authority of India (NHAI) at Bandipalya on the outskirts of Mysuru will be extended beyond the traffic signal under a revised design aimed at easing congestion at the busy junction. Under the original design, the flyover was to descend before the traffic signal, which would have resulted in vehicles coming down from it and merging with those waiting at the signal, potentially aggravating congestion."
   },
   {
-   "id": "5f259319c8b901f2",
-   "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-14T12:38:03Z",
-   "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week. Two drone attacks have killed six soldiers and injured nine more in separate incidents in northern Colombia on Sunday, the country's army said. The first attack, which killed six and injured four, took place while the military was carrying out an operation in Ábrego, a city in northeastern Colombia near the Venezuelan border. A second strike later hit a military battalion in Santa Rosa del Sur, a town in northern Colombia, injuring five soldiers, according to army statements."
+   "id": "f4bfa0ecf745a753",
+   "title": "Karnataka High Court directs Official Liquidator to initiate steps to disburse ₹26 crore to former pilots and employees of defunct Kingfisher Airlines",
+   "link": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-directs-official-liquidator-to-initiate-steps-to-disburse-26-crore-to-former-pilots-and-employees-of-defunct-kingfisher-airlines/article71814653.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-14T14:54:47Z",
+   "summary": "Justice C.M. Poonacha passed the interim order on the petitions filed by former KAL pilot Capt. Desmond D’Mello and others, who complained that the authorities concerned had not taken steps to disburse the amount to them despite the availability of funds after the liquidation of KAL"
   },
   {
-   "id": "4a4a964c1a5b9c00",
-   "title": "PM Modi US Visit Live Updates: PM Meets Google CEO Sundar Pichai, Apple’s Tim Cook On G20 Summit Sidelines",
-   "link": "https://www.news18.com/india/pm-modi-us-visit-live-updates-14th-december-2026-miami-g20-summit-donald-trump-bilateral-trade-deal-liveblog-ws-l-10465449.html",
+   "id": "bef1948c78bdc9f7",
+   "title": "India, US To Sign Trade Deal During Modi-Trump Bilateral Meet In Miami Tonight: Report",
+   "link": "https://www.news18.com/india/modi-trump-likely-to-sign-india-us-trade-deal-in-miami-tonight-g20-summit-white-house-10466797.html",
    "source": "News18",
    "category": "News18",
-   "published": "2026-12-14T12:37:42Z",
-   "summary": "PM Modi US Visit Live Updates: Follow all the latest updates, key meetings and developments from PM Modi's US visit and the G20 Summit. The meetings come ahead of the G20 Summit, being hosted on December 14 and 15 at US President Donald Trump’s Doral golf resort in Florida. The gathering is expected to bring together several world leaders, including Trump and Chinese President Xi Jinping, with bilateral discussions likely to feature prominently alongside multilateral engagements."
+   "published": "2026-12-14T14:52:39Z",
+   "summary": "PM Narendra Modi and US President Donald Trump will meet at 2 AM on Tuesday. Quick Answers India and the United States are likely to sign a bilateral trade deal at 3.30 pm local time in Miami on Monday, a White House official told news agency ANI. The development comes ahead of Prime Minister Narendra Modi’s meeting with US President Donald Trump, scheduled for 2 am IST on Tuesday (IST). The trade deal has not yet been signed, but negotiations are understood to be nearing completion."
   },
   {
-   "id": "dd4fb06aae3224c9",
-   "title": "Gold, Silver Rates Today December 14 Live Updates: Check Prices In Hyderabad, Ahmedabad, Navi Mumbai, Thane",
-   "link": "https://www.ndtvprofit.com/markets/gold-and-silver-live-updates-today-december-14-check-18k-24k-22k-gold-prices-in-mumbai-chennai-and-other-cities-mcx-gold-silver-commodity-prices-12459701",
-   "source": "NDTV Profit",
-   "category": "NDTV",
-   "published": "2026-12-14T12:36:30Z",
-   "summary": "Check the latest 18K, 22K and 24K gold rates across Delhi, Mumbai, Chennai, Kolkata and Bengaluru, along with MCX bullion prices. Gold prices varied across major cities, with Chennai recording the highest rate among the cities covered. Meanwhile, rates for 22-karat, 20-karat and 18-karat gold also trading around Rs 1.25 lakh - Rs 1.28 lakh per 10 grams. In the international markets, the yellow metal traded at $3,732.08 per ounce, while the white metal traded at $43.79 per ounce."
+   "id": "53aaa910fe66e3d9",
+   "title": "Navodaya row: Tamil Nadu ties land with language as Centre accuses State of non-cooperation",
+   "link": "https://www.thehindu.com/news/national/navodaya-row-tamil-nadu-ties-land-with-language-as-centre-accuses-state-of-non-cooperation/article71813624.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-14T14:51:08Z",
+   "summary": "State takes firm stand that contribution of ‘so much’ valuable public land automatically made it an ‘equity partner’ in every Navodaya Vidyalaya established on its property, which meant every school must comply with the Tamil Nadu Tamil Learning Act, 2006; Bench adjourns the case"
+  },
+  {
+   "id": "0656cb5b10be9a81",
+   "title": "Migrant worker arrested in Keralam in connection with murder of wife",
+   "link": "https://www.thehindu.com/news/national/kerala/migrant-worker-arrested-in-keralam-in-connection-with-murder-of-wife/article71814414.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-14T14:51:05Z",
+   "summary": "According to the police, Arjun; his wife Minuthi Sarin, 30; their 5-year-old daughter; and three other workers arrived six weeks ago to work on a leased cardamom plantation at Mammattikkanam in Idukki"
+  },
+  {
+   "id": "321a4d747a23f664",
+   "title": "Visakhapatnam District Collector reviews arrangements for WOFA 2026",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-district-collector-reviews-arrangements-for-wofa-2026/article71814564.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-14T14:49:37Z",
+   "summary": "Visakhapatnam District Collector reviews WOFA 2026 arrangements, preparing security, traffic, and venues for 5,000+ delegates from 30+ countries. He directed officials to make comprehensive arrangements for security, traffic regulation, parking, sanitation and protocol, and asked the departments concerned to work in coordination. More than 5,000 delegates from over 30 countries and over 60 international speakers are expected to participate in the conference, which will continue until December 18. The sessions will cover financial governance, emerging technologies, artificial intelligence and developments in the accountancy profession. Comments have to be in English, and in full sentences."
+  },
+  {
+   "id": "5aa26d22efc1b1b9",
+   "title": "PM Modi US Visit Live Updates: India-US Trade Deal Likely To Be Signed Tonight",
+   "link": "https://www.news18.com/india/pm-modi-us-visit-live-updates-miami-g20-summit-donald-trump-modi-bilateral-trade-deal-liveblog-10466821.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-14T14:48:31Z",
+   "summary": "PM Modi US Visit Live Updates: Prime Minister Narendra Modi will meet US President Donald Trump in Miami at 2 AM IST. PM Modi US Visit Live Updates: India and the United States are likely to sign a bilateral trade deal in Miami on Monday, ahead of Prime Minister Narendra Modi’s meeting with US President Donald Trump. A White House official told news agency ANI that the agreement is likely to be signed at 3.30 pm local time. The Modi-Trump meeting is scheduled for 2 am IST on Tuesday."
+  },
+  {
+   "id": "c138292ddeb5e51b",
+   "title": "HistoryTV18's SAND DUNE: The Untold 1971 Battle Of Nagi, 21 Soldiers Killed, 60 Wounded, Premieres 16 December At 9 PM",
+   "link": "https://www.news18.com/india/historytv18s-sand-dune-the-untold-1971-battle-of-nagi-21-soldiers-killed-60-wounded-premieres-16-december-at-9-pm-ws-l-10466772.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-14T14:37:42Z",
+   "summary": "Premiering Wednesday, 16 December 2026 at 9 PM on HistoryTV18, SAND DUNE revisits the Battle of Nagi Sand Dune, fought on 28 December 1971, 12 days after Pakistan's surrender in Dhaka. Led by Major Vijay Kumar Berry, 'C' Company of 4 PARA recaptured the dune by 6 AM, but 21 soldiers, including 3 officers, died and 60 were wounded. Berry won the Maha Vir Chakra, Lance Havildar Tek Bahadur Gurung the Vir Chakra and 3 others Sena Medals. From director-producer duo Manika Berry Asgaonkar and Prabhu Asgaonkar, the documentary marks 55 years since the 1971 War."
+  },
+  {
+   "id": "d9c3dbd53026e125",
+   "title": "Lucknow Woman Dies After Neighbour Throws Acid, Stabs Her For Rejecting Marriage Proposal",
+   "link": "https://www.news18.com/india/lucknow-woman-dies-after-neighbour-throws-acid-stabs-her-for-rejecting-marriage-proposal-ws-el-10466774.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-14T14:32:04Z",
+   "summary": "The accused, Tausif Shah alias Munna, 38, was a relative who lived around 50 metres from the family's home in Lucknow's Hussainganj. The woman always addressed him as \"uncle\"."
+  },
+  {
+   "id": "c500bb0e88c932b2",
+   "title": "2 Dogs On Runway Force Air India Express Aircraft To Climb Back Into Sky Over Srinagar",
+   "link": "https://www.news18.com/india/2-dogs-on-runway-force-air-india-express-aircraft-to-climb-back-into-sky-over-srinagar-ws-klrt-10466781.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-14T14:31:25Z",
+   "summary": "“While we were approaching for landing, the aircraft didn’t land and the pilot informed us about the matter after which we stayed in the air for some time,” a passenger said"
   },
   {
    "id": "4112433f4bf5f738",
@@ -670,260 +724,188 @@
    "link": "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-14T12:36:25Z",
+   "published": "2026-12-14T14:28:22Z",
    "summary": ""
   },
   {
-   "id": "3ab69f70bd2d4a46",
-   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+   "id": "3a8f4ea3a6e6736a",
+   "title": "Sugar Rises Most in Two Months After India Eases Import Rules",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/sugar-rises-most-in-two-months-after-india-eases-import-rules",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-14T14:24:18Z",
+   "summary": ""
+  },
+  {
+   "id": "22a6fce6075abe18",
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "category": "BBC",
-   "published": "2026-12-14T12:36:25Z",
-   "summary": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato."
+   "published": "2026-12-14T14:14:09Z",
+   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack. Israel's new government has unanimously approved the establishment of the highest level of inquiry into the Hamas-led attack on 7 October 2023. The state commission of inquiry will look at the political and security failures in the decade preceding the unprecedented cross-border attack from Gaza, when about 1,200 people were killed and 251 others were taken hostage, as well as what happened during the war it triggered."
   },
   {
-   "id": "5d5c4420db2cdc01",
-   "title": "Here are the big stories from Karnataka today",
-   "link": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71813875.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-14T12:35:52Z",
-   "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Nalme Nachiyar."
+   "id": "c75d2a49c951c137",
+   "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+   "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-14T14:11:36Z",
+   "summary": "Violence has also raised concerns ahead of the January 2027 presidential election. Nigeria was the world's second-deadliest country for armed conflict in 2026, after Ukraine, with someone killed in conflict-related violence every 34 minutes, according to a report by a conflict monitor group. More than 15,400 people were killed in Nigeria in the year to 30 November - an average of 42 a day. Nearly half of the country's 244 million people live near areas affected by violence, the Armed Conflict Location and Event Data (Acled) project estimates."
   },
   {
-   "id": "6008dc4e5d2e38c4",
-   "title": "G20 Diplomacy Begins, Xi Concedes EU Trade Imbalances, More",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-14/g20-diplomacy-begins-xi-concedes-eu-trade-imbalances-more",
+   "id": "ccbd8c971ba8aebf",
+   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-14T12:34:41Z",
+   "published": "2026-12-14T14:09:29Z",
    "summary": ""
   },
   {
-   "id": "10741aa06790d303",
-   "title": "Bengal mine explosion LIVE | Jharkhand Government dispatches rescue teams to assist in the Chinakuri coal mine rescue operation",
-   "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-14T12:34:41Z",
-   "summary": "Two workers have died due to an explosion at the Chinakuri coal mine in Asansol, while rescue teams struggle to reach over 50 who are feared to be trapped underground"
-  },
-  {
-   "id": "4c335fbedd5c8596",
-   "title": "Navy chief, Japan's Admiral Saito explore avenues to bolster maritime cooperation",
-   "link": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-14T12:34:38Z",
-   "summary": "Admiral Saito, who is on an official visit to India from December 13 to 17, held discussions with Admiral Swaminathan on maritime security and various aspects of navy-to-navy cooperation"
-  },
-  {
-   "id": "d1a6156fe98e0236",
-   "title": "IndiGo Flight Chaos: Microsoft Azure Outage Exposes Risks Of Cloud Dependence | The 5PM Brief",
-   "link": "https://www.news18.com/videos/the-5pm-brief/indigo-flight-chaos-microsoft-azure-outage-exposes-risks-of-cloud-dependence-the-5pm-brief-10466701.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-14T12:33:35Z",
-   "summary": "A major technology outage has disrupted IndiGo's flight operations, exposing the risks of relying on critical digital infrastructure. A global Microsoft Azure service disruption affected the airline's reservation and check-in systems on December 14, triggering widespread delays and cancellations across its network.According to the Ministry of Civil Aviation, IndiGo cancelled 287 flights out of its scheduled 2,253 services, affecting more than 51,000 passengers. Thousands were left facing long queues, uncertainty and travel disruption at airports across India."
-  },
-  {
-   "id": "ae198971e6d20404",
-   "title": "AI will not replace chartered accountants: ICAI president",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ai-will-not-replace-chartered-accountants-icai-president/article71813645.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-14T12:31:46Z",
-   "summary": "D. Prasanna Kumar says AI will complement professionals and boost job prospects as Visakhapatnam prepares to host the World Forum of Accountants from December 16 to 18"
-  },
-  {
-   "id": "252a4bf257f8892b",
-   "title": "EXCLUSIVE: India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe",
-   "link": "https://www.reuters.com/world/india-warns-walmart-unit-myntra-tiger-global-penalties-e-commerce-probe-2026-12-14/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-14T12:31:32Z",
+   "id": "2f9c554e4829bed8",
+   "title": "India News Updates, 14 December 2026: Rajasthan passes UCC Bill, becomes fifth state to adopt uniform civil code",
+   "link": "https://indianexpress.com/article/india/india-news-live-updates-14-december-2026-delhi-mumbai-weather-breaking-news-g20-modi-trump-miami-udaipur-microsoft-outage-indigo-cancellation-11004669/",
+   "source": "The Indian Express",
+   "category": "Top Stories",
+   "published": "2026-12-14T14:06:49Z",
    "summary": ""
   },
   {
-   "id": "1228e82cf5b2ff1c",
-   "title": "Jinnah will be glorified if 'something goes wrong' in UP polls: Amit Shah",
-   "link": "https://www.hindustantimes.com/india-news/jinnah-will-be-glorified-if-something-goes-wrong-in-up-polls-amit-shah-101797250009343.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-14T12:26:34Z",
-   "summary": "Shah attacked Congress and SP over their leaders' remarks on Jinnah as he called on the electorate to vote for the “lotus symbol” in the high-stakes polls."
-  },
-  {
-   "id": "ed43ae1de877b124",
-   "title": "‘IndiGo Trouble Started At...’: Minister Explains Why 282 Flights Had To Be Cancelled, How 51,000 Flyers Are Being Helped",
-   "link": "https://www.news18.com/india/indigo-trouble-started-at-midnight-minister-explains-why-282-flights-had-to-be-cancelled-amid-microsoft-azure-outage-ws-klrt-10466624.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-14T12:25:36Z",
-   "summary": "\"Once the issue was identified, I was at the airport at 1 am and alerted all teams, including IndiGo, CISF, ground staff and other stakeholders,\" says Ram Mohan Naidu"
-  },
-  {
-   "id": "3b77f0cb9e746b4b",
-   "title": "PM Modi At G20: Will A Trump Meeting Break The Deadlock In India-US Trade Talks? | News18",
-   "link": "https://www.news18.com/videos/breaking-news/pm-modi-at-g20-will-a-trump-meeting-break-the-deadlock-in-india-us-trade-talks-news18-10466673.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-14T12:25:10Z",
-   "summary": "Prime Minister Narendra Modi is taking India's diplomatic outreach to the global stage at the 2026 G20 Leaders' Summit in Miami, with trade negotiations and strategic partnerships firmly in focus. As US President Donald Trump hosts world leaders, all eyes are on a possible bilateral meeting between Modi and Trump that could give fresh momentum to the long-pending India-US trade agreement.Modi has already held key meetings with European leaders, including German Chancellor Friedrich Merz and UK Prime Minister Andy Burnham."
-  },
-  {
-   "id": "007e186ee7f160ab",
-   "title": "Virat Kohli-backed Agilitas to open 50 stores in next fiscal year, brings HOKA to India",
-   "link": "https://www.reuters.com/world/india/virat-kohli-backed-agilitas-open-50-stores-next-fiscal-year-brings-hoka-india-2026-12-14/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-14T12:22:29Z",
-   "summary": ""
-  },
-  {
-   "id": "f92648ff812b55b2",
-   "title": "Trump gathers world leaders in south Florida for G20 summit",
-   "link": "https://www.reuters.com/world/us/trump-gathers-world-leaders-south-florida-g20-summit-2026-12-14/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-14T12:21:21Z",
-   "summary": ""
-  },
-  {
-   "id": "90200d56c0877420",
-   "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
-   "link": "https://www.reuters.com/world/india/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers-2026-12-14/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-14T12:19:26Z",
-   "summary": ""
-  },
-  {
-   "id": "54b212e8f04aa240",
-   "title": "Serica to Become a Top-3 UK Oil Producer After BP Deal, CEO Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/serica-to-become-a-top-3-uk-oil-producer-after-bp-deal-ceo-says",
+   "id": "28bb5afcb0561768",
+   "title": "Naxicap Weighs Sale of French Air Cargo Firm ECS Group",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/naxicap-weighs-sale-of-french-air-cargo-firm-ecs-group",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-14T12:16:25Z",
+   "published": "2026-12-14T14:05:28Z",
    "summary": ""
   },
   {
-   "id": "0645b93f2e7138ec",
-   "title": "Bristol Myers and J&J’s Stroke Drug Fails in Late-Stage Study",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/bristol-myers-and-j-j-s-stroke-drug-fails-in-late-stage-study",
+   "id": "a4f14cc8730fdd9b",
+   "title": "AJ Bell Says Cyberattack Exposed Data From Low Number of Clients",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/aj-bell-says-cyberattack-exposed-data-from-low-number-of-clients",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-14T12:14:40Z",
+   "published": "2026-12-14T14:01:38Z",
    "summary": ""
   },
   {
-   "id": "195ed2e235a8c72d",
-   "title": "Healthy diet regardless of intake of ultra-processed foods linked with lower heart disease risk: Study",
-   "link": "https://ddnews.gov.in/en/healthy-diet-regardless-of-intake-of-ultra-processed-foods-linked-with-lower-heart-disease-risk-study/",
-   "source": "DD News",
-   "category": "Top Stories",
-   "published": "2026-12-14T12:10:20Z",
-   "summary": ""
-  },
-  {
-   "id": "9ba5f83b43af7a3c",
-   "title": "Jharkhand families await news of 8 workers feared trapped in West Bengal coal mine blast",
-   "link": "https://www.hindustantimes.com/india-news/jharkhand-families-await-news-of-8-workers-feared-trapped-in-west-bengal-coal-mine-blast-101797250213725.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-14T12:10:13Z",
-   "summary": "Eight workers from Jharkhand’s Jharia coalfield are feared trapped after an explosion at West Bengal’s Chinakuri coal mine, leaving families anxiously awaiting news. | India News Share via Copy link Just weeks after celebrating his elder son’s wedding, Mahesh Prasad left home for work at a West Bengal coal mine, promising his family that he would not return to the job after his next visit home. Now, following an explosion at Chinakuri No."
-  },
-  {
-   "id": "04bfe882dc2817df",
-   "title": "‘Even Terrorists Wouldn’t Plan It This Way’: Prosecution On Siya-Chetan’s Ketan Murder Plot",
-   "link": "https://www.news18.com/india/even-terrorists-wouldnt-plan-it-this-way-prosecution-on-siya-chetans-ketan-murder-plot-ws-kl-10466453.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-14T12:09:54Z",
-   "summary": "Special Public Prosecutor Ujjwal Nikam accused Siya and Chetan of meticulously plotting the murder of Ketan Agarwal, claiming an eyewitness saw the crime. Nikam outlined the events leading up to the murder and explained how the two accused allegedly planned and carried out the crime. “Even terrorists would not plan the way Siya and Chetan planned Ketan’s murder,\" Nikam told the court. He also claimed that the prosecution had an eyewitness who had seen Siya and Chetan allegedly kill Ketan. According to Nikam, the accused threatened the witness and warned him against disclosing what he had witnessed to anyone."
-  },
-  {
-   "id": "7b2c3fcf09d95c20",
-   "title": "CSA and ISRO sign letter of intent, building on March space pledge",
-   "link": "https://spaceq.ca/csa-isro-letter-of-intent-modi-visit/",
-   "source": "SpaceQ",
-   "category": "Top Stories",
-   "published": "2026-12-14T12:08:00Z",
-   "summary": "A CSA ISRO letter of intent signed during Modi's Canada visit covers Earth observation, human spaceflight and quantum communications. Prime Minister Mark Carney’s office says the Canadian Space Agency (CSA) and the Indian Space Research Organisation (ISRO) signed a letter of intent on space co-operation during Indian Prime Minister Narendra Modi’s visit. The letter covers Earth observation, atmospheric science, space exploration, human spaceflight, and emerging technologies such as quantum communications, according to a factsheet of the visit’s deliverables."
-  },
-  {
-   "id": "b05c3824b67af584",
-   "title": "UK’s Monzo Raises From D.E. Shaw at $9.4 Billion Valuation",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/uk-bank-monzo-raises-from-d-e-shaw-at-9-4-billion-valuation?srnd=phx-finance-private-markets",
+   "id": "9b131053894e4458",
+   "title": "Crypto Hacks Hit Record Near $9 Billion in AI Threat, TRM Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-14T12:01:22Z",
+   "published": "2026-12-14T14:00:00Z",
    "summary": ""
   },
   {
-   "id": "a1a1adfdd92969dd",
-   "title": "Study finds vast majority of pregnant participants had iron deficiency",
-   "link": "https://medicalxpress.com/news/2026-12-vast-majority-pregnant-iron-deficiency.html",
-   "source": "Medical Xpress",
-   "category": "Top Stories",
-   "published": "2026-12-14T12:00:04Z",
+   "id": "132d63969bac4919",
+   "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-14T13:59:15Z",
    "summary": ""
   },
   {
-   "id": "1a7d1c23a9bdf3f7",
-   "title": "Stock Market Today Highlights: Sensex, Nifty end flat as FMCG, IT, PSU Bank stocks weigh; Nifty closes at 25,931",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-14-december-2026/article71810419.ece",
-   "source": "BusinessLine",
-   "category": "Top Stories",
-   "published": "2026-12-14T11:56:44Z",
-   "summary": "Sensex Today, Nifty 50 | Stock Market Highlights: Find here all the highlights related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 14th December 2026. The 30-share BSE Sensex slipped 2.64 points to settle at 84,602.55. Late-session buying in financial and healthcare shares helped the index pare losses after it had dropped 506.87 points, or 0.59 per cent, to 84,098.32 during the day’s trade. The CTS VWAP (Continuous Trading Session Volume Weighted Average Price) of Sensex was 84,350.42 points. The 50-share NSE Nifty edged up 9.70 points, or 0.04 per cent, to close at 25,931.50."
-  },
-  {
-   "id": "609c47d04487aca0",
-   "title": "Asansol coal mine blast LIVE Updates: Ventilation reaches halfway as efforts on to rescue over 50 trapped; 2 arrested",
-   "link": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-west-bengal-workers-trapped-toll-rescue-efforts-protests-police-bjp-tmc-suvendu-101797248385267.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-14T11:53:03Z",
-   "summary": "Asansol coal mine blast LIVE updates: A day after an explosion in a coal mine in West Bengal led to the death of two miners and left over 50 others trapped, Eastern Coalfields Limited (ECL) officials reportedly said ventilation work had advanced halfway. Rescue and recovery operations were underway."
-  },
-  {
-   "id": "d2c2bff67cdb5b1d",
-   "title": "'He Promised Merger To BJP': Rebel Bihar MLAs' Charge At Upendra Kushwaha",
-   "link": "https://www.ndtv.com/india-news/rebel-bihar-mlas-charge-at-upendra-kushwaha-he-promised-merger-with-bjp-12461998#publisher=newsstand",
+   "id": "e6936b64649df70c",
+   "title": "Russia Announces Third Holiday Truce With Ukraine From December 24 To 26",
+   "link": "https://www.ndtv.com/world-news/russia-announces-third-holiday-truce-with-ukraine-from-december-24-to-26-12462831#publisher=newsstand",
    "source": "NDTV",
    "category": "NDTV",
-   "published": "2026-12-14T11:52:15Z",
-   "summary": "The rebels claimed Upendra Kushwaha had been promoting his family at the expense of grassroots workers. Rebel RLM MLA Madhaw Anand on Monday alleged that Kushwaha had pledged his party to the BJP to secure ministerial berths for his family members. \"It is not just about dynastic politics; there are many other issues: the way he was running the party and his desire to merge the party..."
+   "published": "2026-12-14T13:54:29Z",
+   "summary": "\"During these periods, all artillery fire, missile strikes, air strikes, the use of long-range high-precision weapons... will be completely halted,\" the Russian defence ministry said."
   },
   {
-   "id": "4ae461da0564b5ca",
-   "title": "Pakistan Holds Interest Rate as Inflation Risks Persist",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/pakistan-holds-interest-rate-as-inflation-risks-persists",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-14T11:52:04Z",
-   "summary": ""
-  },
-  {
-   "id": "d922f0bdfc73918c",
-   "title": "'Investors are demanding much more' of AI companies | Market Talk",
-   "link": "https://www.reuters.com/video/watch/idRW538114122026RP1/?chan=business",
+   "id": "a05bba404cf1c89c",
+   "title": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+   "link": "https://www.reuters.com/world/europe/russia-says-it-will-observe-ukraine-ceasefire-western-christmas-december-24-25-2026-12-14/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-14T11:49:09Z",
+   "published": "2026-12-14T13:51:42Z",
    "summary": ""
   },
   {
-   "id": "b539a6e844362044",
-   "title": "Myanmar's 21-Year Opium Poppy High Is A Warning Sign For India's Northeast",
-   "link": "https://www.ndtv.com/world-news/myanmars-21-year-opium-poppy-high-in-unodc-2026-report-is-a-warning-sign-for-indias-northeast-12462106#publisher=newsstand",
+   "id": "c88360006ebc344f",
+   "title": "'Not Cyber Attack': Meta After Facebook, Instagram And WhatsApp Face Outage",
+   "link": "https://www.ndtv.com/world-news/meta-says-global-outage-that-took-down-facebook-instagram-and-whatsapp-was-not-because-of-a-cyber-attack-12462591#publisher=newsstand",
    "source": "NDTV",
    "category": "NDTV",
-   "published": "2026-12-14T11:47:30Z",
-   "summary": "Myanmar areas under opium poppy cultivation near the border with India have grown larger, according to data from the 2026 report by the United Nations Office on Drugs and Crime (UNODC)"
+   "published": "2026-12-14T13:45:57Z",
+   "summary": "Users of Facebook encountered issues with app, feed, timeline or posting. However, the precise geographical spread of the reported issues and the features most severely affected had not been independently established."
+  },
+  {
+   "id": "1c03bbe007aaa344",
+   "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+   "link": "https://www.reuters.com/legal/government/trump-white-house-plots-run-out-clock-democratic-investigations-sources-say-2026-12-14/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-14T13:42:49Z",
+   "summary": ""
+  },
+  {
+   "id": "d5658af5e57dc61a",
+   "title": "Air India unveils India’s first A350-1000, to deploy it on Delhi-San Francisco route",
+   "link": "https://www.hindustantimes.com/india-news/air-india-unveils-india-s-first-a350-1000-to-deploy-it-on-delhi-san-francisco-route-101797255614253.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-14T13:40:13Z",
+   "summary": "Air India has unveiled its first Airbus A350-1000, which will operate on the Delhi-San Francisco route once it receives the necessary approvals. | India News Share via Copy link Air India on Monday unveiled India’s first Airbus A350-1000, registered VT-JRP, as the airline prepares to deploy the next-generation aircraft on the Delhi-San Francisco route, strengthening its long-haul international connectivity. Air India’s first Airbus A350-1000, which arrived in India on December 9, was formally unveiled in the presence of civil aviation minister Ram Mohan Naidu and Tata Sons chairman N Chandrasekaran."
+  },
+  {
+   "id": "67ebb85fb491bba2",
+   "title": "‘Deeply worrisome’: MEA condemns vessel attack in Hormuz as 2 Indians go missing",
+   "link": "https://www.hindustantimes.com/india-news/deeply-worrisome-condemnable-mea-reacts-to-vessel-attack-in-hormuz-as-2-indians-go-missing-101797255553732.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-14T13:39:57Z",
+   "summary": "This comes after a UAE-flagged dhow, MSV EMIRATES 5, with 11 Indian crew members on board, reportedly came under attack near Khasab, Oman, on Sunday."
+  },
+  {
+   "id": "e37a6d455ab3da8b",
+   "title": "Chandigarh traffic advisory: Border roads may face restrictions on Dec 15 amid Kisan Morcha protest",
+   "link": "https://www.hindustantimes.com/india-news/chandigarh-traffic-advisory-border-roads-may-face-restrictions-on-dec-15-amid-kisan-morcha-protest-101797242467295.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-14T13:39:29Z",
+   "summary": "Traffic may be regulated at 12 Chandigarh border points from 9 am to 5 pm on December 15 as the Kisan Mazdoor Morcha stages a protest."
+  },
+  {
+   "id": "8f0a5082bd1cc18b",
+   "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+   "link": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-14T13:28:49Z",
+   "summary": ""
+  },
+  {
+   "id": "08a6831f3e51564a",
+   "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+   "link": "https://www.reuters.com/business/with-markets-reeling-investors-limbo-over-nvidia-uncertainty-shrouds-ai-buildout-2026-12-14/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-14T13:26:31Z",
+   "summary": ""
+  },
+  {
+   "id": "8104174a19d8e852",
+   "title": "Israel's new government launches inquiry into October 7 security lapses",
+   "link": "https://www.reuters.com/world/middle-east/israels-new-government-launches-long-awaited-october-7-inquest-2026-12-14/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-14T13:20:08Z",
+   "summary": ""
+  },
+  {
+   "id": "68b4bea383ee5282",
+   "title": "Analysis: How AAP Defections Can Reshape Punjab Mandate",
+   "link": "https://www.ndtv.com/india-news/analysis-how-aap-defections-can-reshape-punjab-mandate-12462664#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-14T13:19:52Z",
+   "summary": "The defections are largely a consequence of the AAP's decision to drop sitting legislators, including 24 in its third candidate list alone. Since November 1, eight sitting MLAs in Punjab have resigned from the party. Among them are prominent leaders like former spokesperson Jagtar Singh Sanghera. Those departing have mostly ended up in BJP or its ally Shiromani Akali Dal. While six sitting MLAs have defected to the BJP, two have joined the Shiromani Akali Dal. Sanghera moved to the Congress."
   }
  ],
  "skipped_sources": []

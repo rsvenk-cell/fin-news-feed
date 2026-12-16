@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:44:34Z",
+ "generated": "2026-12-16T17:38:57Z",
  "daily": [
   {
    "id": "b99712764d32b3ea",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T16:44:34Z",
+   "published": "2026-12-16T17:38:57Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-aagci9545k-in-the-matter-of-investowryght-research-analytics-pri-_106307.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T16:44:34Z",
+   "published": "2026-12-16T17:38:57Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T16:44:34Z",
+   "published": "2026-12-16T17:38:57Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,53 +34,62 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-16-2026-issued-under-rc-no-9321-of-2026-drawn-against-natasha-sinha-aaups3146b-in-the-matter-of-mideast-integrated-steel-limited-misl-_106303.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T16:44:34Z",
+   "published": "2026-12-16T17:38:57Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "6e213114d09bd200",
-   "title": "Functional Dissimilarity Justifies Exclusion from Transfer Pricing Comparables: ITAT Bangalore",
-   "link": "https://taxguru.in/income-tax/functional-dissimilarity-justifies-exclusion-transfer-pricing-comparables-itat-bangalore.html",
+   "id": "8375e38efec75697",
+   "title": "Inter-State Sales Wrongly Assessed Under DVAT Can Be Remanded Under CST: Delhi HC",
+   "link": "https://taxguru.in/goods-and-service-tax/inter-state-sales-wrongly-assessed-dvat-remanded-cst-delhi-hc.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-16T16:43:37Z",
-   "summary": "ITAT Bangalore applies Rs. 200 crore turnover filter, excludes functionally dissimilar comparables and remands negative working capital adjustment. This is an appeal by the assessee against the final assessment order dated 11.10.2017 of DCIT, Circle 1(1)(2), Bengaluru, passed under section 143(3) r.w.s. 144C(13) of the Income Tax Act, 1961 (hereinafter called the ‘Act’) relating to Assessment Year 2013-14. 2. The Assessee in engaged in the business of provision of Software Development Services (SWD services), to its wholly owned holding company."
+   "published": "2026-12-16T17:38:53Z",
+   "summary": "Delhi HC upholds remand of ₹79.79 crore inter-State sales turnover wrongly assessed under the DVAT Act for assessment under the CST Act. Summary: The Delhi High Court dismissed an appeal filed by Amway India Enterprises Private Limited under Section 81 of the Delhi Value Added Tax Act, 2004 , challenging the dismissal of its review application by the Appellate Tribunal, Value Added Tax, Delhi. The appellant was engaged in the resale of goods through the direct selling method and was registered under the DVAT Act and the Central Sales Tax Act, 1956 ."
   },
   {
-   "id": "63c28e1da0d7fc60",
-   "title": "Software Product Companies Not Comparable With Service Providers: ITAT Hyderabad",
-   "link": "https://taxguru.in/income-tax/software-product-companies-not-comparable-service-providers-itat-hyderabad.html",
+   "id": "0dec5f77fcfb4abb",
+   "title": "GST Criminal Antecedents Alone Cannot Justify Indefinite Detention: Orissa HC",
+   "link": "https://taxguru.in/goods-and-service-tax/gst-criminal-antecedents-cannot-justify-indefinite-detention-orissa-hc.html",
+   "source": "TaxGuru GST",
+   "category": "Indirect Tax",
+   "published": "2026-12-16T17:38:14Z",
+   "summary": "Orissa HC grants bail in an alleged ₹17.49 crore GST fraud case, holding that similar criminal antecedents alone cannot justify indefinite custody. Summary: The Orissa High Court granted regular bail to the petitioner in a prosecution involving alleged fraudulent availment and passing on of input tax credit under Sections 132(1)(b), 132(1)(c), 132(1)(i) and 132(5) of the CGST Act, 2017 . The Directorate General of Goods and Services Tax Intelligence alleged that a non-existent firm was used for fraudulent availment and transfer of ITC without corresponding physical supply of goods or services ."
+  },
+  {
+   "id": "5abdb58305baf477",
+   "title": "Section 43CB Does Not Apply to Developer Selling Its Own Flats: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/section-43cb-not-apply-developer-selling-flats-itat-mumbai.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-16T16:42:35Z",
-   "summary": "ITAT Hyderabad directs exclusion of Persistent Systems and Sasken from software development comparables due to functional differences and segmental data. Regarding Persistent Systems Ltd., the assessee contended that the company was engaged in outsourced product development services and offered complete product lifecycle services, unlike the assessee, which provided contract software development services. Persistent Systems Ltd. also earned revenue from software products and services without separately disclosing the relevant segmental financial information. The assessee further highlighted its acquisition of the business of Agilent, ownership of intangible assets and substantially higher turnover."
+   "published": "2026-12-16T17:37:48Z",
+   "summary": "ITAT Mumbai upheld the project completion method for Sheth Realtors and remanded its ₹43.30 crore future interest provision for verification. Summary : Sheth Realtors could continue recognising revenue from its Beau Pride project on completion . The Mumbai Bench of the Income Tax Appellate Tribunal held that the firm developed the property on its own account and agreed to sell flats to purchasers. The Assessing Officer could therefore neither treat those sales as construction contracts under Section 43CB nor compel the firm to recognise revenue in proportion to construction progress on that basis."
   },
   {
-   "id": "cdf76f248a74d268",
-   "title": "Section 263 Revision Invalid for Section 35(2AB) Deduction Without Form 3CL: ITAT Bangalore",
-   "link": "https://taxguru.in/income-tax/section-263-revision-invalid-section-35-2ab-deduction-without-form-3cl-itat-bangalore.html",
+   "id": "5aef7b4593628cc2",
+   "title": "Foreign Bank Balance Increase Alone Cannot Justify Section 69A Addition: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/foreign-bank-balance-increase-cannot-justify-section-69a-addition-itat-delhi.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-16T16:42:13Z",
-   "summary": "ITAT Bangalore quashes Section 263 revision of ₹2.65 crore R&D deduction as the AO adopted a possible view regarding Form 3CL. The Tribunal relied upon the Supreme Court judgment in Malabar Industrial Co. Ltd. Vs CIT, which established that the exercise of revisionary jurisdiction under Section 263 requires simultaneous satisfaction of two conditions, namely that the assessment order must be erroneous and prejudicial to the interests of the Revenue. It reiterated that every loss of revenue does not automatically justify revision, particularly where the AO has adopted a legally permissible view on a debatable issue."
+   "published": "2026-12-16T17:37:23Z",
+   "summary": "Summary : The Delhi Bench of the Income Tax Appellate Tribunal dismissed the Revenue’s appeal against the deletion of two additions in Deepak Lal Agarwal’s assessment for AY 2017-18. The first concerned ₹29,87,11,506 treated as unexplained money under Section 69A . The second concerned ₹5,36,709 in interest from US bank accounts. The Tribunal also rejected the Revenue’s objection to the admission of additional evidence under Rule 46A . The Revenue filed its appeal on 23 January 2026 against the order of the Commissioner of Income Tax (Appeals), National Faceless Appeal Centre , dated 24 March 2025."
   },
   {
-   "id": "15e5c6a8ac0c851f",
-   "title": "Accommodation Entry Commission Restricted to 0.05% of Sales: ITAT Surat",
-   "link": "https://taxguru.in/income-tax/accommodation-entry-commission-restricted-0-05-percent-sales-itat-surat.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-16T16:41:02Z",
-   "summary": "ITAT Surat restricts estimated commission to 0.05% of sales turnover instead of purchases and sales combined, partly allowing four assessees appeals. Summary : The ITAT Surat disposed of eight cross-appeals involving Antique Exim Pvt. Ltd., Saffron Gems Pvt. Ltd., Tanman Jewels Pvt. Ltd. and Nobal Jewels Pvt. Ltd. for AY 2018-19, taking Antique Exim as the lead case. The lead assessee had returned income of Rs.11,10,580. Based on information from the Investigation Wing and Directorate of Revenue Intelligence, the Assessing Officer alleged that rough diamonds had been imported at inflated prices and funds routed through a network of entities."
-  },
-  {
-   "id": "bacfffd43d1a08b4",
-   "title": "IBC shifts focus to consolidation; timely case admission crucial: MCA",
-   "link": "https://flipit.money/flips/ibc-shifts-focus-to-consolidation-timely-case-admission-crucial-mca",
-   "source": "FlipItMoney",
+   "id": "1eb3775930363078",
+   "title": "MCA Overseas Listing Rules 2026: Equity Instruments Widened",
+   "link": "https://www.indialaw.in/blog/commercialcorporate/mca-overseas-listing-equity-instruments-amendment-rules-2026/",
+   "source": "IndiaLaw LLP",
    "category": "Regulatory",
-   "published": "2026-12-16T16:03:16Z",
-   "summary": "IBC has entered a consolidation phase, aided by recent amendments mandating timely case admissions to expedite resolutions and maximize creditor recoveries, acc Ad 16/12/2026, 9:32:01 pm IBC shifts focus to consolidation; timely case admission crucial: MCA IBC has entered a consolidation phase, aided by recent amendments mandating timely case admissions to expedite resolutions and maximize creditor recoveries, according to MCA Secretary Pallavi Jain Govil. Experts at a conference recommended integrating information utilities with banking systems and extending the IBC framework to proprietorships and partnership firms for broader insolvency coverage."
+   "published": "2026-12-16T16:50:28Z",
+   "summary": "MCA amends the overseas listing rules: convertible debentures and preference shares allowed, IFSC unlisted companies added, eligibility conditions eased. In a significant move to facilitate access to international capital markets , the Ministry of Corporate Affairs (MCA) has notified the Companies (Listing of Equity Instruments in Permissible Jurisdictions) Amendment Rules, 2026, through Notification No. G.S.R. 968(E), dated 3 November 2026.The amendment modifies the Companies (Listing of Equity Shares in Permissible Jurisdictions) Rules, 2024, which govern the direct listing of securities issued by Indian companies on permitted stock exchanges in permissible foreign jurisdictions.The amendment seeks to broaden the scope of overseas…"
+  },
+  {
+   "id": "d3401165281246f4",
+   "title": "Andhra CM calls on ICAI members to mentor local entrepreneurs",
+   "link": "https://www.edexlive.com/news/andhra-cm-calls-on-icai-members-to-mentor-local-entrepreneurs",
+   "source": "EdexLive",
+   "category": "Accounting",
+   "published": "2026-12-16T16:35:00Z",
+   "summary": "Besides entrepreneurs, the CM underscored that the state is also aiming to create an AI professional per family. Copied Visakhapatnam, Dec 16 (PTI) Andhra Pradesh Chief Minister N Chandrababu Naidu on Wednesday called upon the members of the chartered accountants' body, ICAI, to mentor the state's entrepreneurs. Addressing the World Forum of Accountants (WOFA) - 2026, underway in the port city of Vizag, the chief minister noted that the state has 51 lakh registered MSMEs. \"Now, I am requesting ICAI. You have all the knowledge; why can't you mentor our entrepreneurs. This is my request to all of you."
   },
   {
    "id": "b58a9a66346e6838",
@@ -119,6 +128,24 @@
    "summary": "Police in Thane, Maharashtra, have registered a case against a chartered accountant and others for allegedly facilitating the illegal remittance of over Rs 931 crore abroad. The accused reportedly used shell and non-existent entities and forged certificates, depleting India's foreign exchange reserves and posing a threat to economic integrity. The Income Tax Department initiated the complaint after receiving confidential information about the CA issuing false certificates."
   },
   {
+   "id": "edbdfdb112748067",
+   "title": "CBDT Rescinds India–Montenegro DTAA Notification: Withholding, Saving Clause and Transition Analysis",
+   "link": "https://thetaxcorp.in/article/cbdt-rescinds-indiamontenegro-dtaa-notification-withholding-saving-clause-and",
+   "source": "TaxCorp AI",
+   "category": "Direct Tax",
+   "published": "2026-12-16T14:52:59Z",
+   "summary": ""
+  },
+  {
+   "id": "6311788ba70f9d02",
+   "title": "ICAI Disciplinary Committee Finds CA. Bibin Sajan Guilty of Professional Misconduct for Signing Audit Report Under Unrecognised Firm; Closes Proceedings Against CA. K. Easwara Pillai",
+   "link": "https://thetaxcorp.in/article/icai-disciplinary-committee-finds-ca-bibin-sajan-guilty-of-professional",
+   "source": "TaxCorp AI",
+   "category": "Accounting",
+   "published": "2026-12-16T14:51:35Z",
+   "summary": ""
+  },
+  {
    "id": "62b4162f9fc530b5",
    "title": "Nirmala Sitharaman urges CAs to make 'Certified in India' a global mark of trust",
    "link": "https://m.economictimes.com/news/india/nirmala-sitharaman-urges-cas-to-make-certified-in-india-a-global-mark-of-trust/articleshow/136793915.cms",
@@ -155,33 +182,6 @@
    "summary": "The Indian chartered accountant (CA) is regarded as one of the most capable and adaptable professionals in the world, stated Union Finance Minister Nirmala Sitharaman while addressing the Institute of Chartered Accountants of India’s (ICAI) World Forum of Accountants (WOFA), 2026."
   },
   {
-   "id": "7b6f02c1b927b560",
-   "title": "Smt Nirmala Sitharaman's address at the World Forum of Accountants 2026 in Visakhapatnam, AP - YouTube",
-   "link": "https://t.co/0THZQ5eHZs",
-   "source": "Howl.Link",
-   "category": "Accounting",
-   "published": "2026-12-16T13:13:44Z",
-   "summary": ""
-  },
-  {
-   "id": "fb4b7c8b802eb6cd",
-   "title": "ICAI's Pre-Budget Memorandum 2027 proposes parabolic tax rate structure for high-income individuals; here's why",
-   "link": "https://m.dailyhunt.in/news/india/english/upstox-epaper-upstox/icais+prebudget+memorandum+2027+proposes+parabolic+tax+rate+structure+for+highincome+individuals+heres+why-newsid-n736912437",
-   "source": "Dailyhunt",
-   "category": "Accounting",
-   "published": "2026-12-16T13:07:08Z",
-   "summary": "In its Pre-Budget Memorandum 2027, the Institute of Chartered Accountants of India (ICAI) has suggested the government to consider a tax structure in which the ICAI calls it a \"parabolic rate structure\", and it is the second of the two \"new concepts\" in ICAI's pre-budget memorandum for 2027-28. (Read about the first new concept here ) A parabola rises and then falls."
-  },
-  {
-   "id": "2a6d3fa58ec83a28",
-   "title": "Zomato and Blinkit facilitate ₹33.6 crore in income tax refunds as over 2.10 lakh delivery partners file ITR for FY25-26",
-   "link": "https://www.livechennai.com/detailnews.asp?catid=23&newsid=83143",
-   "source": "LiveChennai",
-   "category": "Direct Tax",
-   "published": "2026-12-16T12:44:32Z",
-   "summary": "Eternal companies Zomato and Blinkit have collectively facilitated Income Tax Return (ITR) filing for 2.10 lakh delivery partners this year, helping unlock â‚¹ 33.6 crore in income tax refunds for them. Of the total filers, ~75% were first-time filers, highlighting the role of the initiative in helping more delivery partners enter the formal financial system for the first time. On average, each delivery partner who filed received a refund of approximately â‚¹1,600, at an applicable TDS rate of 1%. \"For many delivery partners, this may be their first experience with formal financial services."
-  },
-  {
    "id": "f0b370177b26687b",
    "title": "Section 143(2) Notice Issued Beyond Six Months from Relevant FY Is Unsustainable: ITAT Bangalore",
    "link": "https://studycafe.in/section-143-2-notice-issued-beyond-six-months-from-relevant-fy-is-unsustainable-itat-bangalore-428068.html",
@@ -200,9 +200,9 @@
    "summary": "Bombay High Court rejects Skoda Volkswagen's plea in the Rs 11,526 crore customs case, allowing proceedings over vehicle imports to continue. India’s automobile industry has seen several major investments in local manufacturing, with global carmakers bringing more models and assembly operations to the country. However, a massive customs dispute has now put one of the country’s biggest automobile groups under legal pressure. Skoda Auto Volkswagen India is facing a customs demand of Rs 11,526 crore over the way it imported vehicle components for its Audi, Skoda and Volkswagen models."
   },
   {
-   "id": "5ac4bc1a34dff088",
-   "title": "MCA marks 10 years of Insolvency and Bankruptcy Code (IBC), 2016, in Mumbai today",
-   "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350472",
+   "id": "27d9954be7996136",
+   "title": "MCA marks 10 years of Insolvency and Bankruptcy Code (IBC), 2016, in Mumbai yesterday",
+   "link": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350472&reg=1&lang=1",
    "source": "Press Information Bureau",
    "category": "Regulatory",
    "published": "2026-12-16T12:37:00Z",
@@ -216,6 +216,15 @@
    "category": "Indirect Tax",
    "published": "2026-12-16T12:32:49Z",
    "summary": ""
+  },
+  {
+   "id": "cde1bb0fdb1d978e",
+   "title": "Zomato and Blinkit facilitate ₹33.6 crore in income tax refunds as over 2.10 lakh delivery partners file ITR for FY25-26",
+   "link": "https://www.livechennai.com/detailnews.asp?catid=21&newsid=83144&nav=p",
+   "source": "LiveChennai",
+   "category": "Direct Tax",
+   "published": "2026-12-16T10:13:59Z",
+   "summary": "Eternal companies Zomato and Blinkit have collectively facilitated Income Tax Return (ITR) filing for 2.10 lakh delivery partners this year, helping unlock â‚¹ 33.6 crore in income tax refunds for them. Of the total filers, ~75% were first-time filers, highlighting the role of the initiative in helping more delivery partners enter the formal financial system for the first time. On average, each delivery partner who filed received a refund of approximately â‚¹1,600, at an applicable TDS rate of 1%. \"For many delivery partners, this may be their first experience with formal financial services."
   },
   {
    "id": "097f64321be4de93",
@@ -245,6 +254,15 @@
    "summary": ""
   },
   {
+   "id": "463465da4a79c0fd",
+   "title": "CBDT Issues New TDS Exemption for IFSC Aircraft-Leasing Dividends: Key Income Tax Updates for 2026",
+   "link": "https://www.livechennai.com/detailnews.asp?catid=49&newsid=85009",
+   "source": "LiveChennai",
+   "category": "Direct Tax",
+   "published": "2026-12-16T09:30:21Z",
+   "summary": "The Central Board of Direct Taxes (CBDT) has issued a new notification providing relief from Tax Deducted at Source (TDS) on specified dividend payments between certain International Financial Services Centre (IFSC) units involved in aircraft leasing. The latest update is expected to benefit eligible entities operating within the IFSC framework. CBDT Notification No. 141/2026 was issued on November 4, 2026, and published on November 6, 2026. It clarifies that tax need not be deducted at source on qualifying dividend income paid by one IFSC unit engaged in aircraft leasing to another eligible IFSC unit."
+  },
+  {
    "id": "93fc8fa290747579",
    "title": "Razorpay Launches AI-Led Company Registration via RAY to Simplify Indian Startup Incorporation",
    "link": "https://ffnews.com/news/razorpay-rize-launches-ai-led-company-registration-making-it-easier-to-start-a-c-c8c28720",
@@ -252,27 +270,90 @@
    "category": "Business",
    "published": "2026-12-16T08:51:09Z",
    "summary": "FF News is the fintech news network covering payments, insurtech, tradetech and capital markets."
-  },
-  {
-   "id": "42bd050b04532183",
-   "title": "What Happens to a Company's Registration If All Its Original Directors Resign? - Corporate Law | Others",
-   "link": "https://www.caclubindia.com/forum/what-happens-to-a-company-s-registration-if-all-its-original-directors-resign--616392.asp",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-16T07:56:00Z",
-   "summary": ""
-  },
-  {
-   "id": "c67428cc05c93340",
-   "title": "CBIC simplifies Customs Warehousing Procedures under MOOWR Scheme; Provides Major Relief to Importers under India–UK CETA",
-   "link": "https://a2ztaxcorp.net/cbic-simplifies-customs-warehousing-procedures-under-moowr-scheme-provides-major-relief-to-importers-under-india-uk-ceta/",
-   "source": "A2Z Taxcorp LLP",
-   "category": "Indirect Tax",
-   "published": "2026-12-16T07:16:32Z",
-   "summary": "In a significant move towards promoting Ease of Doing Business, trade facilitation and simplification of customs procedures, the Central Board of Indirect The clarifications have been issued pursuant to representations received from trade and industry concerning operational flexibility, procedural requirements and availability of preferential customs duty benefits. The CBIC has clarified that permission granted under Section 65 of the Customs Act, 1962, is in respect of approved manufacturing processes or other operations and is not restricted to the list of goods declared at the time of submitting the application."
   }
  ],
  "breaking": [
+  {
+   "id": "047c764824e4c55d",
+   "title": "Sebi updates gold receipt norms; Svatantra Microfin IPO subscribed 37%",
+   "link": "https://www.business-standard.com/markets/news/sebi-updates-gold-receipt-norms-svatantra-microfin-ipo-subscribed-37-126121601650_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-16T17:24:00Z",
+   "summary": ""
+  },
+  {
+   "id": "0c6f5fcdae1890f9",
+   "title": "US, EU trade deals fail to lift market sentiment as investors await details",
+   "link": "https://www.business-standard.com/markets/news/us-eu-trade-deals-fail-to-lift-market-sentiment-as-investors-await-details-126121601100_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-16T17:18:36Z",
+   "summary": "Indian benchmark indices showed little enthusiasm after Monday night's US deal announcement, with the Nifty 50 ending flat and the Sensex finishing 0.2 per cent lower in the next day's trade"
+  },
+  {
+   "id": "5f80fcf64ced1d36",
+   "title": "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount",
+   "link": "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-16T17:11:35Z",
+   "summary": "Sensex drops 1.09%; weakness in microfinance segment adds to concerns Indian equity benchmarks fell on Wednesday as IT stocks weakened on rate-hike concerns and PSU banks came under pressure following Maharashtra’s farm relief package. | Representative Picture"
+  },
+  {
+   "id": "fde78cb5fa9580dd",
+   "title": "Doral G20 summit reveals fragmentation amid transactional US deal-making",
+   "link": "https://www.business-standard.com/opinion/editorial/doral-g20-summit-reveals-fragmentation-amid-transactional-us-deal-making-126121601623_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-16T17:09:17Z",
+   "summary": "The Doral G20 summit exposed deepening global divisions, with deal-making and national interests taking precedence over consensus on major geopolitical issues. premium The G20 summit in Doral highlighted growing geopolitical divisions as bilateral deal-making overshadowed efforts to build consensus on global challenges..(Photo: PTI) The Trump administration’s mercantilist and transactional approach to governance was fully on display at the Doral G20. The overarching theme was individual deal-making on the sidelines of the summit."
+  },
+  {
+   "id": "26747baa8de78a53",
+   "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
+   "link": "https://www.business-standard.com/economy/news/india-eu-fta-to-boost-exports-manufacturing-jobs-tech-partnerships-126121601605_1.html",
+   "source": "Press Trust of India",
+   "category": "Economy",
+   "published": "2026-12-16T17:00:05Z",
+   "summary": "Industry leaders expect the India-EU FTA to expand exports, attract investment and create jobs, while strengthening manufacturing, technology partnerships and global supply-chain integration. The India-EU free trade agreement is expected to open up significant opportunities for Indian industry across manufacturing, engineering, textiles, pharmaceuticals and other sectors, while strengthening the country's integration into global value chains, attracting investments and fostering technology partnerships, industry leaders said on Wednesday."
+  },
+  {
+   "id": "ebd987a8d9df9ef9",
+   "title": "RBI Accounting Amortisation Cannot Restrict Statutory Tax Deduction: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/rbi-accounting-amortisation-cannot-restrict-statutory-tax-deduction-itat-mumbai.html",
+   "source": "TaxGuru",
+   "category": "Direct Tax",
+   "published": "2026-12-16T16:50:17Z",
+   "summary": "ITAT Mumbai rules on bank bad debt recoveries, rural advances, ATM depreciation, employee benefit provisions, pension contributions and rights issue expenses. The Tribunal first considered the addition of Rs. 23,64,14,868 representing recoveries of bad debts written off in earlier years but not offered to tax. The Assessing Officer invoked Section 41(1), alleging that the assessee had previously obtained deduction under Section 36(1)(viia). The Tribunal distinguished a provision for bad and doubtful debts from an actual write-off of bad debts ."
+  },
+  {
+   "id": "c17276d1bbe27c8d",
+   "title": "Gold stored for trading: SEBI tightens rules on vaults, insurance and safety",
+   "link": "https://www.cnbctv18.com/market/sebi-issues-framework-for-electronic-gold-receipts-expands-vaulting-rules-to-bullion-related-instruments-20055900.htm/amp",
+   "source": "CNBC TV18",
+   "category": "Regulatory",
+   "published": "2026-12-16T16:47:10Z",
+   "summary": "SEBI has expanded vaulting regulations to cover bullion derivatives and ETFs, introducing revised EGR norms, insurance requirements and stricter security and inspection procedures, effective January 7, 2027. In a circular dated December 16, 2026, the market regulator issued a revised framework for Electronic Gold Receipts (EGRs) and new operating procedures for vaults storing bullion linked to various financial instruments. The changes follow amendments to the SEBI (Vault Managers) Regulations, 2021, which expand the services that registered Vault Managers can provide to cover all bullion-related instruments specified by the regulator."
+  },
+  {
+   "id": "6549945349f583ba",
+   "title": "India-EU FTA to ease market access for generics, boost medtech exports",
+   "link": "https://www.business-standard.com/economy/news/india-eu-fta-to-ease-market-access-for-generics-boost-medtech-exports-126121601562_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-16T16:39:26Z",
+   "summary": "Agreement retains India's intellectual property safeguards, including compulsory licensing"
+  },
+  {
+   "id": "0dc1d9cf9bd52956",
+   "title": "India-EU FTA to boost electronic payments, GCCs and IT services exports",
+   "link": "https://www.business-standard.com/external-affairs-defence-security/news/india-eu-fta-to-boost-electronic-payments-gccs-and-it-services-exports-126121601503_1.html",
+   "source": "Business Standard",
+   "category": "Economy",
+   "published": "2026-12-16T16:35:02Z",
+   "summary": "The India-EU trade pact provides for greater cooperation on digital payment systems and wider market access across 144 services subsectors, benefiting IT firms and GCCs."
+  },
   {
    "id": "f143e7edcfc52654",
    "title": "Extending Dormancy Window, Debit Freezes After 5 Years: SEBI’s Proposed Rules Impact How Your Demat Account Operates",
@@ -284,11 +365,11 @@
   },
   {
    "id": "ae4b51a03fbb5ff7",
-   "title": "India-EU trade could reach €1 trillion by 2040 under new FTA, says Assocham",
+   "title": "India-EU FTA to unlock export opportunities, create jobs: Industry bodies",
    "link": "https://www.business-standard.com/economy/news/india-eu-fta-bilateral-trade-1-trillion-2040-export-growth-assocham-126121601539_1.html",
    "source": "Business Standard",
    "category": "Economy",
-   "published": "2026-12-16T16:30:56Z",
+   "published": "2026-12-16T16:30:50Z",
    "summary": "Exports worth €30 billion across sectors such as textiles, leather, footwear and gems and jewellery are set to gain duty-free access to the EU and could rise to €70-75 billion by 2030"
   },
   {
@@ -308,6 +389,15 @@
    "category": "Business",
    "published": "2026-12-16T16:22:35Z",
    "summary": "Coal mines accounted for 61-82% of mining accidents in recent years, while disclosed safety and rescue spending by coal mining companies remained below 1% of revenue."
+  },
+  {
+   "id": "4d0e1d01a23167d4",
+   "title": "Sebi listens, capital markets win | Financial Express Delhi - newspaper",
+   "link": "https://www.magzter.com/stories/newspaper/Financial-Express-Delhi/SEBI-LISTENS-CAPITAL-MARKETS-WIN",
+   "source": "Magzter",
+   "category": "Regulatory",
+   "published": "2026-12-16T16:21:35Z",
+   "summary": ""
   },
   {
    "id": "e7ff177e97ed0c19",
@@ -362,96 +452,6 @@
    "category": "Economy",
    "published": "2026-12-16T15:56:27Z",
    "summary": "Union Budget feedback: Over 150 BJP workers will meet Finance Minister Nirmala Sitharaman in New Delhi to present nationwide economic suggestions."
-  },
-  {
-   "id": "69172c37d0b6ce28",
-   "title": "Sitharaman asks chartered accountants to take advantage of India's trade deals",
-   "link": "https://www.livemint.com/news/nirmala-sitharaman-asks-chartered-accountants-take-advantage-indias-ftas-11797433671094.html",
-   "source": "Livemint",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:53:59Z",
-   "summary": "As markets open further, enterprises and investors will look for professionals whose work commands confidence across jurisdictions. Indian chartered accountants are well placed to meet this demand, because of the strengths they already possess, finance minister Nirmala Sitharaman said. New Delhi: Finance minister Nirmala Sitharaman on Wednesday called on Indian chartered accountants to expand their global presence and take advantage of the opportunities opened up by the series of free trade agreements (FTAs) that India has signed with key economies."
-  },
-  {
-   "id": "19a8c284b20d9914",
-   "title": "SEBI expands framework for Electronic Gold Receipts and vaulting services",
-   "link": "https://www.thehindubusinessline.com/markets/sebi-expands-framework-for-electronic-gold-receipts-and-vaulting-services/article71823471.ece",
-   "source": "BusinessLine",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:51:19Z",
-   "summary": "Amendments to Vault Managers Regulations to take effect from January 7, 2027; cover bullion derivatives and ETFs The regulatory body stated that the SEBI Board approved amendments to the SEBI (Vault Managers) Regulations, 2021, during its meeting held on September 24, 2026. These changes aim to expand the scope of vaulting services provided by Vault Managers for all SEBI-specified bullion-related instruments. The provisions prescribed in this circular come into effect from January 7, 2027."
-  },
-  {
-   "id": "6429594bc487c73a",
-   "title": "SEBI cracks down on grey market premium, tells intermediaries not to publish figures",
-   "link": "https://indianexpress.com/article/business/sebi-cracks-down-on-grey-market-premium-tells-intermediaries-not-to-publish-figures-11008954/",
-   "source": "The Indian Express",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:33:59Z",
-   "summary": ""
-  },
-  {
-   "id": "26f6f87c6131ea5d",
-   "title": "Sebi Restricts Regulated Entities From Sharing IPO Grey Market Premium Data",
-   "link": "https://www.businessworld.in/article/sebi-restricts-regulated-entities-from-sharing-ipo-grey-market-premium-data-638625",
-   "source": "BW Businessworld",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:30:34Z",
-   "summary": ""
-  },
-  {
-   "id": "acf0ba58afc8a961",
-   "title": "India, EU sign 'mother of all deals'; 93% exports to get duty-free access",
-   "link": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-16T15:25:53Z",
-   "summary": "Von der Leyen called the agreement the \"Mother Of All Deals\" and said it demonstrated the importance of India as a strategic partner for the European Union"
-  },
-  {
-   "id": "b23097b6efcefca1",
-   "title": "FM Nirmala Sitharaman chairs pre-Budget consultation with States, UTs representatives",
-   "link": "https://newsonair.gov.in/fm-nirmala-sitharaman-chairs-pre-budget-consultation-with-states-uts-representatives/",
-   "source": "News On AIR",
-   "category": "Economy",
-   "published": "2026-12-16T15:25:01Z",
-   "summary": "Union Finance Minister Nirmala Sitharaman is chairing a pre-Budget consultation meeting with representatives of States and Union Territories in New Delhi ahead of the Union Budget 2027-28. Chief Ministers of Maharashtra, Karnataka and Delhi, among others, are participating in the meeting. The participants are expected to put forward suggestions and recommendations for the Finance Minister’s consideration in the upcoming Budget. The pre-Budget consultations form an important part of the government’s participatory and consultative approach to budget-making, enabling diverse stakeholders to contribute to shaping India’s development priorities and growth agenda."
-  },
-  {
-   "id": "34b6bd47fcc4e556",
-   "title": "SEBI plans to make short-selling of stocks easier for investors | Rules likely to be implemented by mid-2027 | Inshorts",
-   "link": "https://inshorts.com/en/news/sebi-plans-to-make-short-selling-of-stocks-easier-for-investors-1797434582573",
-   "source": "Inshorts",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:23:02Z",
-   "summary": "SEBI plans to make shortselling of stocks easier by allowing investors to privately agree on sharelending deals before routing them through stock exchanges, Reuters reported. Currently, all such deals must take place on exchange platforms, with contracts limited to one month or three days. The proposed change could offer more flexible contract periods and help attract foreign investors."
-  },
-  {
-   "id": "d79e7e898e61ed42",
-   "title": "Sebi tightens rules for gold and silver vaults, mandates full insurance for bullion backing ETFs, derivati",
-   "link": "https://m.economictimes.com/markets/stocks/news/sebi-tightens-rules-for-gold-and-silver-vaults-mandates-full-insurance-for-bullion-backing-etfs-derivatives/articleshow/136795937.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:22:59Z",
-   "summary": "Sebi has introduced stricter regulations for bullion vault managers, mandating full insurance, secure storage, real-time tracking and compensation for losses. Effective January 7, 2027, the framework strengthens investor protection, accountability, surveillance and grievance redressal for gold and silver ETFs and derivatives."
-  },
-  {
-   "id": "01ac8402529abc6d",
-   "title": "FM Nirmala Sitharaman calls upon Indian Chartered Accountants to uphold highest standards of professional integrity",
-   "link": "https://newsonair.gov.in/fm-nirmala-sitharaman-calls-upon-indian-chartered-accountants-to-uphold-highest-standards-of-professional-integrity/",
-   "source": "News On AIR",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:22:30Z",
-   "summary": ""
-  },
-  {
-   "id": "c737174f0c6bc2fe",
-   "title": "Punjab National Bank Says SEBI Issued Administrative Warning To Erstwhile CFO",
-   "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R0KU:0-punjab-national-bank-says-sebi-issued-administrative-warning-to-erstwhile-cfo/",
-   "source": "TradingView",
-   "category": "Regulatory",
-   "published": "2026-12-16T15:18:32Z",
-   "summary": "Punjab National Bank NSE:PNB:"
   }
  ],
  "trending": [
@@ -462,16 +462,7 @@
    "source": "BusinessLine Markets",
    "category": "Regulatory",
    "published": "2026-12-16T14:28:02Z",
-   "summary": "Covered by 12 sources (TaxGuru, The Indian Express, BW Businessworld…). Regulator reiterates that unofficial GMPs should not be used to gauge IPO listing prices or returns The Securities and Exchange Board of India directed regulated entities not to publish or share GMP-related information through websites, mobile applications, digital platforms or other communication channels. The advisory follows SEBI’s November warning that GMPs — prices at which company shares trade before listing — should not be used to gauge likely listing prices or returns from upcoming IPOs."
-  },
-  {
-   "id": "e42fdf68c8efa17e",
-   "title": "How Sebi is rewriting market rules to attract foreign investors",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms",
-   "source": "Economic Times Markets",
-   "category": "Regulatory",
-   "published": "2026-12-16T11:55:35Z",
-   "summary": "Covered by 7 sources (Inshorts, The Economic Times, TradingView…). Sebi is rolling out a series of reforms to make Indian markets more accessible to foreign investors. Changes include faster FPI registration, easier onboarding, relaxed settlement norms and wider investment access."
+   "summary": "Covered by 11 sources (TaxGuru, The Indian Express, BW Businessworld…). Regulator reiterates that unofficial GMPs should not be used to gauge IPO listing prices or returns The Securities and Exchange Board of India directed regulated entities not to publish or share GMP-related information through websites, mobile applications, digital platforms or other communication channels. The advisory follows SEBI’s November warning that GMPs — prices at which company shares trade before listing — should not be used to gauge likely listing prices or returns from upcoming IPOs."
   },
   {
    "id": "e0abb2874cf2d610",
@@ -483,15 +474,6 @@
    "summary": "Covered by 7 sources (Business Standard, Rediff MoneyWiz, Mint…). Ujjivan Small Finance Bank has raised FD interest rates to 8.70% for senior citizens, while City Union Bank has introduced 333, 444 and 555-day fixed deposits offering up to 7.80% for super senior citizens. Check rates and investment details."
   },
   {
-   "id": "0af963a0824a2344",
-   "title": "You can now seek mutual fund managers' salary details from AMCs: What SEBI's revised remuneration disclosure rules say",
-   "link": "https://www.livemint.com/money/personal-finance/you-can-now-seek-mutual-fund-managers-salary-details-from-amcs-what-sebis-revised-remuneration-disclosure-rules-say-11797394471034.html",
-   "source": "Mint Money",
-   "category": "Regulatory",
-   "published": "2026-12-16T06:11:14Z",
-   "summary": "Covered by 6 sources (TaxGuru, Kotak Neo, Mint…). SEBI has revised mutual fund remuneration disclosure rules. Investors can now request scheme-wise details of total fund manager remuneration, while AMCs must publish annual disclosures on key executives, highest-paid employees and salary thresholds."
-  },
-  {
    "id": "10f92926b0c6f479",
    "title": "Nvidia shares down 45% since affair row! How Jensen Huang's new revelations, China chip halt will impact shares' future?",
    "link": "https://www.livemint.com/market/stock-market-news/nvidia-shares-down-45-since-affair-row-how-jensen-huangs-new-revelations-china-chip-halt-will-impact-shares-future-11797415264241.html",
@@ -501,22 +483,22 @@
    "summary": "Covered by 5 sources (Mint, Business Standard, Reuters…). Nvidia faces a fresh double blow as CEO Jensen Huang's latest affair revelations raise leadership concerns, while the suspension of key AI chip shipments threatens its China business. With the stock already down 45 per cent, could these developments trigger another round of selling?"
   },
   {
+   "id": "0af963a0824a2344",
+   "title": "You can now seek mutual fund managers' salary details from AMCs: What SEBI's revised remuneration disclosure rules say",
+   "link": "https://www.livemint.com/money/personal-finance/you-can-now-seek-mutual-fund-managers-salary-details-from-amcs-what-sebis-revised-remuneration-disclosure-rules-say-11797394471034.html",
+   "source": "Mint Money",
+   "category": "Regulatory",
+   "published": "2026-12-16T06:11:14Z",
+   "summary": "Covered by 5 sources (TaxGuru, Kotak Neo, Mint…). SEBI has revised mutual fund remuneration disclosure rules. Investors can now request scheme-wise details of total fund manager remuneration, while AMCs must publish annual disclosures on key executives, highest-paid employees and salary thresholds."
+  },
+  {
    "id": "b99712764d32b3ea",
    "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T16:44:34Z",
+   "published": "2026-12-16T17:38:57Z",
    "summary": "Covered by 4 sources (SEBI, TaxGuru, BusinessLine…). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
-  },
-  {
-   "id": "90dcc90451dcff69",
-   "title": "RBI Permits Rural Co-operative Banks to Engage Business Correspondents via BC-Banking Touchpoints from April 1, 2027",
-   "link": "https://thetaxcorp.in/article/rbi-permits-rural-co-operative-banks-to-engage-business-correspondents-via-bc",
-   "source": "TaxCorp AI",
-   "category": "Regulatory",
-   "published": "2026-12-16T14:53:04Z",
-   "summary": "Covered by 4 sources (TaxCorp AI, KNN India, The Policy Edge…)."
   },
   {
    "id": "82b5cd5dd617129c",
@@ -528,13 +510,13 @@
    "summary": "Covered by 4 sources (Business Today, Reuters, bfsi.economictimes.indiatimes.com…). The regulator advised entities against directly and indirectly associating with third-party platforms that publish grey market premiums"
   },
   {
-   "id": "f989367aa7f35cf4",
-   "title": "Nexus Select Trust acquires City Centre Mall in Patna from Ambuja Neotia Group for Rs 975 cr",
-   "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/nexus-select-trust-acquires-city-centre-mall-in-patna-from-ambuja-neotia-group-for-rs-975-cr/articleshow/136792165.cms",
-   "source": "Economic Times Markets",
-   "category": "Markets",
-   "published": "2026-12-16T13:13:16Z",
-   "summary": "Covered by 4 sources (Business Standard, Kotak Neo, Economic Times…). Nexus Select Trust has agreed to buy Patna’s City Centre mall from Ambuja Neotia Group for Rs 975 crore. The Grade A asset covers 376,000 square feet, including office space and other areas held on long-term lease. The deal involves acquiring shares in mall owner Utkarsh Sfatik, with payment planned in trust units or cash if a preferential allotment is not completed. Anarock advised on the transaction."
+   "id": "35d81e5af354f361",
+   "title": "Bombay HC Dismisses Skoda Auto Volkswagen India Plea in Rs 11,526-Crore Customs Row",
+   "link": "https://www.motoroids.com/news/bombay-hc-dismisses-skoda-auto-volkswagen-india-plea-in-rs-11526-crore-customs-row/",
+   "source": "Motoroids",
+   "category": "Indirect Tax",
+   "published": "2026-12-16T12:41:22Z",
+   "summary": "Covered by 4 sources (Motoroids, Law Trend, The Indian Express…). Bombay High Court rejects Skoda Volkswagen's plea in the Rs 11,526 crore customs case, allowing proceedings over vehicle imports to continue. India’s automobile industry has seen several major investments in local manufacturing, with global carmakers bringing more models and assembly operations to the country. However, a massive customs dispute has now put one of the country’s biggest automobile groups under legal pressure. Skoda Auto Volkswagen India is facing a customs demand of Rs 11,526 crore over the way it imported vehicle components for its Audi, Skoda and Volkswagen models."
   },
   {
    "id": "8d91fcde86972a8e",
@@ -544,52 +526,34 @@
    "category": "Economy",
    "published": "2026-12-16T09:01:35Z",
    "summary": "Covered by 4 sources (Mint, BusinessLine, Business Standard…). HSBC’s flash PMI survey showed India’s private-sector activity rising to a seven-month high in December, driven by stronger domestic and export demand, even as business confidence weakened and input-cost pressures edged higher."
+  },
+  {
+   "id": "1bc0389f36cc6591",
+   "title": "SEBI to allow private stock lending deals to aid short selling, sources say",
+   "link": "https://www.thehindubusinessline.com/markets/sebi-to-allow-private-stock-lending-deals-to-aid-short-selling-sources-say/article71821743.ece",
+   "source": "BusinessLine Markets",
+   "category": "Regulatory",
+   "published": "2026-12-16T08:54:48Z",
+   "summary": "Covered by 4 sources (Reuters, TradingView, Swarajya…). SEBI may permit bilateral private lending and borrowing for short selling, reducing collateral and increasing SLBM flexibility ahead of mid-2027 rollout. The proposed ‌change would remove what critics argue has been a long-standing obstacle to betting against ​Indian stocks. Under the country’s securities lending and borrowing mechanism (SLBM), investors borrow shares, typically ⁠to sell short, and lenders earn a fee. Currently, all transactions must take place on stock exchange platforms, where lenders display shares available for lending and contracts run for either a month or three days."
+  },
+  {
+   "id": "6cc02da715748d5a",
+   "title": "CBIC Revises Customs Tariff Values for Gold, Silver, Oils and Areca Nuts from 16 December 2026",
+   "link": "https://taxguru.in/custom-duty/cbic-revises-customs-tariff-values-gold-silver-oils-areca-nuts-16-december-2026.html",
+   "source": "TaxGuru",
+   "category": "Indirect Tax",
+   "published": "2026-12-16T07:27:44Z",
+   "summary": "Covered by 4 sources (TaxGuru, CAclubindia, Economic Times…). Notification No. 107/2026-Customs (N.T.) revises tariff values for gold, silver, edible oils, brass scrap and areca nuts from 16 December 2026. Summary: The Central Board of Indirect Taxes and Customs (CBIC), vide Notification No. 107/2026-Customs (N.T.) dated 15 December 2026, has revised the customs tariff values applicable to specified imported commodities under Section 14(2) of the Customs Act, 1962. The notification substitutes Table-1, Table-2 and Table-3 of Notification No. 36/2001-Customs (N.T.) dated 3 August 2001 ."
   }
  ],
  "general": [
-  {
-   "id": "a88ba465e83e5059",
-   "title": "PM Modi four-nation tour LIVE: India-EU FTA a new blueprint for shared prosperity, says PM",
-   "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T16:43:09Z",
-   "summary": "India-EU free trade deal will open up new markets for our farmers and artisans; it will generate millions of new jobs, says Prime Minister Narendra Modi"
-  },
-  {
-   "id": "bc6e0e26c0ecdbf8",
-   "title": "Tunnel expert Arnold Dix returns to India amid Bengal coal mine rescue",
-   "link": "https://www.indiatoday.in/newsmo/short-videos/tunnel-expert-arnold-dix-returns-to-india-amid-bengal-coal-mine-rescue-3062804-2026-12-16?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-16T16:42:33Z",
-   "summary": "Australian tunnel expert Professor Arnold Dix has arrived in India amid rescue efforts at a blast-hit coal mine in Asansol, West Bengal."
-  },
-  {
-   "id": "806ee28de248f5dc",
-   "title": "Uttar Pradesh elections 2027: BSP releases first list of 25 candidates, constituency in-charges",
-   "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-elections-2027-bsp-releases-first-list-of-25-candidates-constituency-in-charges/article71821455.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T16:41:45Z",
-   "summary": "The party has also named representatives for 25 constituencies across the State, including Saharanpur, Muzaffarnagar, Agra, Rae Bareli, Jaunpur, Jalaun, Lalitpur, Amroha, Bulandshahr and Gautam Buddh Nagar"
-  },
-  {
-   "id": "f1f82a8a2f796cfa",
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-16T16:40:10Z",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her. The US Supreme Court has agreed to hear US President Donald Trump's appeal of an $83m (£65m) defamation judgement won by writer E Jean Carroll. The court said on Wednesday that it will consider the appeal, which was brought on Trump's behalf by the US justice department arguing a law protects federal employees like Trump from personal liability while on the job."
-  },
   {
    "id": "7e4cc574db9a598f",
    "title": "iPhone 17 pro max is now available under Rs 86,000, check deal",
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T16:40:05Z",
+   "published": "2026-12-16T17:35:03Z",
    "summary": "the iPhone 17 Pro Max is now available for as low as Rs 86,000, here is what the phone and deal offers. The iPhone 17 pro max is currently listed for Rs 1,45,900 against its original price of Rs 1,49,900 on Flipkart. That’s a Rs 4000 off without any hidden conditions The deal gets even better if you are planning to exchange your old iPhone 15 pro max for an iPhone 17 pro max, you can get up to Rs 56,400 off on exchange value. But, Do note that the final value depends on the condition of your old phone."
   },
   {
@@ -598,7 +562,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T16:40:05Z",
+   "published": "2026-12-16T17:35:03Z",
    "summary": "Google Pixel 10 is now available for as low as Rs 49,449, here is what the phone and deal offers. Buying a Google Pixel phone does not always mean spending close to Rs 80,000, and here is such a deal. The Google Pixel 10 is currently available for Rs 69,999 on Flipkart. You get Rs 10,000 off its launch price of Rs 79,999. Now if you have an old phone like the Google Pixel 8, you can get an exchange value of Rs 19,200. This brings the Pixel 10’s effective price down to Rs 50,799."
   },
   {
@@ -607,7 +571,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T16:40:05Z",
+   "published": "2026-12-16T17:35:03Z",
    "summary": "You can grab the iPhone 17 for as low as Rs 44,840 on Flipkart. But to get the deal you will need an eligible iPhone exchange and bank card. Eyeing the latest iPhone? Well, the iPhone 17’s original price might hurt your pocket a bit, but what if you could get it for around Rs 45,000? No, there is no cap here. Flipkart has a deal which is making it possible. The iPhone 17 (256GB) is currently listed at Rs 89,100 on Flipkart, against its original price of Rs 99,900."
   },
   {
@@ -616,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T16:40:05Z",
+   "published": "2026-12-16T17:35:03Z",
    "summary": "Samsung Galaxy S25 gets Rs 47,000 off on Amazon. Check price, exchange offers & key specs. The smartphone is listed at Rs 1,04,999 on Amazon, and it is now available for Rs 57,999 after a 45 per cent discount. You can save up to Rs 2,899 extra on select credit cards or get up to Rs 1,739 as Amazon Pay Balance cashback. No Cost EMI starts at Rs 2,039 per month, and exchanging your old phone gives up to Rs 32,600 off."
   },
   {
@@ -625,179 +589,26 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-under-rs-62000-details-here-288282-14-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T16:40:05Z",
+   "published": "2026-12-16T17:35:03Z",
    "summary": "The Samsung Galaxy S25 Ultra prices drop below Rs 62,00 with combined offers. Here is a closer look at the deal and what the phone offers. If you were on the hunt to buy a Samsung Galaxy S series phone, the current deal on the Samsung Galaxy S25 Ultra might be worth checking out. On Flipkart, the Galaxy S25 Ultra (256 GB ) is available for Rs 89,135 against the listed price of Rs. 1,29,999."
   },
   {
-   "id": "953bbf75642e6306",
-   "title": "Bengal mine explosion LIVE updates: 18 dead; 60-61 believed to be inside during blast, says Suvendu Adhikari",
-   "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+   "id": "8ca9ef6e1f46f652",
+   "title": "iPhone 17 Pro price drops below Rs 76,000, check deal here",
+   "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-price-drops-below-rs-76000-check-deal-here-288275-14-12-2026?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-16T17:35:03Z",
+   "summary": "The iPhone 17 Pro just got a huge discount on Flipkart. Here is how you can save big on the flagship iPhone. Are you someone who wants to buy Apple's iPhone 17 Pro without spending over 1 lakh? There is a way to bring its price down below Rs 76,000 on Flipkart. The iPhone 17 Pro (256 GB) is currently listed at Rs 1,30,900 on Flipkart against the original price of Rs 1,34,900. That's a flat Rs 4,000 off. But wait, there is more."
+  },
+  {
+   "id": "003afac1d6d54ed7",
+   "title": "Chandrashekhar Azad files defamation case against Rahul Gandhi over ‘traitor’ remark",
+   "link": "https://www.thehindu.com/news/national/chandrashekhar-azad-files-defamation-case-against-rahul-gandhi-over-traitor-remark/article71823436.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-16T16:37:01Z",
-   "summary": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said"
-  },
-  {
-   "id": "d651cfcd0870d4e6",
-   "title": "Fight me politically, don’t drag my family into controversies: KTR to CM Revanth",
-   "link": "https://www.thehindu.com/news/national/telangana/fight-me-politically-dont-drag-my-family-into-controversies-ktr-to-cm-revanth/article71824076.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T16:35:42Z",
-   "summary": "BRS working president K.T. Rama Rao challenged Chief Minister A. Revanth Reddy to take him on politically, instead of targeting his family, asserting that no number of cases or personal attacks would intimidate him. “I am KCR’s son. I will never commit any wrong. You can file a hundred more cases against me, but you cannot intimidate me,” he said while addressing a public meeting in Banswada on Wednesday. Questioning the attempts to drag his wife into controversies, he said that his wife had nothing to do with politics and had never participated in election campaigns."
-  },
-  {
-   "id": "3350dfea3ffa8d37",
-   "title": "Government revises rules for used vehicle ownership and transfer",
-   "link": "https://www.thehindu.com/news/national/government-revises-rules-for-used-vehicle-ownership-and-transfer/article71823452.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T16:32:22Z",
-   "summary": "Centre updates used-vehicle transfer rules with Form 29C/29CA on VAHAN, restricting dealer transfers and enhancing accountability. The new rules are aimed at improving accountability and reducing disputes over ownership. File | Photo Credit: The Hindu The Centre has revised rules on the sale and transfer of used vehicles through authorised dealers, aiming to improve accountability and reduce disputes over ownership. Owners who hand over a vehicle to an authorised dealer will have 10 days from the submission of Form 29C to take it back."
-  },
-  {
-   "id": "b51f6dae19a5111f",
-   "title": "India-EU ‘Mother Of All Deals’: Textiles, Leather, Marine Exports Set For a Boost? | The Right Stand",
-   "link": "https://www.news18.com/videos/the-right-stand/india-eu-mother-of-all-deals-textiles-leather-marine-exports-set-for-a-boost-the-right-stand-10470665.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T16:29:53Z",
-   "summary": "The landmark India-European Union Free Trade Agreement, widely described as the “Mother of All Deals,” could open a major new chapter for Indian exporters. Tariff reductions are expected to improve access to European markets for sectors including textiles, apparel, leather, footwear, marine products, pharmaceuticals, chemicals and engineering goods.The opportunity is significant. According to India's Commerce Ministry, exports worth more than $33 billion in labour-intensive sectors are expected to benefit from duty-free access when the agreement enters into force. -right-stand n18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
-  },
-  {
-   "id": "77930fe877993e48",
-   "title": "Rahul justifying Chhattisgarh Assembly violence by citing delimitation, using triblals as shield: BJP",
-   "link": "https://www.thehindu.com/news/national/rahul-justifying-chhattisgarh-assembly-violence-by-citing-delimitation-using-triblals-as-shield-bjp/article71823095.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T16:27:44Z",
-   "summary": "BJP MP Sambit Patra says Congress leaders were “conspirators” and made videos of the violence; he says Rahul Gandhi is using “Adivasis as a shield” to push his agenda"
-  },
-  {
-   "id": "47fef25f0a658a94",
-   "title": "India-EU Mega Deal: Will European Parliament Ratify The ‘Mother Of All Deals’? | The Right Stand",
-   "link": "https://www.news18.com/videos/the-right-stand/india-eu-mega-deal-will-european-parliament-ratify-the-mother-of-all-deals-the-right-stand-10470664.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T16:27:19Z",
-   "summary": "India and the European Union are moving towards a landmark Free Trade Agreement that could transform trade, investment and economic cooperation between the two sides. Widely described as the “Mother of All Deals”, the agreement promises wider market access, lower tariffs and new opportunities for businesses and consumers across both markets.But the journey does not end with the signing. The agreement must go through the European Parliament's consent process and the relevant approval procedures before it can fully enter into force. The European Parliament's legislative process is now underway, with its International Trade Committee playing a key role."
-  },
-  {
-   "id": "35418b5c36bb2163",
-   "title": "\"New Markets, More Jobs\": PM Modi After Signing Free Trade Deal With EU",
-   "link": "https://www.ndtv.com/india-news/new-markets-more-jobs-pm-modi-after-signing-free-trade-deal-with-eu-12474385#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T16:26:34Z",
-   "summary": "Speaking to the media at Brussels, Belgium, PM Modi said now, over the next five years, \"alongside doubling our trade, this agreement will open up immense new opportunities for co-innovation and co-production between our industries and innovators across every sector\"."
-  },
-  {
-   "id": "bb885221321a5fe6",
-   "title": "‘Its a hat-trick’: Piyush Goyal lauds EU FTA signing, says India sealed 3 deals in 4 days",
-   "link": "https://www.hindustantimes.com/india-news/its-a-hat-trick-piyush-goyal-lauds-eu-fta-signing-says-india-sealed-3-deals-in-4-days-101797437184676.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T16:26:23Z",
-   "summary": "Piyush Goyal calls the India-EU trade pact the ‘Mother of All Trade Deals’, highlighting benefits for Indian exporters. | India News Share via Copy link India and the European Union have signed a major trade agreement, with Commerce Minister Piyush Goyal describing it as the ‘Mother of All Trade Deals’ and highlighting its potential to expand access for Indian exporters across European markets. The agreement was signed in Brussels in the presence of Prime Minister Narendra Modi, European Commission President Ursula von der Leyen and European Council President Antonio Costa."
-  },
-  {
-   "id": "942c7e802e5b54ec",
-   "title": "BMW Cars To Wines, What Gets Cheaper After India-EU Trade Deal",
-   "link": "https://www.ndtv.com/india-news/bmw-cars-to-wines-what-gets-cheaper-after-india-eu-euopean-union-trade-deal-fta-narendra-modi-brussels-12474361#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T16:22:46Z",
-   "summary": "According to ministry data, Indian exports worth Rs 6.41 lakh crore ($75 billion) are poised for rapid expansion under the pact. At the same time, many European products are expected to become cheaper in the Indian market as import duties are gradually reduced. When the trade deal takes effect, gradual import duty cuts will make several European products cheaper in India, including luxury cars, wine, olive oil, chocolates, medicines, and machinery."
-  },
-  {
-   "id": "89908109c4e1ffc3",
-   "title": "19 years and multiple rounds later, India, EU sign ‘mother of all deals’: A timeline",
-   "link": "https://www.hindustantimes.com/india-news/19-years-and-multiple-rounds-later-india-eu-sign-mother-of-all-deals-a-timeline-fta-101797427744897.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T16:22:30Z",
-   "summary": "The “mother of all” trade deals follows nearly 20 years of negotiations that concluded at the 16th India-EU Summit in New Delhi on January 27."
-  },
-  {
-   "id": "6b0a42e9c4bd111a",
-   "title": "India And Europe Join Hands Without An Alliance: The New Global Strategy Explained | The Hard Facts",
-   "link": "https://www.news18.com/videos/breaking-news/india-and-europe-join-hands-without-an-alliance-the-new-global-strategy-explained-the-hard-facts-10470668.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T16:20:57Z",
-   "summary": "Can India and Europe reshape the global balance of power without becoming formal allies? Former German Ambassador Volker Stanzel examines the geopolitical significance of the landmark India-EU agreement and explains why the partnership could have consequences far beyond trade.The agreement brings two major economic powers closer at a time when global politics is being reshaped by US-China competition, supply-chain vulnerabilities and growing pressure on countries to choose strategic partners. -newsn18oc_indiaCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
-  },
-  {
-   "id": "afe189268102a609",
-   "title": "How India Shielded Farmers From EU Imports: No Duty Cuts On Dairy, Rice, Wheat Under FTA",
-   "link": "https://www.news18.com/india/how-india-shielded-farmers-from-eu-imports-no-duty-cuts-on-dairy-rice-wheat-under-fta-ws-lrt-10470636.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T16:18:18Z",
-   "summary": "India excluded key agricultural and dairy commodities from duty concessions under its new FTA with the European Union, while securing better market access for Indian farmers."
-  },
-  {
-   "id": "fedb7511aa953b5b",
-   "title": "Cost Matters to Patients Using Repurposed Drugs for Osteoarthritis",
-   "link": "https://www.emjreviews.com/rheumatology/news/cost-matters-to-patients-using-repurposed-drugs-for-osteoarthritis/",
-   "source": "EMJ",
-   "category": "Top Stories",
-   "published": "2026-12-16T16:18:13Z",
-   "summary": "Patients say evidence, fair costs, and monitoring matter for repurposed drugs for osteoarthritis. Read more about the findings. DRUGS for osteoarthritis that are repurposed from other uses require reliable evidence, fair pricing, and monitoring, patients say. Osteoarthritis affects an estimated 595 million people worldwide, yet current drugs for osteoarthritis mostly ease symptoms and offer only small gains. Repurposing medicines already approved for other conditions could be a faster, cheaper route to new treatments. Researchers in the Netherlands asked what patients think would help or hinder that path."
-  },
-  {
-   "id": "48843da8db6d217f",
-   "title": "India-EU FTA: The Winners, The Tariff Cuts And The Strategic Stakes Explained | The Hard Facts",
-   "link": "https://www.news18.com/videos/the-hard-facts/india-eu-fta-the-winners-the-tariff-cuts-and-the-strategic-stakes-explained-the-hard-facts-10470669.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T16:16:06Z",
-   "summary": "India and the European Union have signed a landmark Free Trade Agreement, connecting two major economies and creating a market of nearly two billion people. But what does this historic pact actually deliver? German Member of the European Parliament Bernd Lange, chair of the European Parliament’s Committee on International Trade, breaks down the negotiations, tariff benefits and the wider implications of the agreement.The deal covers an existing trade relationship worth more than €180 billion annually."
-  },
-  {
-   "id": "6e2c2dde23ffeefe",
-   "title": "'A Golden Chapter': PM Modi Calls India-EU FTA 'Blueprint For Shared Prosperity', Sets Target To Double Trade",
-   "link": "https://www.news18.com/india/india-eu-trade-pact-a-new-golden-chapter-in-our-ties-pm-modi-in-brussels-10470584.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T16:15:30Z",
-   "summary": "PM Modi said India and the European Union came together to build new bridges when the world was facing economic uncertainties and disruptions in supply chains."
-  },
-  {
-   "id": "e0f83634ac1bfeed",
-   "title": "Iraq signs agreements with US oil majors to advance projects, boost output",
-   "link": "https://www.reuters.com/business/energy/chevron-iraqs-basra-oil-company-sign-term-sheet-west-qurna-2-field-2026-12-16/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T16:12:39Z",
-   "summary": ""
-  },
-  {
-   "id": "c2f2e4a360abc692",
-   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T16:12:14Z",
-   "summary": ""
-  },
-  {
-   "id": "2bd5d7c76e0ff7a4",
-   "title": "India Signs Free-Trade Agreement With European Union",
-   "link": "https://www.ndtv.com/india-news/india-signs-free-trade-agreement-with-european-union-12474023#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T16:05:24Z",
-   "summary": "Widely dubbed as the \"mother of all deals\", the India-EU agreement creates a free trade zone covering roughly 2 billion people. The deal follows nearly two decades of talks and negotiations that were concluded at the 16th India-EU Summit in New Delhi on January 27. The pact is expected to be implemented in 2027 as it will take over four months to complete the approval process. It needs the EU Parliament's approval."
-  },
-  {
-   "id": "078d750e68e0137d",
-   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-16T16:02:12Z",
-   "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists. Israel's Prime Minister Gadi Eisenkot has pledged a crackdown on what he called \"severe and racist incidents\" by anti-government protesters, after police said people identified as Arabs were attacked during the latest demonstrations. Tuesday night's protest by right-wing activists in Jerusalem, which was smaller than one held in Tel Aviv on Saturday, saw racist chanting and attacks on passers-by and motorists."
+   "published": "2026-12-16T17:32:56Z",
+   "summary": "Apart from Rahul Gandhi, the complaint was also filed against Indian Youth Congress president Uday Bhanu Chib and the operators of three social media accounts"
   },
   {
    "id": "e707347530345449",
@@ -805,98 +616,170 @@
    "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/anthropic-helps-cover-interest-on-5-25-billion-terawulf-data-center-deal",
    "source": "Bloomberg.com",
    "category": "Bloomberg",
-   "published": "2026-12-16T15:58:38Z",
+   "published": "2026-12-16T17:28:38Z",
    "summary": ""
   },
   {
-   "id": "bec9ba9553c2918c",
-   "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-   "link": "https://www.reuters.com/world/middle-east/two-foreign-tankers-targeted-by-drones-iraqi-waters-state-media-says-2026-12-16/",
+   "id": "d1ce6972433af0de",
+   "title": "Chhattisgarh CM says ‘Dimagi Naxals’ behind Assembly attack, promises strict action",
+   "link": "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T17:27:57Z",
+   "summary": "Chhattisgarh CM vows dialogue over violence as protesters storm Raipur Assembly; four Raipur roads ban, two-month restrictions amid security and political blame. The protestors broke glass windows and doors, damaged furniture and entered the Assembly chamber before leaving the premises on December 15, 2026. Photo: Special Arrangement Chief Minister Vishnu Deo Sai has called the Sarv Adivasi Samaj (SAS) members who vandalised the Chhattisgarh Assembly building on Tuesday (December 16, 2026) “Dimagi Naxals” and promised strict action against all those responsible."
+  },
+  {
+   "id": "ad86c0f3e1837aa1",
+   "title": "Supreme Court tells judges to avoid sweeping comments on religion, communities",
+   "link": "https://www.thehindu.com/news/national/tamil-nadu/sc-tells-judges-to-avoid-sweeping-comments-on-religion-communities/article71816838.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T17:23:02Z",
+   "summary": "Three-judge Bench headed by CJI Surya Kant says it will invoke Article 142 to remove comments in a Madras High Court judgment hurtful to the Christian community"
+  },
+  {
+   "id": "8f6cc0219159e2a4",
+   "title": "Britain's Tesco to trial grocery deliveries by drone",
+   "link": "https://www.reuters.com/business/retail-consumer/britains-tesco-trial-grocery-deliveries-by-drone-2026-12-16/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-16T15:58:35Z",
+   "published": "2026-12-16T17:22:21Z",
    "summary": ""
   },
   {
-   "id": "da12341ede576269",
-   "title": "From boxing ring to Bishnoi gang: How Ritik Boxer surfaced in Balaji Telefilm firing",
-   "link": "https://www.hindustantimes.com/india-news/from-boxing-ring-to-bishnoi-gang-how-ritik-boxer-surfaced-in-balaji-telefilm-firing-101797436488207.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T15:54:47Z",
-   "summary": "Boxer’s journey into the world of organised crime began with a college election-related fight and an introduction to gang member Ashish Bishnoi in 2020 | India News Share via Copy link Once an aspiring boxer who practised at Jaipur’s SMS Stadium, Ritik Thakurwani alias Ritik Boxer, an alleged key operative of the Lawrence Bishnoi gang, is back under the scanner of security agencies following the firing outside producer Ekta Kapoor’s Balaji Telefilms office in Mumbai on Tuesday."
+   "id": "fa667744e6fa6575",
+   "title": "17 bodies recovered from West Bengal coal mine; 40 workers still missing",
+   "link": "https://www.thehindu.com/news/national/west-bengal/17-bodies-recovered-from-west-bengal-coal-mine-40-workers-still-missing/article71824048.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T17:21:48Z",
+   "summary": "DNA tests to be conducted to ascertain identity of deceased, says official; two persons arrested as Chief Minister says investigation could be handed over to the CBI; altercations take place between security personnel and family members"
   },
   {
-   "id": "dfd97763bbbffeb6",
-   "title": "2 Indians Arrested Over $200 Million Stolen Nvidia Chips In US",
-   "link": "https://www.ndtv.com/world-news/2-indians-arrested-over-200-million-stolen-nvidia-chips-in-us-12474177#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T15:51:19Z",
-   "summary": "Fontana Police Department, which announced the recovery on Tuesday, did not state the men's nationality. Fox News reported, citing two federal law enforcement sources, that both suspects are Indian nationals who entered the United States illegally."
+   "id": "3e3bff6397fc55da",
+   "title": "Assembly sessions from December 21",
+   "link": "https://www.thehindu.com/news/national/telangana/assembly-sessions-from-december-21/article71824268.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T17:19:47Z",
+   "summary": "Legislative Assembly sessions begin December 21 in Hyderabad to debate water, agriculture, welfare schemes, bills, and trafficking issues. Governor Shiv Pratap Shukla summoned the Assembly to meet on December 21 at 10 a.m. in a notification issued on Wednesday. The Governor has also summoned the Legislative Council on the same day through a separate notification. The Business Advisory Committee (BAC) will decide on the duration of the sessions but the government may prefer to wind up the sessions before Christmas."
   },
   {
-   "id": "df135ac10811cd8b",
-   "title": "Tribal Women Made To Do Squats As 'Punishment' In Madhya Pradesh",
-   "link": "https://www.ndtv.com/india-news/tribal-women-made-to-do-squats-as-punishment-in-madhya-pradesh-12474260#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T15:50:36Z",
-   "summary": "The video, which began circulating on Tuesday, shows the women, including an elderly woman, holding their ears and repeatedly performing squats in the presence of a woman forest guard."
+   "id": "3b78d5c3b5ade537",
+   "title": "India-EU Mega Trade Deal: Tariff Cuts, Export Boom & New Defence Partnership Explained | Raw Report",
+   "link": "https://www.news18.com/videos/raw-report/india-eu-mega-trade-deal-tariff-cuts-export-boom-new-defence-partnership-explained-raw-report-10470734.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T17:19:16Z",
+   "summary": "India and the European Union have signed a landmark Free Trade Agreement, opening a new chapter in one of the world's most consequential economic partnerships. Covering a combined market of around two billion people, the deal aims to reduce trade barriers, expand market access and create fresh opportunities for businesses on both sides.For Indian exporters, the agreement could offer greater access to European markets across labour-intensive sectors such as textiles, apparel, leather, footwear, marine products and other manufactured goods."
   },
   {
-   "id": "c8ba5e72ada6d704",
-   "title": "Scientists Create World's Smallest Christmas Tree With 56 Atoms",
-   "link": "https://www.chosun.com/english/industry-en/2026/12/17/2XNV6DXXAVHK5CMYEJEDC3UG7I/",
-   "source": "조선일보",
+   "id": "df61a404820badc7",
+   "title": "Early Therapeutic Intervention in MG May Improve Long-Term Outcomes in Patients",
+   "link": "https://www.emjreviews.com/neurology/interactive-article/early-therapeutic-intervention-in-mg-may-improve-long-term-outcomes-in-patients/",
+   "source": "EMJ",
    "category": "Top Stories",
-   "published": "2026-12-16T15:42:25Z",
-   "summary": "Scientists Create Worlds Smallest Christmas Tree With 56 Atoms European scientists have created the worlds smallest Christmas tree using only 56 atom"
-  },
-  {
-   "id": "b096568687dd6be2",
-   "title": "PM Modi hails India-EU FTA as ‘new blueprint for shared prosperity’, says agreement will ‘generate millions of jobs’",
-   "link": "https://www.hindustantimes.com/india-news/pm-modi-hails-india-eu-fta-as-new-blueprint-for-shared-prosperity-says-agreement-will-generate-millions-of-jobs-101797435500421.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T15:42:13Z",
-   "summary": "The pact was signed in the presence of PM Modi, European Council President Antonio Costa and European Commission President Ursula von der Leyen. | India News Share via Copy link Prime Minister Narendra Modi on Wednesday hailed the free trade agreement (FTA) signed between India and the European Union during his visit to Brussels, calling it “a new blueprint for our shared prosperity”. Speaking after the signing of the agreement, Modi said the pact would serve as a “new blueprint for shared prosperity”."
-  },
-  {
-   "id": "69ecad4d42996576",
-   "title": "EU chief gives Ramayana analogy before PM Modi as India FTA signed: ‘The impossible made possible’",
-   "link": "https://www.hindustantimes.com/india-news/eu-chief-gives-ramayana-analogy-before-pm-modi-as-india-fta-signed-the-impossible-made-possible-101797435585017.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T15:41:23Z",
-   "summary": "The remarks by EU chief Ursula von der Leyen came after India and the EU on signed the historic Free Trade Agreement on Wednesday. | India News Share via Copy link European Commission President Ursula von der Leyen on Wednesday invoked the Ramayana to draw parallels between the ancient epic’s story of building a bridge across the ocean and the growing partnership between India and Europe. “Prime Minister Modi, next year, Europe and India will celebrate 65 years of diplomatic relations. And what a journey this has been."
-  },
-  {
-   "id": "053aac36e03f40f2",
-   "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-   "link": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T15:38:30Z",
+   "published": "2026-12-16T17:18:21Z",
    "summary": ""
   },
   {
-   "id": "138cad197cb9e34e",
-   "title": "Bitcoin’s 50% Rout in 2026 Deals Blow to Its Hedging Credentials",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
+   "id": "a88ba465e83e5059",
+   "title": "PM Modi four-nation tour LIVE: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+   "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T17:17:38Z",
+   "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP"
+  },
+  {
+   "id": "bb8728dfd8c17254",
+   "title": "Live-In Couples Beware! Rajasthan's New UCC Brings Jail Term, Fines And Parental Disclosure",
+   "link": "https://www.news18.com/india/live-in-couples-beware-rajasthans-new-ucc-brings-jail-term-fines-and-parental-disclosure-ws-lrt-10470709.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T17:17:22Z",
+   "summary": "The legislation introduces formal state oversight into adult cohabitation across Rajasthan, extending even to certain Rajasthan residents living outside the state Quick Answers Under the Rajasthan Uniform Civil Code (UCC) Bill, 2026, passed by the State Assembly on December 14, unmarried couples living together must register their relationship with a government-appointed Registrar—and if either partner is aged between 18 and 20, the state is legally required to notify their parents or guardians. While supporters frame the law as a safeguard for women and children, legal analysts and civil liberties commentators argue it curtails adult privacy and decisional autonomy."
+  },
+  {
+   "id": "960938cbaea0d512",
+   "title": "'Powerful statement': Industry leaders hail India-EU FTA; BMW, Mercedes-Benz expected to benefit",
+   "link": "https://www.hindustantimes.com/india-news/powerful-statement-industry-leaders-hail-india-eu-fta-bmw-mercedes-benz-expected-to-benefit-101797439554615.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T17:14:52Z",
+   "summary": "Share via Copy link The India-EU free trade agreement is expected to open up significant opportunities for Indian industries across manufacturing, engineering, textiles, pharmaceuticals and other sectors, while strengthening the country's integration into global value chains, attracting investments and fostering technology partnerships, industry leaders said on Wednesday. The agreement, signed in the presence of Prime Minister Narendra Modi in Brussels, Belgium, will provide Indian exporters duty-free access to the 27-nation European Union bloc. Meanwhile, imports of European luxury cars and wines are expected to become cheaper under the pact."
+  },
+  {
+   "id": "d136f2b98c29f852",
+   "title": "India-EU trade deal: What it means for Indian businesses, farmers and workers",
+   "link": "https://www.hindustantimes.com/india-news/indiaeu-trade-deal-what-it-means-for-indian-businesses-farmers-and-workers-101797440237807.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T17:11:16Z",
+   "summary": "One of the biggest gains for India is preferential access to European market. Under the agreement, 97% of Indian goods will receive preferential market access."
+  },
+  {
+   "id": "a049c1c041b731e0",
+   "title": "Day Before Murder, Punjab Congress Leader Was Informed About Alto Tailing Him",
+   "link": "https://www.ndtv.com/india-news/punjab-congress-kamal-kishore-sharma-day-before-murder-congress-leader-was-informed-about-alto-bike-tailing-him-12472818#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-16T17:09:42Z",
+   "summary": "Sources said police had warned Sharma's son a few days ago about a possible threat from men travelling in an Alto car. Sharma was attacked near PGI Chowk in Sector 16 near the Punjab Congress Bhawan, soon after he left the office after a meeting on Wednesday. He was in a Toyota Fortuner when three assailants in an Alto car followed him from the Congress office. Two men reportedly got out of the vehicle and fired at him before fleeing the scene. Congress leader Raj Kumar Verka confirmed the attack, alleging that gangsters were behind the shooting."
+  },
+  {
+   "id": "c2f2e4a360abc692",
+   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T17:09:36Z",
+   "summary": ""
+  },
+  {
+   "id": "fff305cda9d518e5",
+   "title": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
    "source": "Bloomberg.com",
    "category": "Bloomberg",
-   "published": "2026-12-16T15:36:53Z",
+   "published": "2026-12-16T17:08:15Z",
    "summary": ""
   },
   {
-   "id": "a5f10696fbf06a33",
-   "title": "Apple delays Watch AI features that capture nearby conversations",
-   "link": "https://www.therundown.ai/news/apple-watch-siri-recap-live-rewind-delay",
-   "source": "The Rundown AI",
-   "category": "Top Stories",
-   "published": "2026-12-16T15:30:56Z",
-   "summary": "Apple shipped watchOS 27.3 without Siri Recap and Live Rewind. The AI features raise questions about consent and the information saved from conversations. Apple told The Verge it needs more time to refine the features and address feedback. As of Dec. 16, it has announced no new release date. Apple says wearers must opt in to each feature . Siri Recap summarizes conversations throughout the day. Live Rewind displays a transcript of the preceding 15 seconds when the wearer presses the Digital Crown twice. Its chime sounds on activation, after that speech has already occurred."
+   "id": "3be1ec7fed0477e6",
+   "title": "Defending The Mandate: Opposition Unites As Nominated MLAs Narrow Majority In J&K",
+   "link": "https://www.ndtv.com/india-news/defending-the-mandate-opposition-unites-as-nominated-mlas-narrow-majority-in-j-k-12474671#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-16T17:07:46Z",
+   "summary": "The National Conference has condemned the Lieutenant Governor's decision, calling it \"unconstitutional, undemocratic and deeply unethical\". Although there is no immediate threat to the Omar Abdullah government, which enjoys a comfortable majority with the support of the Congress and some independent MLAs, the induction of the nominated members has narrowed the gap, raising concerns about political stability in the Union Territory. PDP president Mehbooba Mufti and Peoples Conference leader Sajad Lone, both staunch political rivals of Omar Abdullah, have indicated that their differences with the National Conference would not prevent them from supporting the elected government."
+  },
+  {
+   "id": "4c33a38397a89001",
+   "title": "India-EU FTA: From Nashik Grapes To Bengal Textiles, Which States Stand To Gain From Trade Deal?",
+   "link": "https://www.news18.com/india/india-eu-fta-from-nashik-grapes-to-bengal-textiles-which-states-stand-to-gain-from-trade-deal-ws-r-10470674.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T17:05:05Z",
+   "summary": "The India-EU FTA will remove duties of up to 12 per cent on Indian textiles, apparel and clothing. Quick Answers The India-European Union free trade agreement (FTA), signed in Brussels on Wednesday in the presence of Prime Minister Narendra Modi, is expected to open up fresh export opportunities for several Indian states, benefiting sectors ranging from agriculture and seafood to textiles, leather, electronics and engineering. European Commission President Ursula von der Leyen described the agreement as the “mother of all deals\"."
+  },
+  {
+   "id": "a361fe9651513a58",
+   "title": "Europe Spends 8 Euros On China, 1 On India. Can Trade Deal Rewrite The Maths?",
+   "link": "https://www.ndtv.com/business-news/india-eu-trade-deal-europe-spends-8-euros-on-china-1-on-india-can-trade-deal-rewrite-the-maths-12474546#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-16T17:02:22Z",
+   "summary": "Last year, the EU bought goods worth about 560 billion euros from China. It bought about 69.5 billion euros from India. For every euro Europe spent on Indian goods, it spent about eight on Chinese ones."
+  },
+  {
+   "id": "b8cacbbc2503aa02",
+   "title": "Who Was Anil Manibhai Naik? The Man Who Built L&T Into An Indian Engineering Giant",
+   "link": "https://www.news18.com/india/who-was-anil-manibhai-naik-the-man-who-built-lt-into-an-indian-engineering-giant-ws-l-10470694.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T17:01:32Z",
+   "summary": "Naik spent nearly 58 years with L&T, helping shape its growth across infrastructure, engineering, defence and technology. Quick Answers Anil Manibhai Naik, the veteran industrialist credited with transforming Larsen & Toubro (L&T) into one of India’s biggest engineering and infrastructure companies, died on Wednesday, at the age of 84. Popularly known as AM Naik, his journey from a junior engineer earning Rs 670 a month to leading one of India’s largest business conglomerates remains one of the most remarkable stories in Indian corporate history."
   },
   {
    "id": "e938aa1bc253acf4",
@@ -904,8 +787,125 @@
    "link": "https://www.ndtv.com/world-news/india-eu-trade-deal-live-updates-pm-narendra-modi-lands-in-belgium-to-sign-mother-of-all-deals-fta-signing-tariff-cuts-12473306#publisher=newsstand",
    "source": "NDTV",
    "category": "NDTV",
-   "published": "2026-12-16T15:28:59Z",
+   "published": "2026-12-16T16:58:51Z",
    "summary": "India-EU Trade Deal 2026 LIVE Updates: Widely dubbed as the \"mother of all deals\", the agreement paves the way for freer trade in goods and services between the 27-nations representing a combined market of roughly 2 billion people."
+  },
+  {
+   "id": "6f9f1104b2e12a31",
+   "title": "European wines set to get cheaper in India under India-EU trade deal",
+   "link": "https://www.hindustantimes.com/india-news/european-wines-set-to-get-cheaper-in-india-under-india-eu-trade-deal-101797439689943.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T16:57:55Z",
+   "summary": "The India-EU FTA was signed on Wednesday in the presence of Prime Minister Narendra Modi in Brussels. The agreement is expected to be operationalised in 2027."
+  },
+  {
+   "id": "d4c7a23ce37b9173",
+   "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+   "link": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T16:56:37Z",
+   "summary": ""
+  },
+  {
+   "id": "f1f82a8a2f796cfa",
+   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-16T16:54:50Z",
+   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her. The US Supreme Court has agreed to hear US President Donald Trump's appeal of an $83m (£65m) defamation judgement won by writer E Jean Carroll. The court said on Wednesday that it will consider the appeal, which was brought on Trump's behalf by the US justice department arguing a law protects federal employees like Trump from personal liability while on the job."
+  },
+  {
+   "id": "fa4162a2456704c4",
+   "title": "Man Jailed For Life For Raping Stepdaughter In Maharashtra",
+   "link": "https://www.ndtv.com/india-news/man-jailed-for-life-for-raping-stepdaughter-in-maharashtra-12474145#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-16T16:50:51Z",
+   "summary": "The crime came to the fore after the girl became pregnant, following which her mother lodged a complaint with the Gondia City police station in April 2023."
+  },
+  {
+   "id": "2bd5d7c76e0ff7a4",
+   "title": "\"Mother Of All Deals\": India Signs Free-Trade Agreement With European Union",
+   "link": "https://www.ndtv.com/india-news/india-signs-free-trade-agreement-with-european-union-12474023#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-16T16:49:42Z",
+   "summary": "Widely dubbed as the \"mother of all deals\", the India-EU agreement creates a free trade zone covering roughly 2 billion people. The deal follows nearly two decades of talks and negotiations that were concluded at the 16th India-EU Summit in New Delhi on January 27. The pact is expected to be implemented in 2027 as it will take over four months to complete the approval process. It needs the EU Parliament's approval."
+  },
+  {
+   "id": "4f531df7fd76662a",
+   "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-16T16:49:00Z",
+   "summary": ""
+  },
+  {
+   "id": "44de8f9a193b307c",
+   "title": "Preferential market access, boost for Indian students: Key takeaways from India-EU trade deal",
+   "link": "https://www.hindustantimes.com/india-news/preferential-market-access-boost-for-indian-students-what-india-gains-from-eu-deal-101797437516085.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T16:48:34Z",
+   "summary": "The deal will give Indian engineering goods better access to European markets and help small and medium-sized businesses become part of global supply chains. | India News Share via Copy link India and the European Union (EU) on Wednesday officially signed a major trade agreement that will bring together a market of two billion people. The free trade agreement (FTA), which was finalised earlier this year after nearly two decades of negotiations, has been described as the “mother of all deals” and aims to connect markets worth more than $25 trillion."
+  },
+  {
+   "id": "2c0336f689c6f480",
+   "title": "UK Biobank and Data Governance: Interview with Sir Rory Collins",
+   "link": "https://www.emjreviews.com/flagship-journal/interviews/uk-biobank-and-data-governance-interview-with-sir-rory-collins/",
+   "source": "EMJ",
+   "category": "Top Stories",
+   "published": "2026-12-16T16:48:17Z",
+   "summary": "One of the most exciting aspects is that people want their data turned into knowledge. The fact that half a million men and women across... Each article is made available under the terms of the Creative Commons Attribution-Non Commercial 4.0 License . In terms of the most striking finding from the use of UK Biobank data, it is that, completely unexpectedly, it is transforming drug discovery. Pharmaceutical companies used to start with cells or animals to identify disease targets. The problem was that large-scale human data were not available."
+  },
+  {
+   "id": "85d62c0eb5e45ba7",
+   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-16T16:46:13Z",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility. Two UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, the UN's secretary general says. António Guterres said 12 other Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident near Mount Hermon on Wednesday. Israel's government said it had apologised to Nepal for what its military described as an \"inadvertent\" artillery strike on a UN facility."
+  },
+  {
+   "id": "997c73f8383d1a9a",
+   "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths",
+   "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/openai-foundation-commits-200-million-grants-fight-tb-newborn-deaths-2026-12-16/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T16:44:00Z",
+   "summary": ""
+  },
+  {
+   "id": "a85fa31c04b26c62",
+   "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+   "link": "https://m.cricbuzz.com/player-match-performance/match/151624/player/14251/bowling?inningsId=1",
+   "source": "Cricbuzz",
+   "category": "Top Stories",
+   "published": "2026-12-16T16:39:45Z",
+   "summary": "Get Live Cricket Score, Scorecard, Schedules of International and Domestic cricket matches along with Latest News, Videos and ICC Cricket Rankings of Players on Cricbuzz."
+  },
+  {
+   "id": "0b9aa8fc234cb388",
+   "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-16T16:35:00Z",
+   "summary": ""
+  },
+  {
+   "id": "8fd49d57cf592168",
+   "title": "India's Reliance to join Repsol, ONGC in heavy oil project in Venezuela, sources say",
+   "link": "https://www.reuters.com/business/energy/indias-reliance-join-repsol-ongc-heavy-oil-project-venezuela-sources-say-2026-12-16/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T16:32:42Z",
+   "summary": ""
   }
  ],
  "skipped_sources": []

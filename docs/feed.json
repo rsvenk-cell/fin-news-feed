@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:55:17Z",
+ "generated": "2026-12-16T10:53:54Z",
  "daily": [
   {
    "id": "eb803a63c85b110a",
@@ -7,8 +7,8 @@
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
    "source": "SEBI",
    "category": "Business",
-   "published": "2026-12-16T09:55:17Z",
-   "summary": ""
+   "published": "2026-12-16T10:53:54Z",
+   "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
    "id": "3a19f9834c87be74",
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T09:55:17Z",
+   "published": "2026-12-16T10:53:54Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T09:55:17Z",
+   "published": "2026-12-16T10:53:54Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,26 +34,53 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-16T09:55:17Z",
+   "published": "2026-12-16T10:53:54Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "a6a0f6c0d6922e79",
-   "title": "Repayment of Accommodation Entry Loans Does Not Bar Section 68 Addition: ITAT Delhi",
-   "link": "https://taxguru.in/income-tax/repayment-accommodation-entry-loans-not-bar-section-68-addition-itat-delhi.html",
+   "id": "53ef53142700e816",
+   "title": "Scientifically Estimated Site Restoration Provision Allowable Under Section 37(1): Madras High Court",
+   "link": "https://taxguru.in/income-tax/scientifically-estimated-site-restoration-provision-allowable-section-37-1-madras-high-court.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-16T09:50:22Z",
-   "summary": "ITAT Delhi restores additions of ₹2.21 crore for accommodation entry loans, interest and commission, holding that repayment does not establish genuineness. The assessee contended that the unsecured loan of ₹2 crore was obtained for genuine business requirements and that the transactions were undertaken through banking channels . It furnished copies of the loan agreement, income tax returns, bank statements, ledger accounts, incorporation documents and audited financial statements of the lender."
+   "published": "2026-12-16T10:51:44Z",
+   "summary": "Madras High Court allows scientifically estimated site restoration provision under Section 37(1) for assessment years preceding Section 33ABA. The assessee was engaged in oil exploration and was contractually obligated under Clauses 1.77 and 14.9 of the Product Sharing Contract to undertake site restoration after cessation of petroleum operations. The provisions were computed scientifically based on estimated abandonment costs, remaining oil reserves, annual production and the assessee’s participating share. Referring to the Supreme Court judgments in Calcutta Company Limited, Bharat Earth Movers and Rotork Controls India , the Court distinguished an accrued business obligation from a contingent liability."
   },
   {
-   "id": "f0939e8a809a85ca",
-   "title": "Foreign Assets Disclosed in Timely Revised ITR: Karnataka HC Quashes Black Money Act Prosecution",
-   "link": "https://taxguru.in/income-tax/foreign-assets-disclosed-timely-revised-itr-karnataka-hc-quashes-black-money-act-prosecution.html",
-   "source": "TaxGuru",
+   "id": "8fa1aa6b66cd0956",
+   "title": "Cash EMI Receipts: Section 271DA Penalty Deleted on Sufficient Reasons: ITAT Delhi",
+   "link": "https://taxguru.in/income-tax/cash-emi-receipts-section-271da-penalty-deleted-sufficient-reasons-itat-delhi.html",
+   "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-16T09:50:06Z",
-   "summary": "Karnataka High Court quashes prosecution under Section 50 of the Black Money Act following disclosure of foreign assets in a timely revised return. Summary: The Karnataka High Court considered a criminal petition challenging prosecution under Section 50 of the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 . Following a search conducted on 8 February 2018, the Income Tax Department alleged that the petitioner had failed to disclose foreign assets, including a residential flat in Ajman, a foreign bank account and shareholding in a company situated in Sharjah."
+   "published": "2026-12-16T10:51:23Z",
+   "summary": "ITAT Delhi deletes ₹3.36 crore Section 271DA penalty, allows CSR-related Section 80G deduction and restricts cash-credit addition to ₹2 lakh. Summary: The Delhi Bench of the Income Tax Appellate Tribunal disposed of five appeals filed by PNB Housing Finance Ltd. for Assessment Years 2017-18 to 2020-21. For AY 2017-18, the Tribunal restricted the addition of ₹1,91,92,932 under Section 68 concerning demonetisation-period cash deposits from customers to a lump sum of ₹2 lakh, expressly directing that the relief should not be treated as a precedent. Following S.M.I.L.E. Microfinance Ltd., it directed assessment under normal provisions instead of Section 115BBE ."
+  },
+  {
+   "id": "7309b1558bce6a2f",
+   "title": "Section 153A Beyond Six Years Invalid Without Evidence of Undisclosed Assets: ITAT Kolkata",
+   "link": "https://taxguru.in/income-tax/section-153a-years-invalid-without-evidence-undisclosed-assets-itat-kolkata.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-16T10:49:10Z",
+   "summary": "ITAT Kolkata rejects six Revenue appeals, holding extended Section 153A assessments invalid without evidence of undisclosed income represented by assets. A search and seizure operation under Section 132 and survey proceedings under Section 133A were conducted on 3 January 2018 and subsequent dates in the Ramnath Jhunjhunwala Group, also known as the Followel Group. The assessee group approached the Income Tax Settlement Commission for Assessment Years 2012-13 to 2017-18. Based on disclosures relating to those years, the Assessing Officer inferred that similar transactions involving unsecured loans, share capital and share premium received during earlier assessment years were also bogus."
+  },
+  {
+   "id": "527ba728914f4f3c",
+   "title": "Section 153C Assessments Beyond Six-Year Block Quashed: ITAT Mumbai",
+   "link": "https://taxguru.in/income-tax/section-153c-assessments-year-block-quashed-itat-mumbai.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-16T10:48:40Z",
+   "summary": "ITAT Mumbai quashes Section 153C assessments for AYs 2007-08 and 2008-09 as they fall outside the permissible six-year assessment block. Summary: The Mumbai Bench of the Income Tax Appellate Tribunal quashed assessments framed under Section 144 read with Section 153C of the Income Tax Act, 1961, in the case of Samira Habitats India Limited for Assessment Years 2007-08 and 2008-09. The Revenue challenged the order of the CIT(A)-54, Mumbai, dated 21 August 2024, while the assessee filed cross-objections disputing the jurisdiction of the Assessing Officer."
+  },
+  {
+   "id": "7adcd6e503ec8aeb",
+   "title": "Senior Citizen Tax Rates For Tax Year 2026-27: With Example on Different Income Levels",
+   "link": "https://www.caclubindia.com/articles/senior-citizen-tax-rates-for-tax-year-202627-with-example-on-different-income-levels-56688.asp",
+   "source": "CAclubindia",
+   "category": "Business",
+   "published": "2026-12-16T10:16:04Z",
+   "summary": ""
   },
   {
    "id": "7a5efed2767255d8",
@@ -65,13 +92,13 @@
    "summary": ""
   },
   {
-   "id": "cde76b9820bcdec2",
-   "title": "SC Rejects Delayed PF/ESI Deduction; Grants Leave on MAT Issue",
-   "link": "https://taxguru.in/income-tax/sc-rejects-delayed-pf-esi-deduction-grants-leave-mat-issue.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-16T09:30:46Z",
-   "summary": "Supreme Court rejects delayed EPF/ESI deduction following Checkmate Services and confines leave to the MAT treatment of estate sale profits. The Kerala High Court held that delayed payments of employees’ EPF and ESI contributions were not allowable as deductions, following its earlier decision in Popular Vehicles & Services Pvt. Ltd. Vs CIT . Accordingly, it restored the disallowance made by the Assessing Officer. However, the High Court decided the issue concerning the sale of Grevellea trees in favour of the assessee and upheld the Tribunal’s deletion of the levy under Section 50B relating to the sale of estates."
+   "id": "5cc1cd101cda946a",
+   "title": "Mandatory invoicing [Resolved] | GST",
+   "link": "https://www.caclubindia.com/experts/mandatory-invoicing--2964024.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-16T09:35:00Z",
+   "summary": ""
   },
   {
    "id": "aaaa3f46cdb73544",
@@ -83,15 +110,6 @@
    "summary": ""
   },
   {
-   "id": "96b1a3934b441e6e",
-   "title": "Rural Agricultural Land Sale Proceeds Includible in MAT Book Profits: Kerala HC",
-   "link": "https://taxguru.in/income-tax/rural-agricultural-land-sale-proceeds-includible-mat-book-profits-kerala-hc.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-16T09:16:00Z",
-   "summary": "Kerala High Court holds that rural agricultural land sale proceeds are not agricultural income and cannot be excluded from MAT book profits under Section 115JB. Summary: The Kerala High Court considered the Revenue’s appeal concerning Harrisons Malayalam Ltd. for assessment year 2006-07 against the Cochin ITAT’s order dated 29 June 2012. Eight questions concerned licence fees, delayed employees’ provident fund and ESI contributions, sale of Grevellea trees, slump sale of estates, gratuity provision, interest on borrowings, sale of old rubber trees and computation of minimum alternate tax (MAT) ."
-  },
-  {
    "id": "93fc8fa290747579",
    "title": "Razorpay Launches AI-Led Company Registration via RAY to Simplify Indian Startup Incorporation",
    "link": "https://ffnews.com/news/razorpay-rize-launches-ai-led-company-registration-making-it-easier-to-start-a-c-c8c28720",
@@ -99,24 +117,6 @@
    "category": "Business",
    "published": "2026-12-16T08:51:09Z",
    "summary": "FF News is the fintech news network covering payments, insurtech, tradetech and capital markets."
-  },
-  {
-   "id": "8c28c4f7d58d8431",
-   "title": "8th Pay Commission Salary Hike: Latest Update",
-   "link": "https://www.caclubindia.com/articles/8th-pay-commission-salary-hike-latest-update-56882.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-16T08:41:15Z",
-   "summary": ""
-  },
-  {
-   "id": "483d1aab6247910c",
-   "title": "Demand against interest [Resolved] | Income Tax",
-   "link": "https://www.caclubindia.com/experts/demand-against-interest-2964014.asp",
-   "source": "CAclubindia",
-   "category": "Direct Tax",
-   "published": "2026-12-16T08:33:00Z",
-   "summary": ""
   },
   {
    "id": "27e3e7f7cf1ff5b4",
@@ -164,6 +164,15 @@
    "summary": "If you applied for Foundation provisionally, ICAI’s guide for Foundation candidates asked you to upload your Class 12 board admit card or marksheet on the SSP by 1 December 2026. It says the admit card will not be issued otherwise. For the syllabus, pattern and other dates, see our CA Foundation and CA Intermediate pages."
   },
   {
+   "id": "679015eb9492a3c6",
+   "title": "CBDT Issues New TDS Exemption for IFSC Aircraft-Leasing Dividends: Key Income Tax Updates for 2026",
+   "link": "https://www.livechennai.com/detailnews.asp?catid=133&newsid=85010&nav=p",
+   "source": "LiveChennai",
+   "category": "Direct Tax",
+   "published": "2026-12-16T05:59:54Z",
+   "summary": "The Central Board of Direct Taxes (CBDT) has issued a new notification providing relief from Tax Deducted at Source (TDS) on specified dividend payments between certain International Financial Services Centre (IFSC) units involved in aircraft leasing. The latest update is expected to benefit eligible entities operating within the IFSC framework. CBDT Notification No. 141/2026 was issued on November 4, 2026, and published on November 6, 2026. It clarifies that tax need not be deducted at source on qualifying dividend income paid by one IFSC unit engaged in aircraft leasing to another eligible IFSC unit."
+  },
+  {
    "id": "a920229150067667",
    "title": "Bombay High Court Dismisses Skoda Volkswagen’s Plea Against ₹11,526 Crore Customs Notice, Keeps Merits Open",
    "link": "https://lawtrend.in/bombay-high-court-dismisses-skoda-volkswagens-plea-against-%E2%82%B911526-crore-customs-notice-keeps-merits-open/",
@@ -196,7 +205,7 @@
    "link": "https://www.sahi.com/news/cbdt-mandates-annual-disclosures-for-foreign-firms-claiming-data-centre-tax-exemptions",
    "source": "Sahi",
    "category": "Direct Tax",
-   "published": "2026-12-16T04:04:56Z",
+   "published": "2026-12-16T04:24:45Z",
    "summary": "Foreign cloud and data centre providers seeking tax exemptions in India must now submit comprehensive annual compliance disclosures covering customer lists, svg]:px-3 text-base rounded-full\">Share Market snapshot: The Central Board of Direct Taxes (CBDT) has notified mandatory annual disclosure requirements for foreign companies and domestic operators claiming tax exemptions on Indian data centre services. Under the updated Income-tax Rules, non-resident entities must report customer details, service contracts, payments, and domestic partner arrangements. The CBDT's disclosure mandate balances aggressive tax incentives for global digital infrastructure with stringent transfer pricing oversight."
   },
   {
@@ -207,15 +216,6 @@
    "category": "Accounting",
    "published": "2026-12-16T03:47:55Z",
    "summary": "Visakhapatnam hosts WOFA 2026 from December 16 to 18, with Chandrababu Naidu and Nirmala Sitharaman inaugurating the international conference attended by delegates from over 30 countries. Visakhapatnam is hosting the World Forum of Accountants (WOFA) 2026 from December 16 to 18, bringing together accounting professionals, policymakers, regulators, industry representatives and academics from across the world. The conference is expected to attract more than 5,000 delegates from over 30 countries, along with more than 60 international speakers. ICAI President C.A. Prasanna Kumar D."
-  },
-  {
-   "id": "856956378b4651f3",
-   "title": "Is Buying Gold in Dubai Really Cheaper Than in India? Here's What You Should Know",
-   "link": "https://www.livechennai.com/detailnews.asp?catid=124&newsid=85198",
-   "source": "LiveChennai",
-   "category": "Indirect Tax",
-   "published": "2026-12-16T03:04:30Z",
-   "summary": "Dubai has long been a favourite destination for Indian gold buyers. Its bustling gold markets, impressive jewellery collections and competitive making charges attract thousands of shoppers looking for better deals. But is buying gold in Dubai actually cheaper than purchasing it in India? The answer isn`t as straightforward as many believe. While Dubai may offer savings on certain jewellery purchases, the final cost depends on several factors, including gold rates, making charges, taxes, currency exchange rates and Indian customs duties. One of Dubai`s biggest attractions is its highly competitive jewellery market."
   },
   {
    "id": "18c553e30485870e",
@@ -274,6 +274,123 @@
  ],
  "breaking": [
   {
+   "id": "9140113bbb4cf7f0",
+   "title": "RBI Revises Payments Banks’ Branch Authorisation and Business Correspondent Norms",
+   "link": "https://taxguru.in/rbi/rbi-revises-payments-banks-branch-authorisation-business-correspondent-norms.html",
+   "source": "TaxGuru",
+   "category": "Regulatory",
+   "published": "2026-12-16T10:50:04Z",
+   "summary": "RBI revises Payments Banks’ Business Correspondent framework, banking touchpoints, remuneration and customer safeguards from 1 April 2027. Please refer to the Reserve Bank of India (Payments Banks – Branch Authorisation) Directions, 2025 dated November 28, 2025 (Updated as on October 01, 2026) (hereinafter referred to as ‘the Directions’). 2. On a review of extant instructions on ‘Business Facilitators / Business Correspondents Model’ as contained in Chapter IV of the aforesaid directions, and in exercise of the powers conferred by section 23 and Section 35 A of the Banking Regulation Act, 1949 and all other laws enabling the Reserve Bank of…"
+  },
+  {
+   "id": "e5bd62b8340b0109",
+   "title": "Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece",
+   "source": "BusinessLine",
+   "category": "Markets",
+   "published": "2026-12-16T10:49:34Z",
+   "summary": "Sensex Today, Nifty 50 | Stock Market Highlights: Find here all the highlights related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 16th December 2026. Asian stocks ⁠slid as much as 2% to their lowest in more than eight months as worries grew over the durability of ‌the AI trade and the prospect of rate hikes in 2027. Indian benchmarks have fallen ‌1% this week, after gaining in six of ‌the ⁠past seven weeks as global funds move ⁠out of AI trades on mounting concerns over debt-funded spending."
+  },
+  {
+   "id": "fc14778faad1a969",
+   "title": "India-Canada deal: Easier student visas, 14-day business visa decisions",
+   "link": "https://www.business-standard.com/immigration/india-canada-deal-easier-student-visas-14-day-business-visa-decisions-126121600672_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-16T10:47:42Z",
+   "summary": "India-Canada's trade pact proposes faster study permit processing for select students and a trusted business visitor pilot, but creates no new work permit or PR routes"
+  },
+  {
+   "id": "a781750029349ab3",
+   "title": "India has world's largest AI talent pool with 729,100 professionals: CBRE",
+   "link": "https://www.business-standard.com/finance/personal-finance/india-has-world-s-largest-ai-talent-pool-with-729-100-professionals-cbre-126121600808_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-16T10:40:41Z",
+   "summary": "Six Indian cities (Bengaluru, Chennai, Delhi-NCR, Hyderabad, Mumbai and Pune) rank among the 13 global markets with over 500,000 tech workers each. 5. India emerges as world's biggest AI talent hub with 729,100 professionals; Bengaluru leads Photo: Shuttershock"
+  },
+  {
+   "id": "a4df76bb02212345",
+   "title": "SEBI MII Subsidiary Technology Governance: Scope, Exemption Dossier and 1 April 2027 Controls",
+   "link": "https://taxguru.in/sebi/sebi-mii-subsidiary-technology-governance-scope-exemption-dossier-1-april-2027-controls.html",
+   "source": "TaxGuru",
+   "category": "Regulatory",
+   "published": "2026-12-16T10:34:50Z",
+   "summary": "Implementation guide to SEBI's technology-governance framework for MII subsidiaries, including scope tests, CSCRF controls, shared-infrastructure exemption and Summary: SEBI’s circular dated 1 December 2026 extends the parent market infrastructure institution ‘s information-technology framework and Cybersecurity and Cyber Resilience Framework to specified subsidiaries from 1 April 2027. Coverage turns on three factual tests: whether the subsidiary directly contributes to the MII domain, handles MII data, or shares infrastructure with the parent. A narrow exemption route exists only for the shared-infrastructure limb and requires compensatory controls, Standing Committee on Technology views and board consideration."
+  },
+  {
+   "id": "fd01768725bd0801",
+   "title": "VyomIC raises $11.5 mn to develop GPS-jamming-resistant satellite network",
+   "link": "https://www.business-standard.com/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-16T10:30:56Z",
+   "summary": "The Rainmatter-led round will fund satellite development as the Indian startup plans its first launch in 2027 and a 250-satellite constellation by 2033 VyomIC co-founders Lokesh Kabdal, Anurag Patil and Vibhor Jain are developing an indigenous satellite navigation system."
+  },
+  {
+   "id": "efbe2a819e8ec410",
+   "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-pmi-trade-deals-give-rbi-room-to-tackle-high-inflation",
+   "source": "Bloomberg.com",
+   "category": "Regulatory",
+   "published": "2026-12-16T10:12:17Z",
+   "summary": ""
+  },
+  {
+   "id": "2cbdcaf7c875dec1",
+   "title": "SEBI’s New AMC Executive Remuneration Disclosure Rules: Compliance Guide from 15 December 2026",
+   "link": "https://taxguru.in/sebi/sebis-amc-executive-remuneration-disclosure-rules-compliance-guide-15-december-2026.html",
+   "source": "TaxGuru",
+   "category": "Regulatory",
+   "published": "2026-12-16T10:06:49Z",
+   "summary": "A practical guide to SEBI’s 15 December 2026 circular replacing name-wise AMC pay disclosures with consolidated reporting and investor-request disclosures. Summary: SEBI’s circular dated 15 December 2026 immediately changes how mutual funds and asset management companies disclose executive remuneration. The revised framework replaces public name-wise pay reporting with consolidated amounts and headcounts for specified employee groups, while preserving the one-month-from-year-end website deadline and comparative prior-year presentation. It also creates an investor-request channel for consolidated remuneration of fund managers managing schemes held by the requesting unitholder."
+  },
+  {
+   "id": "6b1ac14a8f4caf3b",
+   "title": "INOXAP expands SAIL partnership with new gas supply deal for Bhilai plant",
+   "link": "https://www.business-standard.com/companies/news/inoxap-expands-sail-partnership-with-new-gas-supply-deal-for-bhilai-plant-126121600754_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-16T10:05:51Z",
+   "summary": "INOXAP SAIL contract: Under the agreement, INOXAP will build, own and operate a cryogenic air separation unit to meet the industrial gas requirements of SAIL's Bhilai facility"
+  },
+  {
+   "id": "956a7d01cd5fa189",
+   "title": "CBDT Forms 173C and 173D for Data Centre Tax Exemption: Rule-by-Rule Compliance Guide",
+   "link": "https://taxguru.in/income-tax/cbdt-forms-173c-173d-data-centre-tax-exemption-rule-rule-compliance-guide.html",
+   "source": "TaxGuru",
+   "category": "Direct Tax",
+   "published": "2026-12-16T10:01:58Z",
+   "summary": "Practical guide to Notification 167/2026, Rules 281C–281D and annual Forms 173C–173D for foreign companies and specified Indian data centres. Summary: CBDT Notification No. 167/2026 dated 14 December 2026 operationalises the annual information mechanism for the Income-tax Act, 2025 data-centre exemption . New Rule 281C requires a foreign company claiming the Schedule IV, Table Serial No. 13C exemption to furnish Form 173C every tax year. New Rule 281D requires the specified data centre to furnish Form 173D every tax year for the conditions in Schedule IV Note 3(c)(ii)."
+  },
+  {
+   "id": "5685523e679e9bd4",
+   "title": "Six in 10 builders on AI platform Emergent are building to make money",
+   "link": "https://www.business-standard.com/industry/news/emergent-ai-platform-report-six-in-ten-builders-aim-to-monetise-projects-126121600737_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-16T09:58:15Z",
+   "summary": "The company's first year-end report says more than 13 million people in 193 countries joined the platform this year, with India its second-largest market after the US"
+  },
+  {
+   "id": "d4ff40106cf779ab",
+   "title": "SEBI Is Cutting Red Tape For Foreign Investors",
+   "link": "https://finimize.com/content/sebi-is-cutting-red-tape-for-foreign-investors",
+   "source": "Finimize",
+   "category": "Regulatory",
+   "published": "2026-12-16T09:54:55Z",
+   "summary": ""
+  },
+  {
+   "id": "eadd66d791a96986",
+   "title": "India markets regulator woos foreign investors with spate of market reforms",
+   "link": "https://www.reuters.com/legal/government/india-markets-regulator-woos-foreign-investors-with-spate-market-reforms-2026-12-16/",
+   "source": "Reuters",
+   "category": "Regulatory",
+   "published": "2026-12-16T09:51:46Z",
+   "summary": ""
+  },
+  {
    "id": "6685dc7496c8d0a8",
    "title": "RBI Sets Service Hours and Customer Safeguards for Local Banking Agents from April 2027",
    "link": "https://www.policyedge.in/p/rbi-sets-service-hours-and-customer-safeguards-for-local-banking-agents-from-april-2027",
@@ -290,15 +407,6 @@
    "category": "Business",
    "published": "2026-12-16T09:41:01Z",
    "summary": "India and the 27-nation European Union (EU) bloc will on Wednesday sign a free trade agreement (FTA) in Brussels in the presence of Prime Minister Narendra Modi. The two sides had on January 27, 2026 announced the conclusion of the negotiations for the agreement. The EU FTA will be implemented in 2027. It will be the ninth trade deal to be finalised under the Modi government."
-  },
-  {
-   "id": "3fb13e86dac8784e",
-   "title": "Food inflation may keep CPI above 6%, prompt at least one more RBI rate hike: UBI",
-   "link": "https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/food-inflation-may-keep-cpi-above-6-prompt-at-least-one-more-rbi-rate-hike-ubi/136781814",
-   "source": "ET Retail",
-   "category": "Regulatory",
-   "published": "2026-12-16T09:38:01Z",
-   "summary": "Persistent food price pressures could keep India's retail inflation above the Reserve Bank of India's 6 per cent tolerance limit in the coming months, prompting at least one more interest rate hike in the current cycle, Union Bank of India (UBI) said in a report."
   },
   {
    "id": "ad3993b6aa04ca82",
@@ -344,114 +452,6 @@
    "category": "Economy",
    "published": "2026-12-16T09:13:31Z",
    "summary": "The report said the Indian economy is well placed to absorb disruptions from the imposition of American tariffs, as expanding free trade partnerships aid the discovery of new markets, foreign direct investment and productivity gains | Representative"
-  },
-  {
-   "id": "043b12154d7ef453",
-   "title": "Stock Market Crash LIVE: Sensex slumps 800 pts; BoI, Bank of Maharashtra top MidCap losers",
-   "link": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-16T09:11:31Z",
-   "summary": "Sensex Today | Stock Market Crash LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.72 per cent and 0.83 per cent, respectively"
-  },
-  {
-   "id": "ea688aa39d526945",
-   "title": "SEBI to allow private stock lending deals to aid short selling, sources say",
-   "link": "https://www.tradingview.com/news/moodys:9e898df0333a8:0-sebi-to-allow-private-stock-lending-deals-to-aid-short-selling-sources-say/",
-   "source": "TradingView",
-   "category": "Regulatory",
-   "published": "2026-12-16T09:10:54Z",
-   "summary": "India’s markets regulator SEBI plans to make it easier to short stocks by letting investors negotiate lending and borrowing deals privately before trades go to exchanges, in ​its latest move to attract foreign funds, two people with direct knowledge of the matter said.The proposed ‌change would rem…"
-  },
-  {
-   "id": "619b1e5aebce802e",
-   "title": "Sebi Mulls Private Stock Lending Deals To Ease Short Selling And Woo Foreign Funds",
-   "link": "https://swarajyamag.com/news-brief/sebi-mulls-private-stock-lending-deals-to-ease-short-selling-and-woo-foreign-funds",
-   "source": "Swarajya",
-   "category": "Regulatory",
-   "published": "2026-12-16T09:08:10Z",
-   "summary": "Markets regulator Sebi plans to ease short selling by letting investors privately negotiate stock lending terms before trades reach exchanges, two peo Under the current securities lending and borrowing mechanism (SLBM), where investors borrow shares mainly to short and lenders earn a fee, all deals happen on exchanges, with contracts running for either one month or three days. The proposal would allow bilateral negotiation before exchange routing and more flexible contract tenors. A Sebi panel will submit its recommendations next month, with rules likely by mid-2027. Lower collateral and capital requirements and one-day lending contracts are also under discussion."
-  },
-  {
-   "id": "2d6d77204974bbfd",
-   "title": "SEBI Revises Remuneration Disclosure Norms For Mutual Fund AMCs, Cites Privacy Concerns",
-   "link": "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-revises-remuneration-disclosure-norms-mutual-fund-amc-cites-privacy-concerns-562830",
-   "source": "LiveLawBiz",
-   "category": "Regulatory",
-   "published": "2026-12-16T09:07:45Z",
-   "summary": "The Securities and Exchange Board of India (SEBI) has revised remuneration disclosure requirements for mutual fund Asset Management Companies (AMCs), replacing employee-specific disclosures with..."
-  },
-  {
-   "id": "22e34cc5ebbdb206",
-   "title": "Age of forever wars: Why global conflicts are becoming harder to conclude",
-   "link": "https://www.business-standard.com/world-news/the-age-of-forever-wars-why-global-conflicts-becoming-harder-to-conclude-126121600515_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-16T09:02:40Z",
-   "summary": "The world is entering an era of prolonged wars, weakening international institutions, declining humanitarian assistance and increasingly devastating economic and climate shocks, warns a new report"
-  },
-  {
-   "id": "a0fddaab05e89014",
-   "title": "CBDT Circular Cannot Override Statutory Timeline for Income Tax Appeals: Allahabad HC",
-   "link": "https://taxguru.in/income-tax/cbdt-circular-cannot-override-statutory-timeline-income-tax-appeals-allahabad-hc.html",
-   "source": "TaxGuru",
-   "category": "Direct Tax",
-   "published": "2026-12-16T08:58:37Z",
-   "summary": "Allahabad High Court directs NFAC to decide pending income tax appeals within three months, holding that CBDT circulars must yield to statutory provisions. Summary: The Allahabad High Court considered two writ petitions seeking expeditious disposal of income tax appeals for Assessment Years 2015-16 and 2016-17. In the leading petition, the assessee, engaged in trading ghee and sugar, had filed a return declaring income of Rs. 2,82,890. During scrutiny, the authorities noticed cash deposits of Rs. 1,82,46,673 against declared sales of Rs. 75,68,723."
-  },
-  {
-   "id": "9abbc820fb7c3d10",
-   "title": "India's crude oil imports fall 16% in November to lowest since August",
-   "link": "https://www.business-standard.com/economy/news/india-s-crude-oil-imports-fall-16-in-november-to-lowest-since-august-126121600595_1.html",
-   "source": "Reuters",
-   "category": "Economy",
-   "published": "2026-12-16T08:47:26Z",
-   "summary": "On an annual basis, ​crude oil imports were down around 6.2% from 20.94 million tons in ‌November last year, data from the Petroleum Planning and Analysis Cell showed"
-  },
-  {
-   "id": "42ccf49dd78d4af7",
-   "title": "SEBI begins preliminary probe into SpiceJet over financial disclosures as airline seeks INR 5,500 crore",
-   "link": "https://propnewstime.com/latestnewsstories/NDI4NTE=/sebi-begins-preliminary-probe-into-spicejet-over-financial-disclosures-as-airline-seeks-inr-5-500-crore",
-   "source": "PropNewsTime",
-   "category": "Regulatory",
-   "published": "2026-12-16T08:30:28Z",
-   "summary": "Your description The Securities and Exchange Board of India (SEBI) has begun a preliminary investigation into SpiceJet over possible disclosure violations and financial irregularities, including the airline’s accounts and use of company funds. No findings have been made, and the airline has said it has not received any notice from the regulator. The investigation comes as SpiceJet challenges the suspension of trading in its shares by the Bombay Stock Exchange (BSE). In its appeal before the Securities Appellate Tribunal (SAT), the airline said its revival depends on raising up to INR 5,500 crore."
-  },
-  {
-   "id": "f00fd315a3bc45d8",
-   "title": "Motherson to acquire stakes in two overseas firms valued at up to $533 mn",
-   "link": "https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-valued-at-up-to-533-mn-126121600532_1.html",
-   "source": "Press Trust of India",
-   "category": "Business",
-   "published": "2026-12-16T08:29:10Z",
-   "summary": "Auto components major Samvardhana Motherson International Ltd on Wednesday announced acquisitions of the Philippines-based Integrated Micro-Electronics Inc (IMI) and Japan's Akebono Brake Industry, with the combined valuation of the two companies pegged at USD 511-533 million. The company, through its indirect wholly-owned subsidiary Motherson Global Investments BV, has signed definitive agreements to acquire a majority stake in IMI and take control of Akebono through a cash tender offer. Motherson has entered into a share purchase agreement to acquire approximately 52.7 per cent stake in IMI held by its existing shareholders."
-  },
-  {
-   "id": "472f56478fcea539",
-   "title": "AI roles, non-IT sectors drive white-collar hiring growth in 2026: Report",
-   "link": "https://www.business-standard.com/india-news/ai-roles-non-it-sectors-drive-white-collar-hiring-growth-in-2026-report-126121600557_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-16T08:11:23Z",
-   "summary": "India's white-collar hiring grew 5% in 2026, with AI/ML recruitment rising 29% and non-IT sectors such as BPO, insurance and real estate driving demand Hiring across India's professional workforce expanded in 2026, supported by technology, services and other sectors. (Photo:PTI)"
-  },
-  {
-   "id": "a0ff588680ffc2a4",
-   "title": "IDFC First Bank board approves appointment of two independent directors",
-   "link": "https://www.business-standard.com/companies/news/idfc-first-bank-appoints-durgesh-pandey-joydeep-dutta-as-independent-directors-126121600554_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-16T08:08:07Z",
-   "summary": "IDFC First Bank has appointed Durgesh Pandey and Joydeep Dutta as additional non-executive independent directors for four years"
-  },
-  {
-   "id": "9839b55fce74b928",
-   "title": "SEBI Wants To Make Shorting Indian Stocks Less Clunky",
-   "link": "https://finimize.com/content/sebi-wants-to-make-shorting-indian-stocks-less-clunky",
-   "source": "Finimize",
-   "category": "Regulatory",
-   "published": "2026-12-16T08:01:36Z",
-   "summary": ""
   }
  ],
  "trending": [
@@ -462,7 +462,7 @@
    "source": "Mint Money",
    "category": "Regulatory",
    "published": "2026-12-16T06:11:14Z",
-   "summary": "Covered by 14 sources (LiveLawBiz, Kotak Neo, Mint…). SEBI has revised mutual fund remuneration disclosure rules. Investors can now request scheme-wise details of total fund manager remuneration, while AMCs must publish annual disclosures on key executives, highest-paid employees and salary thresholds."
+   "summary": "Covered by 11 sources (TaxGuru, LiveLawBiz, Kotak Neo…). SEBI has revised mutual fund remuneration disclosure rules. Investors can now request scheme-wise details of total fund manager remuneration, while AMCs must publish annual disclosures on key executives, highest-paid employees and salary thresholds."
   },
   {
    "id": "133c7616f2d1efc0",
@@ -474,15 +474,6 @@
    "summary": "Covered by 10 sources (Elets BFSI, GK Today, TaxGuru…). Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat accounts without linked trading accounts may close after seven inactive years, subject to safeguards. The proposals aim to align classifications, simplify compliance and reduce fraud risks. Public comments are due January 4; depository data will inform the recommendation."
   },
   {
-   "id": "efaa21f8a4dede99",
-   "title": "Data Centre Tax Holiday: Rules 281C and 281D Decoded",
-   "link": "https://taxguru.in/income-tax/data-centre-tax-holiday-rules-281c-281d-decoded.html",
-   "source": "TaxGuru Income Tax",
-   "category": "Direct Tax",
-   "published": "2026-12-16T02:47:05Z",
-   "summary": "Covered by 6 sources (StudyCafe, Sahi, TaxGuru…). Understand India’s data centre tax exemption till 2047, Rules 281C and 281D, Forms 173C and 173D, filing deadlines and transfer pricing risks. A foreign company can earn qualifying income linked to procurement of specified data centre services exempt from Indian income tax until 31 March 2047, but the exemption now is subject to statutory conditions, including two annual filings. CBDT Notification No. 167/2026 (G.S.R. 1064(E), 14 December 2026) inserts Rules 281C and 281D and Forms 173C and 173D into the Income-tax Rules, 2026 . The foreign company files the first form."
-  },
-  {
    "id": "72ed1d04b9ffb352",
    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
@@ -492,22 +483,22 @@
    "summary": "Covered by 6 sources (RBI, TaxGuru, Upstox…). In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the next due date of premature redemption of the above tranche shall be on December 16, 2026. 2."
   },
   {
+   "id": "b6d0e461f7b0242e",
+   "title": "CBDT Notifies Rules 281C & 281D and Forms 173C & 173D for Data Centre Tax Exemption",
+   "link": "https://taxguru.in/income-tax/cbdt-notifies-rules-281c-281d-forms-173c-173d-data-centre-tax-exemption.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-16T02:45:42Z",
+   "summary": "Covered by 5 sources (TaxGuru, StudyCafe, Sahi…). CBDT Notification No. 167/2026 introduces Rules 281C and 281D and annual Forms 173C and 173D for foreign companies and specified data centres. Summary: The Central Board of Direct Taxes (CBDT), vide Notification No. 167/2026, G.S.R. 1064(E), dated 14 December 2026, has notified the Income-tax (Twelfth Amendment) Rules, 2026, in exercise of powers conferred under section 533 read with section 11 and Schedule IV of the Income-tax Act, 2025 ."
+  },
+  {
    "id": "eb803a63c85b110a",
    "title": "Review of Periodic Reporting format for Credit Rating Agencies",
    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
    "source": "SEBI",
    "category": "Business",
-   "published": "2026-12-16T09:55:17Z",
-   "summary": "Covered by 4 sources (SEBI, CAclubindia, Legal Wires…)."
-  },
-  {
-   "id": "5819ddfd50454d41",
-   "title": "Sensex today | Stock Market Live: Sensex tanks 813 pts, Nifty slips below 25,700",
-   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-16-december-2026/article71818164.ece",
-   "source": "BusinessLine Markets",
-   "category": "Markets",
-   "published": "2026-12-16T09:36:31Z",
-   "summary": "Covered by 4 sources (BusinessLine, Business Standard, Mint…). Sensex, Nifty, Share Prices Live: Domestic benchmarks extended losses in mid-session trade on Wednesday, with the Sensex crashing over 800 points and the Nifty 50 declining 215 points amid weak global trends. Selling pressure was broad-based, with financials and information technology stocks leading the decline."
+   "published": "2026-12-16T10:53:54Z",
+   "summary": "Covered by 4 sources (SEBI, CAclubindia, Legal Wires…). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
    "id": "8d91fcde86972a8e",
@@ -528,6 +519,15 @@
    "summary": "Covered by 4 sources (TradingView, Swarajya, BusinessLine…). SEBI may permit bilateral private lending and borrowing for short selling, reducing collateral and increasing SLBM flexibility ahead of mid-2027 rollout. The proposed ‌change would remove what critics argue has been a long-standing obstacle to betting against ​Indian stocks. Under the country’s securities lending and borrowing mechanism (SLBM), investors borrow shares, typically ⁠to sell short, and lenders earn a fee. Currently, all transactions must take place on stock exchange platforms, where lenders display shares available for lending and contracts run for either a month or three days."
   },
   {
+   "id": "4d6d8040c337b0dc",
+   "title": "Prasaditya ARC files papers with SEBI for ₹500-cr IPO",
+   "link": "https://www.thehindubusinessline.com/markets/prasaditya-arc-files-papers-with-sebi-for-500-cr-ipo/article71821094.ece",
+   "source": "BusinessLine Markets",
+   "category": "Regulatory",
+   "published": "2026-12-16T05:40:29Z",
+   "summary": "Covered by 4 sources (The Economic Times, Business Today, PropNewsTime…). The company may consider a pre-IPO placement of up to ₹100 crore with the lead managers; if done, the fresh issue size will be reduced accordingly"
+  },
+  {
    "id": "a920229150067667",
    "title": "Bombay High Court Dismisses Skoda Volkswagen’s Plea Against ₹11,526 Crore Customs Notice, Keeps Merits Open",
    "link": "https://lawtrend.in/bombay-high-court-dismisses-skoda-volkswagens-plea-against-%E2%82%B911526-crore-customs-notice-keeps-merits-open/",
@@ -537,24 +537,33 @@
    "summary": "Covered by 4 sources (Law Trend, The Indian Express, The Auto Wire…)."
   },
   {
-   "id": "d1ca81ba5136266b",
-   "title": "India-US trade deal may lift gem and jewellery exports to $10 bn: GJEPC",
-   "link": "https://www.business-standard.com/economy/news/india-us-trade-deal-may-lift-gem-and-jewellery-exports-to-10-bn-gjepc-126121500749_1.html",
-   "source": "Press Trust of India",
-   "category": "Economy",
-   "published": "2026-12-15T18:25:43Z",
-   "summary": "Covered by 4 sources (BusinessLine, Economic Times, Press Trust of India…). The India-US interim bilateral trade agreement is likely to boost India's competitiveness in the US market and raise gem and jewellery exports to USD 10 billion in the near term, the Gem and Jewellery Export Promotion Council said on Tuesday. \"The substantial conclusion of the India-US interim bilateral trade agreement is a long-awaited dream come true for India's gem and jewellery industry."
+   "id": "0e68b04b54f04c65",
+   "title": "Stock Market Close: Sensex falls 923 pts, Nifty ends at 25,668; FMCG, metal sectors defy slump",
+   "link": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-16T02:11:36Z",
+   "summary": "Covered by 4 sources (BusinessLine, Business Standard, Mint…). Sensex Today | Stock Market Highlights, Wednesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.78 per cent and 0.84 per cent, respectively"
   }
  ],
  "general": [
   {
-   "id": "35631ffead76f4b2",
-   "title": "Indian Microsoft employee says colleagues accepting voluntary exit offers, questions workload",
-   "link": "https://www.indiatoday.in/technology/news/story/indian-microsoft-employee-says-colleagues-accepting-voluntary-exit-offers-questions-workload-3062438-2026-12-16?utm_source=rss",
+   "id": "5f1981d7a245ffa9",
+   "title": "ED Searches Subhash Chandra In LIC Loan Case: How A Rs 980-Cr Exposure Became Money-Laundering Probe",
+   "link": "https://www.news18.com/india/ed-searches-subhash-chandra-in-lic-loan-case-how-a-rs-980-cr-exposure-became-money-laundering-probe-ws-l-10470017.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T10:51:55Z",
+   "summary": "A Zee Company spokesperson confirmed that ED officials had visited the company's premises but said the matter had no connection with its operations Quick Answers The Enforcement Directorate (ED) on Wednesday conducted searches at 17 premises linked to Essel Group chairman Subhash Chandra in Delhi and Mumbai in connection with an alleged money-laundering case involving loans worth Rs 980 crore from LIC Housing Finance Limited (LICHFL)."
+  },
+  {
+   "id": "c5e68fb453af6aa4",
+   "title": "Google Pixel 10 available under Rs 50,000, check details",
+   "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T09:50:11Z",
-   "summary": "Microsoft employee Shreya Prasad said several colleagues had accepted voluntary exit offers. Their departures have raised concerns over workload, institutional knowledge and career uncertainty. Shreya Prasad, who describes herself as a Software Engineer 2 (L62) at Microsoft and is based in Hyderabad , shared her experience in a post on X. She said her Outlook inbox is currently filled with emails from colleagues confirming that they have accepted the voluntary exit offer."
+   "published": "2026-12-16T10:50:06Z",
+   "summary": "Google Pixel 10 is now available for as low as Rs 49,449, here is what the phone and deal offers. Buying a Google Pixel phone does not always mean spending close to Rs 80,000, and here is such a deal. The Google Pixel 10 is currently available for Rs 69,999 on Flipkart. You get Rs 10,000 off its launch price of Rs 79,999. Now if you have an old phone like the Google Pixel 8, you can get an exchange value of Rs 19,200. This brings the Pixel 10’s effective price down to Rs 50,799."
   },
   {
    "id": "4ef510d20ecc7dd9",
@@ -562,7 +571,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T09:50:06Z",
+   "published": "2026-12-16T10:50:06Z",
    "summary": "You can grab the iPhone 17 for as low as Rs 44,840 on Flipkart. But to get the deal you will need an eligible iPhone exchange and bank card. Eyeing the latest iPhone? Well, the iPhone 17’s original price might hurt your pocket a bit, but what if you could get it for around Rs 45,000? No, there is no cap here. Flipkart has a deal which is making it possible. The iPhone 17 (256GB) is currently listed at Rs 89,100 on Flipkart, against its original price of Rs 99,900."
   },
   {
@@ -571,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T09:50:06Z",
+   "published": "2026-12-16T10:50:06Z",
    "summary": "Samsung Galaxy S25 gets Rs 47,000 off on Amazon. Check price, exchange offers & key specs. The smartphone is listed at Rs 1,04,999 on Amazon, and it is now available for Rs 57,999 after a 45 per cent discount. You can save up to Rs 2,899 extra on select credit cards or get up to Rs 1,739 as Amazon Pay Balance cashback. No Cost EMI starts at Rs 2,039 per month, and exchanging your old phone gives up to Rs 32,600 off."
   },
   {
@@ -580,7 +589,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-ultra-available-under-rs-62000-details-here-288282-14-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T09:50:06Z",
+   "published": "2026-12-16T10:50:06Z",
    "summary": "The Samsung Galaxy S25 Ultra prices drop below Rs 62,00 with combined offers. Here is a closer look at the deal and what the phone offers. If you were on the hunt to buy a Samsung Galaxy S series phone, the current deal on the Samsung Galaxy S25 Ultra might be worth checking out. On Flipkart, the Galaxy S25 Ultra (256 GB ) is available for Rs 89,135 against the listed price of Rs. 1,29,999."
   },
   {
@@ -589,17 +598,215 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-price-drops-below-rs-76000-check-deal-here-288275-14-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T09:50:06Z",
+   "published": "2026-12-16T10:50:06Z",
    "summary": "The iPhone 17 Pro just got a huge discount on Flipkart. Here is how you can save big on the flagship iPhone. Are you someone who wants to buy Apple's iPhone 17 Pro without spending over 1 lakh? There is a way to bring its price down below Rs 76,000 on Flipkart. The iPhone 17 Pro (256 GB) is currently listed at Rs 1,30,900 on Flipkart against the original price of Rs 1,34,900. That's a flat Rs 4,000 off. But wait, there is more."
   },
   {
-   "id": "805d3f015956fb6b",
-   "title": "iPhone 17 gets big price drop on Vijay Sales, details inside",
-   "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-gets-big-price-drop-on-vijay-sales-details-inside-288195-09-12-2026?utm_source=rss",
+   "id": "e5bd62b8340b0109",
+   "title": "Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+   "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece",
+   "source": "BusinessLine",
+   "category": "Top Stories",
+   "published": "2026-12-16T10:49:34Z",
+   "summary": "Sensex Today, Nifty 50 | Stock Market Highlights: Find here all the highlights related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 16th December 2026. Asian stocks ⁠slid as much as 2% to their lowest in more than eight months as worries grew over the durability of ‌the AI trade and the prospect of rate hikes in 2027. Indian benchmarks have fallen ‌1% this week, after gaining in six of ‌the ⁠past seven weeks as global funds move ⁠out of AI trades on mounting concerns over debt-funded spending."
+  },
+  {
+   "id": "8c1ee66356780177",
+   "title": "J&K L-G Manoj Sinha fills 5 nominated seats in Assembly, pushes seat strength to 95",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-l-g-manoj-singa-fills-5-nominated-seats-in-assembly-pushes-seat-strength-to-95/article71819320.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T10:49:19Z",
+   "summary": "Issuing three separate notices through the Department of Law, Justice and Parliamentary Affairs, Manoj Sinha nominated five persons as members of the J&K Legislative Assembly"
+  },
+  {
+   "id": "6ca6798a4987d776",
+   "title": "खान सर से मिलने अस्पताल पहुंचे चिराग पासवान, हाथ थामकर जाना हालचाल... सामने आया VIDEO",
+   "link": "https://www.aajtak.in/india/news/story/chirag-paswan-visits-injured-khan-sir-in-delhi-health-update-video-ntc-drmt-rpti-2723277-2026-12-16?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-16T09:50:06Z",
-   "summary": "The iPhone 17 gets a direct price cut on Vijay Sales, and the right bank card can bring its price down further. If you are in the market for a good deal on the iPhone 17, this offer on Vijay Sales might be worth your time. The iPhone 17 (256GB) is currently listed at Rs 93,100 on Vijay Sales, against its original price of Rs 99,900. That is a flat 7 per cent discount on the listed price. The deal gets even better if you have the right bank card."
+   "published": "2026-12-16T10:48:03Z",
+   "summary": "केंद्रीय मंत्री चिराग पासवान ने नई दिल्ली में खान सर से मुलाकात की और उनका हाल जाना. खान सर हाल ही में बिहार के आरा में हुए सड़क हादसे में घायल हुए थे और उनका इलाज चल रहा है. मुलाकात की तस्वीरों में खान सर अस्पताल के बिस्तर पर रजाई ओढ़े हुए नजर आए, जबकि चिराग पासवान उनके पास बैठकर हाथ थामे हुए दिखे."
+  },
+  {
+   "id": "7817eb5e5a33ed6b",
+   "title": "Telangana SAFE conducts 18,838 inspections on food, drug stores; initiates seizures, license suspensions",
+   "link": "https://www.thehindu.com/news/national/telangana/telangana-safe-conducts-18838-inspections-on-food-drug-stores-initiates-seizures-license-suspensions/article71822016.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T10:46:00Z",
+   "summary": "Telangana SAFE reports 18,838 inspections, 3,465 enforcement actions, and major seizures/suspensions across food and drug wings in Telangana. The Telangana Standards Authority for Food and Essential Drugs (TG SAFE) , which oversees both the Food Safety Wing and the Drugs Control Administration (DCA), conducted a combined 18,838 inspections and initiated 3,465 enforcement actions across the State during their respective reporting periods. The Food Safety Wing conducted 9,458 inspections between December 2025 and November 2026, while the DCA carried out 9,380 inspections between August and November 2026."
+  },
+  {
+   "id": "d3021ef1a8286db3",
+   "title": "A Protest Announced Weeks Ahead, An Assembly Stormed: What Went Wrong In Chhattisgarh?",
+   "link": "https://www.news18.com/india/a-protest-announced-weeks-ahead-an-assembly-stormed-what-went-wrong-in-chhattisgarh-ws-l-10469963.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T10:44:55Z",
+   "summary": "Chhattisgarh is at a crucial juncture, with the government seeking to consolidate its gains in the fight against Naxalism. The last thing it needs is unresolved tribal grievances"
+  },
+  {
+   "id": "e2b81d03cc82ddda",
+   "title": "Mukka Sravani takes oath as Visakhapatnam Mayor promising five lakh saplings",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/mukka-sravani-takes-oath-as-visakhapatnam-mayor-promising-five-lakh-saplings/article71821723.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T10:44:02Z",
+   "summary": "Mukka Sravani, 32, takes oath as GVMC Mayor in Visakhapatnam. She plans five lakh saplings in five years and a ‘Dial Your Mayor’ programme. Mukka Sravani , 32, took oath as Mayor of the Greater Visakhapatnam Municipal Corporation (GVMC) at the Council Hall of the corporation’s head office in Visakhapatnam on Wednesday (December 16, 2026). Joint Collector Gobbilla Vidyadhari administered the oath. She also administered the oath to Potnuru Neelaveni, who was elected corporator from Ward 49. Asked about her first signature in office, Ms."
+  },
+  {
+   "id": "a5ad6ecfc928deaa",
+   "title": "Surat Man Arrested For Molesting Woman Inside Shopping Complex Lift, Police Parade Accused",
+   "link": "https://www.news18.com/india/surat-man-arrested-for-molesting-woman-inside-shopping-complex-lift-police-parade-accused-ws-l-10469796.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T10:43:17Z",
+   "summary": "A 20-year-old man named Jainish Pada was arrested by Sarthana Police in Surat for allegedly molesting a woman inside a lift at Neelkanth Plaza, captured on CCTV."
+  },
+  {
+   "id": "a88ba465e83e5059",
+   "title": "PM Modi four-nation tour LIVE: PM arrives in Brussels, expected to sign trade deal with EU",
+   "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T10:41:28Z",
+   "summary": "Follow The Hindu's LIVE updates as Prime Minister Narendra Modi arrives in Brussels, Belgium, on Wednesday (December 16, 2026), for the final leg of his four-nation tour after concluding his visit to the U.S. In Brussels, Mr. Modi is scheduled to sign a landmark trade deal with the European Union. Negotiations began in 2022 and concluded in January this year. India and the EU are also expected to sign a maritime security pact during Mr. Modi’s visit. Mr. Modi’s four-nation tour that commenced with his visit to the Czech Republic heavily focused on trade and investment."
+  },
+  {
+   "id": "3b0b29e3ba4f5181",
+   "title": "Nilgiri Documentation Centre seeks halt of Eco Park works at Ooty race course",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/nilgiri-documentation-centre-seeks-halt-of-eco-park-works-at-ooty-race-course/article71821666.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T10:40:05Z",
+   "summary": "In an urgent appeal sent to Tamil Nadu Chief Minister C. Joseph Vijay ahead of his proposed visit to The Nilgiris on December 18, it said the 55-acre open space was crucial for the town's environmental balance and disaster management."
+  },
+  {
+   "id": "3de54d7a4bc1e79d",
+   "title": "What gets cheaper for Indians after PM Modi signs India-EU FTA, ‘mother of all deals’, in Belgium",
+   "link": "https://www.hindustantimes.com/india-news/pm-modi-in-brussels-what-gets-cheaper-when-india-signs-mother-of-all-deals-with-eu-101797412957343.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T10:39:33Z",
+   "summary": "The India-EU FTA could make a range of products such across sectors such as agriculture and automobiles cheaper for Indians going forward. | India News Share via Copy link India and the 27-member European Union are set to sign a mega free trade agreement (FTA) in Brussels on Wednesday, which could slash tariffs on nearly 97 per cent of European exports to India."
+  },
+  {
+   "id": "d1ce6972433af0de",
+   "title": "‘Dimagi Naxals’ won't succeed: CM Sai after protestors vandalise Chhattisgarh Assembly",
+   "link": "https://www.thehindu.com/news/national/dimagi-naxals-wont-succeed-cm-sai-after-protestors-vandalise-chhattisgarh-assembly/article71821163.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-16T10:38:21Z",
+   "summary": "Following the incident on Tuesday (December 15, 2026), the police imposed a ban on rallies and other demonstrations on four key roads in the State capital Raipur for two months"
+  },
+  {
+   "id": "688e89ca55fa4fee",
+   "title": "ECI releases post-SIR electoral roll in Andhra Pradesh with 37.80 million electors",
+   "link": "https://www.hindustantimes.com/india-news/eci-releases-post-sir-electoral-roll-in-andhra-pradesh-with-37-80-million-electors-101797417399743.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T10:36:39Z",
+   "summary": "Andhra Pradesh had 41.62 million electors before the Special Intensive Revision (SIR) of the electoral roll | India News Share via Copy link The Election Commission of India (ECI) on Wednesday released the post-Special Intensive Revision (SIR) electoral roll in Andhra Pradesh with 37.80 million electors, compared to 41.62 million before the exercise. Chief electoral officer Vivek Yadav released the roll months after the SIR in Andhra Pradesh began on May 14. After the door-to-door enumeration and verification of the electors, the draft roll was published on July 24 with 37.14 million voters."
+  },
+  {
+   "id": "5bc347293a5dbdb6",
+   "title": "Security breached, barricades scaled, windows smashed: How tribal protesters laid siege to Chhattisgarh assembly",
+   "link": "https://www.hindustantimes.com/india-news/water-cannons-defied-gates-scaled-windows-smashed-how-tribal-protesters-breached-chhattisgarh-assembly-news-101797416457326.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T10:33:56Z",
+   "summary": "The breach has raised serious questions over the security arrangements at the legislature. | India News Share via Copy link Neither barricades, water cannons nor a blanket of security personnel posted at the Chhattisgarh assembly proved to be enough when thousands of tribal protesters swept down on the high-guarded premises and laid siege to it for two hours on Tuesday, news agency PTI reported."
+  },
+  {
+   "id": "826bd07a57080b33",
+   "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-16T10:30:24Z",
+   "summary": ""
+  },
+  {
+   "id": "4971c4d8075cf596",
+   "title": "Britain to make all households pay 150 pounds a year for BBC",
+   "link": "https://www.reuters.com/world/uk/uks-burnham-plans-150-bbc-levy-all-homes-times-reports-2026-12-15/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T10:29:52Z",
+   "summary": ""
+  },
+  {
+   "id": "e3cde77181e9411f",
+   "title": "G20 leaders diverge from Trump before he dines with Xi",
+   "link": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T10:28:41Z",
+   "summary": ""
+  },
+  {
+   "id": "597a9b573d8595be",
+   "title": "TMC Moves 21 Disqualification Petitions Against 20 Rebel MPs And Kirti Azad",
+   "link": "https://www.news18.com/india/tmc-moves-21-disqualification-petitions-against-20-rebel-mps-and-kirti-azad-ws-l-10469920.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T10:25:59Z",
+   "summary": "The Trinamool Congress has submitted 21 disqualification petitions to the Lok Sabha Secretariat against 20 rebel MPs who announced a merger with the NCPI. Quick Answers The Trinamool Congress (TMC) asked the Lok Sabha to disqualify 21 of its MPs on Wednesday and handed 21 petitions to the Lok Sabha Secretariat. Twenty of the petitions are against MPs who had announced that they were merging with the Nationalist Citizens Party of India (NCPI). The 21st is against Kirti Azad, the MP from Burdwan-Durgapur. He defied the party whip and voted for delimitation-linked bills during the recent Parliament sitting."
+  },
+  {
+   "id": "aedd0381e63e6a10",
+   "title": "Parliamentary Panel Calls For Ban On Tobacco, Pan Masala, Liquor Ads On Hoardings",
+   "link": "https://www.news18.com/india/parliamentary-panel-calls-for-ban-on-tobacco-pan-masala-liquor-ads-on-hoardings-ws-ekl-10469731.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T10:25:44Z",
+   "summary": "The proposed nationwide restriction is intended to prevent companies from using hoardings to indirectly promote tobacco, liquor and other restricted products. The proposed nationwide restriction seeks to tackle the practice of surrogate advertising, through which brands use indirect promotions and brand extensions to advertise products whose direct promotion is restricted. The announcement stated that existing laws and regulations governing these products, as enacted by Parliament, would be implemented. The move is intended to prevent companies from using hoardings to indirectly promote tobacco, liquor and other restricted products."
+  },
+  {
+   "id": "edf8391627490149",
+   "title": "Balaji Telefilms firing: Shooters identified, pillion rider live-streamed attack to Bishnoi aide",
+   "link": "https://www.hindustantimes.com/india-news/balaji-telefilms-firing-shooters-identified-pillion-rider-live-streamed-attack-to-bishnoi-aide-101797416508434.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T10:21:48Z",
+   "summary": "The police identified the rider, who fired nine shots at the production house’s office, as Himanshu, while the pillion rider has been identified as Tushar."
+  },
+  {
+   "id": "537678e6fd983f0f",
+   "title": "India opens to free trade with developed world in historic policy pivot",
+   "link": "https://www.reuters.com/world/china/india-opens-free-trade-with-developed-world-historic-policy-pivot-2026-12-16/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T10:19:49Z",
+   "summary": ""
+  },
+  {
+   "id": "fd60a6adfbb34d10",
+   "title": "No record of Saurav Das's birth in Puducherry, parents' details inconsistent: What Delhi HC was told",
+   "link": "https://www.hindustantimes.com/india-news/no-record-of-cjp-saurav-das-birth-in-puducherry-parents-details-inconsistent-what-delhi-hc-was-told-101797413710040.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T10:18:20Z",
+   "summary": "The passport office said it had not found any record of his birth in Puducherry and added that details about his parents differed across various records."
+  },
+  {
+   "id": "66ff0a6d92f52c25",
+   "title": "Chhattisgarh CM targets ‘Dimaagi Naxals’ after assembly breach; Baghel hits back",
+   "link": "https://www.hindustantimes.com/india-news/chhattisgarh-cm-targets-dimaagi-naxals-after-assembly-breach-baghel-hits-back-101797416209462.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-16T10:16:49Z",
+   "summary": "The Raipur police commissionerate has imposed a two-month ban on rallies, processions and other demonstrations on four major roads in Raipur, | India News Share via Copy link There is room for dialogue in a democracy, not violence, Chhattisgarh chief minister Vishnu Deo Sai said on Wednesday, a day after thousands of tribal protesters stormed the Chhattisgarh assembly in Raipur. Tuesday’s incident has led to sharp attacks on the ruling Bharatiya Janata Party (BJP) government from the Opposition, which has demanded the resignation to top government functionaries over the vandalism at the assembly."
+  },
+  {
+   "id": "6397a0134975a30d",
+   "title": "Hours Before Firing At Ekta Kapoor's Office, CCTV Shows Shooters Taking Bike From Parking Lot",
+   "link": "https://www.news18.com/india/hours-before-firing-at-ekta-kapoors-office-cctv-shows-shooters-taking-bike-from-parking-lot-ws-l-10469907.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-16T10:09:14Z",
+   "summary": "Fresh CCTV footage in the Balaji Telefilms firing case shows suspects collecting a motorcycle in Mumbai. Police recovered the bike in Bhayander. In another development, police recovered the red TVS Apache allegedly used by the suspects from Bhayander on Wednesday. According to sources, around nine rounds were fired outside Balaji House in Dalia Industrial Estate on Tuesday night. The motorcycle has emerged as a key lead in the investigation. Preliminary information suggested that it had been sold to two people before the firing."
   },
   {
    "id": "ebfee5e362f47169",
@@ -607,25 +814,52 @@
    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "category": "BBC",
-   "published": "2026-12-16T09:49:23Z",
+   "published": "2026-12-16T10:02:36Z",
    "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation. US President Donald Trump has defended his relationship with Russia's Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its allies over the war in Ukraine. Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while he thought Ukraine's President Volodymyr Zelensky did not."
   },
   {
-   "id": "9409296c6dc60d52",
-   "title": "Absence of end valve led to Guruvayur gas explosion, says Home Minister Chennithala citing report",
-   "link": "https://www.thehindu.com/news/national/kerala/absence-of-end-valve-led-to-guruvayur-gas-explosion-says-home-minister-chennithala-citing-report/article71821924.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T09:42:32Z",
-   "summary": "Accusing Indian Oil-Adani Gas of failing to monitor pipeline work, Chennithala alleges that company repeatedly subcontracted the assignment, eventually entrusting it to people without requisite technical knowledge"
-  },
-  {
-   "id": "4d1142888f07c198",
-   "title": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says",
-   "link": "https://www.reuters.com/business/media-telecom/eus-starlink-rival-offer-alternative-starshield-eutelsat-ceo-says-2026-12-16/",
+   "id": "7ec32d967cfaf5bb",
+   "title": "HSBC to write down $8.5 billion in equity from change in BoCom accounting",
+   "link": "https://www.reuters.com/business/finance/hsbc-write-down-85-billion-equity-change-bocom-accounting-2026-12-16/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-16T09:41:15Z",
+   "published": "2026-12-16T10:01:35Z",
+   "summary": ""
+  },
+  {
+   "id": "f5b2019aee02e55b",
+   "title": "IPL withdrawals: BCCI backs franchises, signals wider consequences",
+   "link": "https://www.cricbuzz.com/cricket-news/141308/ipl-withdrawals-bcci-backs-franchises-signals-wider-consequences",
+   "source": "Cricbuzz",
+   "category": "Top Stories",
+   "published": "2026-12-16T10:00:29Z",
+   "summary": "BCCI has also asked franchise to initiate legal proceedings over any breach of contracts Mitchell Marsh and Liam Livingstone could face significant consequences after the Board of Control for Cricket in India (BCCI) issued a stern warning to the two players over their withdrawals from the IPL to take up contracts in the Pakistan Super League (PSL). The pair recently defected to play as Direct Signings in the PSL, a tournament that runs for roughly half the duration of the IPL. Their moves follows Marco Jansen's decision to 'retire' from the IPL, after he'd been retained by the Punjab Kings."
+  },
+  {
+   "id": "ba0598df0fa56770",
+   "title": "Japan Tobacco Shares Fall After Imperial Rejects Initial Bid",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-16T09:56:02Z",
+   "summary": ""
+  },
+  {
+   "id": "7a5b6f28a7bf1a90",
+   "title": "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history",
+   "link": "https://www.cricinfo.com/story/ipl-auction-2027-kkr-buy-ben-stokes-for-inr-14-crore-1567177",
+   "source": "Cricinfo",
+   "category": "Top Stories",
+   "published": "2026-12-16T09:51:57Z",
+   "summary": "Ben Stokes returns to the IPL for the first time since 2023, with KKR buying him for INR 14 crore"
+  },
+  {
+   "id": "7d29593039e14a50",
+   "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards",
+   "link": "https://www.reuters.com/legal/litigation/australia-probes-criminal-links-cyberattacks-albanese-urges-ai-safeguards-2026-12-16/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-16T09:47:21Z",
    "summary": ""
   },
   {
@@ -638,21 +872,21 @@
    "summary": "For Bangladesh, the day stands for identity, independence, sovereignty and self-respect. This year it comes with a political row over the ousted former Prime Minister Sheikh Hasina."
   },
   {
-   "id": "ad03765c18ddf4b2",
-   "title": "Kuvempu University to host two-day conference on human-elephant conflict",
-   "link": "https://www.thehindu.com/news/national/karnataka/kuvempu-university-to-host-two-day-conference-on-human-elephant-conflict/article71821898.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T09:38:53Z",
-   "summary": "The suggestions that emerge will be compiled and submitted to the government of Karnataka, which is beset by incidents of human-elephant conflict. Kuvempu University. The conference will be held in the Seminar Hall of the Department of Applied Zoology in the university’s campus at Shankarghatta on December 18-19, 2026. | Photo Credit: Special Arrangement The Department of Studies in Wildlife and Management of Kuvempu University has organised a two-day conference on human-elephant conflict starting December 18. The conference has been convened in view of the human-elephant conflict in Hassan, Chikkamagaluru district and other parts of Karnataka."
-  },
-  {
-   "id": "16128356079e7e26",
-   "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
-   "link": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/",
+   "id": "7fd32e83c8d286b9",
+   "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike",
+   "link": "https://www.reuters.com/world/uk/uk-inflation-unexpectedly-holds-36-november-2026-12-16/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-16T09:37:05Z",
+   "published": "2026-12-16T09:38:58Z",
+   "summary": ""
+  },
+  {
+   "id": "eb569dbb9363989b",
+   "title": "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-16T09:37:37Z",
    "summary": ""
   },
   {
@@ -665,246 +899,12 @@
    "summary": "According to real estate experts, homebuyers may have to pay more to register properties, sellers could face changes in transaction costs. The revision comes after a gap of 12 years. The previous general revision was carried out in 2014. The new rates do not automatically mean that homes will become 20 per cent more expensive. The immediate impact is likely to be on property registration costs, while any change in market prices and rents will depend on how buyers, sellers, landlords and tenants respond. Circle rates are the minimum government-assessed values of properties."
   },
   {
-   "id": "b930f018a9ecb544",
-   "title": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 8, 2027",
-   "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T09:32:16Z",
-   "summary": "Senior advocates Kapil Sibal and Siddhartha Dave, appearing for Mr. Khalid and Mr. Imam respectively, argued that the two activists had been in jail for over six years, and that charges were yet to be framed"
-  },
-  {
-   "id": "58fd0b3304363fc7",
-   "title": "World stocks wobble as Santa rally hopes fade",
-   "link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T09:25:52Z",
-   "summary": ""
-  },
-  {
-   "id": "0e24c16eedb6559c",
-   "title": "40 labourers injured in road accident in Belagavi district",
-   "link": "https://www.thehindu.com/news/national/karnataka/40-labourers-injured-in-road-accident-in-belagavi-district/article71821909.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T09:25:30Z",
-   "summary": "40 labourers injured in Belagavi district road accident after goods vehicle overturns while avoiding a motorcyclist; all are under treatment and out of danger. As many as 40 labourers were injured in a road accident near Hidkal in Belagavi district of Karnataka on December 16. The driver of a goods vehicle transporting workers for sugarcane harvesting lost control of the vehicle. The driver lost control while attempting to avoid a motorcyclist, causing the vehicle to overturn on the road. The vehicle was transporting 43 workers from Rajanakatti village to Hidakal village to harvest cane."
-  },
-  {
-   "id": "a041dcb1b5f18cf5",
-   "title": "China enters 2027 with upper hand as US trade tensions rumble on",
-   "link": "https://www.reuters.com/world/china/china-enters-2027-with-upper-hand-us-trade-tensions-rumble-2026-12-16/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T09:24:23Z",
-   "summary": ""
-  },
-  {
-   "id": "743eaab17b1e5599",
-   "title": "Gujarat gurdwara row: AAP Govt moves resolution in Punjab Assembly against demolition of Sikh shrine",
-   "link": "https://www.thehindu.com/news/national/gujarat-gurdwara-row-aap-govt-moves-resolution-in-punjab-assembly-against-demolition-of-sikh-shrine/article71821897.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T09:22:18Z",
-   "summary": "During the special session of the Punjab Assembly, Education Minister Harjot Singh Bains moved the resolution, condemning the demolition of the gurdwara in the BJP-ruled Gujarat"
-  },
-  {
-   "id": "260fba41fff40e7d",
-   "title": "Jailed Actor Darshan's Son Rides Bike With 'WILL RUN' Plate, Defends Move Citing Privacy",
-   "link": "https://www.ndtv.com/karnataka-news/jailed-actor-darshans-son-vinish-rides-bike-with-will-run-plate-defends-move-citing-privacy-12471776#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T09:20:31Z",
-   "summary": "On December 13, Vinish posted a video on social media in which he appeared to show off the customised \"WILL RUN\" plate before the clip showed him riding the motorcycle."
-  },
-  {
-   "id": "e1ec39c6455feb2e",
-   "title": "Amit Shah’s Blunt Message To BJP MPs, MLAs In UP: 'Do Not Think You Are Bigger Than The Party' | Exclusive",
-   "link": "https://www.news18.com/india/amit-shahs-blunt-message-to-bjp-mps-mlas-in-up-do-not-think-you-are-bigger-than-the-party-exclusive-ws-lt-10469585.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T09:18:27Z",
-   "summary": "Amit Shah has made it clear that no elected representative is bigger than the party and that ignoring grassroots workers will not be tolerated. Quick Answers In a two-day visit covering key regions of Uttar Pradesh, the Home Minister stressed grassroots mobilisation, door-to-door campaigning and early voter turnout as the BJP steps up preparations for the 2027 Assembly elections."
-  },
-  {
-   "id": "4971c4d8075cf596",
-   "title": "Britain to make all households pay 150 pounds a year for BBC",
-   "link": "https://www.reuters.com/world/uk/uks-burnham-plans-150-bbc-levy-all-homes-times-reports-2026-12-15/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T09:15:54Z",
-   "summary": ""
-  },
-  {
-   "id": "054914fa18fbd508",
-   "title": "District Collector sexual harassment case: Madras High Court grants bail to TVK MLA",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/district-collector-sexual-harassment-case-madras-high-court-grants-bail-to-tvk-mla/article71820990.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-16T09:13:55Z",
-   "summary": "Madras High Court grants bail to TVK MLA in District Collector sexual harassment case, with restrictions to stay in Tiruppur and ICC video-appearances. The Madras High Court on Wednesday (December 16, 2026) granted bail to the ruling Tamilaga Vettri Kazhagam (TVK) MLA in the case pertaining to sexual harassment case of a District Collector on condition that he must stay in Tiruppur town for eight weeks and not enter where the complaint has been filed against him, during the period. Justice V."
-  },
-  {
-   "id": "f5dfb0eb6d4152be",
-   "title": "After 5 Nominations, Why Independents Are Crucial To Omar Abdullah's Party",
-   "link": "https://www.ndtv.com/india-news/after-5-nominations-why-independents-are-crucial-to-omar-abdullahs-party-12471951#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T09:13:28Z",
-   "summary": "The development comes at a politically sensitive time for the National Conference (NC), which has been dealing with internal dissent following the October cabinet expansion."
-  },
-  {
-   "id": "0c3e2764b4449313",
-   "title": "Prashant Kishor welcomes Congress-RJD split as party mulls to end Bihar alliance: ‘Historic opportunity’",
-   "link": "https://www.hindustantimes.com/india-news/prashant-kishor-welcomes-congress-rjd-split-as-party-mulls-to-end-bihar-alliance-historic-opportunity-101797410547070.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T09:11:36Z",
-   "summary": "Prashant Kishor's remarks come after the Bihar Congress unit unanimously resolved to end its nearly three-decade alliance with the RJD on Tuesday. | India News Share via Copy link Jan Suraaj Party leader Prashant Kishor has welcomed Congress' anticipated move to break away from the Rashtriya Janata Dal (RJD) in Bihar. Speaking to reporters on Wednesday, the Bankipur MLA hailed the split as a \"historic opportunity\" for the Congress to make progress in the state."
-  },
-  {
-   "id": "043b12154d7ef453",
-   "title": "Stock Market Crash LIVE: Sensex slumps 800 pts, Nifty below 25,700; banks, auto, IT shares weigh",
-   "link": "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
-   "source": "Business Standard",
-   "category": "Top Stories",
-   "published": "2026-12-16T09:11:31Z",
-   "summary": "Sensex Today | Stock Market Crash LIVE Updates Wednesday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.72 per cent and 0.83 per cent, respectively"
-  },
-  {
-   "id": "c4cfbdc46b230713",
-   "title": "12 Uttar Pradesh legislative council seats to go to polls on January 7",
-   "link": "https://www.hindustantimes.com/india-news/12-uttar-pradesh-legislative-council-seats-to-go-to-polls-on-january-7-101797412005945.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T09:06:45Z",
-   "summary": "The 11 outgoing BJP MLCs include ministers Swatantra Dev Singh, Arvind Kumar Sharma and Dara Singh Chauhan | India News Share via Copy link The elections for 12 Uttar Pradesh legislative council seats will be held on January 7, the Election Commission of India (ECI) announced on Wednesday, months before the state assembly elections are due. Members of the legislative assembly (MLAs) will vote to elect members of the legislative council (MLCs). The counting is scheduled for the same day. The ECI said the notification for the January 7 poll will be issued on December 21."
-  },
-  {
-   "id": "940606087c4d61e7",
-   "title": "Asansol Coal Mine Blast Live Updates: 18 Bodies Recovered, Bengal CM Says DNA Tests To Identify Victims",
-   "link": "https://www.news18.com/india/asansol-coal-mine-blast-live-updates-west-bengal-mine-explosion-death-toll-trapped-workers-rescue-operation-suvendu-adhikari-chinakuri-colliery-december-16-2026-liveblog-ws-l-10469032.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T09:06:34Z",
-   "summary": "Asansol Coal Mine explosion rescue operation LIVE Updates: The death toll in the explosion at ECL Chinakuri No. 3 Colliery in West Bengal’s Kulti area has reached 18"
-  },
-  {
-   "id": "f4a34c15cc9632a3",
-   "title": "2 Assam Rifles Soldiers, 3 Kuki Insurgents Named In NIA Chargesheet Over Manipur Chief Minister Advance Convoy Ambush",
-   "link": "https://www.ndtv.com/india-news/2-assam-rifles-soldiers-3-kuki-insurgents-named-in-nia-chargesheet-over-manipur-chief-minister-advance-convoy-ambush-12471782#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T09:06:05Z",
-   "summary": "All five face charges under the stringent UAPA under which getting bail is near-impossible, apart from charges under other laws The National Investigation Agency (NIA) in a statement said a supplementary chargesheet has also been filed against three more accused linked to the banned insurgent group body 'G5' and \"terror gang Arambai Tenggol\" for killing a woman in Manipur's Jiribam district in November 2024. The 'G5' is an umbrella body of armed groups whose members are from the valley-dominant Meitei community."
-  },
-  {
-   "id": "211e98dbe9239cf5",
-   "title": "Bengal Coal Mine Blast Leaves 18 Dead. A Look At Major Mining Accidents In India",
-   "link": "https://www.ndtv.com/india-news/bengal-asansol-coal-mine-blast-leaves-18-dead-a-look-at-major-mining-accidents-in-india-12471027#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-16T09:05:37Z",
-   "summary": "From coal mine explosions in Jharkhand to flooded mines in Assam and Meghalaya, here is a look at some of the major mining accidents reported in India."
-  },
-  {
-   "id": "de660fcc4ddb1553",
-   "title": "Stepping stone to amino acids discovered on Titan",
-   "link": "https://phys.org/visualstories/2026-12-stone-amino-acids-titan.amp",
-   "source": "Science X",
-   "category": "Top Stories",
-   "published": "2026-12-16T09:05:36Z",
-   "summary": ""
-  },
-  {
-   "id": "4dd34d820171f1bd",
-   "title": "India-EU FTA: PM Modi Arrives In Brussels For Signing Of ‘Mother Of All Trade Deals’",
-   "link": "https://www.news18.com/world/india-eu-fta-pm-modi-arrives-in-brussels-for-signing-of-mother-of-all-trade-deals-ws-kl-10469676.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T08:57:14Z",
-   "summary": "PM Modi said in a social media post, “Landed in Brussels. This visit is going to give a strong impetus to India-EU ties across a broad range of sectors.”"
-  },
-  {
-   "id": "20a6745e9f150e45",
-   "title": "Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus",
-   "link": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-16T08:57:04Z",
-   "summary": ""
-  },
-  {
    "id": "86800669c00ae40b",
    "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
    "link": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
    "source": "Bloomberg.com",
    "category": "Bloomberg",
-   "published": "2026-12-16T08:43:27Z",
-   "summary": ""
-  },
-  {
-   "id": "2628422edc021f2d",
-   "title": "Who are Uday Saharan and Vikalp Tiwari?",
-   "link": "https://www.cricbuzz.com/cricket-news/141307/who-are-uday-saharan-and-vikalp-tiwari",
-   "source": "Cricbuzz",
-   "category": "Top Stories",
-   "published": "2026-12-16T08:40:54Z",
-   "summary": "The uncapped Indian youngsters who earned impressive deals in the IPL 2027 auction. Here's all you need to know about them Siddharth Joon is just 20, but possesses a six-hitting game that deserves the bidding tussle that he sparked. He smashed the most sixes in this year's DPL - 34 - and came away with a season strike rate of 204.38. The youngster trialled with 8 of the 10 teams in the IPL, and turned heads almost everywhere. Earlier this month, he was named in Delhi's squad for the Men’s Under-23 State-A Trophy T20 2026–27."
-  },
-  {
-   "id": "af9e08c97bf9dc06",
-   "title": "Girl’s Grit, Surgeons’ Skill & Ayushman Bharat: How A Teenager Who Drank Acid Is Learning To Eat Again",
-   "link": "https://www.news18.com/india/girls-grit-surgeons-skill-ayushman-bharat-how-a-teenager-who-drank-acid-is-learning-to-eat-again-ws-klrt-10469506.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-16T08:39:51Z",
-   "summary": "After more than 20 failed attempts to widen her damaged food pipe, surgeons built a new one from her colon. Ayushman Bharat covered the cost of all surgeries"
-  },
-  {
-   "id": "eb569dbb9363989b",
-   "title": "Tech Leads Rebound in Stocks, Bitcoin Extends Drop: Markets Wrap",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg.com",
-   "category": "Bloomberg",
-   "published": "2026-12-16T08:39:18Z",
-   "summary": ""
-  },
-  {
-   "id": "029aba9868add84a",
-   "title": "‘Was prepared for imprisonment’: CJP’s Abhijeet Dipke after police questioning over Shivaji Park protest",
-   "link": "https://www.hindustantimes.com/india-news/was-prepared-for-imprisonment-cjp-s-abhijeet-dipke-after-police-questioning-over-shivaji-park-protest-101797410022323.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T08:33:41Z",
-   "summary": "The CJP earlier criticised the timing of the summons, questioning why they were issued while Dipke and others were touring drought-affected areas statewide. | India News Share via Copy link The Shivaji Park police on Wednesday questioned Cockroach Janta Party (CJP) founder Abhijeet Dipke for about an hour in connection with the first information report (FIR) registered after the October 2 gathering at Shivaji Park without prior police permission. Dipke reached the Shivaji Park police station around 11am and left an hour later."
-  },
-  {
-   "id": "ba039d9ce8d1b63b",
-   "title": "How India's quest to predict the monsoon uncovered El Niño's atmospheric link",
-   "link": "https://www.hindustantimes.com/india-news/how-india-quest-to-predict-the-monsoon-uncovered-el-ni-o-atmospheric-link-101797409267378.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T08:29:50Z",
-   "summary": "The discovery was a major step in understanding the monsoon and by 1923, IMD's forecast began incorporating the El Niño-Southern Oscillation relationship. | India News Share via Copy link The strongest El Niño in the modern observational record has turned fresh attention to a discovery made by an India Meteorological Department (IMD) chief more than a century ago. In the early 1900s, Sir Gilbert Walker wasn't trying to understand El Niño. He was chasing an answer to a question that had long troubled India's forecasters: how to predict the monsoon. The search had begun much earlier."
-  },
-  {
-   "id": "6259687ef21abcdd",
-   "title": "'Committed to constructive ties with Bangladesh': EAM Jaishankar on Bangladesh's Victory Day",
-   "link": "https://www.hindustantimes.com/india-news/committed-to-constructive-ties-with-bangladesh-eam-jaishankar-on-bangladeshs-victory-day-101797408779257.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-16T08:25:56Z",
-   "summary": "The Instrument of Surrender was signed in Dhaka by Pakistan's Eastern Command chief Lt Gen Amir Abdullah Khan Niazi and India's Lt Gen Jagjit Singh Aurora."
-  },
-  {
-   "id": "1cf9304d56ebe8d9",
-   "title": "Indonesia Hikes Key Rate to 6.25% After Rupiah Tests Record Lows",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows",
-   "source": "Bloomberg.com",
-   "category": "Bloomberg",
-   "published": "2026-12-16T08:25:15Z",
+   "published": "2026-12-16T09:30:56Z",
    "summary": ""
   }
  ],

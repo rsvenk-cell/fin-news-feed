@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:05:42Z",
+ "generated": "2026-12-18T08:56:36Z",
  "daily": [
   {
    "id": "cc7614300a272076",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-18T08:05:42Z",
+   "published": "2026-12-18T08:56:36Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-18T08:05:42Z",
+   "published": "2026-12-18T08:56:36Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-17-12-2026-against-pratik-rameshchandra-shah-pan-alwps7673q-defaulter-in-the-matter-of-platinum-corporations-ltd-under-recovery-certificate-no-582-of-2015_106337.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-18T08:05:42Z",
+   "published": "2026-12-18T08:56:36Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,71 +34,89 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-18T08:05:42Z",
+   "published": "2026-12-18T08:56:36Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "927013e343393bcd",
-   "title": "BSE shares jump 7.6% as brokerages raise targets after pricing revision",
-   "link": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece",
-   "source": "BusinessLine Markets",
-   "category": "Markets",
-   "published": "2026-12-18T07:57:59Z",
-   "summary": "Shares of BSE Limited were trading at ₹4,255 on the NSE at 1.02 pm on Friday, up ₹302, or 7.64%, from the previous close of ₹3,953. The stock is up 4.24 per cent in a week and 13.38 per cent in a month, against Nifty 50 gains of -0.73 per cent and 2.00 per cent. Year-to-date, it has risen 62.04 per cent versus a 1.59 per cent fall in the Nifty. Its 52-week high is ₹4,446.80, set on May 27, 2026. The price-to-earnings ratio is 52.48. Most brokerages turned positive on the revised pricing."
-  },
-  {
-   "id": "951d4b129d90d5e7",
-   "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
-   "link": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
+   "id": "35d423fe8063233f",
+   "title": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
+   "link": "https://www.livemint.com/market/stock-market-news/nse-vs-bse-which-exchange-stock-to-buy-after-sharp-rally-brokerage-upgrades-and-fee-changes-experts-decode-target-11797580673602.html",
    "source": "Mint Markets",
    "category": "Markets",
-   "published": "2026-12-18T07:57:52Z",
-   "summary": "PSU bank stocks rallied after reports of a proposed FDI limit hike to 49 per cent. Which lenders stand to benefit the most, and should investors buy, sell or hold?"
+   "published": "2026-12-18T08:52:28Z",
+   "summary": "NSE and BSE shares surged to record or near-record levels, buoyed by strong trading activity and optimism about India’s capital markets. Analysts see stronger market leadership and earnings visibility at NSE, while BSE’s revised transaction fees may support growth."
+  },
+  {
+   "id": "700458d0c6bf39c2",
+   "title": "Vadhvan Port: 5,300 fishing families in line for compensation; total payout still undisclosed",
+   "link": "https://www.thehindubusinessline.com/economy/logistics/vadhvan-port-5300-fishing-families-in-line-for-compensation-total-payout-still-undisclosed/article71830270.ece",
+   "source": "BusinessLine Economy",
+   "category": "Economy",
+   "published": "2026-12-18T08:51:34Z",
+   "summary": "Compensation for ~5,300 Palghar fishers under Vadhvan Port: claims, verification, six categories, and future community investments outlined. The claims process will commence immediately, with eligible fishing families required to submit their claims and supporting documents, followed by verification before the compensation is disbursed, Jawaharlal Nehru Port Authority (JNPA) officials told BusinessLine on Friday. The estimated number of beneficiaries --- about, 5300 families --- is based on the 2023 report of the Central Marine Fisheries Research Institute (CMFRI) and is subject to final verification and approval, the officials said."
+  },
+  {
+   "id": "43ee31bdca0b51c4",
+   "title": "Global oil reserves expected to refill 80% by end of 2027",
+   "link": "https://www.business-standard.com/markets/news/global-oil-reserves-expected-to-refill-80-by-end-of-2027-126121800511_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-18T08:47:12Z",
+   "summary": "If the global market sees average surplus of 1mbpd in Q1 & Q2 2027, we expect replenishment up to 80% of the lost barrels of OCED reserves by end of 2027, says Mohammed Imran of Mirae Asset Sharekhan."
+  },
+  {
+   "id": "184bd4549254362a",
+   "title": "Carlsberg IPO Day 2 Live Updates: IPO sees full subscription",
+   "link": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-2-subscription-status-live-news-updates/article71829753.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-18T08:44:20Z",
+   "summary": "Carlsberg India IPO received 1.79 times subscription by 2.09 pm on Day 2. QIBs bid 0.23 times, NIIs 3.89 times and retail portion 1.78 times. Sillverton Industries IPO saw 3.81x subscription and Svatantra Microfin at 1.02x on final day, with strong institutional demand and growth funding plans. Svatantra Microfin IPO booked 1.02 times by 1.09 pm. QIBs: 2.53 times, NIIs: 0.45 times, Retail 0.41 times and employee portion 0.99 times Carlsberg India IPO received 1.53 times subscription by 1.03 pm on Day 2."
   },
   {
    "id": "e78b1a2de231a890",
-   "title": "Sensex today | Stock Market Live Updates: Sensex, Nifty recover early losses; BSE up 7.69%",
+   "title": "Sensex today | Stock Market Live Updates: Sensex up 200 pts, Nifty near 25,750; BSE shares jump 8%",
    "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-18th-december-2026/article71829641.ece",
    "source": "BusinessLine Markets",
    "category": "Markets",
-   "published": "2026-12-18T07:57:24Z",
-   "summary": "Sensex, Nifty, Share Prices Live: The Sensex and Nifty were trading higher at 12.45 pm on Friday, after both fell in early trade. Banking and pharmaceutical stocks led the recovery."
+   "published": "2026-12-18T08:43:47Z",
+   "summary": "Sensex, Nifty, Share Prices Live: Benchmark indices Sensex and Nifty were trading higher in the afternoon session on Friday, after both fell in early trade. Banking and pharmaceutical stocks led the recovery."
   },
   {
-   "id": "842a1c4d37a2ad31",
-   "title": "ICAR-NRCP decodes whole-genome sequence of indigenous Ghoongroo pig",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/icar-nrcp-decodes-whole-genome-sequence-of-indigenous-ghoongroo-pig/article71830250.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-18T07:51:48Z",
-   "summary": "ICAR-NRCP decodes and releases the whole-genome sequence of India's indigenous Ghoongroo pig for open research, aiding precision breeding and disease resilience. In a significant stride for Indian livestock genomics and rural piggery development, scientists at the ICAR–National Research Centre on Pig (ICAR-NRCP) in Guwahati have successfully decoded the whole-genome sequence of the indigenous Ghoongroo pig, native to West Bengal and widely reared in Assam and adjoining states."
+   "id": "4ec912e6d1fa971d",
+   "title": "IndiGo shares slide on oil spike, Adani airline buzz",
+   "link": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-18T08:43:07Z",
+   "summary": "The decline follows a rise in crude oil prices and reports that the Adani Group is exploring a partnership with IndiGo co-founder Rakesh Gangwal for an airline venture"
   },
   {
-   "id": "4a4aabb23c283277",
-   "title": "Piramal Finance bond: Get 9.15% fixed return every year; check maturity date, minimum investment, credit rating",
-   "link": "https://www.livemint.com/market/piramal-finance-bond-get-9-15-fixed-return-every-year-check-maturity-date-minimum-investment-credit-rating-11797578430164.html",
+   "id": "e8d86b6bfe372aa6",
+   "title": "₹0.43 to ₹110.28: Bonus shares, dividend-bound multibagger penny stock turns ₹1 lakh into ₹2.56 crore in 5 years",
+   "link": "https://www.livemint.com/market/stock-market-news/rs-0-43-to-rs-110-28-bonus-shares-dividend-bound-multibagger-penny-stock-turns-rs-1-lakh-into-rs-2-56-crore-in-5-years-11797579565675.html",
    "source": "Mint Markets",
-   "category": "Business",
-   "published": "2026-12-18T07:47:49Z",
-   "summary": "Piramal Finance bond issue: Piramal Finance bond issue carries a fixed interest rate of 9.15%, payable annually. Piramal Finance comes with AA+ rating. It will mature in September 2031."
+   "category": "Markets",
+   "published": "2026-12-18T08:36:54Z",
+   "summary": "Multibager penny stock: The board of directors of the company has scheduled meeting on 23 December to consider and approve proposal for bonus shares, and ₹0.50 per share interim dividend"
   },
   {
-   "id": "3db1654c9eac786a",
-   "title": "ITAT Holds AO Failed to Satisfy Conditions Under First Proviso to Section 147",
-   "link": "https://studycafe.in/itat-holds-ao-failed-to-satisfy-conditions-under-first-proviso-to-section-147-428073.html",
+   "id": "7beee9eda0bdd617",
+   "title": "ITAT Allows Full TDS Credit to Commission Agent, Holds Gross Sales Not Part of Turnover",
+   "link": "https://studycafe.in/itat-allows-full-tds-credit-to-commission-agent-holds-gross-sales-not-part-of-turnover-428079.html",
    "source": "StudyCafe",
    "category": "Direct Tax",
-   "published": "2026-12-18T07:45:30Z",
-   "summary": "The ITAT Delhi held that reopening beyond four years as invalid where AO had already completed scrutiny assessment under Section 143(3). The assessee, M/s. Venus Recruiter Pvt. Ltd ., filed its return of income for Assessment Year 2012-13 declaring a total income of Rs. 9,36,532. The AO subsequently completed a scrutiny assessment under Section 143(3) of the Income Tax Act, 1961, on 30/03/2015. Thereafter, based on information received from the Investigation Wing regarding transactions involving Rs. 10 crore received from M/s. Delight Resorts Pvt."
+   "published": "2026-12-18T08:36:34Z",
+   "summary": "The ITAT has ruled that a Kaccha Arahtia is entitled to full TDS credit, including tax deducted on sales made on behalf of principals, as gross sale proceeds do not form part of the commission agent's turnover. The Income Tax Appellate Tribunal ( ITAT ), Bangalore Bench , has held that a commission agent acting as a Kaccha Arahtia is entitled to claim full Tax Deducted at Source ( TDS ) credit , including the tax deducted on sales made on behalf of principals."
   },
   {
-   "id": "8ef4f0c13a324d63",
-   "title": "Gold loan margin call: Use savings or borrow elsewhere?",
-   "link": "https://www.business-standard.com/markets/news/gold-loan-margin-call-use-savings-or-borrow-elsewhere-126121800425_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-18T07:45:07Z",
-   "summary": "If your gold loan gets a margin call, use surplus cash and liquid investments first, and borrow again only if you can see how you will repay it"
+   "id": "35d72fa283141064",
+   "title": "Last Date To File ITR For FY 2026-27 With Tax Penalties",
+   "link": "https://www.caclubindia.com/articles/last-date-to-file-itr-for-fy-202627-with-tax-penalties-56929.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-18T08:32:41Z",
+   "summary": ""
   },
   {
    "id": "56fd069444683309",
@@ -124,15 +142,6 @@
    "link": "https://www.caclubindia.com/judiciary/central-excise-pendency-of-a-credit-dispute-is-no-ground-to-withhold-a-rule-5-refund-cestat-allahabad-12507.asp",
    "source": "CAclubindia",
    "category": "Indirect Tax",
-   "published": "2026-12-18T07:42:00Z",
-   "summary": ""
-  },
-  {
-   "id": "9610caad48ba2a45",
-   "title": "Service Tax: Demand cannot rest on third-party private records without corroboration - CESTAT Allahabad",
-   "link": "https://www.caclubindia.com/judiciary/service-tax-demand-cannot-rest-on-third-party-private-records-without-corroboration-cestat-allahabad-12508.asp",
-   "source": "CAclubindia",
-   "category": "Business",
    "published": "2026-12-18T07:42:00Z",
    "summary": ""
   },
@@ -171,6 +180,15 @@
    "category": "Direct Tax",
    "published": "2026-12-18T07:00:58Z",
    "summary": "ITAT Delhi deletes Rs.24 lakh addition under Section 69C as purchases were recorded in regular books and payments made from disclosed bank accounts. The Delhi Bench of the Income Tax Appellate Tribunal, in the case of Raina Jain vs. DCIT , vide its order dated 9th December 2026, held that Section 69C of the Income-tax Act, 1961, deals with the source of expenditure and not the genuineness of expenditure itself."
+  },
+  {
+   "id": "8adf9a677af5fca4",
+   "title": "PAPITA.co Launches Doorstep Delivery with Prepaid Customs Duties and Taxes in India",
+   "link": "https://www.tribuneindia.com/news/business/papita-co-launches-doorstep-delivery-with-prepaid-customs-duties-and-taxes-in-india-2-2/",
+   "source": "The Tribune",
+   "category": "Indirect Tax",
+   "published": "2026-12-18T06:53:39Z",
+   "summary": "Indian shoppers can now buy global electronics from PAPITA.co with prices in Indian rupees and shipping, customs duties and taxes shown upfront. New Delhi, Delhi, India --- Business Wire India PAPITA.co, a UAE-based consumer electronics retailer serving customers in 190+..."
   },
   {
    "id": "954f178f640d496a",
@@ -227,24 +245,6 @@
    "summary": "A passenger arriving in Delhi from Bangkok found himself under arrest after Customs officers discovered gold concealed beneath his clothes. Officers recovered a gold bar and a smaller piece weighing 837.5 grams from a sling bag tied around his waist. The 24-karat gold was valued at more than Rs 1.09 crore. Here is how the interception happened and what India's rules say about carrying gold from abroad."
   },
   {
-   "id": "1197a968961b552f",
-   "title": "Is Buying Gold in Dubai Really Cheaper Than in India? Here's What You Should Know",
-   "link": "https://www.livechennai.com/detailnews.asp?catid=98&newsid=85197&nav=n",
-   "source": "LiveChennai",
-   "category": "Indirect Tax",
-   "published": "2026-12-17T20:18:16Z",
-   "summary": "Dubai has long been a favourite destination for Indian gold buyers. Its bustling gold markets, impressive jewellery collections and competitive making charges attract thousands of shoppers looking for better deals. But is buying gold in Dubai actually cheaper than purchasing it in India? The answer isn`t as straightforward as many believe. While Dubai may offer savings on certain jewellery purchases, the final cost depends on several factors, including gold rates, making charges, taxes, currency exchange rates and Indian customs duties. One of Dubai`s biggest attractions is its highly competitive jewellery market."
-  },
-  {
-   "id": "fca81133287e4bc3",
-   "title": "Gift trap, fake customs calls: Two held for duping man of Rs 4.2 lakh",
-   "link": "https://timesofindia.indiatimes.com/city/delhi/gift-trap-fake-customs-calls-two-held-for-duping-man-of-rs-4-2-lakh/articleshow/136829621.cms",
-   "source": "The Times of India",
-   "category": "Indirect Tax",
-   "published": "2026-12-17T19:58:00Z",
-   "summary": "What began as a friendly message from a foreign woman promising luxury gifts turned out to be an elaborate cyber-scam that cost a Delhi man over Rs 4 lakh. Police have since arrested two people in connection with the fraud."
-  },
-  {
    "id": "dd35db90f613152e",
    "title": "Governor’s Interaction with MSMEs and Banks",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
@@ -274,13 +274,148 @@
  ],
  "breaking": [
   {
-   "id": "4030a5f9f860b4a0",
-   "title": "RBI Board reviews global and domestic economic outlook",
-   "link": "https://www.awazthevoice.in/business-news/rbi-board-reviews-global-and-domestic-economic-outlook-72790.html",
-   "source": "Awaz The Voice",
+   "id": "2e0a5338163897eb",
+   "title": "RBI Central Board selects three themes for independent regulatory review",
+   "link": "https://flipit.money/flips/rbi-central-board-selects-three-themes-for-independent-regulatory-review",
+   "source": "FlipItMoney",
    "category": "Regulatory",
-   "published": "2026-12-18T07:48:24Z",
-   "summary": "The Central Board of the Reserve Bank of India (RBI) on Friday reviewed global and domestic economic situation and associated challenges. The 626th meeting of the Central Board of Directors of RBI, held in Shillong, also reviewed the activities of select central office departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26, an official release said. The Board also discussed and approved KYC/AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC), constituted earlier to undertake an independent external review of regulations."
+   "published": "2026-12-18T08:54:54Z",
+   "summary": "The RBI Central Board approved independent external reviews of its KYC and Anti-Money Laundering framework, Depositor Education and Awareness Fund Scheme, and c Ad 18/12/2026, 2:22:03 pm RBI Central Board selects three themes for independent regulatory review The RBI Central Board approved independent external reviews of its KYC and Anti-Money Laundering framework, Depositor Education and Awareness Fund Scheme, and customer service rules. At its 626th meeting chaired by Governor Sanjay Malhotra in Shillong, the Board also discussed banking trends and MSME credit challenges with officials and entrepreneurs."
+  },
+  {
+   "id": "eaaaf674f83140c7",
+   "title": "India's non-bank lenders face costlier debt as RBI plan opens door to $9 billion bank bonds in FY28",
+   "link": "https://www.marketscreener.com/quote/interest/INDIA-10Y-CASH-146043358/news/India-s-non-bank-lenders-face-costlier-debt-as-RBI-plan-opens-door-to-9-billion-bank-bonds-in-FY28-54978674/?utm_medium=RSS&utm_source=googlenews&utm_content=20261218",
+   "source": "www.marketscreener.com",
+   "category": "Regulatory",
+   "published": "2026-12-18T08:44:13Z",
+   "summary": ""
+  },
+  {
+   "id": "81ae7f41cac83908",
+   "title": "Black Box shares surge 11% on ₹1,400 cr order from US-based hyperscaler",
+   "link": "https://www.business-standard.com/markets/news/black-box-shares-surge-11-on-1-400-cr-order-from-us-based-hyperscaler-126121800493_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-18T08:35:38Z",
+   "summary": "Black Box said that it has secured an additional order worth $140 million (~₹1,400 crore) from an existing customer."
+  },
+  {
+   "id": "15a562f683c3179e",
+   "title": "RBI Central Board approves three themes for independent review of regulations",
+   "link": "https://www.moneycontrol.com/news/business/banks/rbi-central-board-approves-three-themes-for-independent-review-of-regulations-14106914.html",
+   "source": "Moneycontrol.com",
+   "category": "Regulatory",
+   "published": "2026-12-18T08:30:10Z",
+   "summary": "The decision was taken at the Board’s 626th meeting in Shillong, chaired by Governor Sanjay Malhotra. The three themes will be referred to the Independent Thematic Review Committee (ITRC), which was constituted earlier to undertake an independent external review of RBI regulations. The meeting comes a day after Malhotra interacted with micro, small and medium enterprise (MSME) entrepreneurs and senior bank officials in Shillong to understand their perspectives on access to finance and credit delivery to the sector."
+  },
+  {
+   "id": "453a08310d1c8c4e",
+   "title": "₹5 lakh corporate health cover, ₹15 lakh bill: You prepared for the gap?",
+   "link": "https://www.business-standard.com/finance/personal-finance/5-lakh-corporate-health-cover-15-lakh-bill-you-prepared-for-the-gap-126121800481_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-18T08:28:25Z",
+   "summary": "The ₹25 lakh question: How much health insurance does your family really need? Is your health insurance cover enough? A metro family of four may need ₹15–25 lakh, say planners"
+  },
+  {
+   "id": "955c312d7f3d475a",
+   "title": "West Bengal discom signs pact with Adani Group firm to buy renewable energy",
+   "link": "https://www.business-standard.com/india-news/west-bengal-discom-signs-pact-with-adani-group-firm-to-buy-renewable-energy-126121800438_1.html",
+   "source": "Press Trust of India",
+   "category": "Business",
+   "published": "2026-12-18T08:26:45Z",
+   "summary": "The West Bengal State Electricity Distribution Corp Ltd (WBSEDCL) signed an agreement with an Adani Group company to buy renewable energy. The Memorandum of Understanding (MoU) was signed between the state undertaking and Power Pulse Trading Solution Limited (PPTSL) at the state secretariat Seva Bhavan in the presence of Chief Minister Suvendu Adhikari and Adani Ports and SEZ Ltd MD Karan Adani. Adhikari said WBSEDCL will buy power from PPTSL at Rs 5.65 per unit, fixed following a transparent bidding process."
+  },
+  {
+   "id": "9057b88a58cc0096",
+   "title": "How stock exchanges are cracking down on shell and fraudulent companies",
+   "link": "https://www.rediff.com/business/report/sebi-and-stock-exchanges-framework-to-suspend-unverified-listed-companies/20261218.htm",
+   "source": "Rediff.com",
+   "category": "Markets",
+   "published": "2026-12-18T08:19:42Z",
+   "summary": "Stock exchanges have introduced a stringent standard operating procedure, backed by SEBI, to suspend trading in listed companies whose fundamental existence, assets, or disclosures cannot be verified, aiming to curb fraudulent fundraising and market manipulation. Stock exchanges have tightened action against listed companies with weak financial positions, questionable business operations, and governance lapses, by bringing in a new framework allowing suspension of trading in firms whose fundamental existence or disclosures cannot be verified."
+  },
+  {
+   "id": "9d1c5cda5af965d1",
+   "title": "Govt plans drone manufacturing hub in Kanpur to reduce China reliance",
+   "link": "https://www.business-standard.com/external-affairs-defence-security/news/govt-plans-drone-manufacturing-hub-in-kanpur-to-reduce-china-reliance-126121800469_1.html",
+   "source": "Bloomberg",
+   "category": "Economy",
+   "published": "2026-12-18T08:16:14Z",
+   "summary": "India relies almost entirely on imports for propulsion systems, including engines, electric motors and batteries, importing as much as 70% of the components it needs"
+  },
+  {
+   "id": "666541fc0c21cb9d",
+   "title": "Central Board of RBI reviews global, domestic economic situation at 626th meet",
+   "link": "https://m.economictimes.com/industry/banking/finance/banking/central-board-of-rbi-reviews-global-domestic-economic-situation-at-626th-meet/articleshow/136844365.cms",
+   "source": "The Economic Times",
+   "category": "Regulatory",
+   "published": "2026-12-18T08:09:03Z",
+   "summary": "The Reserve Bank of India's Central Board, chaired by Governor Sanjay Malhotra, reviewed global and domestic economic conditions at its 626th meeting in Shillong on Friday. The Board also reviewed the draft Report on Trend and Progress of Banking in India, 2025-26, and approved KYC/AML regulations, the DEA Fund Scheme and customer service as focus areas for an independent review of RBI regulations."
+  },
+  {
+   "id": "d86967ab4e80002c",
+   "title": "Budget 2027: Rising credit, sticky inflation to test India's growth momentum",
+   "link": "https://m.economictimes.com/news/economy/finance/budget-2027-rising-credit-sticky-inflation-to-test-indias-growth-momentum/articleshow/136843404.cms",
+   "source": "The Economic Times",
+   "category": "Economy",
+   "published": "2026-12-18T08:07:44Z",
+   "summary": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves rose since March, though gold's dollar value was lower year-on-year and compared with March. RBI cited dollar strength, yields, geopolitical tensions and trade uncertainty as risks to capital flows."
+  },
+  {
+   "id": "0f1d67e0e6a99c96",
+   "title": "Budget 2027: India's forex cushion faces a test from dollar strength and global uncertainty",
+   "link": "https://m.economictimes.com/news/economy/finance/budget-2027-india-forex-reserves-rupee-dollar-exchange-rate-rbi-currency-outlook/articleshow/136843404.cms",
+   "source": "The Economic Times",
+   "category": "Economy",
+   "published": "2026-12-18T08:07:44Z",
+   "summary": "Union Budget 2027: India's foreign exchange reserves reached $698.59 billion in December, keeping reserves near the $700-billion level. Foreign currency assets totalled $579.59 billion, while gold reserves reached $95.93 billion after weekly gains. Reserves rose since March, though gold's dollar value was lower year-on-year and compared with March. RBI cited dollar strength, yields, geopolitical tensions and trade uncertainty as risks to capital flows."
+  },
+  {
+   "id": "2204e63ca0c8dc92",
+   "title": "RBI Governor Sanjay Malhotra Meets MSME Entrepreneurs in Shillong to Discuss Credit Access",
+   "link": "https://indianmasterminds.com/news/rbi-governor-sanjay-malhotra-meets-msme-entrepreneurs-shillong-credit-access-259360/",
+   "source": "Indian Masterminds",
+   "category": "Regulatory",
+   "published": "2026-12-18T08:04:32Z",
+   "summary": "RBI Governor Sanjay Malhotra meets MSME entrepreneurs and bankers in Shillong to discuss credit access and improve formal financing in Northeast India. Shillong: Reserve Bank of India (RBI) Governor Sanjay Malhotra interacted with micro, small and medium enterprise (MSME) entrepreneurs and senior bank officials in Shillong on Thursday. The meeting focused on understanding the challenges faced by small businesses in accessing finance and improving credit delivery, particularly in underserved regions such as the Northeast."
+  },
+  {
+   "id": "1e93558713187582",
+   "title": "CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr",
+   "link": "https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html",
+   "source": "Press Trust of India",
+   "category": "Business",
+   "published": "2026-12-18T08:00:23Z",
+   "summary": "Fintech platform CRED on Friday reported a narrowing of its operating loss to Rs 159 crore in FY26, while its consolidated operating revenue rose 4 per cent to Rs 2,846 crore, which the company attributed to product expansion and scale. The Bengaluru-based company had reported an operating loss of Rs 298 crore and operating revenue of Rs 2,735 crore in 2024-25. This is the third straight year in which it has grown revenue while cutting losses, CRED said in a statement."
+  },
+  {
+   "id": "62a171d129d1782c",
+   "title": "RBI Central Board meets in Shillong, reviews economic situation and banking sector",
+   "link": "https://hubnetwork.in/rbi-central-board-meets-in-shillong-reviews-economic-situation-and-banking-sector/",
+   "source": "Hub News",
+   "category": "Regulatory",
+   "published": "2026-12-18T07:58:12Z",
+   "summary": "SHILLONG, DECEMBER 18: The Reserve Bank of India’s (RBI) Central Board of Directors held its 626th meeting in Shillong on Friday, chaired by Governor Sanjay Malhotra. Meghalaya Chief Minister Conrad K. Sangma also met RBI Governor Sanjay Malhotra during his visit to the state. Pleased to meet Shri Sanjay Malhotra, Governor of the Reserve Bank …"
+  },
+  {
+   "id": "26db5bdc485d776a",
+   "title": "Mercedes-Benz India cuts imported models' prices by up to ₹65 lakh",
+   "link": "https://www.business-standard.com/industry/auto/mercedes-benz-india-cuts-imported-models-prices-by-up-to-65-lakh-126121800398_1.html",
+   "source": "Press Trust of India",
+   "category": "Markets",
+   "published": "2026-12-18T07:52:45Z",
+   "summary": "Mercedes-Benz India on Friday said prices for nine imported models will drop by up to Rs 65 lakh, driven by a stronger rupee and expected benefits from the India-EU Free Trade Agreement (FTA), while prices for its locally manufactured vehicles will rise by up to 2.5 per cent starting January 1, 2027, owing to higher input and logistics costs. The price reductions for imported models, effective December 18, cover select models across the Mercedes-AMG and Mercedes-Maybach portfolios, with benefits ranging from Rs 7.5 lakh to Rs 65 lakh."
+  },
+  {
+   "id": "8ef4f0c13a324d63",
+   "title": "Gold loan margin call: Use savings or borrow elsewhere?",
+   "link": "https://www.business-standard.com/markets/news/gold-loan-margin-call-use-savings-or-borrow-elsewhere-126121800425_1.html",
+   "source": "Business Standard",
+   "category": "Business",
+   "published": "2026-12-18T07:45:07Z",
+   "summary": "If your gold loan gets a margin call, use surplus cash and liquid investments first, and borrow again only if you can see how you will repay it"
   },
   {
    "id": "f6c9bb8e216d8fc9",
@@ -317,141 +452,6 @@
    "category": "Business",
    "published": "2026-12-18T07:25:51Z",
    "summary": "IPL teams earned ₹1,033 cr from sponsors in 2025, WPP Media estimates. Now franchises are leaning on AI tools, in-stream commerce, match-day travel and off-season fashion to build year-round revenue."
-  },
-  {
-   "id": "a867219fad318336",
-   "title": "Mehul Choksi declared fugitive economic offender in PNB loan fraud case",
-   "link": "https://www.business-standard.com/india-news/mehul-choksi-declared-fugitive-economic-offender-in-pnb-loan-fraud-case-126121800358_1.html",
-   "source": "Press Trust of India",
-   "category": "Economy",
-   "published": "2026-12-18T07:22:50Z",
-   "summary": "A special PMLA court in Mumbai on Friday declared jeweller Mehul Choksi, the alleged mastermind of a Rs 13,000 crore PNB loan fraud, a fugitive economic offender, more than eight years after the Enforcement Directorate (ED) moved a plea under the FEO Act. The order clears the way for the agencies to move on asset confiscation against Choksi, who is currently lodged in a Belgian jail following his arrest in April 2025 on an extradition request from Indian probe agencies."
-  },
-  {
-   "id": "93c55131adba7554",
-   "title": "RBI Fines 14 Banks Rs 6.62 Crore For Compliance Lapses",
-   "link": "https://www.businessworld.in/article/rbi-fines-14-banks-rs-6-62-crore-for-compliance-lapses-638879",
-   "source": "BW Businessworld",
-   "category": "Regulatory",
-   "published": "2026-12-18T07:04:30Z",
-   "summary": ""
-  },
-  {
-   "id": "39cce376b5be6b32",
-   "title": "Nippon AMC Case: SEBI Settles, CBI Prosecutes",
-   "link": "https://www.businessworld.in/article/nippon-amc-case-sebi-settles-cbi-prosecutes-638751",
-   "source": "BW Businessworld",
-   "category": "Regulatory",
-   "published": "2026-12-18T07:02:24Z",
-   "summary": ""
-  },
-  {
-   "id": "ac0f1d631a806940",
-   "title": "Goa at 65: Small state ranks high in economic growth, human development",
-   "link": "https://www.business-standard.com/economy/news/goa-at-65-small-state-ranks-high-in-economic-growth-human-development-126121800347_1.html",
-   "source": "Business Standard",
-   "category": "Economy",
-   "published": "2026-12-18T06:41:45Z",
-   "summary": "Strong per capita income, capital outlay and a revenue surplus underline an economy built largely on its own steam premium Goa was a Union Territory until May 30, 1987, when it became India’s 25th state. It is the smallest state by area and had about 0.12 per cent of India’s population | Image: Wikimedia Commons"
-  },
-  {
-   "id": "c874de8c977b98c5",
-   "title": "Sebi Warns Former PNB CFO Over Insider Trading Lapses",
-   "link": "https://www.rediff.com/business/report/sebi-warns-former-pnb-cfo-over-insider-trading-and-pit-regulations/20261218.htm",
-   "source": "Rediff.com",
-   "category": "Regulatory",
-   "published": "2026-12-18T06:24:48Z",
-   "summary": "The Securities and Exchange Board of India has issued a cautionary warning to Punjab National Bank's former CFO and compliance officer over insider-trading and contra-trade violations. \"The bank will take necessary steps to address the concern mentioned in the Sebi letter. The lender clarified that there was no material impact on its financials, operations, or other activities arising from the regulatory action. According to the exchange filing, Sebi flagged violations of Regulation 9(3), read with Regulation 2(1)(c) of the PIT Regulations, by the erstwhile CFO and designated compliance officer of the bank."
-  },
-  {
-   "id": "f8101b00456b0c6b",
-   "title": "Two Brothers Are Creating a New Starting Point for Healthcare in India with Me100",
-   "link": "https://www.business-standard.com/content/specials/two-brothers-are-creating-a-new-starting-point-for-healthcare-in-india-with-me100-126121700920_1.html",
-   "source": "Sponsored Content",
-   "category": "Indirect Tax",
-   "published": "2026-12-18T06:22:54Z",
-   "summary": "www.me100.in | A New Delhi-based preventive healthcare company. . For years, the Verma family did what careful, proactive families do. They went for regular checkups. Year after year, their reports ca"
-  },
-  {
-   "id": "3dcb2c42d79ea0c2",
-   "title": "Why Is SEBI Actually Cracking Down on IPO GMP?",
-   "link": "https://upstox.com/news/market-news/latest-updates/why-is-sebi-actually-cracking-down-on-ipo-gmp/video-205271/",
-   "source": "Upstox",
-   "category": "Regulatory",
-   "published": "2026-12-18T06:19:34Z",
-   "summary": "In this episode of Markets Today, we decode 3 big stories — SEBI’s restrictions on IPO GMP disclosures, the India EU trade deal and its impact on luxury car prices, and our weekly Budget 2027 roundup. We explain what the GMP rules mean for investors, how import duties on European cars could fall, and the latest proposals on capital gains tax, options trading and government spending."
-  },
-  {
-   "id": "2fd31a02f5a5f763",
-   "title": "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
-   "link": "https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-18T06:19:04Z",
-   "summary": "Aether Industries, Anand Rathi Wealth, Anupam Rasayan, Navin Fluorine, Rubicon Research and Sai Life Sciences from the Nifty 500 index also hit new life-time highs on the NSE in Friday's trade."
-  },
-  {
-   "id": "377a2970fd006d9b",
-   "title": "BSE seeks Adani Enterprises' response over reports of airline venture",
-   "link": "https://www.business-standard.com/companies/news/bse-seeks-adani-enterprises-response-over-reports-of-airline-venture-126121800317_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-18T06:16:11Z",
-   "summary": "BSE has sought a response from the company following a Reuters report that the Adani Group was exploring a partnership with IndiGo co-founder Rakesh Gangwal for its entry into the airline industry"
-  },
-  {
-   "id": "26a565a29ec4e4e2",
-   "title": "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
-   "link": "https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html",
-   "source": "Bloomberg",
-   "category": "Markets",
-   "published": "2026-12-18T06:14:17Z",
-   "summary": "The fee share dropped to 1.03% of total ECM proceeds in India this year from 1.16% in 2025, according to London Stock Exchange Group's data"
-  },
-  {
-   "id": "4d9c508211d93190",
-   "title": "Rupee's recovery stalls as oil gains, year-end caution keep traders on sidelines",
-   "link": "https://www.reuters.com/world/india/oil-surge-ai-trade-rally-cloud-rupee-outlook-2026-12-18/",
-   "source": "Reuters",
-   "category": "Markets",
-   "published": "2026-12-18T06:02:19Z",
-   "summary": ""
-  },
-  {
-   "id": "c8cc69b60a9c1e5d",
-   "title": "SEBI proposes uniform rules for dormant demat and trading accounts",
-   "link": "https://www.businesstoday.in/markets/story/sebi-proposes-uniform-rules-for-dormant-demat-and-trading-accounts-574202-2026-12-18",
-   "source": "Business Today",
-   "category": "Regulatory",
-   "published": "2026-12-18T05:57:33Z",
-   "summary": "The trading member will have to comply with in-person verification or video in-person verification as specified in the SEBI Master Circular on KYC and seek confirmation from the client of any change in basic details such as address, bank accounts, income etc."
-  },
-  {
-   "id": "e371bbc65f414b97",
-   "title": "RBI Extends Restrictions on Two UCBs by Three Months",
-   "link": "https://www.indiancooperative.com/co-op-news-snippets/rbi-extends-restrictions-on-two-ucbs-by-three-months/",
-   "source": "Indian Cooperative",
-   "category": "Regulatory",
-   "published": "2026-12-18T05:52:12Z",
-   "summary": "The Reserve Bank of India (RBI) has extended its Directions imposed on two urban cooperative banks (UCBs) in Gujarat and Assam by a further three months, keeping them under regulatory... In the case of Valsad Mahila Nagrik Sahakari Bank, the extended Directions will remain effective from the close of business on December 18, 2026, until March 18, 2027, subject to review. Similarly, the Directions applicable to Gauhati Co-operative Urban Bank have been extended from December 17, 2026, until March 17, 2027."
-  },
-  {
-   "id": "4d7440f56e65f0c9",
-   "title": "Groww Accelerates AI-Led Investing with GR-1, Balancing Innovation and SEBI Compliance.",
-   "link": "https://www.cxodigitalpulse.com/groww-accelerates-ai-led-investing-with-gr-1-balancing-innovation-and-sebi-compliance/",
-   "source": "CXO Digitalpulse",
-   "category": "Regulatory",
-   "published": "2026-12-18T05:50:38Z",
-   "summary": "India’s rapidly evolving wealth-tech landscape is entering a new phase, with artificial intelligence (AI) moving beyond operational automation to become an integral part of the retail investment experience. Groww, one of the country’s leading digital investment platforms, is advancing this transition through AI-powered capabilities designed to make financial information more accessible while maintaining regulatory safeguards. …"
-  },
-  {
-   "id": "3d7bc4ea59874a7b",
-   "title": "TVS family dispute: Madras HC says transfer of disputed shares subject to its order",
-   "link": "https://www.livemint.com/news/india/lakshmi-venu-venu-srinivasan-tvs-family-dispute-11797570694661.html",
-   "source": "Livemint",
-   "category": "Markets",
-   "published": "2026-12-18T05:49:14Z",
-   "summary": "The court also recorded an undertaking on behalf of her father, Venu Srinivasan, that the shares would be kept undisturbed. In a relief to Lakshmi Venu in the TVS family assets dispute, the Madras High Court said on Friday that any transfer of the disputed shares would be subject to its decision on her interim plea seeking protection of her claimed one-third share. The court also recorded an undertaking on behalf of her father, Venu Srinivasan, that the shares would be kept undisturbed. The matter will be heard next on 7 January."
   }
  ],
  "trending": [
@@ -462,7 +462,25 @@
    "source": "Business Standard",
    "category": "Regulatory",
    "published": "2026-12-17T14:09:34Z",
-   "summary": "Covered by 7 sources (The Shillong Times, https://www.newsage.in/, MillenniumPost…). The interaction provided a forum for MSME entrepreneurs to share their experiences and suggestions with the central bank on improving access to finance and credit delivery"
+   "summary": "Covered by 9 sources (Indian Masterminds, shillongtoday.com, Outlook…). The interaction provided a forum for MSME entrepreneurs to share their experiences and suggestions with the central bank on improving access to finance and credit delivery"
+  },
+  {
+   "id": "bb02153e64cb2645",
+   "title": "Finance Ministry releases India's Climate Finance Taxonomy Framework to boost green investments",
+   "link": "https://bfsi.economictimes.indiatimes.com/articles/finance-ministry-releases-indias-climate-finance-taxonomy-framework-to-boost-green-investments/136840686",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "category": "Regulatory",
+   "published": "2026-12-18T06:52:43Z",
+   "summary": "Covered by 5 sources (bfsi.economictimes.indiatimes.com, Decode Civils, PSU Watch…). The Department of Economic Affairs (DEA), Ministry of Finance, on Thursday released the Framework of India's Climate Finance Taxonomy, aimed at enhancing the availability of capital for climate adaptation and mitigation and supporting the country's climate commitments and green transition."
+  },
+  {
+   "id": "5cee3d5343dd65ac",
+   "title": "Small-cap stock under ₹100: National Fertilizers shares jump 13% on ₹10,382 cr project; PSU share down 25% in 2026",
+   "link": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-100-national-fertilizers-shares-jump-13-on-rs-10-382-cr-project-psu-share-down-25-in-2026-11797568559872.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-18T05:03:01Z",
+   "summary": "Covered by 5 sources (BusinessLine, Mint, Business Standard…). National Fertilisers shares rose 12.7% to ₹69 after the board approved an early-stage plan for a ₹10,382 crore gas-based urea plant at its Nangal facility. The project could add 12.7 LMT of annual capacity, subject to replacing the existing plant, with a proposed 36-month implementation period."
   },
   {
    "id": "ec49ef87831ecbd0",
@@ -471,16 +489,7 @@
    "source": "The Indian Express",
    "category": "Economy",
    "published": "2026-12-18T02:43:51Z",
-   "summary": "Covered by 6 sources (The Indian Express, News On AIR, The Statesman…)."
-  },
-  {
-   "id": "696db2d5e1dd402a",
-   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-   "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
-   "source": "Economic Times Markets",
-   "category": "Economy",
-   "published": "2026-12-17T15:48:47Z",
-   "summary": "Covered by 5 sources (Reuters, Mint, FXStreet…). ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain. Eurozone activity was slowing, while November inflation reached 3.7%, above the bank's 2% target. Oil prices had retreated, with little sign energy costs had spread through the economy. Lagarde exits early; Pablo Hernandez de Cos succeeds her after February's meeting."
+   "summary": "Covered by 5 sources (The Indian Express, News On AIR, The Statesman…)."
   },
   {
    "id": "711f67e1d3948eb1",
@@ -490,33 +499,6 @@
    "category": "Indirect Tax",
    "published": "2026-12-18T03:24:05Z",
    "summary": "Covered by 4 sources (Business Today, Dailyhunt, Mint…). Finance Minister Nirmala Sitharaman had also indicated the government's intention to rationalise tariffs further in August. According to a report in Informist that cited an official familiar with the matter, the proposed rationalisation is aimed at simplifying the classification of imported goods, reducing litigation and aligning import duties more closely with India's industrial and trade priorities. \"Lower number of slabs will simplify classification further,\" the official said, adding that further rationalisation of the customs duty structure was needed to make the regime easier to navigate."
-  },
-  {
-   "id": "afd3969ae619b632",
-   "title": "Gold poised for second weekly fall as Fed rate concerns loom",
-   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
-   "source": "Economic Times Markets",
-   "category": "Economy",
-   "published": "2026-12-18T02:05:46Z",
-   "summary": "Covered by 4 sources (Business Standard, BusinessLine, Mint…). Gold fell Friday, extending weekly losses as inflation raised expectations for more Federal Reserve rate hikes. Spot prices declined as traders put the odds of a January US increase at 84% after jobless claims fell. Beth Hammack backed tightening, while claims data suggested payrolls could rebound after November’s surprise drop. The ECB raised rates, the Bank of England held steady, and platinum and palladium were set for weekly gains."
-  },
-  {
-   "id": "62a43be4edbefa26",
-   "title": "Finance Ministry releases India's Climate Finance Taxonomy framework",
-   "link": "https://currentaffairs.decodecivils.com/current-affairs/2026-12-18/finance-ministry-releases-indias-climate-finance-taxonomy-framework-5ANHX7LIMdYJpoU71ndmDkwH/",
-   "source": "Decode Civils",
-   "category": "Regulatory",
-   "published": "2026-12-18T01:30:06Z",
-   "summary": "Covered by 4 sources (Decode Civils, PSU Watch, BusinessLine…). GS3 environment and economy: climate finance and mobilisation of resources. Prelims can ask what a climate finance taxonomy is and who issued it; Mains… The Finance Ministry's Department of Economic Affairs released the framework of India's Climate Finance Taxonomy on 17 December 2026. The Union Budget 2024-25 had promised it. The voluntary guide sets a common test of which activities count as climate-aligned. Its aim is more capital for adaptation and mitigation. It puts adaptation first and leaves activity lists to sector annexes."
-  },
-  {
-   "id": "2d2daeda4b6fbc1e",
-   "title": "Sebi issues warning to PNB's former CFO over trading norms violations",
-   "link": "https://www.business-standard.com/markets/news/sebi-issues-warning-to-pnb-s-former-cfo-over-trading-norms-violations-126121700579_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-17T08:51:59Z",
-   "summary": "Covered by 4 sources (Rediff.com, cfo.economictimes.indiatimes.com, NDTV Profit…). The market regulator also flagged violations of provisions pertaining to contra trades by six designated persons of the bank, the lender said in an exchange filing"
   },
   {
    "id": "4ef2051d1bd01aea",
@@ -537,6 +519,15 @@
    "summary": "Covered by 3 sources (BW Businessworld, NDTV Profit, bfsi.economictimes.indiatimes.com)."
   },
   {
+   "id": "c874de8c977b98c5",
+   "title": "Sebi Warns Former PNB CFO Over Insider Trading Lapses",
+   "link": "https://www.rediff.com/business/report/sebi-warns-former-pnb-cfo-over-insider-trading-and-pit-regulations/20261218.htm",
+   "source": "Rediff.com",
+   "category": "Regulatory",
+   "published": "2026-12-18T06:24:48Z",
+   "summary": "Covered by 3 sources (Rediff.com, cfo.economictimes.indiatimes.com, NDTV Profit). The Securities and Exchange Board of India has issued a cautionary warning to Punjab National Bank's former CFO and compliance officer over insider-trading and contra-trade violations. \"The bank will take necessary steps to address the concern mentioned in the Sebi letter. The lender clarified that there was no material impact on its financials, operations, or other activities arising from the regulatory action. According to the exchange filing, Sebi flagged violations of Regulation 9(3), read with Regulation 2(1)(c) of the PIT Regulations, by the erstwhile CFO and designated compliance officer of the bank."
+  },
+  {
    "id": "1836586908a8cf97",
    "title": "SEBI board to consider exchange CEO tenure limits, FPI disclosure relief, SME IPO reforms- Moneycontrol.com",
    "link": "https://www.linkedin.com/posts/moneycontrol_sebi-board-to-consider-exchange-ceo-tenure-activity-7539559757087444993-r9c2",
@@ -544,6 +535,24 @@
    "category": "Regulatory",
    "published": "2026-12-18T05:18:44Z",
    "summary": "Covered by 3 sources (LinkedIn, Moneycontrol.com, The Economic Times)."
+  },
+  {
+   "id": "30eae7145829557d",
+   "title": "IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next?",
+   "link": "https://www.livemint.com/market/stock-market-news/indigo-share-price-falls-over-4-as-crude-oil-tops-89-amid-gautam-adani-rahul-gangwal-airline-talks-whats-next-11797568904390.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-18T05:08:33Z",
+   "summary": "Covered by 3 sources (BusinessLine, Business Standard, Mint). IndiGo parent InterGlobe Aviation shares fell about 4.5% as rising crude prices threatened airline margins and reports of a potential Adani-Gangwal airline venture heightened competition concerns. Analysts noted that fleet and aircraft-supply constraints could make it difficult for a new entrant."
+  },
+  {
+   "id": "fa60d23249b2a78b",
+   "title": "Hang Seng Index",
+   "link": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+   "source": "South China Morning Post",
+   "category": "Business",
+   "published": "2026-12-18T08:10:00Z",
+   "summary": "About 2000+ searches in India. Hong Kong stocks near 3-week low on angst over AI buildout, China data."
   }
  ],
  "general": [
@@ -553,7 +562,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-18T08:05:03Z",
+   "published": "2026-12-18T08:55:03Z",
    "summary": "Samsung's Galaxy S26 Ultra gets massive discount, here is what the deal offers. If you have been planning to buy a premium Android smartphone, the Samsung Galaxy S26 Ultra might be worth checking out. The Smartphone is currently listed at Rs 1,39,999 on Amazon against the original price of Rs 1,69,999. That’s a straight 18% discount. There is also an exchange offer if you want to upgrade from an older Samsung flagship. Exchanging your Samsung Galaxy S22 Ultra can get you an exchange value of up to Rs 10,750."
   },
   {
@@ -562,7 +571,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-18T08:05:03Z",
+   "published": "2026-12-18T08:55:03Z",
    "summary": "iPhone 16 is now available for as low as Rs 47,100 on Amazon; here is what the phone and deal offers. If buying an iPhone was on your Christmas Wishlist then this deal might be worth checking out. The iPhone 16 is currently listed at Rs 75,900 on Amazon against the original price of Rs 89,900. With a 16% discount. Now, if you were planning to exchange your old iPhone 14 for a new iPhone 16, you can now get up to Rs 24,800 off on exchange value."
   },
   {
@@ -571,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-18T08:05:03Z",
+   "published": "2026-12-18T08:55:03Z",
    "summary": "the iPhone 17 Pro Max is now available for as low as Rs 86,000, here is what the phone and deal offers. The iPhone 17 pro max is currently listed for Rs 1,45,900 against its original price of Rs 1,49,900 on Flipkart. That’s a Rs 4000 off without any hidden conditions The deal gets even better if you are planning to exchange your old iPhone 15 pro max for an iPhone 17 pro max, you can get up to Rs 56,400 off on exchange value. But, Do note that the final value depends on the condition of your old phone."
   },
   {
@@ -580,7 +589,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-18T08:05:03Z",
+   "published": "2026-12-18T08:55:03Z",
    "summary": "Google Pixel 10 is now available for as low as Rs 49,449, here is what the phone and deal offers. Buying a Google Pixel phone does not always mean spending close to Rs 80,000, and here is such a deal. The Google Pixel 10 is currently available for Rs 69,999 on Flipkart. You get Rs 10,000 off its launch price of Rs 79,999. Now if you have an old phone like the Google Pixel 8, you can get an exchange value of Rs 19,200. This brings the Pixel 10’s effective price down to Rs 50,799."
   },
   {
@@ -589,7 +598,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-18T08:05:03Z",
+   "published": "2026-12-18T08:55:03Z",
    "summary": "You can grab the iPhone 17 for as low as Rs 44,840 on Flipkart. But to get the deal you will need an eligible iPhone exchange and bank card. Eyeing the latest iPhone? Well, the iPhone 17’s original price might hurt your pocket a bit, but what if you could get it for around Rs 45,000? No, there is no cap here. Flipkart has a deal which is making it possible. The iPhone 17 (256GB) is currently listed at Rs 89,100 on Flipkart, against its original price of Rs 99,900."
   },
   {
@@ -598,44 +607,8 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-18T08:05:03Z",
+   "published": "2026-12-18T08:55:03Z",
    "summary": "Samsung Galaxy S25 gets Rs 47,000 off on Amazon. Check price, exchange offers & key specs. The smartphone is listed at Rs 1,04,999 on Amazon, and it is now available for Rs 57,999 after a 45 per cent discount. You can save up to Rs 2,899 extra on select credit cards or get up to Rs 1,739 as Amazon Pay Balance cashback. No Cost EMI starts at Rs 2,039 per month, and exchanging your old phone gives up to Rs 32,600 off."
-  },
-  {
-   "id": "2afac3402be7a6ab",
-   "title": "Second Explosion Risk? What New Zealand's Pike River Disaster Tells Us About Asansol Mine Rescue",
-   "link": "https://www.news18.com/india/asansol-mine-blast-arnold-dix-new-zealand-pike-river-disaster-rescue-coal-methane-explosion-ws-l-10472816.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-18T08:02:55Z",
-   "summary": "Australian expert Arnold Dix has cited the 2010 Pike River mine disaster, where a second explosion followed the first, as rescuers work in a damaged, gas-filled mine in West Bengal"
-  },
-  {
-   "id": "883342f9e6c4ba1d",
-   "title": "Asansol Mine Rescue | Pakistan's Balochistan Crisis | Choksi Declared Fugitive | News | Raw Report",
-   "link": "https://www.news18.com/videos/india/asansol-mine-rescue-pakistan-s-balochistan-crisis-choksi-declared-fugitive-news-raw-report-10473012.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-18T07:58:27Z",
-   "summary": "1. Asansol mine rescue: PM's directives on rescue, recovery, family support and a safety investigation.2. Pakistan's Balochistan crisis: Attacks on the Reko Diq mining project and in Pasni, with growing security concerns.3. Mehul Choksi: PMLA court declares the diamantaire a fugitive economic offender in the PNB fraud case.4. Madras High Court vs Tamil Nadu government: Court warns of Article 356 and possible CRPF deployment over non-implementation of its order.5. Karnataka KPSC recruitment row: Governor recommends a Supreme Court inquiry into allegations against suspended KPSC officials.6. Bengaluru murder: 22-year-old woman found murdered with burn injuries in Akshaya Nagar."
-  },
-  {
-   "id": "eccd2510756a4b9d",
-   "title": "'Hindus To Reduce To 50% By Next Census': Assam CM Himanta Warns Of 'Existential Challenge' To Hinduism",
-   "link": "https://www.news18.com/india/hindus-to-reduce-to-50-by-next-census-assam-cm-himanta-warns-of-existential-challenge-to-hinduism-ws-l-10472922.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-18T07:57:03Z",
-   "summary": "Sarma told the Hindu Congress that in parts of northeastern India, \"forced conversions are taking place as part of demographic changes\". Quick Answers Assam Chief Minister Himanta Biswa Sarma on Friday said that Hindus face existential challenges and claimed that their share of the country’s population could fall to 50 per cent in the next Census, while addressing attendees at the World Hindu Congress (WHC). “There has been a demographic change in our region. When the country became independent, Hindus accounted for 72 per cent of the population. Today, Hindus make up only 61 per cent."
-  },
-  {
-   "id": "78de8026fc5a7a74",
-   "title": "Bilkis Bano case: Supreme Court dismisses convict Chandana’s review petition against conviction",
-   "link": "https://www.thehindu.com/news/national/bilkis-bano-case-supreme-court-dismisses-convict-chandanas-review-petition-against-conviction/article71830278.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-18T07:55:24Z",
-   "summary": "The court held that the plea was barred by an inordinate delay of 1,431 days, and that no case for review had been made out on merits either"
   },
   {
    "id": "14e8f0344f951f17",
@@ -643,8 +616,233 @@
    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-18T07:55:00Z",
-   "summary": "Bengal mine explosion: Follow The Hindu's LIVE updates on the Asansol coal mine blast rescue operations on December 18, 2026 Members of the National Disaster Response Force (NDRF) and its K-9 unit during a search and rescue operation for trapped miners after an explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal | Photo Credit: Reuters A ccording to a press release by the Press Information Bureau (PIB), Prime Minister Narendra Modi has expressed deep concern for the trapped mine workers and taken stock of the ongoing rescue efforts as well as the support being extended to affected…"
+   "published": "2026-12-18T08:49:44Z",
+   "summary": "Bengal mine explosion: Follow The Hindu's LIVE updates on the Asansol coal mine blast rescue operations on December 18, 2026 Rescue workers gather on the roof of a structure beside a large ventilation fan housing after rescue operations were halted following a malfunction in the colliery's exhaust fan at the Chinakuri No. 3 mine disaster site, in Asansol, West Bengal, Friday, December 18, 2026."
+  },
+  {
+   "id": "ab048fb59d77e193",
+   "title": "Congress to raise tribal unrest, electoral irregularities, inflation during Parliament session",
+   "link": "https://www.thehindu.com/news/national/congress-to-raise-tribal-unrest-electoral-irregularities-inflation-during-parliament-session/article71830399.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-18T08:49:32Z",
+   "summary": "This was decided at the meeting of the party’s Parliamentary Strategy Group on December 18 at Congress Parliamentary Party Chairperson Sonia Gandhi’s 10, Janpath residence"
+  },
+  {
+   "id": "4d3777b0b58c25ce",
+   "title": "EXCLUSIVE: Kazakhstan's Lavrentyev Group considered Raiffeisen Russia buy, document shows",
+   "link": "https://www.reuters.com/business/finance/kazakhstans-lavrentyev-group-considered-raiffeisen-russia-buy-document-shows-2026-12-17/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-18T08:47:23Z",
+   "summary": ""
+  },
+  {
+   "id": "27e0c49ada4b4a92",
+   "title": "All-party meeting on Dec. 20 ahead of winter session of Parliament",
+   "link": "https://www.thehindu.com/news/national/all-party-meeting-on-dec-20-ahead-of-winter-session-of-parliament/article71830423.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-18T08:46:53Z",
+   "summary": "All-party meeting on Dec 20 precedes Parliament’s Winter Session (Dec 21–30) with bills on anti-doping, GST amendments, Delhi laws, and banking reforms. Union Defence Minister Rajnath Singh is likely to preside over the all-party meeting to be held on December 20 before the start of the winter session of Parliament. | Photo Credit: ANI An all-party meeting will be held on December 20, a day before the Winter Session of Parliament , to discuss important issues and legislative business likely to come up during the session, official sources said."
+  },
+  {
+   "id": "dd540663ce828e12",
+   "title": "'India Is All Out To Nab Every Fugitive': Amit Shah After Rohtak Shootout Accused Jahnvi Malik Brought Back From Azerbaijan",
+   "link": "https://www.news18.com/india/india-is-all-out-to-nab-every-fugitive-amit-shah-after-rohtak-shootout-accused-jahnvi-malik-brought-back-from-azerbaijan-ws-l-10473038.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-18T08:43:58Z",
+   "summary": "Indian agencies have brought back fugitive gangsters Jahnvi Malik and Kunal Mahajan from Azerbaijan and handed them over to the NIA for further legal action."
+  },
+  {
+   "id": "5fc63a69b62f0e3f",
+   "title": "Bengal mine blast: Jharkhand CM urges assembly speaker to send all-party panel",
+   "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-jharkhand-cm-urges-assembly-speaker-to-send-all-party-panel/article71830421.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-18T08:43:50Z",
+   "summary": "Jharkhand CM seeks all-party panel to visit blast-hit Chinakuri coal mine as 42 die and 20 remain trapped, many victims from Jharkhand. Jharkhand Chief Minister Hemant Soren on Friday (December 18, 2026) urged Assembly Speaker Rabindra Nath Mahato to form an all-party committee to visit the blast-hit Chinakuri coal mine in West Bengal's Paschim Bardhaman district to assess the situation, as most affected workers were from his state. The toll in the explosion at the coal mine rose to 42, while 20 workers remained trapped inside."
+  },
+  {
+   "id": "e361ae62b3870b8f",
+   "title": "In Goa, conscious label No Nasties’ Unfashion show celebrates sustainable fashion and community spirit",
+   "link": "https://www.thehindu.com/life-and-style/fashion/in-goa-conscious-label-no-nasties-unfashion-show-celebrates-sustainable-fashion-and-community-spirit/article71828657.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-18T08:43:28Z",
+   "summary": "Goa-based conscious fashion brand No Nasties brings its friends and cheerleaders onto the runway at its their Assagao store, making a case for sustainable fashion and celebrating community"
+  },
+  {
+   "id": "0805e42ac087e5c8",
+   "title": "Amid Rift With Congress, NCP (SP) Backs Third Front, Seeks Support From Regional Players | Exclusive",
+   "link": "https://www.news18.com/india/amid-rift-with-congress-ncp-sp-backs-third-front-seeks-support-from-regional-players-exclusive-ws-kl-10473072.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-18T08:42:18Z",
+   "summary": "According to sources in NCP (SP), the leadership strongly feels that smaller regional parties cannot afford to remain politically fragmented if they want to protect their relevance"
+  },
+  {
+   "id": "8cad3e673a7115f2",
+   "title": "Jharkhand assembly panel to assess Bengal mine disaster: CM Hemant Soren",
+   "link": "https://www.hindustantimes.com/india-news/jharkhand-assembly-panel-to-assess-bengal-mine-disaster-cm-hemant-soren-101797583221151.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-18T08:40:20Z",
+   "summary": "According to the state data, 31 workers, including 25 from Dhanbad, five from Bokaro, and one from Giridih district, were trapped in the blast-hit mine"
+  },
+  {
+   "id": "6d36f08be9198e53",
+   "title": "India Brings Back Two Wanted Gang Operatives From Azerbaijan; NIA Arrests Both In Terror Cases",
+   "link": "https://www.news18.com/india/india-brings-back-two-wanted-gang-operatives-from-azerbaijan-nia-arrests-both-in-terror-cases-ws-l-10473030.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-18T08:38:21Z",
+   "summary": "Reacting to the deportation of two fugitives, the Home Ministry said that the government is trying its best to nab every fugitive and that they won’t be able to hide for long."
+  },
+  {
+   "id": "a48258d43f2213bf",
+   "title": "Hindus should take pride in identity, not be apologetic: RSS chief Bhagwat",
+   "link": "https://www.thehindu.com/news/national/hindus-should-take-pride-in-identity-not-be-apologetic-rss-chief-bhagwat/article71830377.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-18T08:34:37Z",
+   "summary": "RSS chief Mohan Bhagwat urges Hindus to take pride in their identity, strengthen Hindu society and work towards a common goal. RSS chief Mohan Bhagwat on Friday (December 18, 2026) urged Hindus around the world to be unapologetic about their identity and take pride in it, asserting that the community had never harmed anyone and had long worked for the welfare of humanity. Addressing the World Hindu Congress in Mumbai, Mr. Bhagwat linked India’s rise to Sanatan Dharma and said some forces might feel threatened by a resurgent Hindu Rashtra. “Why should we be apologetic?"
+  },
+  {
+   "id": "6bbc3389cbf34484",
+   "title": "No More Sending Damaged Drones To Delhi: CRPF Opens UAV Lab In Manipur",
+   "link": "https://www.news18.com/cities/guwahati/no-more-sending-damaged-drones-to-delhi-crpf-opens-uav-lab-in-manipur-ws-l-10472938.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-18T08:34:31Z",
+   "summary": "The CRPF can now repair damaged drones in Imphal instead of sending them to Kolkata or Delhi. The new lab will also train personnel as security concerns persist in Manipur"
+  },
+  {
+   "id": "91052d8ec7c77a41",
+   "title": "Tamil Nadu MLA's Newly Allotted Scorpio Damaged In Accident | MLA Escapes Unhurt | News18",
+   "link": "https://www.news18.com/videos/india/tamil-nadu-mla-s-newly-allotted-scorpio-damaged-in-accident-mla-escapes-unhurt-news18-10473109.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-18T08:31:29Z",
+   "summary": "| A newly allotted SUV given to Tamil Nadu MLAs by Chief Minister Vijay met with an accident near the Kedilam flyover in Kallakurichi. Congress MLA Tharahai Cuthbert and the other occupants escaped unhurt while travelling from Chennai to her hometown n18oc_indian18oc_breaking-newsCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world. CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date. Subscribe Now and join our community of informed and engaged viewers."
+  },
+  {
+   "id": "22a4f31ecbbc6fef",
+   "title": "Setback for Congress’ Pawan Khera, SC refuses to close trial in remarks against PM Modi case",
+   "link": "https://www.hindustantimes.com/india-news/setback-for-congress-pawan-khera-sc-refuses-to-close-trial-in-remarks-against-pm-modi-case-101797582217881.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-18T08:30:41Z",
+   "summary": "Pawan Khera had sought discharge in the case and had approached the top court challenging the dismissal of his plea in September 2024. | India News Share via Copy link The Supreme Court on Friday dismissed the plea filed by Congress leader Pawan Khera seeking discharge in the criminal case over his remarks against Prime Minister Narendra Modi and directed the trial against him pending before a Lucknow court to be completed within eight months."
+  },
+  {
+   "id": "8ba295091d23f45b",
+   "title": "India-EU FTA A Milestone For Trade And Mobility, Says VFS Global's Zubin Karkaria",
+   "link": "https://www.news18.com/india/india-eu-fta-a-milestone-for-trade-and-mobility-says-vfs-globals-zubin-karkaria-ws-lt-10472895.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-18T08:28:24Z",
+   "summary": "VFS Global's founder says the deal's social security and student-mobility provisions could open new routes for Indian talent in Europe. Quick Answers VFS Global Founder and CEO Zubin Karkaria has welcomed the India–European Union Free Trade Agreement, calling it “a significant milestone in strengthening economic ties between two of the world’s significant economies.\" Karkaria said India is “entering a transformative phase in its global economic journey,\" and is “emerging not merely as a market of immense potential, but as an influential partner in shaping international trade and investment .\" He said the agreement could open up more trade, investment, business…"
+  },
+  {
+   "id": "89d7209eb0dd71aa",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-18T08:22:27Z",
+   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December. Australia's royal commission into antisemitism, set up after the Bondi Beach attack, says extra counter-terrorism resources would not have prevented the shootings. The national inquiry handed down its report on Friday, making 74 recommendations covering intelligence and law enforcement agencies, gun laws, hate crimes and policing of protests. More than 1,000 pages long, the report found that there was \"no reasonable basis\" that extra counter-terror resources would have stopped the Bondi attack, in which 15 people were killed."
+  },
+  {
+   "id": "1450c1dee6985cca",
+   "title": "Any act overstepping law unacceptable: TN CPI on CM Vijay's property approval row",
+   "link": "https://www.hindustantimes.com/india-news/any-act-overstepping-law-unacceptable-tn-cpi-on-cm-vijay-s-property-approval-row-101797581940500.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-18T08:18:59Z",
+   "summary": "Share via Copy link Pudukottai , CPI Tamil Nadu State Secretary M Veerapandian on Friday said any act overstepping the law is unacceptable to the party and that it would welcome action in accordance with law, regarding the grant of NOC to Chief Minister C Vijay's Chennai property, an issue that has snowballed into a major controversy. The CPI, which extends outside support to the maiden TVK government with two MLAs, firmly rejected media reports linking the party's legislators to the state government's new vehicle-distribution scheme, even as it wanted the CM to focus on more pressing issues concerning the…"
+  },
+  {
+   "id": "a31bfa6ceaf40bf2",
+   "title": "Andhra man accuses partner of abandoning him after forcing him to sell kidney to clear debts",
+   "link": "https://www.hindustantimes.com/india-news/andhra-man-accuses-partner-of-abandoning-him-after-forcing-him-to-sell-kidney-to-clear-debts-101797581902016.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-18T08:18:21Z",
+   "summary": "The live-in partner lodged a police complaint alleging he was pressured into selling his kidney through touts in June | India News Share via Copy link Police in Andhra Pradesh’s Guntur district were looking for a 30-year-old woman who allegedly forced her live-in partner to sell his kidney to clear debts and then abandoned him, even as the state government constituted a committee to inquire into an organ transplant racket. An official said the panel was gathering the details and will submit a report to the government."
+  },
+  {
+   "id": "b0d059c99d27fbbd",
+   "title": "Novo Gets Approval for Stronger Next-Generation Obesity Shot",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/novo-gets-us-approval-for-stronger-next-generation-obesity-shot",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-18T08:12:18Z",
+   "summary": ""
+  },
+  {
+   "id": "01cd84fd7f07429d",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-18T08:12:12Z",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation. The Bank of Japan (BoJ) has raised its interest rate for the third time this year as the nation grapples with controlling inflation. The widely-expected decision marks the first time in 37 years that Japan's central bank has increased borrowing costs three times in a single year following hikes in June and September ."
+  },
+  {
+   "id": "a23ede57b57acccd",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-18T08:07:32Z",
+   "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene. Ukraine has attacked a landmark bridge connecting Russia to occupied Crimea, the Russian-installed head of the region has said. It comes a month after Ukraine destroyed the road section of the double-arched, 12-mile-long structure, built by Russia after it invaded and annexed the peninsula and inaugurated by Vladimir Putin to great fanfare in 2018. The extent of the damage in this latest attack is unclear, and Ukraine is yet to comment."
+  },
+  {
+   "id": "57d90c683e1ce665",
+   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+   "link": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-18T08:06:39Z",
+   "summary": ""
+  },
+  {
+   "id": "9e15524826861a0c",
+   "title": "India to become global supplier for sustainable aviation fuel market: Hardeep Singh Puri",
+   "link": "https://www.hindustantimes.com/india-news/india-to-become-global-supplier-for-sustainable-aviation-fuel-market-hardeep-singh-puri-101797580339259.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-18T08:02:07Z",
+   "summary": "Hardeep Singh Puri declared that the country has the potential to develop an annual production capacity of 84.76 crore litres of aviation fuel. | India News Share via Copy link India is looking to emerge as a global supplier of sustainable aviation fuel (SAF), with the country having the potential to develop an annual production capacity of 84.76 crore litres, Petroleum and Natural Gas Minister Hardeep Singh Puri said on Friday, calling for greater price incentives to make the cleaner fuel more affordable for airlines."
+  },
+  {
+   "id": "d4d20ee379d88a79",
+   "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+   "link": "https://www.reuters.com/world/asia-pacific/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-votes-2026-12-18/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-18T07:58:23Z",
+   "summary": ""
+  },
+  {
+   "id": "9835acfe1c9a3a14",
+   "title": "Gauri Lankesh murder case: 11 accused allowed to return home as Bengaluru court relaxes bail terms",
+   "link": "https://www.hindustantimes.com/india-news/gauri-lankesh-murder-case-11-accused-allowed-to-return-home-as-bengaluru-court-relaxes-bail-terms-101797580641102.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-18T07:57:20Z",
+   "summary": "The Bengaluru sessions court relaxed a bail condition restricting the 11 accused from leaving its jurisdiction, allowing them to return to their homes in Maharashtra and Karnataka."
+  },
+  {
+   "id": "2262121487b54b20",
+   "title": "Ban on Chinese cars makes US auto market envy of the world",
+   "link": "https://www.reuters.com/legal/government/ban-chinese-cars-makes-us-auto-market-envy-world-2026-12-17/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-18T07:54:34Z",
+   "summary": ""
   },
   {
    "id": "a25369768e5f77d0",
@@ -656,33 +854,6 @@
    "summary": "BJP MP Anurag Thakur today took a swipe at Punjab Chief Minister Bhagwant Singh Mann over his past linked to drinking, which Mann had earlier today said the BJP has been using as a topic to poke him since 2014."
   },
   {
-   "id": "bce1e4175671ac0c",
-   "title": "Sharad Pawar’s magnanimity brought Congress to power, says NCP SP",
-   "link": "https://www.thehindu.com/news/national/maharashtra/sharad-pawars-magnanimity-brought-congress-to-powersays-ncp-sp/article71830052.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-18T07:52:08Z",
-   "summary": "Even after the split in the party in 2023, when the party and the symbol were taken away, Sharad Pawar rebuilt the party from scratch but stuck to the alliance, says NCP"
-  },
-  {
-   "id": "91cc5b82aa2b9885",
-   "title": "Congress, SP must fight U.P. Assembly polls together to defeat BJP: Venugopal",
-   "link": "https://www.thehindu.com/news/national/congress-sp-must-fight-up-assembly-polls-together-to-defeat-bjp-venugopal/article71827554.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-18T07:51:58Z",
-   "summary": "Congress, according to sources, wants the 2024 Lok Sabha formula to be applied for seat-sharing in the 2027 Assembly elections, which makes Congress’ claim to 85 seats while the Samajwadi Party is ready to accommodate only up to 60 seats; disagreement over the choice of constituencies also complicates negotiations"
-  },
-  {
-   "id": "6ab394d561a63915",
-   "title": "Ten vehicles blacklisted in fitness drive on Tirumala ghat road ahead of Vaikunta Ekadasi",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ten-vehicles-blacklisted-in-fitness-drive-on-tirumala-ghat-road-ahead-of-vaikunta-ekadasi/article71827913.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-18T07:51:50Z",
-   "summary": "The Transport Department blacklists ten vehicles and books 55 in a three-day fitness drive on the Tirumala ghat road ahead of Vaikunta Ekadasi. A Transport Department official checks the documents of a vehicle bound for Tirumala during the special drive ahead of ‘Vaikunta Ekadasi’ in Tirupati on Thursday. Ten vehicles were blacklisted on the first day of the three-day drive. | Photo Credit: K.V. Poornachandra Kumar To ensure commuter safety, the Transport Department has launched a three-day special drive ahead of the ‘Vaikunta Ekadasi’ festival to check the fitness of vehicles plying on the Tirumala ghat road."
-  },
-  {
    "id": "9f235089138fab03",
    "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
    "link": "https://www.reuters.com/world/middle-east/trump-gambles-saudi-nuclear-deal-win-israel-recognition-riyadh-holds-firm-2026-12-17/",
@@ -692,13 +863,22 @@
    "summary": ""
   },
   {
-   "id": "ca1d388ecef6c314",
-   "title": "Congress has forgotten Sharad Pawar’s contribution: NCP(SP) hits back at Congress",
-   "link": "https://www.thehindu.com/news/national/congress-has-forgotten-sharad-pawars-contribution-ncpsp-hits-back-at-congress/article71828125.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-18T07:51:25Z",
-   "summary": "Maharashtra Congress leaders want to cut ties with NCP(SP) over delimitation vote; NCP(SP) State chief warns that it is not easy to finish Sharad Pawar’s party, says Congress will be the biggest loser"
+   "id": "aebb3f414719d537",
+   "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+   "link": "https://www.reuters.com/world/ukraines-zelenskiy-says-european-response-this-week-was-like-first-day-war-2026-12-17/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-18T07:48:30Z",
+   "summary": ""
+  },
+  {
+   "id": "530afba06bf70a4f",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-18T07:48:21Z",
+   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors. Elizabeth Holmes, the former Theranos CEO jailed for defrauding investors in her blood-testing start-up, is seeking to have her conviction vacated. Lawyers for Holmes filed a motion with the US District Court for the Northern District of California on Thursday, accusing federal prosecutors of having suppressed critical evidence \"central\" to her defence case."
   },
   {
    "id": "7663b7251af897b8",
@@ -708,42 +888,6 @@
    "category": "NDTV",
    "published": "2026-12-18T07:45:06Z",
    "summary": "A Child Welfare Department employee, who visited the hospital to assess the infant's condition, said the department was closely monitoring her health. The infant was found crying near a roadside bush in Sri Nagar Colony, close to the Chennur bypass road, on December 16. Hearing the baby's cries, local residents rushed to the spot, alerted the police and ensured that she was rescued. Doctors later advised that the baby be referred to the Mother and Child Hospital (MCH) in Mancherial after detecting slightly elevated blood sugar levels."
-  },
-  {
-   "id": "7da6d8a0ffbfe583",
-   "title": "'Must Build Alliances': Akhilesh Yadav's Veiled Message To Congress Amid Fresh Strains In INDIA Bloc Ties",
-   "link": "https://www.news18.com/india/must-build-alliances-akhilesh-yadavs-veiled-message-to-congress-amid-fresh-strains-in-india-bloc-ties-10472929.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-18T07:37:51Z",
-   "summary": "His remarks come against the backdrop of the Congress leader's recent criticism of opposition allies, particularly Pawar, over their ability to take on PM Modi and the BJP."
-  },
-  {
-   "id": "16d2ca427a3a12ab",
-   "title": "‘Must Become Unapologetic Hindus’: Mohan Bhagwat Calls For Unity, Puts National Interest Above All",
-   "link": "https://www.news18.com/india/must-become-unapologetic-hindus-mohan-bhagwat-calls-for-unity-puts-national-interest-above-all-ws-klrt-10472907.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-18T07:36:15Z",
-   "summary": "\"Even after enduring so much, a Hindu does not think merely about personal interests. The world is watching the strength of Hindus,” says Mohan Bhagwat"
-  },
-  {
-   "id": "d4d6b5250b02e43d",
-   "title": "'No Space For Regional Parties': NCP(SP) Says Rahul Gandhi's Political Decline Has Begun",
-   "link": "https://www.news18.com/india/no-space-for-regional-parties-ncpsp-says-rahul-gandhis-political-decline-has-begun-ws-l-10472878.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-18T07:35:13Z",
-   "summary": "The latest exchange follows Gandhi's criticism of opposition parties, including NCP, DMK and RJD, for allegedly failing to mount an effective challenge against the BJP and PM Modi."
-  },
-  {
-   "id": "3dc6bf727b1a8965",
-   "title": "NCP(SP) demands unconditional apology from Rahul Gandhi over remarks against Sharad Pawar",
-   "link": "https://www.hindustantimes.com/india-news/ncpsp-demands-unconditional-apology-from-rahul-gandhi-over-remarks-against-sharad-pawar-101797579178597.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-18T07:33:17Z",
-   "summary": "Senior NCP(SP) leader Mahesh Tapase strongly condemned the reported remarks, saying they were an insult not only to the veteran politician but also to the people of Maharashtra. \"Sharad Pawar Saheb has served Maharashtra and the nation for over five decades as Chief Minister, Union Defence Minister and Union Agriculture Minister. He has worked with Congress governments for years. To use derogatory words for Pawar Saheb is an insult not just to him but to the people of Maharashtra who have placed their trust in him,\" Tapase said in a statement."
   },
   {
    "id": "4bd4b703cc1ba071",
@@ -764,24 +908,6 @@
    "summary": "Hold a key, speak, and your words appear in your email or chat, in Hindi, Bengali, Tamil and nine other Indian languages too. It comes days after OpenAI's Skydive."
   },
   {
-   "id": "27657498c2940199",
-   "title": "‘Need to listen to others in a democracy’: Akhilesh Yadav amid Rahul Gandhi's ‘traitor' jibes at allies",
-   "link": "https://www.hindustantimes.com/india-news/need-to-listen-to-others-in-a-democracy-akhilesh-yadav-on-rahul-gandhi-traitor-jibes-at-allies-congress-sp-delimitation-ncpsp-101797578919517.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-18T07:32:42Z",
-   "summary": "“In a democracy, we need to make friends. In a democracy, we need to listen to others,” Akhilesh Yadav said. | India News Share via Copy link Samajwadi Party chief (SP) Akhilesh Yadav on Friday stressed the “need to make friends and listen to one another in a democracy”, in response to a question about Congress MP Rahul Gandhi’s “traitor” comments against his party’s allies in the Indian National Developmental Inclusive Alliance (INDIA)."
-  },
-  {
-   "id": "5d68a9ed6b783fad",
-   "title": "Six days in jail despite SC bail, Bihar judge to pay ₹1 lakh, undergo training",
-   "link": "https://www.hindustantimes.com/india-news/six-days-in-jail-despite-sc-bail-bihar-judge-to-pay-1-lakh-undergo-training-101797578601658.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-18T07:23:21Z",
-   "summary": "The bench also directed that the matter be placed before the chief justice of the Patna High Court for consideration of further action against the officer"
-  },
-  {
    "id": "a6123ac98462424f",
    "title": "AI, War And Supply Chain Risks: Inside Corporate India's New Challenge",
    "link": "https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782#publisher=newsstand",
@@ -789,128 +915,7 @@
    "category": "NDTV",
    "published": "2026-12-18T07:22:26Z",
    "summary": "The year 2026 has exposed a new danger for Indian businesses. Wars can choke supply chains, hackers can steal sensitive data, and AI can turn misinformation into a corporate crisis."
-  },
-  {
-   "id": "a6e7b63c6625e563",
-   "title": "World Hindu Congress begins in Mumbai, RSS chief Mohan Bhagwat, Amit Shah among top attendees",
-   "link": "https://www.hindustantimes.com/india-news/world-hindu-congress-begins-in-mumbai-rss-chief-mohan-bhagwat-amit-shah-among-top-attendees-101797576898125.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-18T07:15:41Z",
-   "summary": "Maharashtra CM Devendra Fadnavis, Assam CM Himanta Biswa Sarma, Madhya Pradesh CM Mohan Yadav and Bihar C Samrat Choudhary will also attend the event in Mumbai"
-  },
-  {
-   "id": "592224506bc0e1bc",
-   "title": "Tamil Nadu MLA Tharahai Cuthbert's new SUV involved in road accident day after keys handed over by CM Vijay",
-   "link": "https://www.hindustantimes.com/india-news/tamil-nadu-mla-tharahai-cuthbert-new-red-scorpio-road-accident-day-after-keys-handed-over-by-cm-vijay-101797577444208.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-18T07:12:12Z",
-   "summary": "The accident reportedly took place near Kedilam flyover close to Ulundurpet while the MLA was travelling from Chennai to her hometown. | India News Visuals from the accident site showed damaged the car, a red Mahindra Scorpio, surrounded by locals. MLA Tharahai and all other occupants escaped without any injuries. Police personnel rushed to the spot and are investigating the incident. Tamil Nadu chief minister C Joseph Vijay on Thursday handed over new SUVs to MLAs, as part of a ₹ 15-crore initiative, in order to help them address public grievances in their constituencies."
-  },
-  {
-   "id": "d84ae380729d4a8b",
-   "title": "BOJ Raises Rates to Highest Level in 31 Years",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-18T07:09:00Z",
-   "summary": ""
-  },
-  {
-   "id": "afcc7207f3912122",
-   "title": "Cuba Government Members Seek America's Help To Leave Country: US Official",
-   "link": "https://www.ndtv.com/world-news/cuba-government-members-sought-americas-help-to-leave-country-us-official-12480650#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-18T07:08:00Z",
-   "summary": "The Trump administration previously hinted that it could overthrow the island's ruling Communist Party, with Rubio at one point urging Cubans to work with US intelligence services."
-  },
-  {
-   "id": "2a9132992370171b",
-   "title": "'He Cried, Then Choked Her': Pak Super League Team Owner Accused Of Raping Woman In US",
-   "link": "https://www.ndtv.com/world-news/choked-bit-on-chest-pakistans-psl-team-karachi-kings-owner-salman-iqbal-accused-of-raping-woman-in-us-12481623#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-18T07:07:27Z",
-   "summary": "The woman alleged that when she tried to leave, Iqbal grabbed her by the neck and forced her onto the bed. He went on to restrain her to stop her from leaving before removing her clothes and sexually assaulting her."
-  },
-  {
-   "id": "4436dd30b618c89c",
-   "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
-   "link": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-18T07:06:24Z",
-   "summary": ""
-  },
-  {
-   "id": "9ae56c3237796a5d",
-   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-18T07:06:04Z",
-   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings. Anthropic has published hundreds of potential biological discoveries generated by its AI model Claude, inviting scientists to investigate them with up to $100m in research grants. The AI company said thousands of Claude agents analysed public genomic data over two months, identifying tens of thousands of potential discoveries suggesting some organisms may use DNA in previously unknown ways. The discoveries span biological research, from unusual genetic activity in animals to findings that could offer new avenues for medical research."
-  },
-  {
-   "id": "60f2044f7157238c",
-   "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
-   "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-18T07:05:36Z",
-   "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner. Ousted Philippines vice-president Sara Duterte says she has \"accepted\" her conviction by a Senate impeachment court on Thursday, adding that she had not decided on future political plans. The court found Duterte guilty of amassing unexplained wealth, removing her from office and disqualifying her from public office for life. The verdict is seen as a political earthquake as Duterte was widely seen as an early frontrunner to replace her nemesis, President Ferdinand Marcos Jr. in the 2028 election."
-  },
-  {
-   "id": "7f1355533d6e85d1",
-   "title": "Astronomers discover most pristine galaxy created after Big Bang",
-   "link": "https://www.thehitavada.com/Encyc/2026/12/18/astronomers-discover-most-pristine-galaxy-created-after-big-bang.html",
-   "source": "The Hitavada",
-   "category": "Top Stories",
-   "published": "2026-12-18T07:04:12Z",
-   "summary": "NEW DELHI, Dec 17 (PTI) ASTRONOMERS have discovered what they believe is among the earliest galaxies formed after the Big Bang, chemically the most pristine, seen when the Universe was just over a billion years old, and holding the lowest amount of metals"
-  },
-  {
-   "id": "e8ccadcdef82d9e6",
-   "title": "Additional solicitor general KM Nataraj recommended for Supreme Court, in line to become CJI in 2033",
-   "link": "https://www.hindustantimes.com/india-news/collegium-recommends-asg-km-nataraj-for-supreme-court-in-line-to-be-chief-justice-in-2033-101797577279899.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-18T07:01:19Z",
-   "summary": "Nataraj would also enter the succession line for Chief Justice of India, with a possible tenure beginning in November 2033. | India News Share via Copy link The Supreme Court collegium on Friday recommended appointing additional solicitor general (ASG) KM Nataraj as a judge of the top court, paving the way for the Supreme Court to reach its full sanctioned strength of 38 judges."
-  },
-  {
-   "id": "beeec46a0a92bc3c",
-   "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
-   "link": "https://www.reuters.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-2026-12-17/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-18T06:59:23Z",
-   "summary": ""
-  },
-  {
-   "id": "ed4500e983f57d08",
-   "title": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
-   "link": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-18T06:58:29Z",
-   "summary": ""
-  },
-  {
-   "id": "ccf637a0ce3a97a1",
-   "title": "US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-18T06:55:00Z",
-   "summary": ""
   }
  ],
- "skipped_sources": [
-  "Moneycontrol Business (ParseError: mismatched tag: line 18, column 5)",
-  "Moneycontrol Economy (ParseError: mismatched tag: line 18, column 5)",
-  "Moneycontrol Latest (ParseError: mismatched tag: line 18, column 5)"
- ]
+ "skipped_sources": []
 }

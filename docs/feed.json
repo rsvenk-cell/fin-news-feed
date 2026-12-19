@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:40:13Z",
+ "generated": "2026-12-19T10:37:03Z",
  "daily": [
   {
    "id": "024a10a78ff2efb4",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-19T09:40:13Z",
+   "published": "2026-12-19T10:37:03Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-19T09:40:13Z",
+   "published": "2026-12-19T10:37:03Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7200-and-7201-of-2026-filed-by-haribhajan-meena_106373.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-19T09:40:13Z",
+   "published": "2026-12-19T10:37:03Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,44 +34,62 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7199-of-2026-filed-by-manoj-jain_106372.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-19T09:40:13Z",
+   "published": "2026-12-19T10:37:03Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "f8836a75986e752b",
-   "title": "Inadvertent DRC-06 Selection Does Not Defeat Express Hearing Request: Bombay HC",
-   "link": "https://taxguru.in/goods-and-service-tax/inadvertent-drc-06-selection-not-defeat-express-hearing-request-bombay-hc.html",
-   "source": "TaxGuru GST",
-   "category": "Indirect Tax",
-   "published": "2026-12-19T09:39:53Z",
-   "summary": "ombay HC quashes GST order where an express personal hearing request was ignored due to an inadvertent No selection in DRC-06. Summary: The Bombay High Court considered a writ petition filed by JM Mhatre Infra Pvt. Ltd. challenging a GST adjudication order dated 28 February 2022 on the ground that it had been passed in breach of principles of natural justice without granting an opportunity of personal hearing . The petitioner relied upon Kuehne Nagel Pvt. Ltd."
+   "id": "3a338a71a0bf0513",
+   "title": "Mere Directorship Insufficient for Prosecution Under Section 295 of Companies Act: Kerala HC",
+   "link": "https://taxguru.in/company-law/mere-directorship-insufficient-prosecution-section-295-companies-act-kerala-hc.html",
+   "source": "TaxGuru Company Law",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:30:36Z",
+   "summary": "Kerala HC quashes prosecution under Section 295 of Companies Act, 1956, citing limitation and absence of specific allegations against the director. The High Court observed that the alleged offence had occurred during the years 2012-2014, whereas the complaint was filed only on 22 October 2021. Considering the punishment prescribed for the alleged offence, the Court held that the applicable limitation period under Section 468 of the Code of Criminal Procedure was one year."
   },
   {
-   "id": "92edc22da8384b34",
-   "title": "Assigned Keyman Insurance Policy Maturity Proceeds Taxable After 2013 Amendment: ITAT Mumbai",
-   "link": "https://taxguru.in/income-tax/assigned-keyman-insurance-policy-maturity-proceeds-taxable-2013-amendment-itat-mumbai.html",
+   "id": "aa3038365d5fe5bd",
+   "title": "Foreign Exchange Gains Constitute Operating Income for Transfer Pricing: ITAT Chennai",
+   "link": "https://taxguru.in/income-tax/foreign-exchange-gains-constitute-operating-income-transfer-pricing-itat-chennai.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-19T09:39:05Z",
-   "summary": "ITAT Mumbai upholds tax on assigned Keyman policy maturity proceeds received after the 2013 amendment, excluding surrender value already taxed. The policies had been assigned to the assessee in FY 2012-13, before the amendment introduced by the Finance Act, 2013 took effect. The surrender value of Rs.3,22,30,678 had already been taxed as a perquisite in AY 2013-14. The CIT(A) excluded this amount to avoid double taxation but sustained the balance addition of Rs.43,89,322. The assessee argued that the assignment converted the policies into ordinary life insurance policies under the earlier law."
+   "published": "2026-12-19T10:29:31Z",
+   "summary": "ITAT Chennai treats forex gains as operating income and deletes separate receivables adjustment based on arm’s length margins and parity principles. Following its earlier decision in the assessee’s own case for Assessment Year 2020-21, the Tribunal held that a separate adjustment towards outstanding receivables was not warranted where the primary international transactions were at arm’s length and uniform treatment was accorded to associated and non-associated enterprises . The assessee demonstrated that the weighted average outstanding receivables period for non-associated enterprises was 137 days involving Rs.45.65 crore, whereas the corresponding period for associated enterprises was 110 days involving Rs.450.22 crore."
   },
   {
-   "id": "dca798967fa6ec84",
-   "title": "Subsequent Supreme Court Judgment Cannot Render Earlier Assessment Erroneous: ITAT Delhi",
-   "link": "https://taxguru.in/income-tax/subsequent-supreme-court-judgment-cannot-render-earlier-assessment-erroneous-itat-delhi.html",
+   "id": "146ffb86f8e78d75",
+   "title": "Shareholder and Creditor Consent Enables Dispensation of Meetings: NCLT Ahmedabad",
+   "link": "https://taxguru.in/company-law/shareholder-creditor-consent-enables-dispensation-meetings-nclt-ahmedabad.html",
+   "source": "TaxGuru Company Law",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:23:20Z",
+   "summary": "NCLT Ahmedabad dispenses with shareholder and creditor meetings for proposed demerger based on consent affidavits and directs statutory notices. Summary : The Ahmedabad Bench of the National Company Law Tribunal (NCLT), in the matter of Ajanta Energy Private Limited and Ronda Energy Private Limited, considered a joint application filed under Sections 230 to 232 of the Companies Act, 2013, read with Rule 3 of the Companies (Compromises, Arrangements, and Amalgamations) Rules, 2016, seeking dispensation of meetings of shareholders and creditors in connection with a proposed Scheme of Arrangement in the nature of Demerger ."
+  },
+  {
+   "id": "8beeb6483432ffb1",
+   "title": "Developed Plot Sale Taxable as Capital Gains; No Interest Disallowance if Own Funds Suffice: ITAT Jodhpur",
+   "link": "https://taxguru.in/income-tax/developed-plot-sale-taxable-capital-gains-no-interest-disallowance-funds-suffice-itat-jodhpur.html",
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
-   "published": "2026-12-19T09:38:42Z",
-   "summary": "ITAT Delhi quashes Section 263 revision over telecom charges, licence fees, TPO reference and depreciation where AO conducted enquiries and followed precedents. Regarding payments made to British Telecommunications Plc for network connectivity services, the Tribunal noted that the issue had already been decided in favour of the assessee by a coordinate Bench in its own case for Assessment Year 2015-16. The Revenue’s appeal against that decision was pending before the Delhi High Court, but no stay had been granted."
+   "published": "2026-12-19T10:20:31Z",
+   "summary": "ITAT Jodhpur upholds capital gains treatment of plot sales, land valuation at Rs.250 per sq. yard and deletion of Section 36(1)(iii) disallowance. Summary: The Jodhpur ITAT considered Revenue appeals concerning a hotel company that entered into a joint venture development agreement with Ess Gee Real Estate Developer Private Ltd. for the Umaid Heritage bungalow project. For AY 2013-14, the assessee reported sale consideration of Rs.7.62 crore for 2,905 square feet of plots and offered the gains as long-term capital gains ."
   },
   {
-   "id": "ee6289445e787c9b",
-   "title": "Taxable Rental Income Cannot Override Blocked Credit Restrictions on School Building Construction: GSTAT Kolkata",
-   "link": "https://taxguru.in/goods-and-service-tax/taxable-rental-income-cannot-override-blocked-credit-restrictions-school-building-construction-gstat-kolkata.html",
-   "source": "TaxGuru GST",
-   "category": "Indirect Tax",
-   "published": "2026-12-19T09:37:45Z",
-   "summary": "GSTAT Kolkata denies ₹1.63 crore construction ITC on leased school premises under amended Section 17(5)(d), directing fresh interest computation. The appellant argued that Section 17(5)(d) should not apply to immovable property constructed exclusively for providing taxable rental services . According to the appellant, the legislative objective behind restricting construction-related ITC was to prevent credit utilisation where the tax chain was broken by the sale of completed immovable property, which does not attract GST. In contrast, where a building is constructed for leasing, rental income remains subject to GST, thereby maintaining continuity of the tax chain."
+   "id": "916258fb665be4ff",
+   "title": "DECLARATION OF ASSETS BY NRIs living in abroad and NRIs returned to India havings assets in abroad",
+   "link": "https://www.caclubindia.com/forum/declaration-of-assets-by-nris-living-in-abroad-and-nris-returned-to-india-havings-assets-in-abroad-616408.asp",
+   "source": "CAclubindia",
+   "category": "Accounting",
+   "published": "2026-12-19T10:18:00Z",
+   "summary": ""
+  },
+  {
+   "id": "aaedb65540b31e0a",
+   "title": "Fast-DS asset valuation for assets sold before 31/3/2026 - International Tax - Income Tax",
+   "link": "https://www.caclubindia.com/forum/fast-ds-asset-valuation-for-assets-sold-before-31-3-2026-616410.asp",
+   "source": "CAclubindia",
+   "category": "Direct Tax",
+   "published": "2026-12-19T10:08:00Z",
+   "summary": ""
   },
   {
    "id": "aa26f6f7234d1302",
@@ -101,6 +119,15 @@
    "summary": "Officials say a corrigendum may resolve the tariff classification row over bulk Scotch whisky imports under the India-UK trade agreement. India and the United Kingdom are considering a corrigendum to settle a dispute over customs duty concessions on bulk Scotch whisky imports, according to official sources. The disagreement centres on the interpretation of tariff classifications under the India-UK Comprehensive Economic and Trade Agreement, known as CETA, which was signed in July 2025."
   },
   {
+   "id": "7adcd6e503ec8aeb",
+   "title": "Senior Citizen Tax Rates For Tax Year 2026-27: With Example on Different Income Levels",
+   "link": "https://www.caclubindia.com/articles/senior-citizen-tax-rates-for-tax-year-202627-with-example-on-different-income-levels-56688.asp",
+   "source": "CAclubindia",
+   "category": "Business",
+   "published": "2026-12-19T07:41:56Z",
+   "summary": ""
+  },
+  {
    "id": "23b6289eabbc2381",
    "title": "SARC Puts DPDP Readiness at Centre Stage at WOFA 2026; Sunil Kumar Gupta Calls for Indian CA Firms to Go Global",
    "link": "https://m.thewire.in/article/ptiprnews/sarc-puts-dpdp-readiness-at-centre-stage-at-wofa-2026-sunil-kumar-gupta-calls-for-indian-ca-firms-to-go-global",
@@ -108,24 +135,6 @@
    "category": "Accounting",
    "published": "2026-12-19T07:40:28Z",
    "summary": "Visakhapatnam : Data protection, regulatory compliance and the global expansion of Indian accounting firms emerged as key themes at the World Forum of Accountants (WOFA) 2026, as SARC & Associates concluded its participation with eight knowledge sessions, including a major focus on the Digital Personal Data Protection (DPDP) Act.As the Titanium Partner in the CA Firm category, SARC organised six roundtables and two masterclasses during the three-day event hosted by the Institute of Chartered Accountants of India (ICAI) in Visakhapatnam."
-  },
-  {
-   "id": "ea20b48f8198035d",
-   "title": "Audit: ICAI Disciplinary Committee must record reasons when it rejects a prima facie finding of auditor misconduct - Delhi HC",
-   "link": "https://www.caclubindia.com/judiciary/audit-icai-disciplinary-committee-must-record-reasons-when-it-rejects-a-prima-facie-finding-of-auditor-misconduct-delhi-hc-12518.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-19T07:40:00Z",
-   "summary": ""
-  },
-  {
-   "id": "c0a38ee5046a8706",
-   "title": "Central Excise: Clandestine removal of chewing tobacco not proved from packing material alone; Rs 264 crore demand set aside - CESTAT New Delhi",
-   "link": "https://www.caclubindia.com/judiciary/central-excise-clandestine-removal-of-chewing-tobacco-not-proved-from-packing-material-alone-rs-264-crore-demand-set-aside-cestat-new-delhi-12519.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-19T07:40:00Z",
-   "summary": ""
   },
   {
    "id": "a494cdc070f6a422",
@@ -164,15 +173,6 @@
    "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT), New Delhi, has recently held that a Videocon director's use of a duty-free imported aircraft for chartered flights did not violate..."
   },
   {
-   "id": "916258fb665be4ff",
-   "title": "DECLARATION OF ASSETS BY NRIs living in abroad and NRIs returned to India havings assets in abroad",
-   "link": "https://www.caclubindia.com/forum/declaration-of-assets-by-nris-living-in-abroad-and-nris-returned-to-india-havings-assets-in-abroad-616408.asp",
-   "source": "CAclubindia",
-   "category": "Accounting",
-   "published": "2026-12-19T06:48:00Z",
-   "summary": ""
-  },
-  {
    "id": "8fe455ca7e52650c",
    "title": "ITAT Dismisses Revenue’s Appeal Against Rs. 66.75 Lakh Addition Due to Low Tax Effect Under CBDT Circular",
    "link": "https://studycafe.in/itat-dismisses-revenue-s-appeal-against-rs-66-75-lakh-addition-due-to-low-tax-effect-under-cbdt-circular-428088.html",
@@ -188,16 +188,7 @@
    "source": "The Times of India",
    "category": "Direct Tax",
    "published": "2026-12-19T06:33:00Z",
-   "summary": "Cash income can always invite scrutiny from the Income Tax Department, particularly when taxpayers cannot produce supporting documents to establish the source of deposits."
-  },
-  {
-   "id": "c5bf0a50978740bc",
-   "title": "TDS Deduction Under Section 194A Cannot Convert Property Relinquishment Gains Into Interest Income: ITAT",
-   "link": "https://studycafe.in/tds-deduction-under-section-194a-cannot-convert-property-relinquishment-gains-into-interest-income-itat-428076.html",
-   "source": "StudyCafe",
-   "category": "Direct Tax",
-   "published": "2026-12-19T04:44:11Z",
-   "summary": "The ITAT held that compensation received for relinquishing property rights is taxable as capital gains and not interest income merely because the payer deducted TDS under Section 194A and reported it in Form 26AS. The Income Tax Appellate Tribunal ( ITAT ), Bangalore Bench , has held that the amount received by a taxpayer for relinquishing rights in a property is taxable as capital gains and not as interest income merely because the payer deducted TDS under Section 194A of the Income Tax Act, 1961 ."
+   "summary": ""
   },
   {
    "id": "99dab6dcc70de3b2",
@@ -227,6 +218,15 @@
    "summary": "View news and articles tagged \"india+forex+reserves+rise+to+$702+billion\" on cfo."
   },
   {
+   "id": "d33426c41624977e",
+   "title": "Is Buying Gold in Dubai Really Cheaper Than in India? Here's What You Should Know",
+   "link": "https://www.livechennai.com/detailnews.asp?catid=98&newsid=85199&nav=p",
+   "source": "LiveChennai",
+   "category": "Indirect Tax",
+   "published": "2026-12-19T03:02:48Z",
+   "summary": "Dubai has long been a favourite destination for Indian gold buyers. Its bustling gold markets, impressive jewellery collections and competitive making charges attract thousands of shoppers looking for better deals. But is buying gold in Dubai actually cheaper than purchasing it in India? The answer isn`t as straightforward as many believe. While Dubai may offer savings on certain jewellery purchases, the final cost depends on several factors, including gold rates, making charges, taxes, currency exchange rates and Indian customs duties. One of Dubai`s biggest attractions is its highly competitive jewellery market."
+  },
+  {
    "id": "4d00106829888431",
    "title": "CA Final May 2027 Audit Module Mistakes: ICAI Amendments Explained",
    "link": "https://www.pw.live/ca/youtube/ca-final-may-2027-audit-module-mistakes",
@@ -254,15 +254,6 @@
    "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹36,550 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Tenor (Year) Type of Auction 1. Assam 700 Re-issue of 7.66% Assam SGS 2036, issued on June 17, 2026 Price 800 Re-issue of 7.83% Assam SGS 2046, issued on April 29, 2026 Price 2. Bihar 2000 Re-issue of 8.18% Bihar SGS 2035, issued on October 28, 2026 Price 1600 Re-issue of 7.84% Bihar SGS 2041, issued on May 27, 2026 Price 3."
   },
   {
-   "id": "d248a111d1e89562",
-   "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
-   "source": "RBI Press Releases",
-   "category": "Regulatory",
-   "published": "2026-12-18T12:00:00Z",
-   "summary": "Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (₹ crore) Auction Date Settlement Date 1 91-Day 8,000 December 23, 2026 (Wednesday) December 24, 2026 (Thursday) 2 182-Day 8,000 3 364-Day 7,000 Total 23,000 The sale will be subject to the terms and conditions specified in the General Notification F.No.4(2)-B(W&M)/2018 dated March 26, 2025 , issued by Government of India, as amended from time to time."
-  },
-  {
    "id": "e59a65624c358ec0",
    "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
@@ -270,9 +261,81 @@
    "category": "Economy",
    "published": "2026-12-18T11:30:00Z",
    "summary": "[Under Section 45ZL of the Reserve Bank of India Act, 1934] The sixty fourth meeting of the Monetary Policy Committee (MPC), constituted under Section 45ZB of the Reserve Bank of India Act, 1934, was held during December 2 to 4, 2026. 2. The meeting was chaired by Shri Sanjay Malhotra, Governor and was attended by all the members – Dr. Nagesh Kumar, Director and Chief Executive, Institute for Studies in Industrial Development, New Delhi; Shri Saugata Bhattacharya, Economist, Mumbai; Professor Ram Singh, Director, Delhi School of Economics, Delhi; Dr."
+  },
+  {
+   "id": "4ef2051d1bd01aea",
+   "title": "626 th Meeting of Central Board of the Reserve Bank of India",
+   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+   "source": "RBI Press Releases",
+   "category": "Economy",
+   "published": "2026-12-18T07:10:00Z",
+   "summary": "The 626 th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board discussed global and domestic economic situation and associated challenges. The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26."
   }
  ],
  "breaking": [
+  {
+   "id": "d39a77a45d8bb772",
+   "title": "Battery Smart files DRHP with SEBI for ₹1,650-crore IPO",
+   "link": "https://www.indiaipo.in/news/detail/battery-smart-files-drhp-with-sebi-for-1650-crore-ipo",
+   "source": "IndiaIPO",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:35:36Z",
+   "summary": "The proposed IPO comprises a fresh issue of ₹1,500 crore and an Offer for Sale (OFS) of ₹150 crore Home News Battery Smart files DRHP with SEBI for ₹1,650-crore IPO Back to all updates Battery Smart files DRHP with SEBI for ₹1,650-crore IPO December 19, 2026 Share Article Copy Link B attery Smart, India's largest battery-swapping company for electric two- and three-wheelers, has filed its Draft Red Herring Prospectus with the Securities and Exchange Board of India for an initial public offering to raise ₹1,650 crore."
+  },
+  {
+   "id": "bc22fbdb08f1ba62",
+   "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media",
+   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-warns-public-against-fake-rs-10-plastic-currency-note-circulating-on-social-media/136845053",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:33:21Z",
+   "summary": "The Reserve Bank of India (RBI) on Friday cautioned the public against a fake Rs 10 currency note being circulated on social media as a new plastic banknote, clarifying that no such banknotes have been issued by the central bank."
+  },
+  {
+   "id": "212c94e467bc65c8",
+   "title": "No RBI rate action likely before Budget 2027-28: Report",
+   "link": "https://timesofindia.indiatimes.com/business/india-business/no-rbi-rate-action-likely-before-budget-2027-28-neutral-stance-change-expected-first-report/articleshow/136873725.cms",
+   "source": "The Times of India",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:20:00Z",
+   "summary": ""
+  },
+  {
+   "id": "4f15ccc6a693e771",
+   "title": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank",
+   "link": "https://www.tribuneindia.com/news/business/falling-energy-prices-reversal-in-global-rate-hikes-could-limit-further-rbi-rate-hikes-icici-bank/",
+   "source": "The Tribune",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:07:25Z",
+   "summary": "A sustained decline in energy prices or a reversal in interest rate hikes by major global central banks could limit further rate increases by the Reserve Bank of India (RBI), bringing the peak repo rate below the currently projected 6.5 per cent, according to a report by ICICI Bank."
+  },
+  {
+   "id": "499123b53e1987df",
+   "title": "Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared",
+   "link": "https://www.livemint.com/money/personal-finance/latest-fd-rates-after-rbi-rate-hike-earn-up-to-8-25-interest-public-private-banks-sfb-fixed-deposit-rates-compared-11797670595667.html",
+   "source": "Livemint",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:01:49Z",
+   "summary": "Suryoday Small Finance Bank leads the FD rate charts, offering up to 8.25% per annum on 5-year deposits. Following the RBI's cumulative 75-basis-point repo rate hike to 6%, here are the latest FD rates offered by public sector, private sector and small finance banks in December 2026."
+  },
+  {
+   "id": "a59a025ac25dadcd",
+   "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+   "link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+   "source": "The Hindu",
+   "category": "Regulatory",
+   "published": "2026-12-19T09:50:03Z",
+   "summary": "RBI MPC minutes reveal a 50bp hike to 6% with a firm inflation-focused stance amid global uncertainty and resilient growth. The minutes of the Reserve Bank of India’s Monetary Policy Committee meeting showed that RBI Governor Sanjay Malhotra called for a “firm and forceful” response to tame inflation. The rate-setting panel voted 5-1 to raise the benchmark repo rate amid rising concerns over elevated inflation. Chaired by Mr. Malhotra, five out of six members favoured increasing the rate by an outsized 50 basis points, while external member Dr. Nagesh Kumar favoured a 25 bps hike."
+  },
+  {
+   "id": "9c6e48506cdc4bb2",
+   "title": "Bank unions oppose Bill to raise FDI limit in PSU banks, threaten strikes",
+   "link": "https://www.business-standard.com/industry/banking/bank-unions-oppose-bill-to-raise-fdi-limit-in-psu-banks-threaten-strikes-126121900424_1.html",
+   "source": "Press Trust of India",
+   "category": "Business",
+   "published": "2026-12-19T09:36:47Z",
+   "summary": "United Forum of Bank Unions (UFBU) has opposed the proposed Banking Corporate Governance Reforms Bill, 2026, alleging it could pave the way for privatisation of banks and go against the interests of the people. The Bill seeks to raise the FDI limit to 49 per cent in public sector banks from the existing 20 per cent, among others. In a statement, UFBU said the government's vision of 'Viksit Bharat' is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation."
+  },
   {
    "id": "bbd8575052be657f",
    "title": "Saurabh Mukherjea-led Marcellus Mutual Fund files draft document with Sebi for its first fund, a flexi cap",
@@ -298,7 +361,7 @@
    "source": "Sponsored Content",
    "category": "Business",
    "published": "2026-12-19T08:59:09Z",
-   "summary": "Existing airlines should surrender peak-hour slots to new carriers, says govt proposal"
+   "summary": "While 87.9 per cent of respondents were aware of health insurance, only 20.3 per cent owned a policy, with the gap between awareness and ownership even wider in term insurance"
   },
   {
    "id": "5a73f9ce1145f105",
@@ -355,13 +418,22 @@
    "summary": "Reliance Industries Ltd (RIL) has dissolved its China-based step-down subsidiary, Radisys Systems Equipment Trading (Shanghai) Co Ltd, following its voluntary dissolution, the company said in a regulatory filing. The dissolution took effect on December 16, 2026, after the company received a certificate from the China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, RIL said without providing a reason for the move. Radisys Shanghai was a non-operating entity and reported nil turnover in calendar year 2025."
   },
   {
-   "id": "5d01ff58502a0100",
-   "title": "RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stake in IndusInd Bank",
-   "link": "https://ddnews.gov.in/en/rbi-allows-kotak-mahindra-bank-to-acquire-up-to-9-99-pc-stake-in-indusind-bank/",
-   "source": "DD News",
+   "id": "0e0adf764127d97b",
+   "title": "Chartist Talk: Nifty 50 breakout likely next week? Sudeep Shah shares outlook on Groww, Sun Pharma,...",
+   "link": "https://www.moneycontrol.com/news/business/markets/chartist-talk-nifty-50-breakout-likely-next-week-sudeep-shah-shares-outlook-on-groww-sun-pharma-graphite-urban-among-9-gainers-14107431.html",
+   "source": "Moneycontrol.com",
+   "category": "Markets",
+   "published": "2026-12-19T08:34:44Z",
+   "summary": "Speaking about the key technical levels, Sudeep Shah said the 26,100-26,150 zone will act as immediate resistance, while 25,400-25,450 remains a crucial support zone for the Nifty 50. He said the bullish bias in Sun Pharma is likely to remain intact as long as the stock sustains above the Rs 2,100-2,090 support zone. Meanwhile, Urban Company is likely to extend its upward move in the near term, supported by favourable sector positioning and a strong underlying price structure."
+  },
+  {
+   "id": "2193d7e7072435ef",
+   "title": "RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stak",
+   "link": "https://www.easternmirrornagaland.com/rbi-allows-kotak-mahindra-bank-to-acquire-up-to-999-pc-stake-in-indusind-bank",
+   "source": "Eastern Mirror",
    "category": "Regulatory",
-   "published": "2026-12-19T08:11:27Z",
-   "summary": ""
+   "published": "2026-12-19T08:29:19Z",
+   "summary": "The Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate stake of up to 9.99 per cent in IndusInd Bank, according to RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stak RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stake in IndusInd Bank The Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate stake of up to 9.99 per cent in IndusInd Bank, according to an exchange filing."
   },
   {
    "id": "89bddcfa55567cee",
@@ -373,15 +445,6 @@
    "summary": "RBI likely to hold rates until Union Budget, shifting from calibrated tightening to neutral, per SBI Research. The Reserve Bank of India (RBI) is unlikely to undertake any further rate action until the Union Budget 2027-28, with a shift in monetary policy stance from calibrated tightening to neutral expected first, as per a report by SBI Research. According to SBI, the central bank is likely to assess the cumulative impact of the 75-basis-point (bps) rate hikes on the economy before taking further policy action."
   },
   {
-   "id": "bf80daa3b2b2f4a5",
-   "title": "Battery Smart files DRHP with SEBI for ₹1,650-crore IPO",
-   "link": "https://www.cnbctv18.com/market/battery-smart-files-drhp-with-sebi-for-%E2%82%B91650-crore-ipo-20057469.htm/amp",
-   "source": "CNBC TV18",
-   "category": "Regulatory",
-   "published": "2026-12-19T08:00:14Z",
-   "summary": "Battery Smart has filed a DRHP with SEBI for a 1,650 crore IPO. Discover how India's largest battery swapping network plans to fuel its EV growth. The IPO comprises a fresh issue of up to ₹1,500 crore and an Offer for Sale (OFS) of ₹150 crore by existing shareholders. The fresh issue proceeds will be used to repay borrowings worth ₹772 crore, fund the purchase of batteries worth ₹500 crore by its subsidiary, Upgrid Electrilease, and meet general corporate expenses."
-  },
-  {
    "id": "39cce376b5be6b32",
    "title": "Nippon AMC Case: SEBI Settles, CBI Prosecutes",
    "link": "https://www.businessworld.in/article/nippon-amc-case-sebi-settles-cbi-prosecutes-638751",
@@ -389,69 +452,6 @@
    "category": "Regulatory",
    "published": "2026-12-19T07:56:25Z",
    "summary": ""
-  },
-  {
-   "id": "d389955f8f819cd5",
-   "title": "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
-   "link": "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html",
-   "source": "Press Trust of India",
-   "category": "Markets",
-   "published": "2026-12-19T07:39:08Z",
-   "summary": "Patanjali Foods Ltd on Friday decided to revisit the terms of buyback of equity shares worth Rs 965 crore amid a decline in its share price. Patanjali Foods' board had approved the buyback of equity shares from shareholders, excluding those held by promoters, on Wednesday. The buyback through open market was proposed at a price not exceeding Rs 400 a piece. In a regulatory filing on Friday, Patanjali Foods said, \"In view of the sudden volatility and decline in the market price of the equity shares and the minimum utilisation requirement under Regulation 15 of the Buyback Regulations, the Buyback…"
-  },
-  {
-   "id": "bc22fbdb08f1ba62",
-   "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-warns-public-against-fake-rs-10-plastic-currency-note-circulating-on-social-media/136845053",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-19T07:33:40Z",
-   "summary": "The Reserve Bank of India (RBI) on Friday cautioned the public against a fake Rs 10 currency note being circulated on social media as a new plastic banknote, clarifying that no such banknotes have been issued by the central bank."
-  },
-  {
-   "id": "50666a85b3294625",
-   "title": "Digital Rupee Explained: How Is It Different From UPI? What if the money in your phone wasn't just a bank balance, but actually digital currency issued by the RBI? That's the idea behind Digital Rupee or e₹. India's Central Bank Digital Currency (CBDC) is a di",
-   "link": "https://www.linkedin.com/posts/yessecuritiesofficial_digitalrupee-cbdc-digitalcurrency-activity-7539954213561454592-4UjP",
-   "source": "LinkedIn",
-   "category": "Regulatory",
-   "published": "2026-12-19T07:26:10Z",
-   "summary": ""
-  },
-  {
-   "id": "9637cfc540c18343",
-   "title": "RBI Raises Repo Rate to 6% in December 2026 MPC Meeting",
-   "link": "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html",
-   "source": "TaxGuru",
-   "category": "Regulatory",
-   "published": "2026-12-19T07:26:07Z",
-   "summary": "RBI raises the repo rate by 50 bps to 6%, retains calibrated tightening and revises GDP growth and inflation projections for FY 2026-27. Summary : The Reserve Bank of India (RBI), through its press release dated 18 December 2026, published the minutes of the 64th Monetary Policy Committee (MPC) meeting held during 2–4 December 2026. The Committee increased the policy repo rate by 50 basis points from 5.50% to 6.00% while retaining its calibrated tightening stance. Consequently, the Standing Deposit Facility (SDF) rate increased to 5.75%, while the Marginal Standing Facility (MSF) rate and Bank Rate increased to 6.25%."
-  },
-  {
-   "id": "408cd9cbc983a747",
-   "title": "Kotak Gets RBI Nod for 9.99% Stake in IndusInd Bank",
-   "link": "https://www.varindia.com/news/kotak-gets-rbi-nod-for-9-99-stake-in-indusind-bank",
-   "source": "varindia",
-   "category": "Regulatory",
-   "published": "2026-12-19T07:18:49Z",
-   "summary": "Breaking Pause 19 December 2026 2 min read 0 views Share: f 𝕏 in The Reserve Bank of India (RBI) has approved Kotak Mahindra Bank’s proposal to acquire up to a 9.99% stake in IndusInd Bank, marking a significant development in India’s private-sector banking landscape. The regulatory approval provides Kotak Mahindra Bank with an opportunity to strengthen its strategic investment portfolio and expand its financial interests within the domestic banking ecosystem."
-  },
-  {
-   "id": "dbb7592d634e6b81",
-   "title": "RBI Governor Sanjay Malhotra Visits Shillong, Meets Conrad Sangma Ahead of 626th Board Meeting",
-   "link": "https://www.sentinelassam.com/breakingnews/rbi-governor-sanjay-malhotra-visits-shillong-meets-conrad-sangma-ahead-of-626th-board-meeting",
-   "source": "The Sentinel - of this Land, for its People",
-   "category": "Regulatory",
-   "published": "2026-12-19T07:11:00Z",
-   "summary": "Guwahati: The Reserve Bank of India (RBI) Governor Sanjay Malhotra visited Shillong on December 17–18, 2026, to chair the central bank's 626th Central Board mee On the eve of the board meeting, Malhotra met representatives from the micro, small and medium enterprises (MSME) sector to understand their concerns regarding access to finance and the delivery of credit. According to the RBI's statement, the interaction focused on gathering perspectives from entrepreneurs and banking officials on the availability of financial support for MSMEs."
-  },
-  {
-   "id": "ef62cdc391fd1075",
-   "title": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
-   "link": "https://www.kotakneo.com/news/stocks/kotak-mahindra-bank-gets-rbi-approval-to-acquire-up-to-9-99-percent-stake-in-indusind-bank-within-one-year/",
-   "source": "Kotak Neo",
-   "category": "Regulatory",
-   "published": "2026-12-19T06:44:12Z",
-   "summary": "RBI Clears Kotak Mahindra Bank to Buy 9.99% in IndusInd Bank Within One Year. | Image source: AI-generated visual representation. svg]:max-h-full [&>svg]:max-w-full\" aria-hidden=\"true\" width=\"24\" height=\"30\" viewBox=\"0 0 24 30\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> Summary The Reserve Bank of India (RBI) has given its approval to Kotak Mahindra Bank's proposal to acquire an aggregate stake of up to 9.99% in IndusInd Bank. The approval dated 18 December 2026 gives Kotak ... The Reserve Bank of India (RBI) has approved Kotak Mahindra Bank's proposal to acquire an aggregate stake of up to 9.99% in IndusInd Bank."
   }
  ],
  "trending": [
@@ -462,7 +462,7 @@
    "source": "Mint Markets",
    "category": "Regulatory",
    "published": "2026-12-18T17:47:33Z",
-   "summary": "Covered by 20 sources (DD News, varindia, Kotak Neo…). The RBI approved Kotak Mahindra Bank’s proposed acquisition of up to 9.99% of IndusInd Bank’s paid-up capital or voting rights. Kotak must complete the acquisition within one year and obtain prior RBI approval before increasing its stake to 5% or more if it falls below that threshold."
+   "summary": "Covered by 18 sources (Eastern Mirror, Kotak Neo, Livemint…). The RBI approved Kotak Mahindra Bank’s proposed acquisition of up to 9.99% of IndusInd Bank’s paid-up capital or voting rights. Kotak must complete the acquisition within one year and obtain prior RBI approval before increasing its stake to 5% or more if it falls below that threshold."
   },
   {
    "id": "790fb7a797d0e7c6",
@@ -471,16 +471,7 @@
    "source": "Mint Economy",
    "category": "Regulatory",
    "published": "2026-12-18T16:03:32Z",
-   "summary": "Covered by 6 sources (Goa Chronicle, Mint, Livemint…). RBI governor Sanjay Malhotra said that the changing balance between growth and inflation warranted not merely continuing the tightening initiated in the previous policy meeting but stepping it up."
-  },
-  {
-   "id": "b2b286c6f7b85dbc",
-   "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
-   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
-   "source": "SEBI",
-   "category": "Regulatory",
-   "published": "2026-12-19T09:40:13Z",
-   "summary": "Covered by 5 sources (SEBI, CAclubindia, LiveLawBiz…). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+   "summary": "Covered by 8 sources (The Hindu, BusinessLine, Mint…). RBI governor Sanjay Malhotra said that the changing balance between growth and inflation warranted not merely continuing the tightening initiated in the previous policy meeting but stepping it up."
   },
   {
    "id": "91b1b44a68ec237d",
@@ -489,7 +480,16 @@
    "source": "BusinessLine Markets",
    "category": "Markets",
    "published": "2026-12-19T06:09:49Z",
-   "summary": "Covered by 5 sources (CNBC TV18, BW Disrupt, Autocar Professional…). Battery Smart files ₹1,650 crore IPO with fresh issue and OFS to expand its battery-swapping network for EV two- and three-wheelers. Battery Smart, a battery-swapping network for electric two- and three-wheelers, has filed draft papers with the market regulator SEBI to raise ₹1,650 crore through an initial public offering (IPO) . The proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale (OFS) of ₹150 crore by existing shareholders, according to the Draft Red Herring Prospectus (DRHP)."
+   "summary": "Covered by 6 sources (IndiaIPO, CNBC TV18, BW Disrupt…). Battery Smart files ₹1,650 crore IPO with fresh issue and OFS to expand its battery-swapping network for EV two- and three-wheelers. Battery Smart, a battery-swapping network for electric two- and three-wheelers, has filed draft papers with the market regulator SEBI to raise ₹1,650 crore through an initial public offering (IPO) . The proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale (OFS) of ₹150 crore by existing shareholders, according to the Draft Red Herring Prospectus (DRHP)."
+  },
+  {
+   "id": "b2b286c6f7b85dbc",
+   "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
+   "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
+   "source": "SEBI",
+   "category": "Regulatory",
+   "published": "2026-12-19T10:37:03Z",
+   "summary": "Covered by 5 sources (SEBI, CAclubindia, LiveLawBiz…). Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
    "id": "b359cabe09640565",
@@ -501,22 +501,22 @@
    "summary": "Covered by 4 sources (India News Network, The Economic Times, Free Press Journal…). Officials say a corrigendum may resolve the tariff classification row over bulk Scotch whisky imports under the India-UK trade agreement. India and the United Kingdom are considering a corrigendum to settle a dispute over customs duty concessions on bulk Scotch whisky imports, according to official sources. The disagreement centres on the interpretation of tariff classifications under the India-UK Comprehensive Economic and Trade Agreement, known as CETA, which was signed in July 2025."
   },
   {
-   "id": "462062e92cc56676",
-   "title": "RBI to conduct ₹1 trillion 28-day VRR auction on Monday amid liquidity gap",
-   "link": "https://www.business-standard.com/finance/news/rbi-to-conduct-1-trillion-28-day-vrr-auction-on-monday-amid-liquidity-gap-126121801239_1.html",
-   "source": "Business Standard",
+   "id": "24ada50e65f43a94",
+   "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
+   "link": "https://www.thehindubusinessline.com/economy/falling-energy-prices-could-limit-rbi-rate-hikes-icici-bank-report-says/article71834769.ece",
+   "source": "BusinessLine Economy",
    "category": "Regulatory",
-   "published": "2026-12-18T14:53:42Z",
-   "summary": "Covered by 4 sources (Fortune India, Business Standard, TradingView…). Net liquidity in the banking system was in a deficit of ₹3.06 trillion on Thursday, the latest data from the RBI showed"
+   "published": "2026-12-19T10:33:59Z",
+   "summary": "Covered by 3 sources (BusinessLine, The Tribune, ANI News). ICICI Bank says falling energy prices could curb RBI rate hikes, with two more 25bp increases possible, depending on energy/global policy shifts. A sustained decline in energy prices or a reversal in interest rate hikes by major global central banks could limit further rate increases by the Reserve Bank of India (RBI), bringing the peak repo rate below the currently projected 6.5 per cent, according to a report by ICICI Bank."
   },
   {
-   "id": "09ea29d389798b34",
-   "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
-   "source": "RBI Press Releases",
+   "id": "bc22fbdb08f1ba62",
+   "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media",
+   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-warns-public-against-fake-rs-10-plastic-currency-note-circulating-on-social-media/136845053",
+   "source": "bfsi.economictimes.indiatimes.com",
    "category": "Regulatory",
-   "published": "2026-12-18T13:35:00Z",
-   "summary": "Covered by 4 sources (RBI, TaxGuru, bfsi.economictimes.indiatimes.com…). On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,00,000 28 09:30 AM to 10:00 AM January 18, 2027 (Monday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1746"
+   "published": "2026-12-19T10:33:21Z",
+   "summary": "Covered by 3 sources (bfsi.economictimes.indiatimes.com, Howl.link, BusinessLine). The Reserve Bank of India (RBI) on Friday cautioned the public against a fake Rs 10 currency note being circulated on social media as a new plastic banknote, clarifying that no such banknotes have been issued by the central bank."
   },
   {
    "id": "a494cdc070f6a422",
@@ -525,34 +525,25 @@
    "source": "Pakwheels",
    "category": "Indirect Tax",
    "published": "2026-12-19T07:36:48Z",
-   "summary": "Covered by 3 sources (Pakwheels, Pkrevenue.com, UrduPoint). Supreme Court restricts customs duty exemptions on vehicle-related imports in a Pak Suzuki case, clarifying rules for CKD kits and auto parts. The ruling, reported by Business Recorder on December 19, 2026, emerged from a customs dispute involving Pak Suzuki Motor Company Limited over Additional Customs Duty (ACD) exemptions claimed on vehicle-related imports between July and December 2021. The court clarified that eligibility for an exemption depends on the classification of imported goods and the conditions specified in the relevant customs notifications."
+   "summary": "Covered by 3 sources (Pakwheels, LiveLawBiz, Pkrevenue.com). Supreme Court restricts customs duty exemptions on vehicle-related imports in a Pak Suzuki case, clarifying rules for CKD kits and auto parts. The ruling, reported by Business Recorder on December 19, 2026, emerged from a customs dispute involving Pak Suzuki Motor Company Limited over Additional Customs Duty (ACD) exemptions claimed on vehicle-related imports between July and December 2021. The court clarified that eligibility for an exemption depends on the classification of imported goods and the conditions specified in the relevant customs notifications."
   },
   {
-   "id": "bc22fbdb08f1ba62",
-   "title": "RBI warns public against fake Rs 10 plastic currency note circulating on social media",
-   "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-warns-public-against-fake-rs-10-plastic-currency-note-circulating-on-social-media/136845053",
-   "source": "bfsi.economictimes.indiatimes.com",
-   "category": "Regulatory",
-   "published": "2026-12-19T07:33:40Z",
-   "summary": "Covered by 3 sources (bfsi.economictimes.indiatimes.com, Howl.link, BusinessLine). The Reserve Bank of India (RBI) on Friday cautioned the public against a fake Rs 10 currency note being circulated on social media as a new plastic banknote, clarifying that no such banknotes have been issued by the central bank."
-  },
-  {
-   "id": "e04b555838476809",
-   "title": "Customs Notification No. 39/2026-Customs (ADD) - Anti-dumping duty on insoluble sulphur from China raised",
-   "link": "https://www.caclubindia.com/notice_circulars/customs-notification-no-39-2026-customs-add-anti-dumping-duty-on-insoluble-sulphur-from-china-raised-11816.asp?utm_source=mail&utm_medium=notice_circulars&utm_campaign=followit",
+   "id": "71327b76757bd00b",
+   "title": "Customs Notification No. 38/2026-Customs (ADD) - Provisional assessment on insoluble sulphur from China rescinded",
+   "link": "https://www.caclubindia.com/notice_circulars/customs-notification-no-38-2026-customs-add-provisional-assessment-on-insoluble-sulphur-from-china-rescinded-11815.asp",
    "source": "CAclubindia",
    "category": "Indirect Tax",
    "published": "2026-12-19T06:00:00Z",
    "summary": "Covered by 3 sources (CAclubindia, StudyCafe, TaxGuru)."
   },
   {
-   "id": "20af2329555c5534",
-   "title": "Jasprit Bumrah",
-   "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/virat-kohli-shares-heartfelt-moment-with-jasprit-bumrah-pictures-go-viral-12474843",
-   "source": "NDTV Sports",
-   "category": "Business",
-   "published": "2026-12-19T09:20:00Z",
-   "summary": "About 5000+ searches in India. Virat Kohli Shares Heartfelt Moment With Jasprit Bumrah, Pictures Go Viral."
+   "id": "d33426c41624977e",
+   "title": "Is Buying Gold in Dubai Really Cheaper Than in India? Here's What You Should Know",
+   "link": "https://www.livechennai.com/detailnews.asp?catid=98&newsid=85199&nav=p",
+   "source": "LiveChennai",
+   "category": "Indirect Tax",
+   "published": "2026-12-19T03:02:48Z",
+   "summary": "Covered by 3 sources (LiveChennai, Mint, Livemint). Dubai has long been a favourite destination for Indian gold buyers. Its bustling gold markets, impressive jewellery collections and competitive making charges attract thousands of shoppers looking for better deals. But is buying gold in Dubai actually cheaper than purchasing it in India? The answer isn`t as straightforward as many believe. While Dubai may offer savings on certain jewellery purchases, the final cost depends on several factors, including gold rates, making charges, taxes, currency exchange rates and Indian customs duties. One of Dubai`s biggest attractions is its highly competitive jewellery market."
   }
  ],
  "general": [
@@ -562,7 +553,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-19T09:35:02Z",
+   "published": "2026-12-19T10:35:01Z",
    "summary": "Samsung's Galaxy S26 Ultra gets massive discount, here is what the deal offers. If you have been planning to buy a premium Android smartphone, the Samsung Galaxy S26 Ultra might be worth checking out. The Smartphone is currently listed at Rs 1,39,999 on Amazon against the original price of Rs 1,69,999. That’s a straight 18% discount. There is also an exchange offer if you want to upgrade from an older Samsung flagship. Exchanging your Samsung Galaxy S22 Ultra can get you an exchange value of up to Rs 10,750."
   },
   {
@@ -571,7 +562,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-19T09:35:02Z",
+   "published": "2026-12-19T10:35:01Z",
    "summary": "iPhone 16 is now available for as low as Rs 47,100 on Amazon; here is what the phone and deal offers. If buying an iPhone was on your Christmas Wishlist then this deal might be worth checking out. The iPhone 16 is currently listed at Rs 75,900 on Amazon against the original price of Rs 89,900. With a 16% discount. Now, if you were planning to exchange your old iPhone 14 for a new iPhone 16, you can now get up to Rs 24,800 off on exchange value."
   },
   {
@@ -580,7 +571,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-19T09:35:02Z",
+   "published": "2026-12-19T10:35:01Z",
    "summary": "the iPhone 17 Pro Max is now available for as low as Rs 86,000, here is what the phone and deal offers. The iPhone 17 pro max is currently listed for Rs 1,45,900 against its original price of Rs 1,49,900 on Flipkart. That’s a Rs 4000 off without any hidden conditions The deal gets even better if you are planning to exchange your old iPhone 15 pro max for an iPhone 17 pro max, you can get up to Rs 56,400 off on exchange value. But, Do note that the final value depends on the condition of your old phone."
   },
   {
@@ -589,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-10-available-under-rs-50000-check-details-288343-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-19T09:35:02Z",
+   "published": "2026-12-19T10:35:01Z",
    "summary": "Google Pixel 10 is now available for as low as Rs 49,449, here is what the phone and deal offers. Buying a Google Pixel phone does not always mean spending close to Rs 80,000, and here is such a deal. The Google Pixel 10 is currently available for Rs 69,999 on Flipkart. You get Rs 10,000 off its launch price of Rs 79,999. Now if you have an old phone like the Google Pixel 8, you can get an exchange value of Rs 19,200. This brings the Pixel 10’s effective price down to Rs 50,799."
   },
   {
@@ -598,7 +589,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-price-drops-below-rs-45000-here-how-the-deal-works-288320-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-19T09:35:02Z",
+   "published": "2026-12-19T10:35:01Z",
    "summary": "You can grab the iPhone 17 for as low as Rs 44,840 on Flipkart. But to get the deal you will need an eligible iPhone exchange and bank card. Eyeing the latest iPhone? Well, the iPhone 17’s original price might hurt your pocket a bit, but what if you could get it for around Rs 45,000? No, there is no cap here. Flipkart has a deal which is making it possible. The iPhone 17 (256GB) is currently listed at Rs 89,100 on Flipkart, against its original price of Rs 99,900."
   },
   {
@@ -607,35 +598,17 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s25-gets-rs-47000-discount-details-here-2-288315-15-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-19T09:35:02Z",
+   "published": "2026-12-19T10:35:01Z",
    "summary": "Samsung Galaxy S25 gets Rs 47,000 off on Amazon. Check price, exchange offers & key specs. The smartphone is listed at Rs 1,04,999 on Amazon, and it is now available for Rs 57,999 after a 45 per cent discount. You can save up to Rs 2,899 extra on select credit cards or get up to Rs 1,739 as Amazon Pay Balance cashback. No Cost EMI starts at Rs 2,039 per month, and exchanging your old phone gives up to Rs 32,600 off."
   },
   {
-   "id": "2e7c2ea776f75961",
-   "title": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp",
-   "link": "https://www.thehindu.com/news/national/karnataka/tusker-that-killed-four-persons-in-kodagu-in-karnataka-captured-moved-to-dubare-elephant-camp/article71834192.ece",
+   "id": "d1f357e2a25cf112",
+   "title": "SIR, Constitution Amendment Bill exposed PM Modi, BJP, says CJP leader Saurav Das",
+   "link": "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-19T09:33:14Z",
-   "summary": "With questions over the circumstances leading to the elephant suddenly going on a rampage, the Minister has directed Forest Department officials and the police to conduct a detailed investigation"
-  },
-  {
-   "id": "9447eb2992ae971e",
-   "title": "A flyover for animals is not a wild idea...check out the wildlife crossings in Canada, Singapore, US",
-   "link": "https://www.thehindu.com/news/national/karnataka/human-animal-elephant-conflictin-karnataka-wallis-annenberg-wildlife-crossing-flyover-solutions/article71817324.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-19T09:32:03Z",
-   "summary": "As people push the boundaries of forests seeking land for agriculture and urbanisation, they are increasingly shrinking the space for animals, leading to conflict with wildlife, at times, with fatal consequences on both sides"
-  },
-  {
-   "id": "5c0d4a09cb5f33d1",
-   "title": "Delhi court grants bail to Chaitanyananda Saraswati in sexual harassment case",
-   "link": "https://www.thehindu.com/news/cities/Delhi/delhi-court-grants-bail-to-chaitanyananda-saraswati-in-sexual-harassment-case/article71834230.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-19T09:31:29Z",
-   "summary": "In the order dated December 17, 2026, Additional Sessions Judge Deepti Devesh granted bail to Swami Chaityananda Saraswati on furnishing personal bonds of ₹1 lakh with two sureties of the same amount"
+   "published": "2026-12-19T10:32:14Z",
+   "summary": "\"One of the most powerful outcomes of the movement is that it has mainstreamed the issue of electoral fraud in people's minds. The demand for [Chief Election Commissioner] Gyanesh Kumar's accountability continues,\" says"
   },
   {
    "id": "b1488b77c59caa8a",
@@ -643,26 +616,152 @@
    "link": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-19T09:28:31Z",
+   "published": "2026-12-19T10:31:27Z",
    "summary": "The complaint sought the registration of an FIR against Sonia Gandhi, alleging that her name was included in the voter list three years before she became an Indian citizen in 1983"
   },
   {
-   "id": "72be3c98344cb639",
-   "title": "Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
-   "link": "https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece",
+   "id": "715426aba77356f4",
+   "title": "How to deactivate a deceased family member’s Aadhaar number?",
+   "link": "https://www.thehindu.com/news/national/how-can-you-deactivate-the-aadhaar-number-of-a-deceased-family-member/article71834315.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-19T09:28:28Z",
-   "summary": "Fair and reasonable criticism of a court is permitted under Article 19(1)(a) of the Constitution of India, which guarantees the fundamental right to freedom of speech and expression. However, freedom of speech is not absolute; Article 19(2) allows the state to impose reasonable restrictions on this right in relation to contempt of court"
+   "published": "2026-12-19T10:29:25Z",
+   "summary": "UIDAI deactivated over 3 crore Aadhaar numbers of deceased individuals, and urged people to use myAadhaar to report deaths, prevent fraud and keep records updated"
   },
   {
-   "id": "dcea37e15aef2f60",
-   "title": "CMRL-Exalogic payoff case: Three friends of ex-Minister Mohamed Riyas seek protection from ED ‘intimidation’ in Kerala HC",
-   "link": "https://www.thehindu.com/news/national/kerala/cmrl-exalogic-payoff-case-three-friends-of-ex-minister-mohamed-riyas-seek-protection-from-ed-intimidation-in-kerala-hc/article71834431.ece",
+   "id": "ea021c9bf49a25bc",
+   "title": "Petroglyphs unearthed in Keralam’s Attappady, offer clues to prehistoric life in the tribal hills",
+   "link": "https://www.thehindu.com/news/national/kerala/petroglyphs-unearthed-in-keralams-attappady-offer-clues-to-prehistoric-life-in-the-tribal-hills/article71834437.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-19T09:26:28Z",
-   "summary": "Three petitioners move court challenging summons issued by ED. Court records ED’s statement that summons were issued to petitioners as witnesses and not as accused and adjourns the matter to January 16"
+   "published": "2026-12-19T10:27:24Z",
+   "summary": "Ancient petroglyphs in Attappady reveal prehistoric life, joining recent discoveries and urging preservation of tribal heritage and sites. Attappady, often in the news for malnutrition and infant deaths, has made a discovery that could change the way its history is understood. Ancient rock carvings depicting human figures, animals and symbols have been found in the tribal valley, adding to growing evidence of prehistoric human activity in the region in Keralam. The discovery came to light after Panali T.K., a member of the Kurumba tribal community, brought the rock markings to the attention of researcher A.D. Manikandan. Researcher A.D."
+  },
+  {
+   "id": "80876e8f80018698",
+   "title": "Instagram Romance To Murder Plot: Newlywed Bihar Bride Planned Husband's Murder Just 10 Days After Marriage",
+   "link": "https://www.news18.com/india/instagram-romance-to-murder-plot-newlywed-bihar-bride-planned-husbands-murder-just-10-days-after-marriage-ws-l-10474608.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-19T10:25:49Z",
+   "summary": "Police in Bihar have arrested 21-year-old Soni Kumari for allegedly plotting the murder of her husband, Suraj Kumar Das, ten days after their wedding. Quick Answers The mehndi on Soni Kumari’s hands had not yet faded when she sat crying outside a hospital room in Bihar’s Kishanganj. Inside lay the body of her husband, Suraj Kumar Das, whom she had married just 10 days earlier. About eight hours later, those same hands were in handcuffs. Suraj, who worked at the Kishanganj civil court, was stabbed in the back on the evening of December 16. Soni was arrested the next day."
+  },
+  {
+   "id": "c020f60a16464964",
+   "title": "Hyderabad Book Fair open till December 28",
+   "link": "https://www.thehindu.com/news/cities/Hyderabad/money-is-not-permanent-knowledge-is-telangana-culture-minister-at-book-fair-inauguration/article71832228.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-19T10:25:27Z",
+   "summary": "The 10-day Hyderabad Book Fair, featuring around 368 stalls at NTR Stadium, was inaugurated with a call to make reading a daily habit despite the growing influence of digital media. Booklovers browse through a range of publications on the opening day of the 39th Hyderabad National Book Fair-2026 at NTR Stadium on Friday. | Photo Credit: RAMAKRISHNA G. The 39th edition of the Hyderabad Book Fair began on Friday with Minister for Culture and Tourism Jupally Krishna Rao declaring it open. “Position, money and power are not permanent; only knowledge is a constant factor."
+  },
+  {
+   "id": "11c6d892fabab11a",
+   "title": "Azam Khan asks Akhilesh Yadav to shed 'excessive tolerance'; SP chief says candle must melt to give light",
+   "link": "https://www.thehindu.com/news/national/uttar-pradesh/azam-khan-asks-akhilesh-yadav-to-shed-excessive-tolerance-sp-chief-says-candle-must-melt-to-give-light/article71834679.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-19T10:22:27Z",
+   "summary": "Azam Khan urges Akhilesh Yadav to shed excessive tolerance and act firmly to protect SP’s interests and light the party’s path. Samajwadi Party national president Akhilesh Yadav, along with senior party leader Azam Khan, during the release of the party’s ‘Jan-Man Ka Manifesto’ (PDA Ka Pranpatra) for the 2027 Uttar Pradesh Assembly elections, in Lucknow on Dec. 18. | Photo Credit: ANI Veteran Samajwadi Party leader Azam Khan on Saturday (December 19, 2026) praised party president Akhilesh Yadav for his transformation as a leader but said he needs to shed his “excessive tolerance” and act firmly against those damaging the…"
+  },
+  {
+   "id": "d01714c9fe6a2e8d",
+   "title": "Reindeer Herders Are in the Path of Europe’s Quest for Critical Minerals",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/reindeer-herders-are-in-the-path-of-europe-s-arctic-quest-for-critical-minerals",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-19T10:11:16Z",
+   "summary": ""
+  },
+  {
+   "id": "e0e7f3dc8f4dca20",
+   "title": "Root fifty puts England in commanding position in first test",
+   "link": "https://www.reuters.com/sports/cricket/root-fifty-puts-england-commanding-position-first-test-2026-12-19/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-19T10:09:38Z",
+   "summary": ""
+  },
+  {
+   "id": "6690c35ab4360c2d",
+   "title": "Delhi Court Orders FIR On Sonia Gandhi Over Alleged Inclusion In 1980 Voter List Before Citizenship",
+   "link": "https://www.news18.com/videos/breaking-news/delhi-court-orders-fir-on-sonia-gandhi-over-alleged-inclusion-in-1980-voter-list-before-citizenship-10474604.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-19T10:04:04Z",
+   "summary": "A Delhi court on Saturday ordered the registration of an FIR against Congress leader Sonia Gandhi over allegations that her name was included in the electoral rolls in 1980, nearly three years before she acquired Indian citizenship, allegedly on the basis of forged documents.The case centres on the discrepancy between Sonia Gandhi’s name appearing in the electoral rolls in 1980 and the date on which she was granted Indian citizenship- April 30, 1983. n18oc_breaking-newsn18oc_indian18oc_politicsCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world."
+  },
+  {
+   "id": "94ed7fa8b699e8ff",
+   "title": "Sabarimala rush exceeds capacity, parking facilities stretched: ADGP Vijayan",
+   "link": "https://www.hindustantimes.com/india-news/sabarimala-rush-exceeds-capacity-parking-facilities-stretched-adgp-vijayan-101797674563018.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-19T10:02:42Z",
+   "summary": "Share via Copy link Thiruvananthapuram, The number of pilgrims arriving at Sabarimala has far exceeded the facilities available at the hill shrine, with parking areas getting filled early and police facing difficulties in regulating the rush, ADGP P Vijayan said on Saturday. Addressing reporters, he said more than one lakh devotees were given darshan on the previous day, far exceeding the capacity that could be comfortably handled with the available infrastructure. \"Even after stretching our facilities to the maximum, the rush is much higher than the capacity."
+  },
+  {
+   "id": "65b77ed6838459e2",
+   "title": "Woman Having Affair With Married Man Can't Claim Maintenance As Wife: Top Court",
+   "link": "https://www.ndtv.com/india-news/woman-having-affair-with-married-man-cant-claim-maintenance-as-wife-top-court-12486806#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-19T09:51:57Z",
+   "summary": "The court observed that the relationship between the parties, even on the woman's own account, lasted approximately two and a half years, with an interruption, and lacked the permanence and stability necessary to raise a presumption of marriage."
+  },
+  {
+   "id": "89fe22305132602f",
+   "title": "SC clears Pune housing colony redevelopment, directs lone resident to vacate by Jan 15",
+   "link": "https://www.hindustantimes.com/india-news/sc-clears-pune-housing-colony-redevelopment-directs-lone-resident-to-vacate-by-jan-15-101797673783802.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-19T09:49:43Z",
+   "summary": "The society was registered under the Maharashtra Cooperative Societies Act, 1960, which makes the consent of all members mandatory for redevelopment | India News Share via Copy link The Supreme Court paved the way for the demolition of a housing colony in Pune by directing the last remaining resident opposing the building’s redevelopment to vacate her flat by January 15. In a special sitting on Saturday, a bench of Justices Joymalya Bagchi and Alok Aradhe passed the order while disposing of a petition filed by Jyotsana Rajopadhya, the occupant of a flat in Ideal Colony, Kothrud, Pune."
+  },
+  {
+   "id": "3ef6bb9262c3b699",
+   "title": "2,400 litres of foreign liquor seized from underground storage in Bihar's Revelganj",
+   "link": "https://www.hindustantimes.com/india-news/2400-litres-of-foreign-liquor-seized-from-underground-storage-in-bihars-revelganj-101797671679616.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-19T09:49:40Z",
+   "summary": "The liquor was smuggled from Uttar Pradesh through the Saryu River and stored in iron boxes. | India News Share via Copy link Police seized 2,400 litres of foreign liquor hidden in an underground storage and five vehicles in an early-morning raid in Revelganj town in Saran district of Bihar. #WATCH | Chhapra, Bihar: Police recovered around 2,400 litres of foreign liquor stored underground in iron boxes and seized five vehicles during an early-morning raid in Revelganj City SP Raj Kishore Singh says, \"We received a tip-off that foreign liquor was being brought from Uttar Pradesh via boats across the…"
+  },
+  {
+   "id": "bddb85169aa121e6",
+   "title": "Umar Khalid Gets 4-Day Interim Bail In 2020 Delhi Riots Case To Visit Ailing Mother",
+   "link": "https://www.news18.com/india/umar-khalid-gets-4-day-interim-bail-in-2020-delhi-riots-case-to-visit-ailing-mother-10474559.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-19T09:48:30Z",
+   "summary": "Umar Khalid is an accused in the \"larger conspiracy case\" linked to the 2020 north-east Delhi riots. Quick Answers A Delhi court on Saturday granted student activist Umar Khalid four days of interim bail in the 2020 north-east Delhi riots case to allow him to visit his ailing mother. In his plea, Khalid said his mother had been experiencing chest pain and breathlessness for nearly a year. Doctors have advised her to undergo a coronary angiogram to check for possible blockages. Depending on the findings, she may also require angioplasty and stenting."
+  },
+  {
+   "id": "cfb9ca5a464d75dc",
+   "title": "India vs Sri Lanka 3rd ODI Match - Live Cricket Score, Full Scorecard",
+   "link": "https://indianexpress.com/section/sports/cricket/live-score/india-vs-sri-lanka-3rd-odi-live-score-full-scorecard-highlights-sri-lanka-in-india-3-odi-series-2026-insl12192026270280/",
+   "source": "The Indian Express",
+   "category": "Top Stories",
+   "published": "2026-12-19T09:40:00Z",
+   "summary": ""
+  },
+  {
+   "id": "7df0c6c66743d21e",
+   "title": "‘Blatant attempt to manufacture criminal case’: Congress slams Modi govt after FIR order against Sonia Gandhi",
+   "link": "https://www.hindustantimes.com/india-news/blatant-attempt-to-manufacture-criminal-case-congress-slams-modi-govt-after-fir-order-against-sonia-gandhi-101797672572589.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-19T09:35:05Z",
+   "summary": "‘Blatant, feeble attempt’: Congress hits back at BJP over FIR against Sonia Gandhi | India News Share via Copy link The Congress on Saturday slammed the BJP government, accusing it of “brazenly attempting to falsely defame” party president Sonia Gandhi after a Delhi court ordered an FIR on the complaint against her in a voter list name inclusion matter. In a post on X, Congress leader Jairam Ramesh accused the BJP-led government of attempting to defame Sonia Gandhi, alleging that the move came amid growing public outrage over the government's failures and following the release of her memoir."
+  },
+  {
+   "id": "850782aeb830a816",
+   "title": "2020 Delhi riots: Court grants 4 days' interim bail to Umar Khalid to attend to ailing mother",
+   "link": "https://timesofindia.indiatimes.com/india/2020-delhi-riots-court-grants-4-days-interim-bail-to-umar-khalid-to-attend-to-ailing-mother/articleshow/136873214.cms",
+   "source": "The Times of India",
+   "category": "Top Stories",
+   "published": "2026-12-19T09:33:00Z",
+   "summary": ""
   },
   {
    "id": "2855e67d33ec59e4",
@@ -672,6 +771,24 @@
    "category": "News18",
    "published": "2026-12-19T09:25:26Z",
    "summary": "Rescue operations at a coal mine in West Bengal have entered their sixth day, with authorities bringing in a drilling machine to reach workers trapped underground.As rescue teams intensify efforts to access the trapped workers, questions are also being raised over the award of a 25-year mining contract to BKB Transport.The incident has brought the mine's operations, safety arrangements and contractual decisions under scrutiny. Here is the latest on the ongoing rescue mission and the questions surrounding the mining contract."
+  },
+  {
+   "id": "7313771b8264815d",
+   "title": "Delhi lawyers protest new traffic challan mechanism near Karkardooma court",
+   "link": "https://www.hindustantimes.com/india-news/delhi-lawyers-protest-new-traffic-challan-mechanism-near-karkardooma-court-101797671683636.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-19T09:25:12Z",
+   "summary": "The Bar associations of all the district courts in Delhi participated in the protest amid heavy police deployment near the Karkardooma court complex. | India News Share via Copy link Lawyers from various district courts in Delhi on Saturday held a protest near the Karkardooma court complex against changes in the mechanism for adjudication and disposal of traffic challans under the amended Central Motor Vehicles Rules, 1989."
+  },
+  {
+   "id": "3baf128573241973",
+   "title": "Wild Elephant That Killed 4 In Karnataka Captured After 21-Hour Operation",
+   "link": "https://www.ndtv.com/karnataka-news/wild-elephant-that-killed-4-in-karnataka-captured-after-21-hour-operation-12486742#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-19T09:22:43Z",
+   "summary": "The elephant that killed four people, including two women, was successfully captured on Saturday morning from the Nagarahole forest division following a 21-hour operation Without going into details, the minister expressed \"some doubts\" regarding the elephant trampling four people, and said he has instructed the Forest Department and police to conduct a comprehensive inquiry to establish facts. Reddy said, \"certain doubts have arisen in connection with the incident."
   },
   {
    "id": "949b22d3bd294657",
@@ -710,13 +827,31 @@
    "summary": "Punjabi singer Guru Randhawa has reacted after unidentified attackers opened fire outside his ancestral home in Punjab’s Gurdaspur district. In a statement shared on Instagram, the singer spoke about his love for Punjab and India, while urging people not to link his patriotism or comments on stage to politics and controversies involving other artists.Randhawa also directly addressed the two people who allegedly fired outside his house, saying that the incident would not affect his love for his roots, Punjab or the country. He posted pictures of himself holding the Indian flag on Instagram and wrote a lengthy caption."
   },
   {
-   "id": "4e37ab44a2b3b16b",
-   "title": "SJM welcomes India’s trade deals, says they signal a vision of a new India",
-   "link": "https://www.hindustantimes.com/india-news/sjm-welcomes-india-s-trade-deals-says-they-signal-a-vision-of-a-new-india-101797670783296.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-19T08:59:42Z",
-   "summary": "India concluded three major trade agreements this week with Canada, the United States and the European Union (EU) | India News Share via Copy link Swadeshi Jagaran Manch (SJM), an offshoot of the Rashtriya Swayamsevak Sangh (RSS) that strongly opposed the interim February trade agreement framework between India and the US, welcomed the recent trade agreements and other bilateral agreements signed by India, stating that these collectively present a vision of a new India."
+   "id": "f7d5f2855ca8e9d6",
+   "title": "Bengal Mine Worker's Father Dies Of Heart Attack Amid Wait, Mother And Wife In Hospital",
+   "link": "https://www.ndtv.com/india-news/bengal-asansol-mine-workers-father-dies-of-heart-attack-amid-wait-mother-and-wife-in-hospital-12486717#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-19T09:10:12Z",
+   "summary": "The family of Sanjay Kumar, who works at the coal mine which collapsed, is hit with another tragedy as the father of the man suffered a heart attack and died."
+  },
+  {
+   "id": "4a0879289148a16e",
+   "title": "Head extends Adelaide Oval reign with century as dogged New Zealand fight for lead in second test",
+   "link": "https://www.reuters.com/sports/cricket/head-continues-adelaide-oval-love-affair-with-century-second-test-v-new-zealand-2026-12-19/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-19T09:02:20Z",
+   "summary": ""
+  },
+  {
+   "id": "8d3409219d68d699",
+   "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+   "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-19T09:00:32Z",
+   "summary": ""
   },
   {
    "id": "798d24d2346d981f",
@@ -728,33 +863,6 @@
    "summary": "The body, which appeared to have been mauled by animals, was recovered from fields after Sandeep, a resident of Binola village, went missing on December 10, police said."
   },
   {
-   "id": "e3cba8719b865209",
-   "title": "Four Hours To Save A Life-India's Heart Transplant Story | Organ Donation | Health Matters | News18",
-   "link": "https://www.news18.com/videos/india/four-hours-to-save-a-life-india-s-heart-transplant-story-organ-donation-health-matters-news18-10474523.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-19T08:52:02Z",
-   "summary": "India is seeing a rise in heart transplants, but the shortage of donors remains a major challenge. Why are so few hearts available for transplantation? From organ donation awareness and early cardiac screening to preventive fitness habits, experts highlight the urgent need to bridge the gap in heart care. | n18oc_indian18oc_health-matters CNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world. CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date. Subscribe Now and join our community of informed and engaged viewers."
-  },
-  {
-   "id": "abe228e0930b8340",
-   "title": "Punjab’s Chitte Chhole, Rajmah Go Global At SIAL Paris",
-   "link": "https://www.news18.com/india/punjabs-chitte-chhole-rajmah-go-global-at-sial-paris-ws-l-10474489.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-19T08:41:21Z",
-   "summary": "Punjab Chief Minister Bhagwant Singh Mann launched SOHNA's new Chickpeas and Red Kidney Beans in Brine at SIAL Paris 2026 to boost exports and global market access"
-  },
-  {
-   "id": "f7bf96b071fec130",
-   "title": "Punjab Intensifies War Against Drugs",
-   "link": "https://www.news18.com/india/punjab-intensifies-war-against-drugs-ws-l-10474477.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-19T08:38:26Z",
-   "summary": "Punjab Government has stepped up its campaign against drugs, strengthening ‘Yudh Nashean Virudh’ as a broader people’s movement To further strengthen enforcement, 117 new vehicles for DSPs were announced to support field operations and intensify action against the drug network. ‘Yudh Nashean Virudh’ is being positioned as a collective effort involving the government, police and people, with the larger objective of protecting Punjab’s younger generation and building a safer, drug-free state. Chief Minister Bhagwant Singh Mann announced 117 new vehicles for DSPs to support field operations and intensify action against the drug network."
-  },
-  {
    "id": "5c2330bc8a098042",
    "title": "Team Trump Okays $6 Billion Arms Sales To Israel Despite US Congress' Opposition",
    "link": "https://www.ndtv.com/world-news/team-trump-okays-6-billion-arms-sales-to-israel-despite-us-congress-opposition-12485925#publisher=newsstand",
@@ -762,6 +870,15 @@
    "category": "NDTV",
    "published": "2026-12-19T08:34:59Z",
    "summary": "The timing of the deal comes days before Israeli Prime Minister Gadi Eisenkot is poised to visit President Donald Trump at Mar-a-Lago. US Senator Jeanne Shaheen condemned the sale in a press release, saying that despite being optimistic for new Israeli leadership after hardline leader Benjamin Netanyahu was recently voted out of office, she was concerned the delivery of \"tens of thousands of pounds of offensive bombs is premature.\" After more than three years of war, Israel continues to strike Gaza frequently, killing at least 1,735 Palestinians since a ceasefire was brokered by US President Donald Trump in October 2025.…"
+  },
+  {
+   "id": "af99ace9a4b99c8a",
+   "title": "Lancet Study Finds 4 in 10 Indians Have Fatty Liver Disease",
+   "link": "https://www.indianewsnetwork.com/en/lancet-study-finds-4-10-indians-have-fatty-liver-disease-20261219",
+   "source": "India News Network",
+   "category": "Top Stories",
+   "published": "2026-12-19T08:31:13Z",
+   "summary": "A Lancet study reveals 38.9% age-adjusted prevalence of fatty liver among Indians, driven by obesity and metabolic factors, not just alcohol. A study published in The Lancet Regional Health - Southeast Asia has found that nearly four in ten adults in India have fatty liver disease. The research, titled Burden of MASLD and liver fibrosis: evidence from Phenome India cohort, analysed 7,764 adults across 27 Indian cities. It found that 47.8% of participants met the criteria for metabolic dysfunction-associated steatotic liver disease (MASLD). After adjusting for age, the prevalence was 38.9%."
   },
   {
    "id": "721115d487996025",
@@ -788,132 +905,6 @@
    "source": "Reuters",
    "category": "Reuters",
    "published": "2026-12-19T08:27:52Z",
-   "summary": ""
-  },
-  {
-   "id": "c3d424a3ce9c00a3",
-   "title": "Nike Hits The Brakes: Hiring Freeze Planned As Sales Slump Deepens",
-   "link": "https://www.ndtv.com/business-news/nike-hits-the-brakes-hiring-freeze-planned-as-sales-slump-deepens-12486583#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-19T08:27:52Z",
-   "summary": "Nike's sportswear, China and Jordan businesses are still struggling. The performance sports business, which includes running, basketball and other sports, swung to a slight decline last quarter."
-  },
-  {
-   "id": "8d3409219d68d699",
-   "title": "Insight: Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-   "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-19T08:23:42Z",
-   "summary": ""
-  },
-  {
-   "id": "c30f331e4c43a31a",
-   "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls",
-   "link": "https://www.reuters.com/business/retail-consumer/once-shunned-chinese-brands-become-prized-tenants-shanghais-luxury-malls-2026-12-19/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-19T08:22:07Z",
-   "summary": ""
-  },
-  {
-   "id": "d553d79a4af0bdd1",
-   "title": "Stranded pilgrims, 10-hour queues: Vijayan seeks CM Satheesan’s direct intervention at Sabarimala",
-   "link": "https://www.hindustantimes.com/india-news/stranded-pilgrims-10-hour-queues-vijayan-seeks-cm-satheesan-s-direct-intervention-at-sabarimala-101797667847223.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-19T08:10:46Z",
-   "summary": "Share via Copy link Thiruvananthapuram, With the heavy pilgrim rush continuing at Sabarimala and devotees facing long delays and travel difficulties, LoP Pinarayi Vijayan on Saturday called on Chief Minister V D Satheesan to intervene directly and coordinate the pilgrimage arrangements. In a statement, Vijayan said the situation was becoming increasingly difficult, with traffic snarls, long queues and a lack of basic facilities leaving pilgrims in distress. He urged the CM to personally lead coordination among the Devaswom Department, the police, other departments concerned and the Travancore Devaswom Board."
-  },
-  {
-   "id": "cfb9ca5a464d75dc",
-   "title": "Sri Lanka: 0(0.0) | IND vs SL 3rd ODI Match - Live Cricket Score, Full Scorecard, Narendra Modi Stadium, Ahmedabad",
-   "link": "https://indianexpress.com/section/sports/cricket/live-score/india-vs-sri-lanka-3rd-odi-live-score-full-scorecard-highlights-sri-lanka-in-india-3-odi-series-2026-insl12192026270280/",
-   "source": "The Indian Express",
-   "category": "Top Stories",
-   "published": "2026-12-19T08:10:00Z",
-   "summary": ""
-  },
-  {
-   "id": "f10944abff39844c",
-   "title": "China Extends Rubber Anti-Dumping Duties on US, EU and Korea",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-extends-rubber-anti-dumping-duties-on-us-eu-and-korea",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-19T08:08:54Z",
-   "summary": ""
-  },
-  {
-   "id": "30fcde83c06ce2ce",
-   "title": "Hyderabad Man Takes Investment Help From ChatGPT, Then Loses Rs 15 Lakh To Scammers",
-   "link": "https://www.ndtv.com/india-news/hyderabad-man-takes-investment-help-from-chatgpt-then-loses-rs-15-lakh-to-scammers-12486509#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-19T08:07:12Z",
-   "summary": "The victim initially deposited Rs 45,000 but later he was convinced to invest larger amounts for supposedly lucrative over-the-counter (OTC) trades. The fraudsters then deployed a familiar psychological trick: building trust through apparently successful investors and personalised guidance. ''A woman identifying herself as Aishwarya Iyer contacted him, helped him register on an investment platform and began sharing buy-and-sell recommendations. She also sought screenshots of his trades and encouraged him to increase his investments.'' said investigator. \"A Rs 2-lakh withdrawal was even processed, reinforcing his confidence in the platform. He eventually lost RS 10.35 lakh.'' said the cybercrime officer."
-  },
-  {
-   "id": "c6a3766ab4569c97",
-   "title": "WhatsApp SIM Binding Rule: Who Is Safe And Who Could Lose Access?",
-   "link": "https://www.ndtv.com/business-news/whatsapp-sim-binding-rule-who-is-safe-and-who-could-lose-access-12486515#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-19T08:06:34Z",
-   "summary": "However, being logged out does not mean the account is deleted. Users can sign back in once they successfully complete the required verification. The government wants to make it harder for cybercriminals to misuse Indian mobile numbers. Fraudsters sometimes activate messaging accounts using a SIM card and then remove or discard it while continuing to operate the account. Such accounts can be used for impersonation, financial fraud and so-called digital arrest scams."
-  },
-  {
-   "id": "fe8e7746efa17524",
-   "title": "Chinese premiere of Dune: Part Three cancelled",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-19T08:04:25Z",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings. The Chinese premiere of Dune: Part Three has been cancelled, the film's team has said. The announcement on Chinese social media site Weibo said the screening in Beijing and related activities scheduled for Monday and Tuesday had been cancelled \"due to adjustments to the arrangements\", without expanding further. It comes after reports linked the decision to recent comments made by the film's costume designer that an outfit worn by Timothée Chalamet was inspired by the exiled Tibetan leader, the Dalai Lama."
-  },
-  {
-   "id": "14885fbfab7e4386",
-   "title": "Polypharmacy in Cardiovascular Patients Linked to Depression",
-   "link": "https://www.emjreviews.com/cardiology/news/polypharmacy-in-cardiovascular-patients-linked-to-depression/",
-   "source": "EMJ",
-   "category": "Top Stories",
-   "published": "2026-12-19T08:02:32Z",
-   "summary": "Depression is associated with a higher medication burden in adults with cardiovascular disease. Read more about the findings. POLYPHARMACY in cardiovascular patients is common, and new research suggests depressive symptoms may be linked to a higher medication burden . The findings highlight the potential value of combining mental health screening with structured medication reviews in cardiovascular care . Polypharmacy was defined as taking at least five prescription medications within the previous 30 days. Researchers assessed depressive symptoms using the Patient Health Questionnaire-9, with scores of 10 or higher indicating clinically significant symptoms."
-  },
-  {
-   "id": "76aab5f7c8475568",
-   "title": "Asansol mine blast aftermath caught on camera; man who filmed it recounts ‘chaos all over’",
-   "link": "https://www.hindustantimes.com/india-news/moments-after-asansol-mine-blast-caught-on-camera-local-recounts-chaos-people-scurrying-all-across-101797665438567.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-19T07:38:11Z",
-   "summary": "In the video taken by a local vlogger, three miners can be seen being rescued and taken to a hospital in an SUV, even before any ambulance arrived at the scene."
-  },
-  {
-   "id": "4a0879289148a16e",
-   "title": "Australia bowled out for 363 in reply to New Zealand's first-innings 384 in second test",
-   "link": "https://www.reuters.com/sports/cricket/head-continues-adelaide-oval-love-affair-with-century-second-test-v-new-zealand-2026-12-19/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-19T07:32:33Z",
-   "summary": ""
-  },
-  {
-   "id": "309b41b52f865578",
-   "title": "US says thousands of Somali refugees could be deported",
-   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-19T07:27:23Z",
-   "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US. Thousands of Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences\", the US State Department has said. Secretary of State Marco Rubio issued the order on Friday, clearing the way for Somali refugees who have been admitted under special humanitarian status but have not acquired green-card status to be removed."
-  },
-  {
-   "id": "ac77f5696b01362e",
-   "title": "NB Bancorp Inc (NBBK.OQ) | Stock Price & Latest News",
-   "link": "https://www.reuters.com/markets/companies/NBBK.OQ/analytics/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-19T07:19:09Z",
    "summary": ""
   }
  ],

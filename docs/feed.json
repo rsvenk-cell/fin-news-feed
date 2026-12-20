@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:52:20Z",
+ "generated": "2026-12-20T08:46:02Z",
  "daily": [
   {
    "id": "024a10a78ff2efb4",
@@ -7,7 +7,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-20T07:52:20Z",
+   "published": "2026-12-20T08:46:02Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +16,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-20T07:52:20Z",
+   "published": "2026-12-20T08:46:02Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7200-and-7201-of-2026-filed-by-haribhajan-meena_106373.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-20T07:52:20Z",
+   "published": "2026-12-20T08:46:02Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -34,17 +34,89 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7199-of-2026-filed-by-manoj-jain_106372.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-20T07:52:20Z",
+   "published": "2026-12-20T08:46:02Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "ec85b5a678f00816",
-   "title": "CM Kamal Yojana: Is December 22 the last date to apply? Check eligibility, benefits and registration process",
-   "link": "https://www.livemint.com/money/cm-kamal-yojana-is-december-22-the-last-date-to-apply-check-eligibility-benefits-and-registration-process-11797752388283.html",
+   "id": "77a585d07f7e2765",
+   "title": "India's digital lending, insurance markets set for 27-28% growth: Razorpay",
+   "link": "https://www.business-standard.com/finance/news/india-s-digital-lending-insurance-markets-set-for-27-28-growth-razorpay-126122000247_1.html",
+   "source": "Press Trust of India",
+   "category": "Economy",
+   "published": "2026-12-20T08:33:40Z",
+   "summary": "India's digital financial ecosystem is poised for significant expansion over the next five years, with digital personal loans expected to more than triple to Rs 7.1-7.3 lakh crore and digitally routed insurance premiums potentially rising over threefold to Rs 5.48-6.17 lakh crore by FY31, according to projections cited in Razorpay's draft offer document. The projections underscore the growing role of digital platforms in the distribution and servicing of financial products, as lenders, insurers, merchants and consumers increasingly adopt app-based transactions and online payment channels."
+  },
+  {
+   "id": "3f9e627e4524bdb7",
+   "title": "Gold price forecast: Yellow metal rates log 2nd weekly fall | What investors can expect in New Year 2027? Experts views",
+   "link": "https://www.livemint.com/market/commodities/gold-price-forecast-yellow-metal-rates-log-2nd-weekly-fall-what-investors-can-expect-in-new-year-2027-experts-views-11797753415185.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-20T08:25:47Z",
+   "summary": "Gold price forecast: In the international front, the COMEX gold prices declined 1.76% to $3,677.9 per ounce during the latest week, while MCX gold futures fell 1.48% to ₹1,25,800 per 10 grams."
+  },
+  {
+   "id": "7484a0ab648831cb",
+   "title": "Lower customs duty on raw materials for components to reduce imports: Elcina",
+   "link": "https://www.thehindubusinessline.com/economy/lower-customs-duty-on-raw-materials-for-components-to-reduce-imports-elcina/article71837701.ece",
+   "source": "BusinessLine Economy",
+   "category": "Indirect Tax",
+   "published": "2026-12-20T08:25:01Z",
+   "summary": "The electronics components makers body has demanded an extension of ADD exemptions on bare PCBs for the automotive sector on par with mobile phones to build domestic competitiveness"
+  },
+  {
+   "id": "dca1e5a7b8370a1e",
+   "title": "UPI alert rules change from January: Why bank customers must update these 4 settings to track transactions",
+   "link": "https://www.livemint.com/money/personal-finance/upi-alert-rules-change-from-january-why-bank-customers-must-update-these-4-settings-to-track-transactions-11797754608183.html",
    "source": "Mint Money",
    "category": "Business",
-   "published": "2026-12-20T07:48:35Z",
-   "summary": "The Uttar Pradesh government has clarified that December 22 is not the last date to register for CM Kamal Yojana. The scheme aims to provide eligible women aged 18-60 with ₹20,000 in financial assistance and interest-free, collateral-free loans of up to ₹10 lakh."
+   "published": "2026-12-20T08:24:28Z",
+   "summary": "HDFC Bank, ICICI Bank and Airtel Payments Bank are changing SMS alert rules for small-value transactions from January 2027. While email notifications will continue, customers should check four settings to avoid missing important transaction updates."
+  },
+  {
+   "id": "913a851a06b81e3d",
+   "title": "FPIs favour financial stocks, pull ₹18,414 crore from power in Dec",
+   "link": "https://www.business-standard.com/markets/news/markets-news-fpi-inflows-december-financial-services-power-stocks-nsdl-data-126122000288_1.html",
+   "source": "Business Standard",
+   "category": "Markets",
+   "published": "2026-12-20T08:22:34Z",
+   "summary": "Foreign portfolio investors invested ₹24,332 crore in financial services stocks during the first half of December, while power stocks saw the steepest outflows amid sectoral rotation"
+  },
+  {
+   "id": "c10b6af43483a408",
+   "title": "Keralam govt sanctions ₹1,092 crore for December welfare pension, to start disbursals from Monday — All we know",
+   "link": "https://www.livemint.com/money/keralam-govt-sanctions-rs-1092-crore-welfare-pension-start-disbursals-from-monday-21-december-incentive-dues-insurance-11797750990760.html",
+   "source": "Mint Money",
+   "category": "Business",
+   "published": "2026-12-20T08:14:27Z",
+   "summary": "Keralam government has sanctioned ₹1,092.83 crore for welfare pensions, with disbursals starting 21 December. The state has also approved ₹27.49 crore to clear five months of incentives owed to pension distributors."
+  },
+  {
+   "id": "d73c4c24436067b2",
+   "title": "Upcoming IPOs this week Dec 21-25: Sagar Defence, Krishna Buildspace, Supreet, 3 more | Price band, issue size, key date",
+   "link": "https://www.livemint.com/market/ipo/upcoming-ipos-this-week-dec-21-25-sagar-defence-krishna-buildspace-supreet-3-more-price-band-issue-size-key-date-11797753907181.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-20T08:09:25Z",
+   "summary": "Six IPOs are scheduled to open this week, December 21–25: three mainboard offerings from Sagar Defence Engineering, Krishna Buildspace and Supreet Chemicals, plus SME issues from Ecofuel Systems, Neptune Holidays and Maharaja Polyfab."
+  },
+  {
+   "id": "0c6b2bf0feafbd03",
+   "title": "Today’s Gold Rate in India: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+   "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-20-2026/article71837680.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-20T08:06:58Z",
+   "summary": "Gold Rate Today: Today's gold prices of 22, 24 carat steady across other cities on December 20 Gold prices held steady across other cities today. Below is a detailed breakdown of gold prices in these cities. Gold prices in India today were ₹11,765 for 1 gram of 22-carat gold (unchanged) and ₹94,120 for 8 grams of 22-carat gold (unchanged). 22 Carat: The gold prices in Coimbatore today were ₹11,685 for 1 gram of 22-carat gold (unchanged) and ₹93,480 for 8 grams of 22-carat gold (unchanged)."
+  },
+  {
+   "id": "25fcbf543aba3d93",
+   "title": "Today’s Gold Rate in India: Gold prices steady in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+   "link": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-20-2026/article71837679.ece",
+   "source": "BusinessLine Markets",
+   "category": "Markets",
+   "published": "2026-12-20T08:05:43Z",
+   "summary": "Gold Rate Today: Today's gold prices of 22, 24 carat steady across metro cities on December 20 Gold prices held steady across metro cities today. Below is a detailed breakdown of gold prices in these cities. Gold prices in India today were ₹11,765 for 1 gram of 22-carat gold (unchanged) and ₹94,120 for 8 grams of 22-carat gold (unchanged). 22 Carat: The gold prices in Delhi today were ₹11,785 for 1 gram of 22-carat gold (unchanged) and ₹94,280 for 8 grams of 22-carat gold (unchanged)."
   },
   {
    "id": "524da66dd8a88d07",
@@ -56,15 +128,6 @@
    "summary": "The Directorate General of Hydrocarbons (DGH), the upstream regulator, has extended the deadline by another week to December 24 from December 17, according to an update on its website"
   },
   {
-   "id": "fc84293fc50b7f4c",
-   "title": "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty",
-   "link": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-for-upcoming-week-dec-21-25-us-inflation-data-to-fii-flows-5-factors-to-dictate-sensex-nifty-11797750073320.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-20T07:38:37Z",
-   "summary": "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities will head into the coming week after a volatile trading period, with Friday’s modest recovery offering some respite from the recent selling pressure."
-  },
-  {
    "id": "23301c0c30218f1d",
    "title": "Deemed rent calc. [Resolved] | Income Tax",
    "link": "https://www.caclubindia.com/experts/deemed-rent-calc--2964079.asp",
@@ -72,15 +135,6 @@
    "category": "Direct Tax",
    "published": "2026-12-20T07:33:00Z",
    "summary": ""
-  },
-  {
-   "id": "defed6d76f2157bd",
-   "title": "Rani Lakshmibai Scooty Yojana: Can you apply online for a free scooty? Check eligibility and selection process",
-   "link": "https://www.livemint.com/money/rani-lakshmibai-scooty-yojana-can-you-apply-online-for-a-free-scooty-check-eligibility-and-selection-process-11797750009017.html",
-   "source": "Mint Money",
-   "category": "Business",
-   "published": "2026-12-20T07:23:29Z",
-   "summary": "UP CM Yogi Adityanath distributed scooters to 2,215 meritorious students under the Rani Lakshmibai Scooty Yojana. Here's who is eligible, how beneficiaries are selected and whether students need to apply online."
   },
   {
    "id": "2f11ec2a53221d11",
@@ -92,24 +146,6 @@
    "summary": "India's \"landmark\" trade agreements with the United States, European Union and Canada are set to accelerate the next phase of electronics and IT exports, creating opportunities beyond smartphones in electronic components, industrial electronics, advanced manufacturing and digital services, according to Electronics and Computer Software Export Promotion Council (ESC). Building on its three-market assessment, ESC has proposed developing a 'Global Technology Export Opportunity Map' identifying high-potential products, services, target markets and regulatory requirements to help Indian enterprises capitalise on emerging opportunities."
   },
   {
-   "id": "cdd96bf566d46dfc",
-   "title": "ITR filing: Check last date for filing belated, delayed and updated returns. Why you may pay up to ₹5,000 penalty",
-   "link": "https://www.livemint.com/money/itr-filing-check-last-date-for-filing-belated-delayed-and-updated-returns-why-you-may-pay-up-to-rs-5-000-penalty-11797748876706.html",
-   "source": "Mint Money",
-   "category": "Direct Tax",
-   "published": "2026-12-20T07:15:04Z",
-   "summary": "Taxpayers can file belated income tax returns by the applicable deadline, revise filed returns to correct errors, or submit an updated return within 48 months, subject to fees and restrictions. Here's all you need to know…"
-  },
-  {
-   "id": "d8e7a03d517b070d",
-   "title": "Agtech firm Verdant Impact to focus on 3 indigenous breeds to transform cattle and bovine genetics",
-   "link": "https://www.thehindubusinessline.com/economy/agri-business/agtech-firm-verdant-impact-to-focus-on-3-indigenous-breeds-to-transform-cattle-and-bovine-genetics/article71837570.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-20T06:56:43Z",
-   "summary": "It will be mainly to improve climate resilience and productivity of indigenous breeds through artificial insemination, productive in vitro fertilisation (IVF) and productive embryos, says its founder Manish K Prahlad"
-  },
-  {
    "id": "ef3846fdd3fb0193",
    "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
    "link": "https://a2ztaxcorp.net/nri-woman-gets-%E2%82%B910-53-lakh-tax-relief-under-section-54-despite-not-filing-itr-why-itat-jaipur-ruled-in-her-favour/",
@@ -119,15 +155,6 @@
    "summary": "What happens if you do not file your income tax return (ITR) by the due date but later claim a tax exemption in a return filed after receiving an income tax The woman had not filed an ITR for assessment year 2016-17. After receiving information about her purchase of a residential property, the Assessing Officer (AO) issued a notice under Section 148 on 6 April 2023. She filed her return on 18 May 2023, declaring an income of ₹3,240. The property, purchased through a registered deed on 3 December 2015, was valued at ₹62,27,500."
   },
   {
-   "id": "ffff5fe689160320",
-   "title": "Chennai port bets on new cargo and transhipment business as it tides over geopolitical stress",
-   "link": "https://www.thehindubusinessline.com/economy/logistics/chennai-port-bets-on-new-cargo-and-transhipment-business-as-it-tides-over-geopolitical-stress/article71837549.ece",
-   "source": "BusinessLine Economy",
-   "category": "Economy",
-   "published": "2026-12-20T06:33:52Z",
-   "summary": "Chennai Port boosts cargo diversification, incentives, and new services to recover from disruptions and grow transshipment and container volumes. Chennai Port, one of the country’s large major ports has managed to stay strong in first half of FY27 amid all the geopolitical disruptions taking support from a combination of measures including new shipping services, cargo incentives and diversification. The port handled 41.36 MT between April and November 2026, against around 40 MT in the same period last year, and is targeting 61 MT for the full financial year, said Sachin S Kurve, Chairperson, Chennai Port Authority."
-  },
-  {
    "id": "2d9aa0b0f2ff581b",
    "title": "​CAG Flags Rs 4,600 Crore Accounting Lapses in UP Metro Financial Records",
    "link": "https://the420.in/cag-flags-rs-4600-crore-accounting-lapses-in-up-metro-financial-records/",
@@ -135,24 +162,6 @@
    "category": "Accounting",
    "published": "2026-12-20T06:32:03Z",
    "summary": "LUCKNOW: Significant accounting lapses and misclassification of funds involving Rs 4,600 crore have come to light in the financial records of the Uttar Prefer The420 on Google Stay ahead with our breaking stories and exclusive coverage prioritized on Google. ​A primary objection raised by the CAG pertains to the classification of Rs 1,258.50 crore in bank deposits. The corporation recorded these deposits, which have a maturity period of more than three months, as cash in its accounts."
-  },
-  {
-   "id": "3f9fda0334782303",
-   "title": "MSEDCL plans ₹10,000 crore IPO by March-end; proceeds to be used for debt reduction",
-   "link": "https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece",
-   "source": "BusinessLine Markets",
-   "category": "Markets",
-   "published": "2026-12-20T06:31:19Z",
-   "summary": "The proposed IPO comprises a fresh issue of shares, with no offer for sale (OFS) as the Maharashtra government does not intend to dilute its stake through the issue"
-  },
-  {
-   "id": "772f0c1b5c5e244f",
-   "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-   "link": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
-   "source": "Press Trust of India",
-   "category": "Regulatory",
-   "published": "2026-12-20T06:30:40Z",
-   "summary": "Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its Rs 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and managing director Lokesh Chandra said. The company filed draft papers with Sebi earlier in December and is awaiting regulatory approval. The proposed IPO comprises a fresh issue of shares, with no offer for sale (OFS) as the Maharashtra government does not intend to dilute its stake through the issue."
   },
   {
    "id": "f08a2766c45fc55e",
@@ -227,15 +236,6 @@
    "summary": ""
   },
   {
-   "id": "1d3dcedb60492e4c",
-   "title": "India levies bilateral safeguard duty on Korean non-phthalate plasticizer imports for two years",
-   "link": "https://chemicals.economictimes.indiatimes.com/news/policy-and-regulation/india-levies-bilateral-safeguard-duty-on-korean-non-phthalate-plasticizer-imports-for-two-years/136876970",
-   "source": "ET Chemicals",
-   "category": "Economy",
-   "published": "2026-12-19T18:21:16Z",
-   "summary": "India's Ministry of Finance has imposed a two-year bilateral safeguard duty on Korean imports of non-phthalate plasticizers DOTP and DEHCH, effective 18 December 2026. The duty runs at 7.50 per cent in the first year and steps down to 5.625 per cent in the second, following a DGTR finding of serious injury to domestic industry caused by the elimination of Basic Customs Duty under CEPA."
-  },
-  {
    "id": "81f996ebaa5d89bc",
    "title": "171 st Special SLBC Meeting for the State of Rajasthan",
    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
@@ -274,7 +274,25 @@
  ],
  "breaking": [
   {
-   "id": "11606119f45aa0f2",
+   "id": "f4029a7c8a01430a",
+   "title": "FM Nirmala Sitharaman receives ₹1,245 crore interim dividend cheque from IRFC",
+   "link": "https://newsonair.gov.in/fm-nirmala-sitharaman-receives-%E2%82%B91245-crore-interim-dividend-cheque-from-irfc/",
+   "source": "News On AIR",
+   "category": "Regulatory",
+   "published": "2026-12-20T08:12:16Z",
+   "summary": "Union Finance Minister Nirmala Sitharaman received an interim dividend cheque worth one thousand 245 crore rupees from Indian Railway Finance Corporation (IRFC) for the current Financial Year 2026-27. The cheque was presented by Railways Minister Ashwini Vaishnaw. During the event, Ms Sitharaman congratulated IRFC on becoming the first Central Public Sector Enterprises (CPSE) under the Ministry of Railways and the 15th CPSE in the country, to be conferred Maharatna status."
+  },
+  {
+   "id": "d13f480e390f7ae4",
+   "title": "RBI Clarifies No New Rs 10 Plastic Currency Notes Have Been Issued, Calls Viral Video Fake",
+   "link": "https://english.deshabhimani.com/deshabhimani-english-/national-76192/rbi-clarifies-no-new-plastic-rs-10-notes-issued-viral-video-fake-pi1",
+   "source": "Deshabhimani",
+   "category": "Regulatory",
+   "published": "2026-12-20T07:53:35Z",
+   "summary": "The Reserve Bank of India has clarified that it has not issued any plastic Rs 10 currency notes, dismissing a viral social media video claiming otherwise as fake. The video making the rounds with claims that polymer notes had been issued is misleading, the RBI said, adding that it had not released even a single such note so far. The viral video shows a pink-coloured Rs 10 note bearing the words 'Cash Coupon' and 'Khadi'. The RBI has cautioned people against falling for such misinformation."
+  },
+  {
+   "id": "9de616db3c2e8488",
    "title": "Nirmala Sitharaman receives ₹1,245 crore dividend cheque from IRFC; PSU get Maharatna status",
    "link": "https://www.livemint.com/companies/news/nirmala-sitharaman-receives-1-245-crore-dividend-cheque-from-irfc-psu-get-maharatna-status-11797748680366.html",
    "source": "Livemint",
@@ -326,6 +344,15 @@
    "category": "Business",
    "published": "2026-12-20T06:34:58Z",
    "summary": "Rescue teams continue operations at the deepest point of the Chinakuri mine, while Chief Minister Suvendu Adhikari says police are seeking a company director and a labour supplier"
+  },
+  {
+   "id": "772f0c1b5c5e244f",
+   "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
+   "link": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
+   "source": "Press Trust of India",
+   "category": "Regulatory",
+   "published": "2026-12-20T06:30:40Z",
+   "summary": "Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its Rs 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and managing director Lokesh Chandra said. The company filed draft papers with Sebi earlier in December and is awaiting regulatory approval. The proposed IPO comprises a fresh issue of shares, with no offer for sale (OFS) as the Maharashtra government does not intend to dilute its stake through the issue."
   },
   {
    "id": "f6c99c10a210bf08",
@@ -382,15 +409,6 @@
    "summary": "Following the Reserve Bank of India's (RBI) reported issuance of Show Cause Notices to several Urban Cooperative Banks (UCBs) over the continuation of directors beyond the prescribed 10-year tenure, two... The representations come against the backdrop of RBI inspections reportedly taking cognizance of alleged violations of the 10-year tenure restriction and issuing Show Cause Notices to the concerned banks. The notices seek explanations for allowing directors to continue beyond the prescribed limit and warn of penal consequences under the Banking Regulation Act."
   },
   {
-   "id": "8afa5c0cb35014b4",
-   "title": "Govt raises Rs 60,262 crore from PSU stake sales, highest in 8 years even before IDBI Bank deal",
-   "link": "https://www.moneycontrol.com/news/business/govt-raises-rs-60-262-crore-from-psu-stake-sales-highest-in-8-years-even-before-idbi-bank-deal-14107771.html",
-   "source": "Moneycontrol.com",
-   "category": "Business",
-   "published": "2026-12-20T05:39:19Z",
-   "summary": "The LIC stake sale contributed over half of FY27's disinvestment receipts, while the pending IDBI Bank privatisation could bring the Centre another Rs 26,500 crore. The government has mobilised more than 83 per cent of its Rs 80,000-crore budgeted target for miscellaneous capital receipts in 2026-27, which includes proceeds from disinvestment and asset monetisation, as it steps up efforts to shore up non-debt capital receipts amid mounting expenditure pressures."
-  },
-  {
    "id": "b5d62b0ee0bd51a4",
    "title": "Swedish trade official sees fresh India opportunities under EU trade pact",
    "link": "https://www.business-standard.com/economy/news/swedish-trade-official-sees-fresh-india-opportunities-under-eu-trade-pact-126122000127_1.html",
@@ -400,13 +418,13 @@
    "summary": "The India-EU FTA is expected to create fresh opportunities for Swedish companies in India by improving market access and strengthening supply chains, a senior Swedish trade official has said. The free trade agreement (FTA) is expected to encourage deeper commercial engagement, technology partnerships, and local investment, Sweden's Trade Commissioner to India Erik Odar told PTI in an email interview this week. The FTA was signed on Wednesday."
   },
   {
-   "id": "73e5f62ea39bfcca",
-   "title": "Maharashtra Assembly passes Bill to link delayed land compensation interest to RBI lending rate",
-   "link": "https://propnewstime.com/latestnewsstories/NDMxODc=/maharashtra-assembly-passes-bill-to-link-delayed-land-compensation-interest-to-rbi-lending-rate",
-   "source": "PropNewsTime",
-   "category": "Regulatory",
-   "published": "2026-12-20T05:15:00Z",
-   "summary": "The bill amends Section 72 of the 2013 land acquisition compensation Act. The Maharashtra Legislative Assembly has passed a Bill to amend Section 72 of the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013. The amendment replaces the existing 9% annual interest rate on enhanced land acquisition compensation with a variable rate one percentage point above the rate at which the Reserve Bank of India (RBI) lends to commercial banks. It also removes the provision for 15% interest when payment remains outstanding beyond one year."
+   "id": "7ff1cb090f22b70e",
+   "title": "PSU disinvestment hits 8-year high at Rs 60,262 crore; IDBI Bank sale emerges marquee deal",
+   "link": "https://m.economictimes.com/industry/banking/finance/banking/psu-disinvestment-hits-8-year-high-at-rs-60262-crore-idbi-bank-sale-emerges-marquee-deal/articleshow/136889660.cms",
+   "source": "The Economic Times",
+   "category": "Business",
+   "published": "2026-12-20T05:07:32Z",
+   "summary": "The Centre has raised Rs 60,262 crore through PSU stake sales in 2026-27 so far, the highest in eight years, as it steps up its disinvestment drive. Including Rs 6,367 crore from asset monetisation, total receipts have reached Rs 66,629 crore, or 83% of the Rs 80,000-crore annual target."
   },
   {
    "id": "aa692ea60d5a9a8d",
@@ -416,15 +434,6 @@
    "category": "Economy",
    "published": "2026-12-20T04:57:20Z",
    "summary": "Economic adviser Kevin Hassett says a report on the case against Lisa Cook will be sent to Trump soon, as the president reiterates his desire to remove the Federal Reserve governor"
-  },
-  {
-   "id": "2f31b5f688221e88",
-   "title": "PSU disinvestment hits 8-year high at ₹60,262 crore, IDBI Bank sale leads",
-   "link": "https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html",
-   "source": "Press Trust of India",
-   "category": "Business",
-   "published": "2026-12-20T04:56:14Z",
-   "summary": "The government's disinvestment drive gathered significant momentum in 2026, with stake sales in public sector undertakings (PSUs) generating Rs 60,262 crore so far, the highest in eight years, while the proposed privatisation of IDBI Bank has emerged as the year's marquee strategic transaction. The government has mobilised more than 83 per cent of its Rs 80,000-crore budgeted target for miscellaneous capital receipts in 2026-27, which includes proceeds from disinvestment and asset monetisation, as it steps up efforts to shore up non-debt capital receipts amid mounting expenditure pressures."
   },
   {
    "id": "2e86afa38487b145",
@@ -443,15 +452,6 @@
    "category": "Regulatory",
    "published": "2026-12-20T04:40:15Z",
    "summary": "Just weeks after Israel's Prime Minister Gadi Eisenkot formed a government, the country's Finance Ministry Budget Department issued a critical assessment of his plans to establish a military exemption framework for the ultra-Orthodox section of the population. In the latest assessment, the department concluded that the proposal, which has yet to receive government approval, would neither increase ultra-Orthodox enlistment nor produce a professionally and legally acceptable outcome. Instead, the department warned that it would create financial incentives for ultra-Orthodox men to avoid military service and remain in religious seminaries, known as yeshivas."
-  },
-  {
-   "id": "49ede7d189ff88b9",
-   "title": "Wall Street eyes US inflation data, hopes for a year-end Santa rally",
-   "link": "https://www.business-standard.com/world-news/wall-street-eyes-us-inflation-data-hopes-for-a-year-end-santa-rally-126122000116_1.html",
-   "source": "Reuters",
-   "category": "Economy",
-   "published": "2026-12-20T04:29:41Z",
-   "summary": "The benchmark S&P 500 notched a solid weekly gain after some big daily swings during the week. But the index remained down more than 6% from its October 6 all-time high"
   }
  ],
  "trending": [
@@ -474,24 +474,6 @@
    "summary": "Covered by 7 sources (BW Businessworld, BigGo, Inshorts…)."
   },
   {
-   "id": "25b408664bb11bc4",
-   "title": "Supreme Court limits customs duty exemption on imported car parts",
-   "link": "https://www.urdupoint.com/cars/news/supreme-court-limits-customs-duty-exemption-on-imported-car-parts-n1663.html",
-   "source": "UrduPoint",
-   "category": "Indirect Tax",
-   "published": "2026-12-20T05:10:06Z",
-   "summary": "Covered by 5 sources (UrduPoint, TaxCorp AI, NewzTodays…). The Supreme Court of Pakistan has ruled that Additional Customs Duty exemptions under SRO 845(I)/2021 apply only to qualifying CKD vehicle kits and cannot be extended automatically to all imported automotive parts and raw materials. Local vehicle assemblers in Pakistan face tighter scrutiny over how they claim customs duty concessions after the Supreme Court clarified the limits of Additional Customs Duty (ACD) exemptions on imported automotive components."
-  },
-  {
-   "id": "cad4145b30b828a7",
-   "title": "Battery Smart files DRHP with SEBI for ₹1,650 Crore IPO",
-   "link": "https://www.thehindubusinessline.com/markets/battery-smart-files-drhp-with-sebi-for-1650-crore-ipo/article71835158.ece",
-   "source": "BusinessLine Markets",
-   "category": "Regulatory",
-   "published": "2026-12-19T13:03:31Z",
-   "summary": "Covered by 5 sources (TradingView, BusinessLine, The Financial Express…). Battery Smart files ₹1,650 crore IPO DRHP with SEBI, expanding battery-swapping network to scale electric two- and three-wheel mobility. Battery Smart, a battery-swapping company for electric two- and three-wheelers, has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an IPO, comprising a total offer size of ₹1,650 crore. The proposed IPO comprises a fresh issue of equity shares aggregating up to ₹1,500 crore and an Offer for Sale (OFS) of ₹150 crore by existing shareholders."
-  },
-  {
    "id": "24ada50e65f43a94",
    "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says",
    "link": "https://www.thehindubusinessline.com/economy/falling-energy-prices-could-limit-rbi-rate-hikes-icici-bank-report-says/article71834769.ece",
@@ -501,13 +483,22 @@
    "summary": "Covered by 5 sources (TradingView, BusinessLine, The Economic Times…). ICICI Bank says falling energy prices could curb RBI rate hikes, with two more 25bp increases possible, depending on energy/global policy shifts. A sustained decline in energy prices or a reversal in interest rate hikes by major global central banks could limit further rate increases by the Reserve Bank of India (RBI), bringing the peak repo rate below the currently projected 6.5 per cent, according to a report by ICICI Bank."
   },
   {
-   "id": "d4a77beb97d4ce63",
-   "title": "RBI May Hold Rates Until Budget 2027, Shift To Neutral: SBI Research",
-   "link": "https://www.businessworld.in/article/rbi-may-hold-rates-until-budget-2027-shift-to-neutral-sbi-research-639059",
-   "source": "BW Businessworld",
+   "id": "cad4145b30b828a7",
+   "title": "Battery Smart files DRHP with SEBI for ₹1,650 Crore IPO",
+   "link": "https://www.thehindubusinessline.com/markets/battery-smart-files-drhp-with-sebi-for-1650-crore-ipo/article71835158.ece",
+   "source": "BusinessLine Markets",
    "category": "Regulatory",
-   "published": "2026-12-19T22:22:29Z",
-   "summary": "Covered by 4 sources (BW Businessworld, Howl.link, ANI News…)."
+   "published": "2026-12-19T13:03:31Z",
+   "summary": "Covered by 4 sources (TradingView, BusinessLine, The Financial Express…). Battery Smart files ₹1,650 crore IPO DRHP with SEBI, expanding battery-swapping network to scale electric two- and three-wheel mobility. Battery Smart, a battery-swapping company for electric two- and three-wheelers, has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an IPO, comprising a total offer size of ₹1,650 crore. The proposed IPO comprises a fresh issue of equity shares aggregating up to ₹1,500 crore and an Offer for Sale (OFS) of ₹150 crore by existing shareholders."
+  },
+  {
+   "id": "d13f480e390f7ae4",
+   "title": "RBI Clarifies No New Rs 10 Plastic Currency Notes Have Been Issued, Calls Viral Video Fake",
+   "link": "https://english.deshabhimani.com/deshabhimani-english-/national-76192/rbi-clarifies-no-new-plastic-rs-10-notes-issued-viral-video-fake-pi1",
+   "source": "Deshabhimani",
+   "category": "Regulatory",
+   "published": "2026-12-20T07:53:35Z",
+   "summary": "Covered by 3 sources (Deshabhimani, bfsi.economictimes.indiatimes.com, Livemint). The Reserve Bank of India has clarified that it has not issued any plastic Rs 10 currency notes, dismissing a viral social media video claiming otherwise as fake. The video making the rounds with claims that polymer notes had been issued is misleading, the RBI said, adding that it had not released even a single such note so far. The viral video shows a pink-coloured Rs 10 note bearing the words 'Cash Coupon' and 'Khadi'. The RBI has cautioned people against falling for such misinformation."
   },
   {
    "id": "b53a3c33549ef9c3",
@@ -535,16 +526,43 @@
    "category": "Business",
    "published": "2026-12-20T05:44:12Z",
    "summary": "Covered by 3 sources (Press Trust of India, Mint, The Hindu). Cyber fraudsters allegedly siphoned off Rs 92 crore from Bank of Maharashtra by exploiting vulnerabilities in its online banking system, targeting accounts of the Board of Control for Cricket in India and the Chief Minister Gram Sadak Yojana, Pune Police Commissioner Amitesh Kumar said on Saturday. The fraud took place between December 14 and 17, during which the accused allegedly compromised the bank's system and transferred funds from two major accounts, Kumar said. The fraudsters allegedly exploited vulnerabilities in the bank's portal to compromise its system, he added."
+  },
+  {
+   "id": "25b408664bb11bc4",
+   "title": "Supreme Court limits customs duty exemption on imported car parts",
+   "link": "https://www.urdupoint.com/cars/news/supreme-court-limits-customs-duty-exemption-on-imported-car-parts-n1663.html",
+   "source": "UrduPoint",
+   "category": "Indirect Tax",
+   "published": "2026-12-20T05:10:06Z",
+   "summary": "Covered by 3 sources (UrduPoint, TaxCorp AI, NewzTodays). The Supreme Court of Pakistan has ruled that Additional Customs Duty exemptions under SRO 845(I)/2021 apply only to qualifying CKD vehicle kits and cannot be extended automatically to all imported automotive parts and raw materials. Local vehicle assemblers in Pakistan face tighter scrutiny over how they claim customs duty concessions after the Supreme Court clarified the limits of Additional Customs Duty (ACD) exemptions on imported automotive components."
+  },
+  {
+   "id": "d4a77beb97d4ce63",
+   "title": "RBI May Hold Rates Until Budget 2027, Shift To Neutral: SBI Research",
+   "link": "https://www.businessworld.in/article/rbi-may-hold-rates-until-budget-2027-shift-to-neutral-sbi-research-639059",
+   "source": "BW Businessworld",
+   "category": "Regulatory",
+   "published": "2026-12-19T22:22:29Z",
+   "summary": "Covered by 3 sources (BW Businessworld, Howl.link, ANI News)."
   }
  ],
  "general": [
+  {
+   "id": "b891f3494e9d1797",
+   "title": "PM Modi gets standing ovation at BJP meet; Opposition flags SIR, banking reforms",
+   "link": "https://www.indiatoday.in/india/story/pm-modi-gets-standing-ovation-at-bjp-meet-opposition-flags-sir-banking-reforms-winter-session-issues-3065262-2026-12-20?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-20T08:42:47Z",
+   "summary": "The BJP national executive applauded Narendra Modi over the women's reservation law as Opposition parties raised concerns before the Winter Session. The parallel developments highlighted demands for debates on electoral rolls, tribal rights and banking reforms. The development came on the second day of the BJP National Executive meeting, during its first session, where Delhi Chief Minister Rekha Gupta moved a resolution on the Women's Reservation Act. The gathering applauded PM Modi for his role in getting the legislation enacted, describing it as a significant step towards greater political representation of women."
+  },
   {
    "id": "3879d03942065b87",
    "title": "Google Pixel 11 gets a big price cut: Check the deal",
    "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-20T07:50:06Z",
+   "published": "2026-12-20T08:40:04Z",
    "summary": "Google Pixel 11 5G drops to Rs 71,725 on Amazon! Check out all offers, exchange & specs. If you are eyeing a Google flagship smartphone, Amazon may have good news for you. The platform is currently offering a discount on the Pixel 11, making it worth a look. The smartphone is currently listed at Rs 75,499, while the device's retail price is Rs 89,999. That means you're getting a direct discount of Rs 14,500. The discount doesn't end here; there's more. Buyers can also avail bank offers up to Rs 3,774, bringing the effective price down even further."
   },
   {
@@ -553,7 +571,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-20T07:50:06Z",
+   "published": "2026-12-20T08:40:04Z",
    "summary": "Samsung Galaxy S26 Plus is getting a hefty price cut on Amazon, with the flagship now listed at Rs 99,999 instead of its Rs 1,39,999 launch price. There is also an additional bank offer available. If you are eyeing a Samsung flagship smartphone, Amazon may have good news for you. Amazon is currently offering a discount on the Galaxy S26 Plus, making it worth a look. The smartphone is currently listed at Rs 99,999, while the device's retail price is Rs 1,19,999. That means you're getting a direct discount of Rs 20,000. The discount doesn't end here; there's more."
   },
   {
@@ -562,7 +580,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-20T07:50:06Z",
+   "published": "2026-12-20T08:40:04Z",
    "summary": "Samsung's Galaxy S26 Ultra gets massive discount, here is what the deal offers. If you have been planning to buy a premium Android smartphone, the Samsung Galaxy S26 Ultra might be worth checking out. The Smartphone is currently listed at Rs 1,39,999 on Amazon against the original price of Rs 1,69,999. That’s a straight 18% discount. There is also an exchange offer if you want to upgrade from an older Samsung flagship. Exchanging your Samsung Galaxy S22 Ultra can get you an exchange value of up to Rs 10,750."
   },
   {
@@ -571,7 +589,7 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-16-is-available-below-rs-48000-check-deal-288359-17-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-20T07:50:06Z",
+   "published": "2026-12-20T08:40:04Z",
    "summary": "iPhone 16 is now available for as low as Rs 47,100 on Amazon; here is what the phone and deal offers. If buying an iPhone was on your Christmas Wishlist then this deal might be worth checking out. The iPhone 16 is currently listed at Rs 75,900 on Amazon against the original price of Rs 89,900. With a 16% discount. Now, if you were planning to exchange your old iPhone 14 for a new iPhone 16, you can now get up to Rs 24,800 off on exchange value."
   },
   {
@@ -580,17 +598,242 @@
    "link": "https://www.indiatoday.in/visualstories/technology/iphone-17-pro-max-is-now-available-under-rs-86000-check-deal-288355-16-12-2026?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-20T07:50:06Z",
+   "published": "2026-12-20T08:40:04Z",
    "summary": "the iPhone 17 Pro Max is now available for as low as Rs 86,000, here is what the phone and deal offers. The iPhone 17 pro max is currently listed for Rs 1,45,900 against its original price of Rs 1,49,900 on Flipkart. That’s a Rs 4000 off without any hidden conditions The deal gets even better if you are planning to exchange your old iPhone 15 pro max for an iPhone 17 pro max, you can get up to Rs 56,400 off on exchange value. But, Do note that the final value depends on the condition of your old phone."
   },
   {
-   "id": "57c4cd5cb2d98e9d",
-   "title": "19 साल के लड़के ने बनाया चाय बेचकर कमाई का प्लान, रेडिट पर लोगों ने क्यों कहा- रुक जाओ!",
-   "link": "https://www.aajtak.in/trending/story/19-year-old-delhi-student-2-lakh-chai-business-plan-rttw-dskc-2726524-2026-12-20?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-20T07:48:02Z",
-   "summary": "दिल्ली का 19 साल का एक कॉलेज छात्र 2 लाख रुपये का लोन लेकर चाय की दुकान खोलना चाहता है. उसने 15 रुपये की सामान्य चाय और 20 रुपये की कुल्हड़ चाय बेचने का प्लान बनाया है. लेकिन 50 हजार रुपये महीने का किराया सुनकर उसका पूरा बजट बिगड़ गया. रेडिट यूजर्स ने उसे पहले छोटे स्तर पर बिजनेस शुरू करने की सलाह दी."
+   "id": "357eb8be9f257ea8",
+   "title": "India Summons Pak Diplomat Over Punjab Border Incident, BSF Rejects Islamabad's Claims",
+   "link": "https://www.news18.com/india/india-summons-pak-diplomat-over-punjab-border-incident-bsf-rejects-islamabads-claims-10475420.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-20T08:35:47Z",
+   "summary": "The Pakistani national had crossed the International Boundary and moved approximately 180 metres inside Indian territory before attempting to scale the border fence. Quick Answers India summoned a Pakistani diplomatic official over the December 17 incident in Punjab, in which a Pakistani national crossed the International Border, attempted to breach the border fence and opened fire at a Border Security Force (BSF) patrol."
+  },
+  {
+   "id": "ed0543b146119df4",
+   "title": "FIR against Sonia Gandhi: Petty politics aimed at diverting people’s attention, says Congress",
+   "link": "https://www.thehindu.com/news/national/fir-against-sonia-gandhi-congress-press-conference-voter-list-row-on-december-20-2026/article71837699.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-20T08:31:19Z",
+   "summary": "Congress terms Sonia Gandhi FIR a political ploy to divert issues, denies forged documents, vows legal resistance amid investigation. A day after an FIR was filed against its former president Sonia Gandhi, the Congress on Sunday (December 20, 2026) said the move was nothing but “petty politics” aimed at diverting attention from real issues of the people and the whole case was based on “conjecture”. The Opposition party also said that while the case pertains to alleged forgery, no forged document has been produced so far."
+  },
+  {
+   "id": "27bb3d55efaed2bc",
+   "title": "3 Government Staff Caught Taking Bribe In Pune, Then A Massive Cash, Gold Recovery",
+   "link": "https://www.ndtv.com/india-news/3-government-staff-caught-taking-bribe-in-pune-then-a-massive-cash-gold-recovery-12488379#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-20T08:29:08Z",
+   "summary": "The total value of the seized valuables from Pansare's residence was assessed at approximately Rs 3.44 crore. The case is related to a proposal seeking approval of the Ready Reckoner rate of a 53-guntha land parcel at Bhadavde village in Khandala taluka of Satara district, the ACB official said. Pansare allegedly demanded a bribe for approving the proposal for fixing the Ready Reckoner rate of the land, he said. The complainant approached the ACB on December 17 and lodged a written complaint. During verification on the same day, Pansare allegedly demanded Rs 50,000 for himself, the ACB official said."
+  },
+  {
+   "id": "8fb1b839981fea3a",
+   "title": "Start-Up Valuations Are Falling. India's Venture Capital Funds Face Cash Test In 2027",
+   "link": "https://www.ndtv.com/business-news/start-up-valuations-are-falling-indias-venture-capital-funds-face-cash-test-in-2027-12487902#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-20T08:28:56Z",
+   "summary": "Earlier this month, the US Federal Reserve raised interest rates by 25 basis points to 4.00-4.25%. It was the second hike this year. For India's venture capital industry, the implications are significant. Much of the money flowing into Indian start-ups comes from global investors. When interest rates rise in the US, these investors have more opportunities to earn returns at home without taking emerging-market or currency risks. According to Rohit Arora, Co-Founder and CEO, Biz2X and Biz2Credit, 2027 could become a liquidity test for India's venture capital industry."
+  },
+  {
+   "id": "b31b806bcb08903c",
+   "title": "Government hopes for meaningful discussions during Winter Session: Rijiju",
+   "link": "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-20T08:28:43Z",
+   "summary": "Government aims for meaningful Winter Session discussions, balancing over 50 issues with planned legislative business. Parliamentary Affairs Minister Kiren Rijiju on Sunday (December 20, 2026) said the government hopes for meaningful discussions during the upcoming Winter Session of Parliament and was ready to take up all issues under the rules. Speaking to reporters after the all-party meeting, he said members had raised more than 50 issues during the meeting, but it would not be possible to accommodate all of them as the session was short and the government had also listed legislative business."
+  },
+  {
+   "id": "92fc10f362f4b712",
+   "title": "West Bengal mine explosion LIVE: One more body recovered; 35 of 42 bodies brought to surface so far",
+   "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-chinakuri-mine-asansol-blast-live-updates-search-rescue-operation-death-toll-news/article71837352.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-20T08:27:51Z",
+   "summary": "The search and rescue operation has faced several challenges due to the formation of hazardous gases inside the mine, extensive damage to underground infrastructure, and ventilation limitations"
+  },
+  {
+   "id": "838236e933cffaba",
+   "title": "Gangster In Custody Dines With Dozen Criminals In Bhopal, Video Viral",
+   "link": "https://www.ndtv.com/india-news/gangster-in-custody-dines-with-dozen-criminals-in-bhopal-video-viral-12489885#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-20T08:24:46Z",
+   "summary": "The accused, Shadab Qureshi alias Shadab Gate, faces more than 20 serious criminal cases, including murder bid and robbery However, after the court proceedings, the escorting police team allegedly took him to a hotel in the city. Viral photos and videos from the spot show an unhandcuffed Shadab Gate sitting at a table, using a mobile phone and sharing a meal with police personnel and over a dozen other known criminals. The gathering was allegedly arranged to broker an out-of-court compromise between Shadab Gate and his rival, Lallu Raees, who also has over 20 serious cases against him."
+  },
+  {
+   "id": "895fbf066b73ebca",
+   "title": "Scientists find massive volcanoes may cool Earth for centuries",
+   "link": "https://www.techexplorist.com/massive-volcanoes-cool-earth-centuries/122006/",
+   "source": "Tech Explorist",
+   "category": "Top Stories",
+   "published": "2026-12-20T08:19:55Z",
+   "summary": "A study of 12,000 years of climate history reveals a surprising connection between massive eruptions, advancing glaciers, and prolonged periods of cooling. Updated: December 20, 2026 Add as preferred source 3 min read Share this Article Large volcanic eruptions are well known to cool the Earth for a couple of years as the sulphur they inject into the stratosphere falls back down. New work suggests that following the largest eruptions of the past 12,000 years, the cooling may have persisted for centuries."
+  },
+  {
+   "id": "37a28883b98c334c",
+   "title": "Supreme Court refuses bail to 1993 Mumbai blast case convict serving life term",
+   "link": "https://www.thehindu.com/news/national/supreme-court-refuses-bail-to-1993-mumbai-blast-case-convict-serving-life-term/article71837621.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-20T08:18:06Z",
+   "summary": "On June 16, 2017, Karimullah Khan was convicted by the special court for facilitating the landing of RDX, arms, and ammunition used in the attacks"
+  },
+  {
+   "id": "057ffac8343f13f6",
+   "title": "3 Days At Kalyan Hotel, 2 Days Of Recce: The Planning Behind Balaji Telefilms Firing In Mumbai",
+   "link": "https://www.news18.com/cities/mumbai-news/3-days-at-kalyan-hotel-2-days-of-recce-the-planning-behind-balaji-telefilms-firing-in-mumbai-ws-klrt-10475305.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-20T08:16:09Z",
+   "summary": "Following instructions from Hrithik Boxer and Himanshu, Jagdish and Sunil allegedly travelled from Kalyan to Mumbai for two consecutive days to survey the office and nearby areas"
+  },
+  {
+   "id": "4ef0106ad9e97aed",
+   "title": "‘No Law And Order In Punjab’: Kharge Meets Family Of Slain Congress Leader Kamal Kishore Sharma",
+   "link": "https://www.news18.com/videos/india/no-law-and-order-in-punjab-kharge-meets-family-of-slain-congress-leader-kamal-kishore-sharma-10475438.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-20T08:15:34Z",
+   "summary": "Congress president Mallikarjun Kharge on Sunday met the family of slain party leader Kamal Kishore Sharma in Kharar, Punjab, and strongly criticised the Bhagwant Mann-led AAP government over the law-and-order situation in the state.Accusing the Punjab government of failing to ensure public safety, Kharge expressed solidarity with the bereaved family and assured them of the Congress party's support.Kamal Kishore Sharma, the Mohali District Congress Committee president, was shot dead in Chandigarh on December 16."
+  },
+  {
+   "id": "009bef5771aeded0",
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "link": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-20T08:14:52Z",
+   "summary": ""
+  },
+  {
+   "id": "351988e551351467",
+   "title": "IMD forecasts dense to very dense fog in Uttar Pradesh over next 2 days",
+   "link": "https://www.hindustantimes.com/india-news/imd-forecasts-dense-to-very-dense-fog-in-uttar-pradesh-over-next-2-days-101797754192379.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-20T08:12:48Z",
+   "summary": "In its Sunday weather forecast, the IMD said dense to very dense fog was very likely at many places in both western and eastern Uttar Pradesh on December 21."
+  },
+  {
+   "id": "44217270329ba819",
+   "title": "1,113 Transactions, 57 Accounts: How Bank Of Maharashtra Lost Rs 92-Crore",
+   "link": "https://www.ndtv.com/india-news/how-bank-of-maharashtra-lost-rs-92-crore-otp-maker-checker-1-113-transactions-57-accounts-12489852#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-20T08:11:03Z",
+   "summary": "An FIR was registered on Saturday after fraudsters allegedly siphoned off Rs 92 crore from the Pune-based public sector lender. Maker-checker, also called dual control or four-eyes approval, is a banking security system where one person creates or initiates a transaction or change, and a second person reviews and approves it before it takes effect. \"Unknown cyber fraudsters allegedly carried out an unauthorised cyberattack on the server and systems of the Bank of Maharashtra."
+  },
+  {
+   "id": "186a4e9a6af5c779",
+   "title": "‘How Ridiculous Is That?’: Priyanka Hits Back After Court Orders FIR Against Sonia Gandhi In Voter List Case",
+   "link": "https://www.news18.com/india/how-ridiculous-is-that-priyanka-hits-back-after-court-orders-fir-against-sonia-gandhi-in-voter-list-case-ws-l-10475404.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-20T08:08:15Z",
+   "summary": "A Delhi court directed the police to register an FIR against Sonia Gandhi over allegations that her name was included in the New Delhi electoral rolls in 1980."
+  },
+  {
+   "id": "9903255ff24526ce",
+   "title": "Punjab Farmers' Chandigarh March: Several Leaders Detained, Protesters Injured In Amritsar | News18",
+   "link": "https://www.news18.com/videos/india/punjab-farmers-chandigarh-march-several-leaders-detained-protesters-injured-in-amritsar-news18-10475423.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-20T08:08:09Z",
+   "summary": "Tensions have escalated in Punjab as farmers attempted to march towards Chandigarh, with several farmer leaders reportedly detained and protesters injured in Amritsar.The farmers' march has brought renewed focus on their demands and the ongoing standoff with authorities. The detentions and reported injuries have added to the situation as farmer groups continue their protest.What are the farmers demanding? Why are they marching towards Chandigarh? Stay tuned for the latest developments.Watch CNN-News18 for ground updates and the latest news. n18oc_indian18oc_breaking-newsNews18 Mobile App - https://onelink.to/desc-youtube"
+  },
+  {
+   "id": "b1e9840781aa9a67",
+   "title": "OpenAI's New AI Model Can Read Lips And Even Guess Phone Passwords: Report",
+   "link": "https://www.ndtv.com/world-news/openais-new-ai-model-can-read-lips-and-even-guess-phone-passwords-report-12489229#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-20T08:05:51Z",
+   "summary": "OpenAI's GPT-6.3 Astra has managed to reconstruct shredded documents and guess phone passwords by watching hand movements in tests. GPT-6.3 Astra was released on December 11. It grabbed attention after Thijs Simonian, a Stanford University student who previously interned at OpenAI, shared a video on X showing how he used the model to reconstruct shredded documents. Simonian said he first tested the model using some bills that he had received in the mail. He shredded the papers, spread the pieces across his desk and uploaded a picture to ChatGPT."
+  },
+  {
+   "id": "86ae9f43917e14ae",
+   "title": "Chhattisgarh protests, SIR, inflation among issues Opposition wants raised in winter session: Key takeaways from all-party meet",
+   "link": "https://www.hindustantimes.com/india-news/takeaways-from-all-party-meeting-ahead-of-parliament-winter-session-chhattisgarh-protests-sir-debate-inflation-bjp-opposition-congress-101797750652720.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-20T08:02:42Z",
+   "summary": "Kiren Rijiju said 51 leaders from 31 political parties attended the all-party meeting, ahead of the Winter Session | India News Share via Copy link The government on Sunday held an all-party meeting ahead of Parliament’s Winter Session, which begins on Monday, with Opposition parties flagging key issues they want taken up in the two Houses and seeking discussions on matters ranging from tribal rights and electoral rolls to inflation. The session is scheduled to have only seven working days, making it one of the shortest Winter Sessions in recent years."
+  },
+  {
+   "id": "b1395c3950332cec",
+   "title": "'Advised Him Not To Contest': Siddaramaiah's Son Yathindra On Former Karnataka CM's 2028 Poll Bid",
+   "link": "https://www.news18.com/videos/india/advised-him-not-to-contest-siddaramaiah-s-son-yathindra-on-former-karnataka-cm-s-2028-poll-bid-10475422.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-20T08:01:13Z",
+   "summary": "Karnataka minister Yathindra Siddaramaiah has said he has personally advised his father, former chief minister Siddaramaiah, not to contest the 2028 assembly election.Yathindra said Siddaramaiah, however, has yet to make a final decision. His comments follow several days of speculation sparked by Siddaramaiah’s remark that he might return to the electoral fray “if health permits\". N18oc_indian18oc_breaking-newsCNN-News18 is your trusted source for breaking news, updates, and in-depth analysis from around the world. CNN-News18 is dedicated to bringing you the latest news, trends, and insights, helping you stay informed and up-to-date."
+  },
+  {
+   "id": "4d82b3444d436423",
+   "title": "Weight-Loss Drugs Are Shrinking Britain’s Christmas Feast",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/weight-loss-drugs-are-shrinking-britain-s-christmas-feast",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-20T08:00:00Z",
+   "summary": ""
+  },
+  {
+   "id": "fd0d28cf5b0e440f",
+   "title": "DK Shivakumar calls Sonia Gandhi ‘raj mata of the country’ amid FIR over alleged voter list fraud",
+   "link": "https://www.hindustantimes.com/india-news/dk-shivakumar-calls-sonia-gandhi-raj-mata-of-the-country-amid-fir-over-alleged-voter-list-fraud-101797752378896.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-20T07:54:39Z",
+   "summary": "Alleging that the BJP was targeting the Congress leadership, the Karnataka CM said the Congress would face the legal challenge. | India News Share via Copy link Karnataka chief minister DK Shivakumar on Sunday called Congress Parliamentary Party chairperson Sonia Gandhi the 'raj mata' (queen mother) of the country and alleged that the BJP was subjecting her to \"harassment\" as part of a political conspiracy. Shivakumar was reacting to a Delhi court directing the police to register an FIR against Gandhi over allegations that her name appeared in electoral rolls before she acquired Indian citizenship."
+  },
+  {
+   "id": "c149b77ed78e769f",
+   "title": "A week after Asansol blast: 35 bodies recovered, 130 rescue teams race against time as many still trapped in mine",
+   "link": "https://www.hindustantimes.com/india-news/a-week-since-asansol-coal-mine-blast-timeline-bodies-recovered-so-far-130-rescue-teams-race-against-time-many-still-trapped-bengal-news-101797747166629.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-20T07:53:29Z",
+   "summary": "The December 13 explosion at Chinakuri No. 3 colliery near Asansol initially left about 60 workers trapped. Rescuers have fought toxic gas and flooding. | India News Share via Copy link A week after an explosion tore through the Chinakuri No. 3 coal mine near Asansol in West Bengal, rescuers are still working to bring the dead to the surface. As of Sunday, 35 of the 42 bodies located underground had been recovered, and officials say little hope remains of finding survivors. Track live updates The blast on the evening of December 13 initially left about 60 workers trapped."
+  },
+  {
+   "id": "5418884e95b845bd",
+   "title": "Vijayapura-based BLDE to award honorary doctorate to TVS’ Sudarshan Venu and K.J. George",
+   "link": "https://www.thehindu.com/news/national/karnataka/vijayapura-based-blde-to-award-honorary-doctorate-to-tvs-sudarshan-venu-and-kj-george/article71837616.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-20T07:53:08Z",
+   "summary": "BLDE University to award honorary doctorates to Sudarshan Venu and K.J. George; convocation includes 391 degrees and multiple gold medals. This is being done in recognition of their distinguished contributions to their respective fields, said a release. The degrees will be presented at BLDE’s 14th annual convocation in the BLDE sports grounds on Wednesday (December 23, 2026). A total of 26 Gold Medals and 04 Cash Prizes will be awarded to meritorious students. Among undergraduates, Alankrita Srivastava will receive seven gold medals and one cash prize; Shreyas Joshi and Muktha Soumya Sindhu will receive two gold medals each."
+  },
+  {
+   "id": "6390bca3e3ba5ff9",
+   "title": "Hand over to CBI probe into assault on ED officials: Agency to Kerala HC",
+   "link": "https://www.hindustantimes.com/india-news/hand-over-to-cbi-probe-into-assault-on-ed-officials-agency-to-kerala-hc-101797753149129.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-20T07:52:28Z",
+   "summary": "Share via Copy link Kochi, The ED has moved the Kerala High Court seeking transfer to the CBI the probe into the alleged assault of its officials following a search at a temporary residence of veteran CPI leader Pinarayi Vijayan in the state capital in May this year. The plea, filed through the Enforcement Directorate's standing counsel Jaishankar Nair, has claimed that six months after registration of the FIR in connection with the incident, the probe by the police has virtually ground to a \"halt\"."
+  },
+  {
+   "id": "964166ca9f9ee513",
+   "title": "Kharge visits family of slain Punjab Congress leader Kamal Kishore Sharma, assures them of support",
+   "link": "https://www.hindustantimes.com/india-news/kharge-visits-family-of-slain-punjab-congress-leader-kamal-kishore-sharma-assures-them-of-support-101797753119891.html",
+   "source": "Hindustan Times",
+   "category": "Hindustan Times",
+   "published": "2026-12-20T07:51:59Z",
+   "summary": "Congress chief Mallikarjun Kharge met the family of party leader Kamal Kishore Sharma, who was shot dead in Chandigarh on December 16, and assured them of support."
+  },
+  {
+   "id": "566243238f7dd29a",
+   "title": "Health Wrap Episode 64 discusses Nipah outbreak, new TB vaccine candidate, children’s digital safety and more",
+   "link": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-64-discusses-nipah-outbreak-new-tb-vaccine-candidate-childrens-digital-safety-and-more/article71837669.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-20T07:51:08Z",
+   "summary": "Health Wrap Ep.64 covers Nipah outbreak, TB vaccine trials, dengue surveillance, kids’ digital safety, mental health, and food safety concerns. Episode 64 of Health Wrap by The Hindu looks at recent developments in public health, including infectious disease outbreaks, vaccine research, children’s digital safety, mental health and food safety. It also looks at a proposed study by the U.S. National Institutes of Health and Novo Nordisk to investigate whether semaglutide could be effective in treating long COVID."
   },
   {
    "id": "267a07b8b4d8bea8",
@@ -602,220 +845,13 @@
    "summary": "The accused reportedly struck his son on the head with a small gas cylinder, killing him on the spot, before dumping his body in a deep gorge at Kasara Ghat to destroy evidence."
   },
   {
-   "id": "b31b806bcb08903c",
-   "title": "Government hopes for meaningful discussions during Winter Session: Rijiju",
-   "link": "https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-20T07:46:24Z",
-   "summary": "Government aims for meaningful Winter Session discussions, balancing over 50 issues with planned legislative business. Parliamentary Affairs Minister Kiren Rijiju on Sunday (December 20, 2026) said the government hopes for meaningful discussions during the upcoming Winter Session of Parliament and was ready to take up all issues under the rules. Speaking to reporters after the all-party meeting, he said members had raised more than 50 issues during the meeting, but it would not be possible to accommodate all of them as the session was short and the government had also listed legislative business."
-  },
-  {
-   "id": "9a6e10ddcaafbcfa",
-   "title": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
-   "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-20T07:46:04Z",
-   "summary": "Protesters demand reservation, land rights; State government forms panel to look into demands; Minister blames Congress for the incident; Opposition seeks Chief Minister Vishnu Deo Sai’s resignation"
-  },
-  {
-   "id": "62bd0600fe02ad95",
-   "title": "Agri and All Trade Chamber seeks food processing hub in Madurai; suggests to include in Union budget",
-   "link": "https://www.thehindu.com/news/national/tamil-nadu/agri-and-all-trade-chamber-seeks-food-processing-hub-in-madurai-suggests-to-include-in-union-budget/article71837577.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-20T07:45:51Z",
-   "summary": "Rationalisation and reduction of GST rates, effective implementation and expansion of e-NAM across South India, a dedicated MSME Export Promotion Fund, were some of the recommendations"
-  },
-  {
-   "id": "987ff671613bc48d",
-   "title": "Court Lists Reasons Why Mehul Choksi Got \"Economic Offender\" Tag",
-   "link": "https://www.ndtv.com/india-news/mehul-choksi-pnb-bank-scam-pmla-court-lists-reasons-why-he-got-economic-offender-tag-after-ed-probe-12489747#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-20T07:45:13Z",
-   "summary": "Mehul Choksi is accused of cheating Punjab National Bank of over Rs 6,000 crore. In its reasoned order made available on Saturday, the Prevention of Money Laundering Act court said that the Enforcement Directorate (ED) had proved that Choksi, who is currently in a Belgian jail following his arrest in April 2025 on an extradition request from Indian probe agencies, \"intentionally and deliberately refused to return to India to face criminal prosecution\". The prosecution said that the 67-year-old businessman fled India in January 2018, shortly before the multi-crore scam surfaced."
-  },
-  {
-   "id": "6d1752d275f5f44a",
-   "title": "Smriti Irani on Women’s Reservation: What Will 33% Quota Mean for Indian Politics? | Winter Session",
-   "link": "https://www.news18.com/videos/india/smriti-irani-on-women-s-reservation-what-will-33-quota-mean-for-indian-politics-winter-session-10475387.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-20T07:38:34Z",
-   "summary": "What will 33% reservation for women mean for the future of Indian politics? Former Union Minister Smriti Irani hails the Nari Shakti Vandan Adhiniyam and highlights the Narendra Modi government's initiatives aimed at strengthening women's economic, social and political empowerment.The legislation provides for one-third reservation for women in the Lok Sabha and State Legislative Assemblies, including seats reserved for women from Scheduled Castes and Scheduled Tribes."
-  },
-  {
-   "id": "f5b82abbaa3da274",
-   "title": "Calicut varsity to liberalise conditions for issuing equivalency certificates",
-   "link": "https://www.thehindu.com/news/national/kerala/calicut-varsity-to-liberalise-conditions-for-issuing-equivalency-certificates/article71837587.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-20T07:34:48Z",
-   "summary": "The university will issue equivalency certificates for all B.Ed. programmes recognised by the National Council for Teacher Education. The previously imposed restrictions on the B.Ed. programmes under the Tamil Nadu Teachers Education University will be lifted. Equivalency certificates will also be issued for the M.A. (Tamil) programme of Annamalai University, earlier rejected by the Board of Studies in Tamil. However, the demand to grant direct equivalency to all programmes offered by the Sree Narayana Guru Open University has been turned down. Certificates will be issued only in accordance with existing terms and conditions, the sources said."
-  },
-  {
-   "id": "72af9a4ab3d07a6f",
-   "title": "Woman arrested over death of ex-MLA’s son at Jaipur hotel",
-   "link": "https://www.thehindu.com/news/national/rajasthan/woman-arrested-over-death-of-ex-mlas-son-at-jaipur-hotel/article71837623.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-20T07:33:32Z",
-   "summary": "Woman arrested in Jaipur over death of ex-MLA’s son after hotel-room altercation, with investigations ongoing and forensic tests pending. A woman was arrested based on circumstantial evidence in connection with the death of Narayan Jhanwar, son of former Nokha MLA Kanhaiyalal Jhanwar, police said on Saturday (December 19, 2026). His body was found in a bathtub at a hotel in Jaipur on Thursday (December 17, 2026). Deputy Commissioner of Police (East) Ranjita Sharma said preliminary questioning revealed that Jhanwar and the woman, who stayed together at the five-star hotel, argued in the hotel room over another woman."
-  },
-  {
-   "id": "340a8b21fc7b712b",
-   "title": "40 days of harsh cold: Kashmir prepares for ‘Chilla-i-Kalan’ amid fresh rain, snow forecast",
-   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/40-days-of-harsh-cold-kashmir-prepares-for-chilla-i-kalan-amid-fresh-rain-snow-forecast/article71837632.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-20T07:32:30Z",
-   "summary": "The Meteorological Department said that, under the influence of a strong western disturbance, Kashmir is likely to experience a wet spell at most places on December 20 and December 21"
-  },
-  {
-   "id": "c9aff06314486de8",
-   "title": "UP BJP MLC Elections: Major Reshuffle Likely, Most Sitting Members May Be Dropped | News18",
-   "link": "https://www.news18.com/videos/breaking-news/up-bjp-mlc-elections-major-reshuffle-likely-most-sitting-members-may-be-dropped-news18-10475369.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-20T07:26:50Z",
-   "summary": "The BJP is reportedly considering a major organisational and electoral reshuffle ahead of the Uttar Pradesh Legislative Council (MLC) elections, with most sitting members likely to be replaced in the upcoming 12-seat contest.Ministers Swatantra Dev Singh, Dara Singh Chauhan and A.K. Sharma could also be moved towards Assembly elections, according to reports, signalling possible changes in the party's electoral strategy in Uttar Pradesh.Who could lose their MLC positions? Which leaders may contest Assembly seats?"
-  },
-  {
-   "id": "387b4bafda000ee3",
-   "title": "KTR Denies Role In Fertility Racket, Seeks CBI Probe As Wife Named Accused",
-   "link": "https://www.ndtv.com/india-news/ktr-denies-role-in-telangana-fertility-human-eggs-racket-cbi-probe-wife-named-accused-revanth-reddy-12489727#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-20T07:23:11Z",
-   "summary": "The Chief Minister rejected KTR's defence and accused him of having a role in the alleged racket through Sadguru Healthcare Services. \"Neither my wife nor I have any connection with the fertility case,\" said KTR challenging CM Revanth Reddy to produce evidence to substantiate his claims. KTR reiterated that he and his family are ready for a CBI investigation or any other agency probe, adding that he and his wife had exited the company nearly seven years ago. He also maintained that his wife had never served as a director of the fertility centre or visited its premises."
-  },
-  {
-   "id": "d6a28be4bc34e74d",
-   "title": "\"One Cannot Sail In 2 Boats\": Uddhav Thackeray On NCP(SP)'s Role In Alliance",
-   "link": "https://www.ndtv.com/india-news/uddhav-thackeray-on-ncp-sp-sharad-pawar-role-in-mva-alliance-delimitation-one-cannot-sail-in-2-boat-12488442#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-20T07:22:40Z",
-   "summary": "The Maharashtra Congress too has expressed a similar desire not to ally with the NCP (SP) following the Pawar-led party's stand to back the Delimitation Bill."
-  },
-  {
-   "id": "5d2567ab6d9781e0",
-   "title": "PM Modi Honored by BJP Women Leaders With Lotus Artwork After Women's Reservation Bill | News18",
-   "link": "https://www.news18.com/videos/india/pm-modi-honored-by-bjp-women-leaders-with-lotus-artwork-after-women-s-reservation-bill-news18-10475366.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-20T07:21:25Z",
-   "summary": "BJP women leaders, including Union Finance Minister Nirmala Sitharaman and Rajasthan Deputy Chief Minister Diya Kumari, presented Prime Minister Narendra Modi with a special lotus-themed artwork of the new Parliament building at the BJP National Executive meeting in Delhi.The leaders thanked PM Modi for the passage of the Women's Reservation Bill in Parliament, which provides for 33% reservation for women in the Lok Sabha and state legislative assemblies.The gesture comes as the BJP National Executive meeting discusses women's empowerment, organisational priorities and the party's political roadmap.CNN-News18 brings you the latest developments from the BJP National Executive meeting. -news"
-  },
-  {
-   "id": "ed5ce331002cdb5d",
-   "title": "Ex-MLA's son found dead at Jaipur five-star hotel; woman involved in physical scuffle arrested",
-   "link": "https://www.hindustantimes.com/india-news/exmlas-son-found-dead-at-jaipur-five-star-hotel-woman-involved-in-physical-scuffle-arrested-101797745271132.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-20T07:21:20Z",
-   "summary": "Police said preliminary investigations indicated that an argument between Jhanwar and the woman escalated into a physical scuffle. | India News Share via Copy link Two days after Nokha municipal vice-chairman Narayan Jhanwar was found dead at a five-star hotel in Jaipur , police on Saturday arrested a 24-year-old woman in connection with the case and constituted a six-member special investigation team (SIT) to ascertain the cause of death, officers said. Police identified the accused as Atifa alias Simran from Moradabad in Uttar Pradesh , currently residing in south Delhi’s Saket."
-  },
-  {
-   "id": "679eec2e8864caf8",
-   "title": "Bengal Mine Blast: Another Body Takes Count To 35 As Asansol Rescue Teams Reach Deepest Point",
-   "link": "https://www.news18.com/india/bengal-mine-blast-another-body-takes-count-to-35-as-asansol-rescue-teams-reach-deepest-point-ws-klrt-10475337.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-20T07:20:59Z",
-   "summary": "Bengal mine blast, 35 bodies found: Around 20 workers remain unaccounted for and are feared trapped deep underground Quick Answers Rescue and recovery operations continued at the Chinakuri No. 3 underground coal mine in the Kulti area of Bengal’s Asansol on Sunday, even as one more body was recovered, bringing the number to 35. At least 42 workers are confirmed dead in the explosion on the evening of December 13, which trapped dozens of miners amid damaged ventilation systems and high levels of methane and toxic gases. Around 20 workers remain unaccounted for and are feared trapped deep underground."
-  },
-  {
-   "id": "7db9ed177aaa2476",
-   "title": "Parliament Winter Session: Trade Deals, MSME Concerns And December 24 Holiday On Agenda | News18",
-   "link": "https://www.news18.com/videos/india/parliament-winter-session-trade-deals-msme-concerns-and-december-24-holiday-on-agenda-news18-10475350.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-20T07:11:22Z",
-   "summary": "Parliament's Winter Session begins tomorrow, with trade agreements and parliamentary scheduling among the key issues on the agenda.The Lok Sabha's Business Advisory Committee will consider the Telugu Desam Party's (TDP) demand for a discussion on India's trade deals with the United States, European Union and Canada, particularly their potential impact on Micro, Small and Medium Enterprises (MSMEs) and tariff-related concerns.The committee will also consider MPs' request to declare December 24 a holiday.Will the trade deal discussions find space in the Winter Session? Stay tuned for the latest updates from Parliament. -newsNews18 Mobile App - https://onelink.to/desc-youtube"
-  },
-  {
-   "id": "c7fa7a7b86db769f",
-   "title": "NCPI Skips All-Party Meeting, TMC Raises EVM Irregularities And SIR Concerns In Bengal | News18",
-   "link": "https://www.news18.com/videos/india/ncpi-skips-all-party-meeting-tmc-raises-evm-irregularities-and-sir-concerns-in-bengal-news18-10475347.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-20T07:04:39Z",
-   "summary": "Political tensions are rising over electoral issues in West Bengal as NCPI's absence from the all-party meeting triggers questions. The Trinamool Congress (TMC) has cited possible disqualification concerns, while sources in NCPI have reportedly attributed the absence to the short notice given for the meeting.Meanwhile, the TMC wants Parliament to discuss alleged irregularities in Electronic Voting Machines (EVMs) in Bengal, the Special Intensive Revision (SIR) of electoral rolls and concerns over electoral fairness.The developments come amid a wider political debate over electoral processes and transparency ahead of key political battles in West Bengal. n18oc_indian18oc_breaking-newsNews18 Mobile App - https://onelink.to/desc-youtube"
-  },
-  {
-   "id": "ad1024758902eb7e",
-   "title": "Indian Air Force to induct indigenous HTT-40 trainer aircraft 'Ankur' on December 22",
-   "link": "https://www.hindustantimes.com/india-news/indian-air-force-to-induct-indigenous-htt-40-trainer-aircraft-ankur-on-december-22-101797749505806.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-20T07:00:48Z",
-   "summary": "The aircraft features a glass cockpit and advanced avionics, and is designed to prepare trainee pilots for advanced jet trainers. | India News Share via Copy link The Indian Air Force is set to induct 'Ankur', an advanced, indigenously built HTT-40 basic trainer aircraft, on December 22, officials said on Sunday. The induction of the indigenously built aircraft from Hindustan Aeronautics Limited (HAL) represents a transformative step in the IAF's ab-initio pilot training framework, the officials said."
-  },
-  {
-   "id": "009bef5771aeded0",
-   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
-   "link": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-20T07:00:36Z",
-   "summary": ""
-  },
-  {
-   "id": "6a2a74b387e22fab",
-   "title": "Multan Sultans table reported AUD 23.2 million offer for Travis Head",
-   "link": "https://www.cricbuzz.com/cricket-news/141368/multan-sultans-table-reported-aud-232-million-offer-for-travis-head",
-   "source": "Cricbuzz",
-   "category": "Top Stories",
-   "published": "2026-12-20T06:53:52Z",
-   "summary": "A day ago, the Australia opener had said he would prioritise family time and his international career Travis Head, the hard-hitting Australian batter, has reportedly been offered a AUD 23.2 Million deal by Multan Sultans for three years (2028-2030) to play in the Pakistan Super League. As per 7 News’s report on Sunday (December 20), if Head accepts the offer (approx INR 46 Crore per season), it will be the largest contract in global franchise cricket history."
-  },
-  {
    "id": "6a263324a9ce7d47",
    "title": "Jordan executes three men over deadly church attack",
    "link": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
    "source": "Reuters",
    "category": "Reuters",
-   "published": "2026-12-20T06:51:52Z",
+   "published": "2026-12-20T07:15:04Z",
    "summary": ""
-  },
-  {
-   "id": "2d2272e32a512aa8",
-   "title": "‘Of the people, for the people’: Congress to launch poll manifesto for Punjab today",
-   "link": "https://www.hindustantimes.com/india-news/of-the-people-for-the-people-congress-to-launch-poll-manifesto-for-punjab-at-1pm-today-101797748645978.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-20T06:47:33Z",
-   "summary": "Congress described the manifesto as being \"of the people, for the people\", reiterating its claim that the party was the only path towards Punjab's development."
-  },
-  {
-   "id": "321023fbb6f71ca7",
-   "title": "BMC plans to fund infrastructure in Mumbai through municipal and green bonds",
-   "link": "https://www.hindustantimes.com/india-news/bmc-plans-to-fund-infrastructure-in-mumbai-through-municipal-and-green-bonds-101797748295700.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-20T06:43:52Z",
-   "summary": "Emphasising that mobility was not restricted to roads, coastal highways and tunnels, Ashwini Bhide said the BMC was also pursuing a pedestrian-first approach. | India News Share via Copy link The Brihanmumbai Municipal Corporation (BMC) plans to concretise the remaining 200 km of Mumbai's road network by March 2028, taking the total length of concretised roads to 2,100 km, while stepping up investments in bridges, pedestrian infrastructure and water supply projects."
-  },
-  {
-   "id": "e0ab2e6d09ccf29a",
-   "title": "9 Killed, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
-   "link": "https://www.ndtv.com/india-news/surat-factory-fire-9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-20T06:38:42Z",
-   "summary": "According to officials at the New Civil Hospital, all nine workers died due to suffocation. The fire broke out at a godown located in a textile park in Surat's Ichchhapor area. Eight fire brigade vehicles were deployed to the spot to douse the flames. The exact cause of the fire remains unknown. Deputy Chief Fire Officer SD Dhobi said nine people were rescued from a fire at a four-level furniture godown in Surat's Ichhapur area and taken to a hospital."
-  },
-  {
-   "id": "f01a7ae525f33d08",
-   "title": "Man Arrested For Smashing CCTV After Asansol Mine Blast, 35 Bodies Recovered",
-   "link": "https://www.ndtv.com/india-news/man-arrested-for-smashing-cctv-after-asansol-mine-blast-35-bodies-recovered-12489340#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-20T06:37:32Z",
-   "summary": "The arrest came a day after three other accused - including a key director of the operating firm - surrendered before an Asansol court, while another director is on the run"
   },
   {
    "id": "6a042e1bc49eae86",
@@ -827,15 +863,6 @@
    "summary": ""
   },
   {
-   "id": "d7649e991f03086a",
-   "title": "Driver killed, 5 injured as car falls into gorge in Uttarakhand's Pithoragarh",
-   "link": "https://www.hindustantimes.com/india-news/driver-killed-5-injured-as-car-falls-into-gorge-in-uttarakhands-pithoragarh-101797747660826.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-20T06:32:00Z",
-   "summary": "The accident took place in Pithoragarh district, with the injured passengers including four residents of Banku village in Nepal. | India News Share via Copy link A driver was killed and five passengers, including Nepalese nationals, were injured after a car lost control and plunged into a 400-metre-deep gorge along the Jauljibi-Dharchula road in Pithoragarh , police said on Sunday. \"The driver was killed on the spot while five others were injured,\" Askot SHO Pushkar Singh Jeena said. The deceased has been identified as Jagdish Singh Anna (56), a resident of Ghingharani in Pithoragarh district."
-  },
-  {
    "id": "e78e73065ffe7dc9",
    "title": "Vikram Singh, Crystal Crop Protection Ltd: Profile and Biography",
    "link": "https://www.bloomberg.com/profile/person/25773516",
@@ -845,22 +872,13 @@
    "summary": ""
   },
   {
-   "id": "4ce758cbb7df1b93",
-   "title": "Three from Delhi killed, two critically injured in car crash on Dwarka Expressway in Gurugram",
-   "link": "https://www.hindustantimes.com/india-news/three-dead-two-critically-injured-as-car-crashes-on-dwarka-expressway-in-gurugram-101797747294171.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-20T06:26:18Z",
-   "summary": "Investigators said a preliminary probe suggests the vehicle went out of control and crashed near Elan Miracle Mall, leaving it severely damaged. | India News Share via Copy link Three people were killed, and two others were critically injured after a speeding car crashed near Elan Miracle Mall in Gurugram Sector 84 on the Dwarka Expressway early Sunday morning, police officials said. According to the information, the accident occurred in the wee hours of Sunday, when five people were travelling from Dwarka in Delhi to Gurugram."
-  },
-  {
-   "id": "d3b95d63ebae6d9d",
-   "title": "Vishal Sikka sees enormous opportunity with AI, and that there is enough work for everybody to transform",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/vishal-sikka-sees-enormous-opportunity-with-ai-and-that-there-is-enough-work-for-everybody-to-transform-the-world-as-we-know-it-but-says-what-keeps-him-awake-at-night-is-that-universities-in-india-are-/articleshow/136890367.cms",
-   "source": "The Times of India",
-   "category": "Top Stories",
-   "published": "2026-12-20T05:52:00Z",
-   "summary": "Vishal Sikka recently said that AI presents an enormous opportunity and that there is enough work for everyone to transform the world using the technology. However, what keeps him awake at night is how universities in India continue to teach students skills that AI can already perform better and at almost no cost."
+   "id": "e61c7f68e49ab704",
+   "title": "Sami Youssef, Ultra Marble & Granite Inc: Profile and Biography",
+   "link": "https://www.bloomberg.com/profile/person/25575275",
+   "source": "Bloomberg.com",
+   "category": "Bloomberg",
+   "published": "2026-12-20T05:49:16Z",
+   "summary": ""
   },
   {
    "id": "e50a62df7837da99",
@@ -888,15 +906,6 @@
    "category": "Top Stories",
    "published": "2026-12-20T05:30:10Z",
    "summary": ""
-  },
-  {
-   "id": "aa4576b9b719e400",
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "category": "BBC",
-   "published": "2026-12-20T05:26:43Z",
-   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks. Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\". The government department, which is responsible for cyber-security, said on Sunday that, as a precaution, it had taken some online forms and portals offline while investigations continued. The statement didn't specify which services had been impacted."
   }
  ],
  "skipped_sources": []

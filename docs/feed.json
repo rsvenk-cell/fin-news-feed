@@ -1,13 +1,22 @@
 {
- "generated": "2026-12-31T14:23:54Z",
+ "generated": "2026-12-31T21:20:37Z",
  "daily": [
+  {
+   "id": "56fd7e253a9f856b",
+   "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+   "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
+   "source": "SEBI",
+   "category": "Regulatory",
+   "published": "2026-12-31T21:20:37Z",
+   "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+  },
   {
    "id": "56989ccc4acbcd1e",
    "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-31T14:23:54Z",
+   "published": "2026-12-31T21:20:37Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -16,7 +25,7 @@
    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-31T14:23:54Z",
+   "published": "2026-12-31T21:20:37Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
@@ -25,44 +34,125 @@
    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7214-of-2026-filed-by-sushant-kadam_106586.html",
    "source": "SEBI",
    "category": "Regulatory",
-   "published": "2026-12-31T14:23:54Z",
+   "published": "2026-12-31T21:20:37Z",
    "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
   },
   {
-   "id": "4fcde7e369832a52",
-   "title": "Appeal No. 7212 of 2026 filed by Ajay Singh",
-   "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7212-of-2026-filed-by-ajay-singh_106583.html",
-   "source": "SEBI",
+   "id": "98b9ad79005c6c38",
+   "title": "Central Excise: No duty or penalty where ineligible CENVAT credit reversed with interest - CESTAT Bangalore",
+   "link": "https://www.caclubindia.com/judiciary/central-excise-no-duty-or-penalty-where-ineligible-cenvat-credit-reversed-with-interest-cestat-bangalore-15719.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T19:26:00Z",
+   "summary": "Learn how CESTAT Bangalore ruled that no penalty is applicable if ineligible CENVAT credit is reversed with interest. Read the summary of the Amrut Pharmaceuticals case. Brief : A manufacturer of ayurvedic medicines opted for the 1% duty under Notification No. 1/2011-CE and so could not take CENVAT credit, but by inadvertence availed credit on some common input services. On audit pointing it out, the appellant reversed the credit with interest. The adjudicating authority still confirmed differential duty under section 11A with interest and penalty."
+  },
+  {
+   "id": "62b0a8e6e7d64046",
+   "title": "Central Excise: Differential duty on higher depot sale price upheld where no documents produced - CESTAT Bangalore",
+   "link": "https://www.caclubindia.com/judiciary/central-excise-differential-duty-on-higher-depot-sale-price-upheld-where-no-documents-produced-cestat-bangalore-15707.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T18:57:00Z",
+   "summary": "CESTAT Bangalore upholds differential excise duty on higher depot sale price for TMT Bars. Learn why the appeal was dismissed. Brief : A steel manufacturer cleared TMT bars to its depot at one price and the depot sold them at a higher price. A show-cause notice demanded differential duty of about Rs. 1.59 lakh on the higher sale price, which was confirmed with interest and penalty and upheld in first appeal. The question was whether the demand could be sustained."
+  },
+  {
+   "id": "b4f03e10dee35e5a",
+   "title": "Customs: No redemption fine where goods failing FSSAI standards are re-exported - CESTAT Bangalore",
+   "link": "https://www.caclubindia.com/judiciary/customs-no-redemption-fine-where-goods-failing-fssai-standards-are-re-exported-cestat-bangalore-15708.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T18:57:00Z",
+   "summary": "Learn how the CESTAT Bangalore ruled that no redemption fine is applicable if imported goods fail FSSAI standards and are subsequently re-exported. Read the summary. Brief : An importer brought in wet dates and claimed exemption under Notification No. 50/2017-Customs, but the consignment failed FSSAI standards and no clearance was given. The importer was allowed to re-export the goods, and a redemption fine under Section 125 of the Customs Act, 1962 was imposed, later reduced to Rs. 1 lakh in first appeal. The question was whether a redemption fine can be levied when goods that fail testing are re-exported."
+  },
+  {
+   "id": "f81cb4fca164c3c3",
+   "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
+   "link": "https://www.adda247.com/teaching-jobs-exam/karnataka-pu-lecturer-recruitment-2026/",
+   "source": "Adda247",
    "category": "Regulatory",
-   "published": "2026-12-31T14:23:54Z",
-   "summary": "Securities and Exchange Board of India is made for protect the interests of investors in securities and to promote the development of, and to regulate the securities market and for matters connected therewith or incidental thereto"
+   "published": "2026-12-31T18:23:01Z",
+   "summary": ""
   },
   {
-   "id": "32e925b1f8abc523",
-   "title": "IANS Year Ender: India's corporate governance, regulatory ecosystem saw key reforms in 2026",
-   "link": "https://tennews.in/ians-year-ender-indias-corporate-governance-regulatory-ecosystem-saw-key-reforms-in-2026/",
-   "source": "tennews.in",
+   "id": "ee8213b5ebeb9a64",
+   "title": "Central Excise: Demand for CENVAT debit under Rule 8(3A) set aside as rule held ultra vires - CESTAT Bangalore",
+   "link": "https://www.caclubindia.com/judiciary/central-excise-demand-for-cenvat-debit-under-rule-8-3a-set-aside-as-rule-held-ultra-vires-cestat-bangalore-15678.asp",
+   "source": "CAclubindia",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T17:57:00Z",
+   "summary": "E 21375 2015 CUSTOMS EXCISE SERVICE TAX APPELLATE TRIBUNAL BANGALORE REGIONAL BENCH COURT NO 1 Central Excise Appeal No 21375 of 2015 Arising out of Order in Or Brief : The appellant defaulted in paying central excise duty and, under a High Court order, paid arrears in instalments. The Revenue alleged that during the later period it paid part of its duty by debit to the CENVAT account, contrary to Rule 8(3A) of the Central Excise Rules, 2002, and demanded the amount in cash with interest and penalty."
+  },
+  {
+   "id": "92faf4fea862604c",
+   "title": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
+   "link": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+   "source": "Livemint",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T16:57:16Z",
+   "summary": "The changes are part of the phased tariff liberalisation negotiated under the agreements with the UK, Australia, and New Zealand, and do not represent fresh or unilateral duty cuts. The preferential rates will apply only to goods that meet the relevant FTAs’ rules of origin and other conditions."
+  },
+  {
+   "id": "0b290e8b674ce0ab",
+   "title": "India has extended the Customs Duty exemption for cotton imports till the end of June 2027",
+   "link": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
+   "source": "The Hindu",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T16:10:37Z",
+   "summary": "Centre extends 11% cotton import duty exemption by six months to June 30, 2027 amid supply-demand concerns in the textile industry. Heeding a key demand of the Indian textile and clothing industry, the Department of Revenue on Thursday extended the import duty exemption on cotton by six months till June 30, 2027. The 11% duty exemption was due to expire on December 31, 2026. The industry had been pressing for an extension amid concerns over a widening domestic supply-demand gap, with cotton production this season estimated at just 248 lakh bales against an industry requirement of nearly 360 lakh bales."
+  },
+  {
+   "id": "360720da5ebf73e2",
+   "title": "APSCHE Announces APICET 2027 Exam Dates for MBA/MCA",
+   "link": "https://www.shiksha.com/news/mba-apsche-announces-apicet-2027-exam-dates-for-mba-mca-blogId-250914",
+   "source": "Shiksha.com",
+   "category": "Regulatory",
+   "published": "2026-12-31T15:58:31Z",
+   "summary": "AP ICET 2027 application form will be released online at cets.apsche.ap.gov.in. The form will be available for a limited period only so candidates must fill the form as soon as it is released. Follow the steps below to register for AP ICET 2027:"
+  },
+  {
+   "id": "4fd017cecdfd4dc8",
+   "title": "Avocados, Blueberries, Chocolates: India Halves Duty on Aus…",
+   "link": "https://english.gujaratsamachar.com/news/business/avocados-blueberries-chocolates-india-halves-duty-on-australian-imports-from-january-1-85938668765",
+   "source": "Gujarat Samachar",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T15:49:46Z",
+   "summary": "India has reduced import duties on Australian avocados, berries, chocolates, and infant food, alongside cuts on UK spirits under recent trade agreements, making these luxury and grocery items more affordable starting Friday. ગુજરાતી Add as Google source Short & Snappy Change Font Size button]:!flex [&>button]:!flex-col [&>button]:!items-center [&>button]:!gap-1 [&>button]:!p-0 [&>button]:!text-inherit [&>button]:hover:!text-inherit [&>button]:!bg-transparent [&>button]:hover:!bg-transparent [&>button]:!border-0 [&>button]:!shadow-none [&>button]:!min-w-0\"> Share Business Avocados, Blueberries, Chocolates: India Halves Duty on Australian Imports From January 1 By GS Team 31 Dec 2026 2 mins read Add as a preferred source on Google button]:!flex [&>button]:!items-center [&>button]:!justify-center [&>button]:!w-8 [&>button]:!h-8 [&>button]:!p-0 [&>button]:!rounded-full [&>button]:!bg-transparent [&>button]:hover:!bg-transparent [&>button]:!border-0 [&>button]:!shadow-none [&>button]:!min-w-0\"> India has reduced…"
+  },
+  {
+   "id": "ddbc621710111135",
+   "title": "Customs Duty Rates Under India-Australia ECTA Revised by Notification No. 41/2026-Customs, Effective 1 January 2027",
+   "link": "https://thetaxcorp.in/article/customs-duty-rates-under-india-australia-ecta-revised-by-notification-no-412026",
+   "source": "TaxCorp AI",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T15:34:29Z",
+   "summary": ""
+  },
+  {
+   "id": "bc9bee223d25cd7a",
+   "title": "MCA Draft CSR Amendments 2026: What Implementing Agencies and Companies Need to Know",
+   "link": "https://thetaxcorp.in/article/mca-draft-csr-amendments-2026-what-implementing-agencies-and-companies-need-to",
+   "source": "TaxCorp AI",
+   "category": "Regulatory",
+   "published": "2026-12-31T15:34:19Z",
+   "summary": ""
+  },
+  {
+   "id": "9e1490842439d93f",
+   "title": "Government Notifies Sixth Tranche of Tariff Concessions under India–Australia ECTA, Effective January 1, 2027",
+   "link": "https://a2ztaxcorp.net/government-notifies-sixth-tranche-of-tariff-concessions-under-india-australia-ecta-effective-january-1-2027/",
+   "source": "A2Z Taxcorp LLP",
+   "category": "Regulatory",
+   "published": "2026-12-31T15:28:42Z",
+   "summary": "The Ministry of Finance (Department of Revenue), Government of India, has issued Notification No. 41/2026-Customs dated December 29, 2026, to implement the The notification, issued in exercise of the powers conferred under Section 25(1) of the Customs Act, 1962, amends the principal Notification No. 62/2022-Customs dated December 26, 2022, to give effect to the phased tariff liberalisation commitments under the bilateral trade agreement."
+  },
+  {
+   "id": "6dfb6080bd0fa354",
+   "title": "India’s corporate governance, regulatory ecosystem saw key reforms in 2026",
+   "link": "https://theshillongtimes.com/2026/12/31/indias-corporate-governance-regulatory-ecosystem-saw-key-reforms-in-2026/",
+   "source": "The Shillong Times",
    "category": "Business",
-   "published": "2026-12-31T14:00:08Z",
-   "summary": "New Delhi, Dec 31 (IANS) The year 2026 marked a significant improvement in India’s corporate governance and regulatory ecosystem, characterised by comprehensive legislative reforms, streamlined compliance processes, enhanced financial reporting standards, and strengthened institutional capacity. The Ministry of Corporate Affairs (MCA) pursued a consistent agenda of simplifying compliance and strengthening governance. The measures ranged from …"
-  },
-  {
-   "id": "252f02cc3de5c0b0",
-   "title": "MCA speeds up merger approvals to 37 days; IEPFA clears Rs 188 cr dividends",
-   "link": "https://flipit.money/flips/mca-speeds-up-merger-approvals-to-37-days-iepfa-clears-rs-188-cr-dividends",
-   "source": "FlipItMoney",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:59:31Z",
-   "summary": "The Ministry of Corporate Affairs in 2026 reduced processing times for fast-track mergers to 37 days and voluntary company exits to under 50 days. The IEPFA cle Ad 31/12/2026, 7:25:01 pm MCA speeds up merger approvals to 37 days; IEPFA clears Rs 188 cr dividends The Ministry of Corporate Affairs in 2026 reduced processing times for fast-track mergers to 37 days and voluntary company exits to under 50 days. The IEPFA cleared over 79,500 dividend backlog cases, disbursing Rs 188 crore."
-  },
-  {
-   "id": "b65051c83f5ad413",
-   "title": "MCA cuts fast-track merger approvals to 37 days, IEPFA clears Rs 188 crore dividend backlog: Govt",
-   "link": "https://www.moneycontrol.com/news/business/mca-cuts-fast-track-merger-approvals-to-37-days-iepfa-clears-rs-188-crore-dividend-backlog-govt-14114668.html",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:36:54Z",
-   "summary": "The Insolvency and Bankruptcy Code (IBC) completed ten years with cumulative creditor realisations reaching Rs 4.46 lakh crore as of September 30, 2026—equivalent to 167.35 percent of liquidation value and 95.44 percent of fair value—across 1,571 resolved corporate debtors. Data up to November 30, 2026, show that MCA’s Regional Directorates processed and disposed of fast-track merger and demerger applications under Section 233 of the Companies Act, 2013, in an average of 37 days, well below the statutory 60-day auto-approval timeline, according to the release."
+   "published": "2026-12-31T14:27:50Z",
+   "summary": "New Delhi, Dec 31: The year 2026 marked a significant improvement in India’s corporate governance and regulatory ecosystem, characterised by comprehensive legislative reforms, streamlined compliance processes, enhanced financial reporting standards, and strengthened institutional capacity. The Ministry of Corporate Affairs (MCA) pursued a consistent agenda of simplifying compliance and strengthening governance. The measures ranged from simplifying entry and exit procedures for businesses to reinforcing creditor rights, investor protection, and youth employability. The primary aim of the Bill is to simplify corporate legal procedures, ease compliance burdens, and strengthen corporate governance."
   },
   {
    "id": "703ad2e86a922bc7",
@@ -83,51 +173,6 @@
    "summary": "ITAT Agra remands Rs.81.31 lakh bogus purchase addition as CIT(A) passed order before the submission deadline and inadequately considered submissions. The Income Tax Appellate Tribunal (ITAT), Agra Bench, in the case of Ravi Goyal v. Income Tax Officer , ITA No.862/Agr/2026, pertaining to Assessment Year 2020-21, vide its order pronounced on 22.12.2026, delivered a significant ruling concerning the manner in which appellate proceedings are conducted by the Commissioner of Income-tax (Appeals)."
   },
   {
-   "id": "94e9936e56c7beb2",
-   "title": "India rolls out FTA-linked customs duty cuts on Australia, NZ and EFTA imports from January 1",
-   "link": "https://www.moneycontrol.com/news/business/india-rolls-out-fta-linked-customs-duty-cuts-on-australia-nz-and-efta-imports-from-january-1-14114658.html",
-   "source": "Moneycontrol.com",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T13:21:53Z",
-   "summary": "While Swiss wines and Norwegian seafood remain niche, hospitality buyers could benefit, and cheaper eligible machinery could ease capital spending and support modernisation, experts note. The tariff reductions are being rolled out in phases rather than as a single overhaul. Under the India–Australia Economic Cooperation and Trade Agreement (ECTA), the government notified the sixth tranche of concessions on December 29, 2026. The third tranche under the India–EFTA Trade and Economic Partnership Agreement (TEPA)—covering Iceland, Norway and Switzerland—and the second tranche under the India–New Zealand (NZ) pact were notified on December 30. The concessions take effect from January 1, 2027."
-  },
-  {
-   "id": "6d3c5944897f0c31",
-   "title": "Customs: Penalty under section 114AA set aside without finding of knowing use of forged scrips, duty upheld - CESTAT New Delhi",
-   "link": "https://www.caclubindia.com/judiciary/customs-penalty-under-section-114aa-set-aside-without-finding-of-knowing-use-of-forged-scrips-duty-upheld-cestat-new-delhi-15585.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T13:17:00Z",
-   "summary": "CUSTOMS EXCISE SERVICE TAX APPELLATE TRIBUNAL NEW DELHI PRINCIPAL BENCH COURT NO 1 CUSTOMS APPEAL NO 51310 OF 2025 Arising out of Order In Appeal No D I Export Brief : The importer paid customs duty using scrips that were found to be forged, and a show cause notice led to confirmation of duty with penalties under sections 114A and 114AA of the Customs Act, 1962, upheld by the Commissioner (Appeals). The question was whether duty and both penalties could stand."
-  },
-  {
-   "id": "ff914202e3f6441a",
-   "title": "Service Tax: Commissioner Appeals Power to Remand Confirmed",
-   "link": "https://www.caclubindia.com/judiciary/service-tax-commissioner-appeals-has-power-to-remand-under-section-85-4-of-finance-act-revenue-appeal-dismissed-cestat-new-delhi-15588.asp",
-   "source": "CAclubindia",
-   "category": "Business",
-   "published": "2026-12-31T13:17:00Z",
-   "summary": "Revenue appeal dismissed as Commissioner (Appeals) has power to remand cases under Section 85(4) of Finance Act. Learn more. Brief : The Commissioner (Appeals) had remanded a service tax matter to the adjudicating authority, and the Revenue appealed on the ground that the Commissioner (Appeals) has no power to remand after the amendment to section 35A(3) of the Central Excise Act, 1944."
-  },
-  {
-   "id": "795ea0e1ecb1baac",
-   "title": "Income Tax: Section 80P deduction for apex weavers society to be decided afresh after examining bye-laws - SC",
-   "link": "https://www.caclubindia.com/judiciary/income-tax-section-80p-deduction-for-apex-weavers-society-to-be-decided-afresh-after-examining-bye-laws-sc-15574.asp",
-   "source": "CAclubindia",
-   "category": "Direct Tax",
-   "published": "2026-12-31T13:07:00Z",
-   "summary": "IN THE SUPREME COURT OF INDIA CIVIL APPELLATE JURISDICTION CIVIL APPEAL NO 9485 OF 2003 Commissioner of Income Tax Jaipur Appellant s Versus Rajasthan Rajya Bun Assessee-Society is an Apex Society. It carries on the activity of manufacturing of cloth by supplying raw-material, i.e., yarn, to the weavers, who are the members of the primary societies, which, in turn, are the members of the Assessee-Society. The weavers produce cloth strictly in accordance with the directions given and under the control of the assessee. The assessee pays weaving charges to the weavers and thereafter markets and sells goods so produced."
-  },
-  {
-   "id": "5e3330ba1143502e",
-   "title": "CBI Arrests GST Superintendent for Allegedly Accepting ₹6,000 Bribe",
-   "link": "https://taxguru.in/goods-and-service-tax/cbi-arrests-excise-officer-bribery-case-sentenced-jail.html",
-   "source": "TaxGuru GST",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T12:55:45Z",
-   "summary": "CBI arrests GST Superintendent in Nagpur for allegedly accepting a Rs. 6,000 bribe to validate bank details and revoke GST registration suspension. Summary: The Central Bureau of Investigation (CBI), through its press release dated 29th December 2026, announced the arrest of a GST Superintendent posted at Range-1, Civil Lines, Nagpur, in a bribery case. The CBI registered the case following allegations that the accused Superintendent had demanded a bribe of Rs. 6,000 from the complainant for validating the bank account details and revoking the suspension of the GST registration number belonging to the complainant’s firm."
-  },
-  {
    "id": "1a7c8da030e9a649",
    "title": "Section 80P(2)(d) Deduction Allowed on Gross Cooperative Bank Interest: ITAT Rajkot",
    "link": "https://taxguru.in/income-tax/section-80p-2-deduction-allowed-gross-cooperative-bank-interest-itat-rajkot.html",
@@ -137,49 +182,13 @@
    "summary": "ITAT Rajkot allows Section 80P(2)(d) deduction on gross co-operative bank interest without reducing unrelated business interest expenditure. The Income Tax Appellate Tribunal (ITAT), Rajkot Bench, in the case of Surendranagar District Co-operative Milk Producers Union Limited v. Assistant Commissioner of Income Tax , ITA Nos.443 and 444/RJT/2026, pertaining to Assessment Years 2012-13 and 2013-14, vide its consolidated order dated 23.12.2026, delivered a significant ruling concerning the computation of deduction under Section 80P(2)(d) of the Income-tax Act, 1961."
   },
   {
-   "id": "d291ca135cb6a557",
-   "title": "Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64305",
-   "source": "RBI Press Releases",
-   "category": "Regulatory",
-   "published": "2026-12-31T12:45:00Z",
-   "summary": "In terms of GOI notification F.No.4(22)-B(W&M)/2018 dated October 08, 2018 (SGB 2018-19 Series-IV-Issue date January 01, 2019) on Sovereign Gold Bond Scheme, the Gold Bond shall be repayable on the expiration of eight years from the date of issue of the Gold Bonds. Accordingly, the final redemption date of the above tranche shall be January 01, 2027. 2. Further, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA)."
-  },
-  {
-   "id": "a947bf1d57e89360",
-   "title": "Reserve Bank of India imposes monetary penalty on Beed District Central Co-operative Bank Ltd., Maharashtra",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64304",
-   "source": "RBI Press Releases",
-   "category": "Regulatory",
-   "published": "2026-12-31T12:40:00Z",
-   "summary": "The Reserve Bank of India (RBI) has, by an order dated December 28, 2026, imposed a monetary penalty of ₹20.00 lakh (Rupees Twenty Lakh only) on Beed District Central Co-operative Bank Ltd., Maharashtra (the bank), for contravention of provisions of Section 26A read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and for non-compliance with certain directions issued by RBI on 'Know Your Customer (KYC).' This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the Banking Regulation Act, 1949."
-  },
-  {
-   "id": "14eadba1df73cde0",
-   "title": "Central Excise: Extended limitation under s.11A proviso not invocable; demand on firm fails once co-noticee's order accepted - SC",
-   "link": "https://www.caclubindia.com/judiciary/central-excise-extended-limitation-under-s-11a-proviso-not-invocable-demand-on-firm-fails-once-co-noticee-s-order-accepted-sc-15568.asp",
-   "source": "CAclubindia",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T12:34:00Z",
-   "summary": "Supreme Court rules extended limitation under s.11A proviso not applicable. Demand against firm fails if co-noticee's order is accepted. Brief : After a raid, show cause notices were issued to a footwear firm's two units, its partners and a company to which the shoes were supplied. The Tribunal accepted the company's appeal and the Revenue did not challenge that order or the relief given to the partners."
-  },
-  {
-   "id": "2c232271ff062d3b",
-   "title": "Data on India’s Invisibles for Second Quarter (July-September) of 2026-27",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64303",
-   "source": "RBI Press Releases",
-   "category": "Business",
-   "published": "2026-12-31T12:25:00Z",
-   "summary": "The Reserve Bank today released data on India’s invisibles as per the IMF’s Balance of Payments and International Investment Position Manual (BPM6) format for July-September of 2026-27 . Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1825"
-  },
-  {
-   "id": "5e185257bb85f03e",
-   "title": "Review of Ways and Means Advances to State Governments",
-   "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64302",
-   "source": "RBI Press Releases",
-   "category": "Business",
-   "published": "2026-12-31T12:15:00Z",
-   "summary": "The financial accommodation facilities extended by the Reserve Bank of India to State Governments/Union Territories (UTs) through Special Drawing Facility (SDF), Ways and Means Advances (WMA), and Overdraft (OD) were last reviewed and announced on January 09, 2026 . Based on the recommendations made by the Advisory Committee on Ways and Means Advances to State Governments (Chairman: Shri I S N Prasad), the financial accommodation facilities have been reviewed. The revised limits and changes would be effective from January 01, 2027."
+   "id": "0da438a00cfb0663",
+   "title": "Section 270A Penalty Quashed Pending Quantum Appeal, Subject to Revival: Karnataka High Court",
+   "link": "https://taxguru.in/income-tax/section-270a-penalty-quashed-pending-quantum-appeal-subject-revival-karnataka-high-court.html",
+   "source": "TaxGuru Income Tax",
+   "category": "Direct Tax",
+   "published": "2026-12-31T12:40:21Z",
+   "summary": "Karnataka High Court quashes Section 270A penalty during pendency of quantum appeal, allowing Revenue to revive proceedings based on appellate outcome. The Karnataka High Court, in the case of Akbar Hassan v. Commissioner of Income Tax (Appeals) and Others , Writ Petition No.36249 of 2026 (T-IT), reported as 2026:KHC:65715, vide its judgment dated 25.11.2026, delivered a significant ruling concerning the sustainability of penalty proceedings under Section 270A of the Income-tax Act, 1961, during the pendency of an appeal against the underlying assessment order. Justice B.M."
   },
   {
    "id": "ffa1f4baed04ab73",
@@ -200,13 +209,22 @@
    "summary": "China's National Financial Regulatory Administration (NFRA) recently held separate symposiums on high-quality development for the banking and… Under the arrangements set out at the meetings, banking and insurance institutions will step up financial support for technological innovation, major projects under the 15th Five-Year Plan, construction of the \"Six Networks,\" private and small and micro enterprises, and service consumption. The meetings also required institutions to comprehensively strengthen risk prevention and control, consolidate asset quality, reinforce liability management, and firmly hold the bottom line on risk, while listing a return to fundamentals and self-strengthening as the top priority for transformation and development."
   },
   {
-   "id": "d550837596c6f8f8",
-   "title": "India-UK trade agreement: Second phase of tariff cuts on whisky, gin, beer from January 1",
-   "link": "https://www.deccanherald.com/business/india-uk-trade-agreement-second-phase-of-tariff-cuts-on-whisky-gin-beer-from-january-1-4273363",
-   "source": "Deccan Herald",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T11:31:51Z",
-   "summary": "UK trade agreement: India cuts import duties on Scotch whisky, beer, gin and cars from January 1, increasing annual vehicle quotas under CETA."
+   "id": "0017d39ae0d948ef",
+   "title": "India’s Green Energy Push Gains Momentum as Adani Wind Gets ALMM Nod, Sugar Imports Receive Duty Relief",
+   "link": "https://alivenews.co.in/india-green-energy-adani-wind-almm-sugar-duty-exemption/",
+   "source": "alivenews.co.in",
+   "category": "Economy",
+   "published": "2026-12-31T11:39:13Z",
+   "summary": "New Delhi/Alive News: India’s energy and economic policy landscape is witnessing significant developments ahead of the New Year, with a boost to domestic wind turbine manufacturing, customs duty relief on sugar imports and the scheduled reopening of the PM Surya Ghar Yojana portal. In a major development for the renewable energy sector, Adani Wind’s 5-megawatt (MW) wind turbine has been included in the government’s Approved List of Models and Manufacturers (ALMM). The approval is expected to strengthen domestic wind energy manufacturing and support the wider deployment of high-capacity turbines in utility-scale renewable energy projects across the country."
+  },
+  {
+   "id": "5d2d1f3eb5c6b986",
+   "title": "Amid global layoffs, CAs remain in demand; ICAI pushes for inclusion of Commerce in school education",
+   "link": "https://education.economictimes.indiatimes.com/news/industry/amid-global-layoffs-cas-remain-in-demand-icai-pushes-for-inclusion-of-commerce-in-school-education/137162960",
+   "source": "ET Education",
+   "category": "Accounting",
+   "published": "2026-12-31T11:38:00Z",
+   "summary": "From classrooms to boardrooms, ICAI's placement and commerce education initiatives are shaping a new generation of finance professionals, entrepreneurs and business leaders."
   },
   {
    "id": "599f439091da2ff2",
@@ -252,15 +270,217 @@
    "category": "Accounting",
    "published": "2026-12-31T09:51:01Z",
    "summary": "Besides, the institute has summoned a deputy general manager of the bank seeking details about the fraud. New Delhi, Feb 22 () Chartered accountants' apex body ICAI today said it has issued show-cause notices to the auditors of Punjab National Bank and Gitanjali Gems in connection with the Rs 11,400 crore fraud at the public sector lender."
+  }
+ ],
+ "breaking": [
+  {
+   "id": "b462b1106f6f82ba",
+   "title": "Stock Market Today: Dow slumps more than 450 points, S&P 500 and Nasdaq fall sharply in the final session of 2026 as investors fret over jumps in oil prices and bond yields — live updates",
+   "link": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran",
+   "source": "MarketWatch",
+   "category": "Markets",
+   "published": "2026-12-31T20:45:00Z",
+   "summary": ""
   },
   {
-   "id": "3d322090c5224bad",
-   "title": "India-UK trade deal: Import duties on British whisky, beer, rum and gin set to fall from January 1",
-   "link": "https://www.fortuneindia.com/business-news/india-uk-trade-deal-import-duties-on-british-whisky-beer-rum-and-gin-set-to-fall-from-january-1/178721",
-   "source": "Fortune India",
-   "category": "Business",
-   "published": "2026-12-31T09:31:30Z",
-   "summary": "India revises import duties on British alcoholic beverages, including whisky, rum, gin, and vodka, effective January 1, 2027. Discover how the new tariff structure impacts trade and pricing. India is set to revise its customs-duty structure for a range of imported alcoholic beverages from January 1, 2027, with whisky, brandy, rum, gin, vodka and liqueurs among the products covered by the revised tariff schedules. The move comes through a Finance Ministry notification dated December 30, which amends the existing customs exemption framework and specifies revised rates across several tariff classifications. The notification, No."
+   "id": "26a012ce8f0474a7",
+   "title": "India’s services exports rise 8.8% to $37.29 bn in Nov: RBI data",
+   "link": "https://www.millenniumpost.in/business/indias-services-exports-rise-88-to-3729-bn-in-nov-rbi-data-689091",
+   "source": "MillenniumPost",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:59:10Z",
+   "summary": "Mumbai: India’s services exports grew 8.8 per cent year-on-year to $37.29 billion in November, up from $34.26 billion in the year-ago period, the Reserve Bank said on Thursday.The pace of expansion in... The pace of expansion in November was higher than the 6.7 per cent growth recorded in the same month of the previous year. On a sequential basis, however, exports of services were marginally lower than the $37.53 billion registered in October. As per the RBI data, services imports in November 2026 surged 22.7 per cent to $20.72 billion, compared to $16.88 billion in the year-ago period."
+  },
+  {
+   "id": "1af8762dd461e9da",
+   "title": "Bank credit to industry up 19.9% in Nov: RBI",
+   "link": "https://www.millenniumpost.in/business/bank-credit-to-industry-up-199-in-nov-rbi-689049",
+   "source": "MillenniumPost",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:26:23Z",
+   "summary": "Mumbai: Bank credit to industry rose 19.9 per cent in November, against 9.4 per cent a year earlier, driven by lending to large & medium-sized enterprises. Micro & small businesses show steady... Non-food bank credit grew 20.1 per cent as of the fortnight ended November 30, 2026, against 11.4 per cent in the fortnight ended November 28, 2025. Infrastructure, engineering, basic metal and metal products, chemicals and chemical products, food processing, textiles, and vehicles, vehicle parts and transport equipment registered growth, according to the RBI’s ‘Sectoral Deployment of Bank Credit–November 2026’."
+  },
+  {
+   "id": "04fe9aef31668f9f",
+   "title": "Sebi revises SME IPO norms, minimum application cut to `1 lakh",
+   "link": "https://www.millenniumpost.in/business/sebi-revises-sme-ipo-norms-minimum-application-cut-to-1-lakh-689047",
+   "source": "MillenniumPost",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:25:47Z",
+   "summary": "New Delhi: Markets regulator Sebi has comprehensively revised the regulatory framework for SMEs, cutting the minimum application size to Rs 1 lakh, tightening profitability criteria and easing... The minimum application value has been reduced from Rs 2 lakh to Rs 1 lakh. Investors must apply for at least four lots, each having a minimum value of Rs 25,000, under two notifications dated December 30. Sebi has replaced post-issue paid-up capital with post-issue market capitalisation for listing eligibility."
+  },
+  {
+   "id": "b8e5e508dddc2687",
+   "title": "RBI enables online access to pre-2018 FDI records",
+   "link": "https://www.millenniumpost.in/business/rbi-enables-online-access-to-pre-2018-fdi-records-689046",
+   "source": "MillenniumPost",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:25:25Z",
+   "summary": "Mumbai: The Reserve Bank of India (RBI) on Thursday said it has digitised the physical acknowledgement records of the FC-GPR (Foreign Currency Gross Provisional Return) form filed from June 1, 2000,... Indian companies receiving FDI are required to report the same on the FIRMS (Foreign Investment Reporting and Management System) portal of the Reserve Bank of India through the FC-GPR form. The FIRMS portal was launched and made available for use in 2018 and therefore, data pertaining to the period prior to 2018 was not available in an easily retrievable digitised format."
+  },
+  {
+   "id": "5f62ee61cbc7f115",
+   "title": "RBI forex help desks to open on January 1",
+   "link": "https://www.newsage.in/rbi-forex-help-desks-to-open-on-january-1/",
+   "source": "www.newsage.in",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:05:13Z",
+   "summary": "RBI forex help desks open on January 1. Customers can visit from 3.30 pm to 4.30 pm on working days for guidance on cross-border transactions. MUMBAI: Customers with questions about overseas payments and foreign exchange transactions will get an hour each working day to consult RBI officials in person. The Reserve Bank of India said on Thursday that its forex help desks would open on January 1, 2027. Each office of the RBI’s Foreign Exchange Department will run a desk from 3.30 pm to 4.30 pm."
+  },
+  {
+   "id": "89b012778082a02c",
+   "title": "Tata Trusts gives feedback to RBI on proposed changes for trusts-led NBFCs",
+   "link": "https://www.business-standard.com/companies/news/tata-trusts-gives-feedback-to-rbi-on-proposed-changes-for-trusts-led-nbfcs-126123101242_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-31T17:55:19Z",
+   "summary": "Tata Trusts has submitted feedback on RBI proposals requiring prior approval for new trustees and beneficiaries of trusts controlling or significantly holding NBFCs. Tata Trusts has submitted its feedback to the Reserve Bank of India (RBI) on a proposal under which the central bank has mandated major changes for non-bank lenders run by trusts, sources said on Thursday. The RBI has proposed that any new trustee on a trust running an NBFC will have to seek the central bank's approval before being appointed, according to the draft “Reserve Bank of India (Non-Banking Financial Companies Acquisition of Shareholding or Control) Amendment…"
+  },
+  {
+   "id": "06d0eb3ed657b311",
+   "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+   "link": "https://www.reuters.com/world/india/indias-yes-bank-shares-drop-after-75-billion-smbc-deal-sparks-dilution-concerns-2026-12-31/",
+   "source": "Reuters",
+   "category": "Markets",
+   "published": "2026-12-31T17:43:03Z",
+   "summary": ""
+  },
+  {
+   "id": "273afded724aabae",
+   "title": "RBI digitises pre-2018 FDI records, enables online retrieval of acknowledgements from January 1",
+   "link": "https://www.cnbctv18.com/economy/rbi-digitises-pre-2018-fdi-records-enables-online-retrieval-of-acknowledgements-from-january-1-20063767.htm",
+   "source": "CNBC TV18",
+   "category": "Regulatory",
+   "published": "2026-12-31T17:00:02Z",
+   "summary": "The Reserve Bank of India (RBI) has digitised physical acknowledgement records of Foreign Currency-Gross Provisional Return (FC-GPR) forms filed between June 1, 2000 and August 31, 2018. The central bank will enable an online facility to retrieve these acknowledgements on its Foreign Investment Reporting and Management System (FIRMS) portal from January 1, 2027. The facility, named 'e-FIA (electronic foreign investment acknowledgement) generation', will allow any investor or investee to access past foreign direct investment (FDI) records reported to the RBI through an authorised dealer (AD) bank."
+  },
+  {
+   "id": "85efd8a31d240c44",
+   "title": "Sebi notifies tighter tenure norms for exchange MDs, interest directors",
+   "link": "https://www.business-standard.com/markets/news/sebi-notifies-tighter-tenure-norms-for-exchange-mds-interest-directors-126123101204_1.html",
+   "source": "Business Standard",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:55:55Z",
+   "summary": "The revised norms cap managing directors' tenure at eight years at a single exchange and restrict public interest directors to two three-year terms across institutions. Sebi has tightened tenure limits for managing directors, executive directors and public interest directors at stock exchanges, clearing corporations and depositories, paving the way for leadership changes at BSE and NSE in 2027. | Image: Bloomberg"
+  },
+  {
+   "id": "b99478fa16d2ced6",
+   "title": "Bank Customers Alert! 5 New RBI Rules Coming Into Effect in 2027 | Vantage on Firstpost",
+   "link": "https://www.firstpost.com/videos/vantage/bank-customers-alert-5-new-rbi-rules-coming-into-effect-in-2027-vantage-on-firstpost-vd2467426-shorts.html",
+   "source": "Firstpost",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:41:12Z",
+   "summary": "Your banking experience is set for a major makeover in 2027! The Reserve Bank of India is introducing five important changes that could directly affect your money. From compensation for digital fraud victims and ₹100 daily penalties for delayed transaction reversals to clearer ATM withdrawal rules, more transparent fixed deposit rates and mandatory SMS alerts, banks will face new customer protection requirements. What happens if your UPI payment fails? When must ATM money be refunded? And what are your rights if fraudsters target your account? Here's a breakdown of five RBI banking rule changes every Indian customer should know."
+  },
+  {
+   "id": "c124da6fc528d212",
+   "title": "RBI offices to have customer interface for forex services from Friday",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-offices-to-have-customer-interface-for-forex-services-from-friday/article71877374.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:41:06Z",
+   "summary": "Dedicated help desks, email support and monthly virtual meetings to provide clarifications; quarterly engagement with trade bodies also planned Each FED office of RBI will have a dedicated ‘help desk’ available for one hour on all working days from 3.30 pm to 4.30 pm, where customers, their authorised representatives, and authorised persons can seek clarifications and obtain guidance in person, it said on Thursday. “In addition, the clarifications and guidance can be sought over email, for which office-wise dedicated e-mail IDs have been created,” the Reserve Bank of India (RBI) said."
+  },
+  {
+   "id": "8e2475019ece3b8d",
+   "title": "Tata Trusts questions RBI's authority over its administration in response to draft NBFC norms",
+   "link": "https://www.cnbctv18.com/business/tata-trusts-questions-rbis-authority-over-its-administration-in-response-to-draft-nbfc-norms-20063760.htm",
+   "source": "CNBC TV18",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:32:06Z",
+   "summary": "Tata Trusts says its administration falls under Maharashtra's public trusts law, not the RBI's regulatory framework, and flags practical hurdles in complying with some proposed rules. In its response to the RBI's draft rules on shareholding in non-banking financial companies (NBFCs), Tata Trusts has sought to distinguish between the central bank's oversight of Tata Sons and the administration of the trusts. It argues that the two are governed by separate legal frameworks. Tata Trusts has cited provisions of the Maharashtra Public Trusts Act, 1950, particularly those governing the appointment of trustees."
+  },
+  {
+   "id": "11d9dbed3a9f1070",
+   "title": "RBI raises WMA limit for states and UTs to ₹67,839 crore",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/rbi-raises-wma-limit-for-states-and-uts-to-67839-crore/article71876979.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:31:37Z",
+   "summary": "Revised limit effective Friday to address temporary cash mismatches; overdraft rules and SDF facility remain in place with rates linked to repo rate Based on the recommendations made by the advisory committee on Ways and Means Advances to state governments, the financial accommodation facilities have been reviewed, the Reserve Bank of India (RBI) said in a statement. It further said Special Drawing Facility (SDF) will continue to be provided against investments held under reserve funds – Consolidated Sinking Fund (CSF), Guarantee Redemption Fund (GRF) and Budget Stabilisation Fund (BSF), and investments in Auction Treasury Bills (ATBs), subject to certain conditions."
+  },
+  {
+   "id": "5f76b4bde38a35fc",
+   "title": "Cyberattacks put India’s banking system on edge as RBI flags emerging risks",
+   "link": "https://indianexpress.com/article/business/cyberattacks-india-banking-system-reserve-bank-of-india-risks-11028750/",
+   "source": "The Indian Express",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:22:22Z",
+   "summary": ""
+  },
+  {
+   "id": "e63bc40643857a26",
+   "title": "SEBI’s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
+   "link": "https://www.thehindubusinessline.com/markets/sebis-2027-reforms-to-lower-investment-thresholds-tighten-scrutiny-of-ipo-funds/article71876786.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:22:14Z",
+   "summary": "SEBI announces 2027 reforms cutting thresholds, tightening IPO funding oversight, and introducing new trading, fund, and FPI rules across exchanges and derivatives. The new year will also see changes to the closing auction mechanism, settlement of mutual fund transactions and participation of foreign portfolio investors (FPIs) in commodity derivatives. Among the first changes to take effect, from January 7, custodians will be allowed to engage SEBI-registered vault managers for the physical safekeeping of gold and silver underlying exchange-traded funds (ETFs). Custodians will continue to be responsible for other obligations towards their clients."
+  },
+  {
+   "id": "279d96137860c0f0",
+   "title": "Consumer durables loans fastest growing segment in NBFC in Nov 2026: RBI",
+   "link": "https://www.thehindubusinessline.com/money-and-banking/consumer-durables-loans-fastest-growing-segment-in-nbfc-in-nov-2026-rbi/article71877446.ece",
+   "source": "BusinessLine",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:18:13Z",
+   "summary": "Overall retail loans grow 21.8% to ₹27.8 lakh crore, with gold loans up 55% and commercial real estate leading services growth The category increased nearly two-fold from ₹45,667 crore in November 2024. Consumer credit, however, was just about 3 per cent of the overall retail loan portfolio of ₹27.8 lakh crore. The largest share of retail loans was to fund housing, at about ₹8.8 lakh crore in November 2026. This was 12 per cent more than ₹7.85 lakh crore in the same period last year. The rate of growth was stable for two years."
+  },
+  {
+   "id": "d337c5d5e8244214",
+   "title": "Banks pay 35 bps more on fresh deposits in November, lending rates rise 6 bps: RBI",
+   "link": "https://bfsi.economictimes.indiatimes.com/articles/banks-pay-35-bps-more-on-fresh-deposits-in-november-lending-rates-rise-6-bps-rbi/137204939",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:17:33Z",
+   "summary": "Fresh deposit rates rose 35 basis points year-on-year to 5.94 per cent in November, while fresh lending rates increased by 6 basis points to 8.54 per cent, according to RBI data. The Reserve Bank of India's latest data on lending and deposit rates showed that banks increased the rates offered on fresh deposits at a faster pace than lending rates over the year, even as the rates on their outstanding loan and deposit portfolios moved relatively slowly."
+  },
+  {
+   "id": "e256b92431787ad7",
+   "title": "New RBI Rules Jan 1: Bank Customer & Borrower Protections",
+   "link": "https://money.rediff.com/news/market/new-rbi-rules-jan-1-bank-customer-borrower-protections/61183720261231",
+   "source": "Rediff MoneyWiz",
+   "category": "Regulatory",
+   "published": "2026-12-31T16:17:01Z",
+   "summary": "RBI's new rules from Jan 1, 2027, enhance protection for bank customers and borrowers. Changes include cyber fraud payouts, stricter loan recovery, and anti-mis-selling measures."
+  },
+  {
+   "id": "ac61ac3adf117ea4",
+   "title": "RBI Proposes Changes for Trusts-Led NBFCs; Tata Trusts Responds",
+   "link": "https://money.rediff.com/news/market/rbi-proposes-changes-for-trusts-led-nbfcs-tata-trusts-responds/61182420261231",
+   "source": "Rediff Money",
+   "category": "Regulatory",
+   "published": "2026-12-31T15:51:23Z",
+   "summary": "Tata Trusts submits feedback to RBI on proposed changes for non-bank lenders run by trusts, including new trustee approvals and 'fit & proper' assessments."
+  }
+ ],
+ "trending": [
+  {
+   "id": "92faf4fea862604c",
+   "title": "Select cars, whisky, wine to get cheaper as India cuts duties under three FTAs",
+   "link": "https://www.livemint.com/economy/scheduled-tariff-concessions-under-uk-australia-and-nz-trade-pacts-take-effect-from-january-1-alcohol-cars-in-focus-11798728180475.html",
+   "source": "Livemint",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T16:57:16Z",
+   "summary": "Covered by 10 sources (Livemint, PRESS Insider, Open Magazine…). The changes are part of the phased tariff liberalisation negotiated under the agreements with the UK, Australia, and New Zealand, and do not represent fresh or unilateral duty cuts. The preferential rates will apply only to goods that meet the relevant FTAs’ rules of origin and other conditions."
+  },
+  {
+   "id": "0b290e8b674ce0ab",
+   "title": "India has extended the Customs Duty exemption for cotton imports till the end of June 2027",
+   "link": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
+   "source": "The Hindu",
+   "category": "Indirect Tax",
+   "published": "2026-12-31T16:10:37Z",
+   "summary": "Covered by 6 sources (The Hindu, TaxCorp AI, Moneycontrol.com…). Centre extends 11% cotton import duty exemption by six months to June 30, 2027 amid supply-demand concerns in the textile industry. Heeding a key demand of the Indian textile and clothing industry, the Department of Revenue on Thursday extended the import duty exemption on cotton by six months till June 30, 2027. The 11% duty exemption was due to expire on December 31, 2026."
+  },
+  {
+   "id": "b84bed401d1e6661",
+   "title": "Patanjali Foods share price today jumps 8% after brutal 23% single-day fall, stock down 38% in month - What went wrong?",
+   "link": "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html",
+   "source": "Mint Markets",
+   "category": "Markets",
+   "published": "2026-12-31T09:51:11Z",
+   "summary": "Covered by 6 sources (MarketWatch, Moneycontrol.com, Economic Times…). Patanjali Foods shares rebounded nearly 8% on Thursday after falling 23% in the previous session, but remain down about 38% over the past month. The volatility followed the company’s decision to pause its ₹965 crore buyback plan; its board is due to consider revised terms."
   },
   {
    "id": "9e1490842439d93f",
@@ -268,201 +488,8 @@
    "link": "https://a2ztaxcorp.net/government-notifies-sixth-tranche-of-tariff-concessions-under-india-australia-ecta-effective-january-1-2027/",
    "source": "A2Z Taxcorp LLP",
    "category": "Indirect Tax",
-   "published": "2026-12-31T09:28:42Z",
-   "summary": "The Ministry of Finance (Department of Revenue), Government of India, has issued Notification No. 41/2026-Customs dated December 29, 2026, to implement the The notification, issued in exercise of the powers conferred under Section 25(1) of the Customs Act, 1962, amends the principal Notification No. 62/2022-Customs dated December 26, 2022, to give effect to the phased tariff liberalisation commitments under the bilateral trade agreement."
-  }
- ],
- "breaking": [
-  {
-   "id": "8718966c56698d0f",
-   "title": "India's Services Exports Rise 8.8% to $37.29 Bn in Nov: RBI",
-   "link": "https://money.rediff.com/news/market/india-s-services-exports-rise-8-8-to-37-29-bn-in-nov-rbi/61175020261231",
-   "source": "Rediff MoneyWiz",
-   "category": "Regulatory",
-   "published": "2026-12-31T14:20:32Z",
-   "summary": "India's services exports grew 8.8% to USD 37.29 billion in November, according to RBI data. Imports also surged, impacting the net trade surplus."
-  },
-  {
-   "id": "7d3efb08ae0dcfe1",
-   "title": "SEBI’s New 15-year Tenure Limit Could Rule Out Full 2nd Term for NSE MD&CEO Ashish Chauhan",
-   "link": "https://www.moneylife.in/article/sebis-new-15year-tenure-limit-could-rule-out-full-2nd-term-for-nse-mdceo-ashish-chauhan/82623.html",
-   "source": "Moneylife",
-   "category": "Regulatory",
-   "published": "2026-12-31T14:08:39Z",
-   "summary": ""
-  },
-  {
-   "id": "e4df17395c6db378",
-   "title": "RBI moves to enhance supervisory transparency, makes key frameworks public",
-   "link": "https://www.business-standard.com/finance/news/rbi-moves-to-enhance-supervisory-transparency-makes-key-frameworks-public-126123100982_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-31T14:02:37Z",
-   "summary": "The central bank has made public its supervisory frameworks, rating models, intervention mechanisms and priorities to provide greater clarity to regulated entities and stakeholders."
-  },
-  {
-   "id": "c1962877ea601c54",
-   "title": "Former RBI Deputy Governor S.S. Mundra has questioned the restrictions on domestic business groups owning Indi",
-   "link": "https://www.cnbctv18.com/economy/why-can-foreign-banks-own-indian-lenders-but-not-domestic-conglomerates-ex-rbi-dy-governor-questions-policy-20063629.htm",
-   "source": "CNBC TV18",
-   "category": "Regulatory",
-   "published": "2026-12-31T14:00:21Z",
-   "summary": "Former RBI Deputy Governor S.S. Mundra has questioned the restrictions on domestic business groups owning Indian banks, arguing that established conglomerates with financial-sector experience should be considered on a par with foreign banking giants. Speaking on CNBC-TV18's Indianomics programme, Mundra said the proposed acquisition of a controlling stake in Yes Bank by Japan's Sumitomo Mitsui Banking Corporation (SMBC) raised broader questions about the regulatory treatment of bank ownership in India."
-  },
-  {
-   "id": "718381ccfba4f467",
-   "title": "India's services exports rise 8.8% in November, imports jump 22.7%: RBI",
-   "link": "https://m.economictimes.com/news/economy/indicators/indias-services-exports-rise-8-8-in-november-imports-jump-22-7-rbi/articleshow/137202641.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:58:45Z",
-   "summary": "India’s services exports rose 8.8% year-on-year to USD 37.28 billion in November 2026, RBI provisional data showed. Imports increased 22.7% to USD 20.72 billion, leaving India with a services trade surplus of USD 16.56 billion. From April through November, exports grew 9.6% to USD 294.10 billion, while imports rose 15.1% to USD 155.21 billion. The eight-month period therefore recorded a cumulative services trade surplus of USD 138."
-  },
-  {
-   "id": "414145717438714c",
-   "title": "Premier Industrial, Aggcon Equipments move ahead with IPO plans, file draft papers with Sebi",
-   "link": "https://m.economictimes.com/markets/ipos/fpos/premier-industrial-aggcon-equipments-move-ahead-with-ipo-plans-file-draft-papers-with-sebi/articleshow/137202724.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:57:30Z",
-   "summary": "Premier Industrial Corporation and Aggcon Equipments International have filed draft papers with Sebi to raise funds through IPOs. Premier Industrial’s proposed issue comprises a fresh issue of 22.5 million shares and an OFS of 5.4 million shares, while Aggcon plans a fresh issue of Rs 266.9 crore and an OFS."
-  },
-  {
-   "id": "b949d5f2d962ba9a",
-   "title": "SEBI tightens fund utilisation rules for listed companies, mandates quarterly disclosures of monitoring...",
-   "link": "https://www.moneycontrol.com/news/business/sebi-tightens-fund-utilisation-rules-for-listed-companies-mandates-quarterly-disclosures-of-monitoring-report-14114696.html",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:47:39Z",
-   "summary": "The new rules require monitoring agencies to submit reports within 45 days of each quarter-end and 60 days for the final quarter, with monitoring continuing until all issue proceeds are used. Under the SEBI (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026, companies required to engage monitoring agencies under capital issuance rules will have to furnish all necessary information to enable these agencies to prepare their reports. The draft monitoring report will first be placed before the company's audit committee for its observations."
-  },
-  {
-   "id": "eca782c4553d47da",
-   "title": "Household debt rises to 45.9% of GDP as net financial savings fall, RBI flags pockets of stress",
-   "link": "https://dailypioneer.com/business/household-debt-rises-to-459-of-gdp-as-net-financial-savings-fall-rbi-flags-pockets-of-stress",
-   "source": "The Pioneer",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:47:11Z",
-   "summary": "India's household debt rose to 45.9 per cent of GDP in March 2026 from 43.1 per cent a year earlier, according to RBI Bulletin data (Table 52b). The December 20 The RBI Bulletin of 25 November shows households' net financial savings fell to 6.3 per cent of GDP in 2025-26 from 7.1 per cent in 2024-25. Net new borrowing, measured as the year's increase in financial liabilities, rose to 6.2 per cent of GDP from 4.9 per cent. The 2025-26 figures are preliminary. That year followed Budget 2025-26, which cut income tax for the middle class."
-  },
-  {
-   "id": "ba29763bdf19c17b",
-   "title": "Check the best corporate FD interest rates across issuers and their tenures",
-   "link": "https://www.business-standard.com/finance/personal-finance/check-the-best-corporate-fd-interest-rates-across-issuers-and-their-tenures-126123100953_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-31T13:45:19Z",
-   "summary": "Compare corporate FD interest rates across issuers and tenures, assess credit ratings and identify preferential rates available to senior citizens"
-  },
-  {
-   "id": "74e98e2e9ed6766d",
-   "title": "AI cyberattacks, deepfake frauds pose systemic risks to financial sector: RBI",
-   "link": "https://www.thestatesman.com/business/ai-cyberattacks-deepfake-frauds-pose-systemic-risks-to-financial-sector-rbi-1503680844.html",
-   "source": "The Statesman",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:45:00Z",
-   "summary": "According to the RBI’s latest Financial Stability Report, a survey conducted by the central bank found that around 70% of respondents had detected attempted AI-enabled cyberattacks. The Reserve Bank of India (RBI) has flagged cyber risk as one of the most significant systemic threats to the global and domestic financial systems, warning that the growing adoption of artificial intelligence (AI), dependence on common technology service providers and advances in quantum computing could expose financial institutions to new vulnerabilities."
-  },
-  {
-   "id": "e5f33f38093995a6",
-   "title": "FM Nirmala Sitharaman releases My Stamp to mark 5 decades of Indian Civil Accounts Service",
-   "link": "https://newsonair.gov.in/fm-nirmala-sitharaman-releases-my-stamp-to-mark-5-decades-of-indian-civil-accounts-service/",
-   "source": "News On AIR",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:43:16Z",
-   "summary": ""
-  },
-  {
-   "id": "7489f6ba29eedce0",
-   "title": "BS Poll: Rupee seen at 96.50 per dollar by Dec 2027 as pressure persists",
-   "link": "https://www.business-standard.com/finance/news/bs-poll-rupee-seen-at-96-50-per-dollar-by-dec-2027-as-pressure-persists-126123100942_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-31T13:42:00Z",
-   "summary": "A strong dollar, volatile crude oil prices, geopolitical uncertainty and uneven capital flows are likely to weigh on the rupee in 2027, according to a Business Standard poll."
-  },
-  {
-   "id": "146d3e27d40a1edb",
-   "title": "Premier Industrial, Aggcon Equipments File IPO Papers with Sebi",
-   "link": "https://money.rediff.com/news/market/premier-industrial-aggcon-equipments-file-ipo-papers-with-sebi/61171220261231",
-   "source": "Rediff MoneyWiz",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:41:09Z",
-   "summary": "Premier Industrial and Aggcon Equipments International have filed draft papers with Sebi for their initial public offerings. Learn about their IPO details and business."
-  },
-  {
-   "id": "cbf6364949a6750c",
-   "title": "Eight banks reported cyber incidents or attempts in December as RBI flags systemic risk",
-   "link": "https://dailypioneer.com/business/eight-banks-reported-cyber-incidents-or-attempts-in-december-as-rbi-flags-systemic-risk",
-   "source": "The Pioneer",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:35:09Z",
-   "summary": "Eight Indian banks disclosed cyber incidents or attempts in December, according to their stock exchange filings and public statements. Five of them suspended or On December 30, the Reserve Bank of India (RBI) said in its Financial Stability Report that cyber risk has emerged as \"one of the most significant systemic risks to the financial system, global and domestic\". It named three emerging risks: the use of artificial intelligence (AI), dependence on common cloud providers, fintech platforms and APIs, and quantum computing, which could undermine existing cryptography."
-  },
-  {
-   "id": "aa7269e28cabb0c3",
-   "title": "Bank deposit rates rise 35 bps in November, while fresh loan rates increase just 6 bps, RBI data shows",
-   "link": "https://m.economictimes.com/industry/banking/finance/banking/bank-deposit-rates-rise-35-bps-in-november-while-fresh-loan-rates-increase-just-6-bps-rbi-data-shows/articleshow/137201849.cms",
-   "source": "The Economic Times",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:26:48Z",
-   "summary": "November’s banking data showed mounting funding pressure: banks lifted rates on new deposits more quickly than rates on new lending. Deposit rates reached 5.94%, compared with 8.54% for fresh loans, which rose only modestly year-on-year. Public sector lenders led deposit increases, while private banks had higher new-loan rates. The spread tightened from September; rates on outstanding balances rose monthly, and retail and business borrowing costs rose annually."
-  },
-  {
-   "id": "a4d03097b673e79a",
-   "title": "SMBC deal fails to lift Yes Bank; shares fall 3.2% after six-session rally",
-   "link": "https://www.business-standard.com/industry/banking/smbc-deal-fails-to-lift-yes-bank-shares-fall-3-2-after-six-session-rally-126123100921_1.html",
-   "source": "Business Standard",
-   "category": "Markets",
-   "published": "2026-12-31T13:25:01Z",
-   "summary": "Brokerages see SMBC's proposed takeover as a long-term positive for Yes Bank, but warn that earnings dilution and the deployment of fresh capital will be key monitorables."
-  },
-  {
-   "id": "d42d923d8386309e",
-   "title": "Bank Credit to Industry Jumps 19.9% in Nov: RBI Report",
-   "link": "https://money.rediff.com/news/market/bank-credit-to-industry-jumps-19-9-in-nov-rbi-report/61168820261231",
-   "source": "Rediff Money",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:20:59Z",
-   "summary": "RBI reports significant 19.9% growth in bank credit to the industrial sector in November, with strong expansion in services, agriculture, and personal loans."
-  },
-  {
-   "id": "699acedfc633aaa4",
-   "title": "Paid your last EMI? Don't forget these crucial loan closure steps",
-   "link": "https://www.business-standard.com/finance/personal-finance/paid-your-last-emi-don-t-forget-these-crucial-loan-closure-steps-126123100880_1.html",
-   "source": "Business Standard",
-   "category": "Business",
-   "published": "2026-12-31T13:01:43Z",
-   "summary": "Obtain written closure confirmation, reclaim property documents and verify your credit report"
-  },
-  {
-   "id": "e06a15e8125e0470",
-   "title": "Digital Lending Apps: RBI’s New Loan Recovery Rules Take Effect From January 1; Recovery Agents Face Stricter Accountability",
-   "link": "https://www.etvbharat.com/en/business/digital-lending-apps-rbis-new-loan-recovery-rules-take-effect-from-january-1-recovery-agents-face-stricter-accountablity-enn26123105340",
-   "source": "ETV Bharat",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:00:31Z",
-   "summary": "The regulations place particular emphasis on due diligence, mandatory training and adherence to a prescribed code of conduct by recovery agents. New Delhi: New regulations will tighten the conduct of banks, NBFCs and recovery agents, with a focus on fair treatment of borrowers, responsible debt collection and protection against harassment. The move comes amid a sharp rise in complaints involving fraudulent digital loan apps and unfair recovery practices."
-  },
-  {
-   "id": "859d8e91d867e423",
-   "title": "Irdai extends deadline for insurance distribution reforms panel to Jan 31",
-   "link": "https://www.business-standard.com/finance/insurance/irdai-extends-deadline-for-insurance-distribution-reforms-panel-to-jan-31-126123100872_1.html",
-   "source": "Business Standard",
-   "category": "Regulatory",
-   "published": "2026-12-31T12:57:10Z",
-   "summary": "The six-member expert committee, chaired by Indu Bhushan, is reviewing stakeholder feedback on proposed insurance distribution reforms, including product-specific commission caps. Irdai has extended the deadline for its expert committee’s report on insurance distribution reforms to January 31, 2027, following a request for more time to review stakeholder feedback and finalise recommendations."
-  }
- ],
- "trending": [
-  {
-   "id": "94e9936e56c7beb2",
-   "title": "India rolls out FTA-linked customs duty cuts on Australia, NZ and EFTA imports from January 1",
-   "link": "https://www.moneycontrol.com/news/business/india-rolls-out-fta-linked-customs-duty-cuts-on-australia-nz-and-efta-imports-from-january-1-14114658.html",
-   "source": "Moneycontrol.com",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T13:21:53Z",
-   "summary": "Covered by 7 sources (Moneycontrol.com, Open Magazine, The Economic Times…). While Swiss wines and Norwegian seafood remain niche, hospitality buyers could benefit, and cheaper eligible machinery could ease capital spending and support modernisation, experts note. The tariff reductions are being rolled out in phases rather than as a single overhaul. Under the India–Australia Economic Cooperation and Trade Agreement (ECTA), the government notified the sixth tranche of concessions on December 29, 2026."
+   "published": "2026-12-31T15:28:42Z",
+   "summary": "Covered by 5 sources (A2Z Taxcorp LLP, CAclubindia, Business Standard…). The Ministry of Finance (Department of Revenue), Government of India, has issued Notification No. 41/2026-Customs dated December 29, 2026, to implement the The notification, issued in exercise of the powers conferred under Section 25(1) of the Customs Act, 1962, amends the principal Notification No. 62/2022-Customs dated December 26, 2022, to give effect to the phased tariff liberalisation commitments under the bilateral trade agreement."
   },
   {
    "id": "ae1a47ce1676fcf0",
@@ -471,306 +498,153 @@
    "source": "TaxGuru Income Tax",
    "category": "Direct Tax",
    "published": "2026-12-31T03:21:10Z",
-   "summary": "Covered by 6 sources (StudyCafe, CAclubindia, TaxGuru…). FAST-DS 2026 deadline extended to 31 January 2027. Know the ₹1 crore and ₹5 crore disclosure limits, tax liability, eligibility and filing requirements. The Income Tax Department, on 30 December 2026, announced an extension of the deadline for filing Form 1 under the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026, from 31 December 2026 to 31 January 2027. The announcement brings both good news and a significant message for taxpayers."
+   "summary": "Covered by 5 sources (StudyCafe, A2Z Taxcorp LLP, CAclubindia…). FAST-DS 2026 deadline extended to 31 January 2027. Know the ₹1 crore and ₹5 crore disclosure limits, tax liability, eligibility and filing requirements. The Income Tax Department, on 30 December 2026, announced an extension of the deadline for filing Form 1 under the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST-DS), 2026, from 31 December 2026 to 31 January 2027. The announcement brings both good news and a significant message for taxpayers."
   },
   {
-   "id": "62ea7f384cef91e8",
-   "title": "NBFCs' gold loan NPAs nearly double, RBI flags rising stress amid price volatility",
-   "link": "https://www.fortuneindia.com/personal-finance/banking/nbfcs-gold-loan-npas-nearly-double-rbi-flags-rising-stress-amid-price-volatility/178758",
-   "source": "Fortune India",
-   "category": "Regulatory",
-   "published": "2026-12-31T11:22:14Z",
-   "summary": "Covered by 5 sources (Fortune India, The Financial Express, Rediff.com…). RBI raises concerns over rising stress in NBFCs' gold loan portfolios as NPAs nearly double amid volatile gold prices and imprudent lending practices. Discover the implications for consumer credit and personal loans. Stress is building in the gold-loan portfolios of non-banking financial companies (NBFCs), with their gross non-performing asset (GNPA) ratio nearly doubling in the September quarter of FY27, prompting the Reserve Bank of India (RBI) to call for continued vigilance amid volatile gold prices and potentially imprudent lending practices."
-  },
-  {
-   "id": "9e1490842439d93f",
-   "title": "Government Notifies Sixth Tranche of Tariff Concessions under India–Australia ECTA, Effective January 1, 2027",
-   "link": "https://a2ztaxcorp.net/government-notifies-sixth-tranche-of-tariff-concessions-under-india-australia-ecta-effective-january-1-2027/",
-   "source": "A2Z Taxcorp LLP",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T09:28:42Z",
-   "summary": "Covered by 5 sources (A2Z Taxcorp LLP, CAclubindia, Business Standard…). The Ministry of Finance (Department of Revenue), Government of India, has issued Notification No. 41/2026-Customs dated December 29, 2026, to implement the The notification, issued in exercise of the powers conferred under Section 25(1) of the Customs Act, 1962, amends the principal Notification No. 62/2022-Customs dated December 26, 2022, to give effect to the phased tariff liberalisation commitments under the bilateral trade agreement."
-  },
-  {
-   "id": "74830e2f8fde875c",
-   "title": "Stock Market 2026 Review: STT hike, CAS, change in weekly expiries - What changed for investors?",
-   "link": "https://www.livemint.com/market/stock-market-news/stock-market-2026-review-stt-hike-cas-change-in-weekly-expiries-what-changed-for-investors-11798697387395.html",
-   "source": "Mint Markets",
-   "category": "Markets",
-   "published": "2026-12-31T06:32:08Z",
-   "summary": "Covered by 5 sources (Mint, Business Standard, BusinessLine…). The Indian stock market witnessed several key regulatory changes in 2026. The key changes include higher Securities Transaction Tax (STT) on derivatives trading, changes in weekly expiry schedules, and introduction of the Closing Auction Session (CAS)."
-  },
-  {
-   "id": "b949d5f2d962ba9a",
-   "title": "SEBI tightens fund utilisation rules for listed companies, mandates quarterly disclosures of monitoring...",
-   "link": "https://www.moneycontrol.com/news/business/sebi-tightens-fund-utilisation-rules-for-listed-companies-mandates-quarterly-disclosures-of-monitoring-report-14114696.html",
-   "source": "Moneycontrol.com",
-   "category": "Regulatory",
-   "published": "2026-12-31T13:47:39Z",
-   "summary": "Covered by 4 sources (Moneycontrol.com, cfo.economictimes.indiatimes.com, HR Katha…). The new rules require monitoring agencies to submit reports within 45 days of each quarter-end and 60 days for the final quarter, with monitoring continuing until all issue proceeds are used. Under the SEBI (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026, companies required to engage monitoring agencies under capital issuance rules will have to furnish all necessary information to enable these agencies to prepare their reports. The draft monitoring report will first be placed before the company's audit committee for its observations."
-  },
-  {
-   "id": "0245680643bbf04c",
-   "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
-   "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+   "id": "088261d89e70b962",
+   "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+   "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms",
    "source": "Economic Times Markets",
+   "category": "Economy",
+   "published": "2026-12-31T01:59:43Z",
+   "summary": "Covered by 5 sources (Mint, Economic Times, Reuters…). Gold prices slipped in Asian trading, with bullion heading for its steepest decline since 2013. Spot gold fell 0.2% to $3,518.75 an ounce, while US February futures were almost unchanged. Prices have dropped more than 18% this year from January’s record $5,594.82. Fed minutes pointed to 2027 rate hikes amid persistent inflation; higher rates and a stronger dollar weighed on gold. Silver and platinum fell, while palladium traded at $897.50."
+  },
+  {
+   "id": "26a012ce8f0474a7",
+   "title": "India’s services exports rise 8.8% to $37.29 bn in Nov: RBI data",
+   "link": "https://www.millenniumpost.in/business/indias-services-exports-rise-88-to-3729-bn-in-nov-rbi-data-689091",
+   "source": "MillenniumPost",
    "category": "Regulatory",
-   "published": "2026-12-31T12:01:07Z",
-   "summary": "Covered by 4 sources (Economic Times, Fortune India, Rediff…). Sebi notified SME IPO rules, lowering the minimum application to Rs 1 lakh from Rs 2 lakh. Investors must apply for four lots, each worth at least Rs 25,000. Issuers need average annual operating profit of Rs 3 crore over three years or a QIB-based alternative. Market-cap eligibility, migration, underwriting and minimum subscription rules change; general-purpose funds and offer-for-sale portions remain capped. Amendments take effect 30 days after Gazette publication."
+   "published": "2026-12-31T18:59:10Z",
+   "summary": "Covered by 4 sources (MillenniumPost, NDTV Profit, CNBC TV18…). Mumbai: India’s services exports grew 8.8 per cent year-on-year to $37.29 billion in November, up from $34.26 billion in the year-ago period, the Reserve Bank said on Thursday.The pace of expansion in... The pace of expansion in November was higher than the 6.7 per cent growth recorded in the same month of the previous year. On a sequential basis, however, exports of services were marginally lower than the $37.53 billion registered in October."
   },
   {
-   "id": "ffa1f4baed04ab73",
-   "title": "India-UK trade deal: Scotch, British car duties to fall from Jan 1. Will you pay less?",
-   "link": "https://www.financialexpress.com/policy/economy-india-uk-trade-deal-scotch-british-car-duties-to-fall-from-jan-1-will-you-pay-less-4423061/",
-   "source": "The Financial Express",
-   "category": "Business",
-   "published": "2026-12-31T11:58:41Z",
-   "summary": "Covered by 4 sources (The Financial Express, Fortune India, Mid-Day…)."
-  },
-  {
-   "id": "d550837596c6f8f8",
-   "title": "India-UK trade agreement: Second phase of tariff cuts on whisky, gin, beer from January 1",
-   "link": "https://www.deccanherald.com/business/india-uk-trade-agreement-second-phase-of-tariff-cuts-on-whisky-gin-beer-from-january-1-4273363",
-   "source": "Deccan Herald",
-   "category": "Indirect Tax",
-   "published": "2026-12-31T11:31:51Z",
-   "summary": "Covered by 4 sources (Deccan Herald, The Statesman, A2Z Taxcorp LLP…). UK trade agreement: India cuts import duties on Scotch whisky, beer, gin and cars from January 1, increasing annual vehicle quotas under CETA."
-  },
-  {
-   "id": "e8eff55247895357",
-   "title": "Household debt rises to 45.9% of GDP, RBI flags unsecured loan risks",
-   "link": "https://www.business-standard.com/finance/news/household-debt-rises-to-45-9-of-gdp-rbi-flags-unsecured-loan-risks-126123001177_1.html",
-   "source": "Business Standard",
+   "id": "04fe9aef31668f9f",
+   "title": "Sebi revises SME IPO norms, minimum application cut to `1 lakh",
+   "link": "https://www.millenniumpost.in/business/sebi-revises-sme-ipo-norms-minimum-application-cut-to-1-lakh-689047",
+   "source": "MillenniumPost",
    "category": "Regulatory",
-   "published": "2026-12-30T14:54:25Z",
-   "summary": "Covered by 4 sources (The Pioneer, Upstox, News18…). The RBI's Financial Stability Report flags rising consumption-oriented borrowing, multiple loan exposures and unsecured lending among lower-income households as potential sources of repayment stress. India's household debt rose to 45.9% of GDP in March 2026, with the RBI flagging risks from unsecured consumption loans and multiple borrowings."
+   "published": "2026-12-31T18:25:47Z",
+   "summary": "Covered by 4 sources (MillenniumPost, The Economic Times, Fortune India…). New Delhi: Markets regulator Sebi has comprehensively revised the regulatory framework for SMEs, cutting the minimum application size to Rs 1 lakh, tightening profitability criteria and easing... The minimum application value has been reduced from Rs 2 lakh to Rs 1 lakh. Investors must apply for at least four lots, each having a minimum value of Rs 25,000, under two notifications dated December 30. Sebi has replaced post-issue paid-up capital with post-issue market capitalisation for listing eligibility."
+  },
+  {
+   "id": "b8e5e508dddc2687",
+   "title": "RBI enables online access to pre-2018 FDI records",
+   "link": "https://www.millenniumpost.in/business/rbi-enables-online-access-to-pre-2018-fdi-records-689046",
+   "source": "MillenniumPost",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:25:25Z",
+   "summary": "Covered by 4 sources (MillenniumPost, CNBC TV18, TradingView…). Mumbai: The Reserve Bank of India (RBI) on Thursday said it has digitised the physical acknowledgement records of the FC-GPR (Foreign Currency Gross Provisional Return) form filed from June 1, 2000,... Indian companies receiving FDI are required to report the same on the FIRMS (Foreign Investment Reporting and Management System) portal of the Reserve Bank of India through the FC-GPR form. The FIRMS portal was launched and made available for use in 2018 and therefore, data pertaining to the period prior to 2018 was not available in an easily retrievable digitised format."
+  },
+  {
+   "id": "5f62ee61cbc7f115",
+   "title": "RBI forex help desks to open on January 1",
+   "link": "https://www.newsage.in/rbi-forex-help-desks-to-open-on-january-1/",
+   "source": "www.newsage.in",
+   "category": "Regulatory",
+   "published": "2026-12-31T18:05:13Z",
+   "summary": "Covered by 4 sources (www.newsage.in, PRESS Insider, BusinessLine…). RBI forex help desks open on January 1. Customers can visit from 3.30 pm to 4.30 pm on working days for guidance on cross-border transactions. MUMBAI: Customers with questions about overseas payments and foreign exchange transactions will get an hour each working day to consult RBI officials in person. The Reserve Bank of India said on Thursday that its forex help desks would open on January 1, 2027. Each office of the RBI’s Foreign Exchange Department will run a desk from 3.30 pm to 4.30 pm."
   }
  ],
  "general": [
   {
-   "id": "cd97ee4770cf97c6",
-   "title": "Gunfire at Assam Police outpost along Nagaland border sparks tension",
-   "link": "https://www.indiatoday.in/india/story/assam-nagaland-border-firing-police-outpost-bhaloting-mariani-3072810-2026-12-31?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-31T14:21:51Z",
-   "summary": "Unidentified gunmen opened fire at an under-construction Assam Police outpost along the Nagaland border, triggering fresh tension in Jorhat district. A policeman was injured while taking cover. According to preliminary reports, the attackers targeted Assam Police personnel stationed at the outpost. They are believed to have come from the Nagaland side of the border. The circumstances surrounding the incident remain unclear. The identities of those involved and their motive are yet to be established. There was no official confirmation of any deaths, injuries or damage to property at the time of filing this report."
-  },
-  {
-   "id": "f2847703478b8bcf",
-   "title": "President recommends men's commission bill for consideration: What it proposes",
-   "link": "https://www.indiatoday.in/india/story/national-commission-for-men-bill-president-droupadi-murmu-recommends-consideration-rajya-sabha-3072803-2026-12-31?utm_source=rss",
-   "source": "India Today",
-   "category": "India Today",
-   "published": "2026-12-31T14:21:40Z",
-   "summary": "The President has recommended consideration of Ashok Kumar Mittal's National Commission for Men Bill. The proposal seeks institutional support, legal assistance and counselling for men's grievances."
-  },
-  {
    "id": "d9b427130fb05143",
-   "title": "New Year celebrations LIVE: World rings in 2027",
+   "title": "New Year celebrations LIVE: India rings in 2027",
    "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
    "source": "The Hindu",
    "category": "The Hindu",
-   "published": "2026-12-31T14:21:16Z",
+   "published": "2026-12-31T21:15:14Z",
    "summary": "Follow The Hindu New Year eve celebrations live update A uckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe. The city, home to about 1.7 million people, welcomed the new year with a spectacular fireworks display over its downtown area, illuminating the night sky around the iconic Sky Tower, the country’s tallest structure. An hour earlier, South Pacific nations including Fiji and Papua New Guinea were among the first places in the world to usher in the new year, well ahead of most countries."
   },
   {
-   "id": "4bf300433e41b335",
-   "title": "iPhone Air gets Rs 59,910 discount: Check the deal",
-   "link": "https://www.indiatoday.in/visualstories/technology/iphone-air-gets-rs-59910-discount-check-the-deal-288437-20-12-2026?utm_source=rss",
+   "id": "4900e7016d5d0d9c",
+   "title": "PWD कर्मचारी की दबंगई! भोपाल में सड़क का वीडियो बना रहे यूट्यूबर को पीटा, कैमरामैन भी नहीं बचा; सस्पेंड",
+   "link": "https://www.aajtak.in/madhya-pradesh/story/bhopal-pwd-employee-assault-youtuber-cameraman-suspended-lcln-strc-2735927-2026-12-31?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-31T14:20:09Z",
-   "summary": "The iPhone Air is now cheaper with a huge discount, here is how you can save Rs 59,910. iPhone Air, one of the thinnest smartphones Apple has ever made, is available now at the lowest price on the Reliance Digital website. So, if you are fond of compact phones, it's worth checking out. The smartphone is currently listed at Rs 94,990, while the device's retail price is Rs 1,49,900. That means you're getting a direct discount of Rs 54,910. The discount doesn't end here; there's more."
+   "published": "2026-12-31T21:15:08Z",
+   "summary": "भोपाल के गौतम नगर में सड़क निर्माण का कवरेज कर रहे यूट्यूबर और कैमरामैन से PWD कर्मचारी पर मारपीट का आरोप. वीडियो वायरल होने पर कर्मचारी सस्पेंड, गोविंदपुरा थाने में FIR दर्ज... पुलिस में दर्ज शिकायत के मुताबिक, पीयूष उइके और संजय साहू 31 दिसंबर को दोपहर करीब 2:30 से 3 बजे के बीच गौतम नगर के पास सड़क निर्माण कार्य का कवरेज करने पहुंचे थे. इसी दौरान PWD कर्मचारी हरिनारायण पाण्डे वहां पहुंचा और दोनों से उनका नाम-पता पूछने लगा. परिचय देने के बाद कर्मचारी ने उन्हें कवरेज करने से रोकना शुरू कर दिया."
   },
   {
-   "id": "3879d03942065b87",
-   "title": "Google Pixel 11 gets a big price cut: Check the deal",
-   "link": "https://www.indiatoday.in/visualstories/technology/google-pixel-11-gets-a-big-price-cut-check-the-deal-288420-19-12-2026?utm_source=rss",
+   "id": "19c9dbfaa02dd0f2",
+   "title": "New Year 2027 Trip: ड‍िस्को-व‍िस्को छोड़‍िए, इन 5 खूबसूरत जगहों पर करें नए साल का स्वागत, यादगार बन जाएगा दिन!",
+   "link": "https://www.aajtak.in/travel/story/new-year-2027-trip-5-beautiful-peaceful-places-to-visit-in-india-welcome-the-new-year-2027-rajasthan-to-chakrata-tvisx-dskc-2735924-2026-12-31?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-31T14:20:09Z",
-   "summary": "Google Pixel 11 5G drops to Rs 71,725 on Amazon! Check out all offers, exchange & specs. If you are eyeing a Google flagship smartphone, Amazon may have good news for you. The platform is currently offering a discount on the Pixel 11, making it worth a look. The smartphone is currently listed at Rs 75,499, while the device's retail price is Rs 89,999. That means you're getting a direct discount of Rs 14,500. The discount doesn't end here; there's more. Buyers can also avail bank offers up to Rs 3,774, bringing the effective price down even further."
+   "published": "2026-12-31T21:15:08Z",
+   "summary": "नए साल का स्वागत हर बार पार्टी और डीजे के साथ करना जरूरी नहीं है. अगर आप इस बार शोर-शराबे से दूर सुकून के पल बिताना चाहते हैं, तो भारत की इन 5 खूबसूरत जगहों की ट्रिप प्लान कर सकते हैं. यहां पहाड़, झील, झरने और ऐतिहासिक नजारे आपका मन मोह लेंगे."
   },
   {
-   "id": "d966d33348b5626b",
-   "title": "Samsung Galaxy S26 Plus gets Rs 26,500 discount: Details here",
-   "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-plus-gets-rs-26500-discount-details-here-288414-19-12-2026?utm_source=rss",
+   "id": "6b68a8aa530dd9f3",
+   "title": "Water Tank Cleaning: बिना पानी खाली किए चुटकियों में साफ करें छत पर रखी पानी की टंकी, अपनाएं ये आसान तरीका",
+   "link": "https://www.aajtak.in/lifestyle/home-living/story/how-to-clean-rooftop-water-tank-without-emptying-water-at-home-easy-home-cleaning-tips-tricks-and-hacks-tvisx-dskc-2735915-2026-12-31?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-31T14:20:09Z",
-   "summary": "Samsung Galaxy S26 Plus is getting a hefty price cut on Amazon, with the flagship now listed at Rs 99,999 instead of its Rs 1,39,999 launch price. There is also an additional bank offer available. If you are eyeing a Samsung flagship smartphone, Amazon may have good news for you. Amazon is currently offering a discount on the Galaxy S26 Plus, making it worth a look. The smartphone is currently listed at Rs 99,999, while the device's retail price is Rs 1,19,999. That means you're getting a direct discount of Rs 20,000. The discount doesn't end here; there's more."
+   "published": "2026-12-31T21:15:08Z",
+   "summary": "लंबे समय तक सफाई न होने पर इसकी दीवारों और तली में मिट्टी, काई और गंदगी जमा होने लगती है. ऐसे में टंकी की सफाई करना जरूरी हो जाता है. हालांकि, कई लोग पानी की बर्बादी के डर से टंकी साफ करने से बचते हैं. अगर आप भी इसी परेशानी से जूझ रहे हैं, तो कुछ आसान तरीकों से सफाई की मेहनत कम कर सकते हैं. अगर टंकी में बहुत ज्यादा पानी भरा है, तो पहले उसका इस्तेमाल करके पानी का लेवल कम करें."
   },
   {
-   "id": "9785db99077a2dac",
-   "title": "Samsung Galaxy S26 Ultra gets a massive Rs 40,000 discount, check deal",
-   "link": "https://www.indiatoday.in/visualstories/technology/samsung-galaxy-s26-ultra-gets-a-massive-rs-40000-discount-check-deal-288375-17-12-2026?utm_source=rss",
+   "id": "4d511fd4f30a37ce",
+   "title": "New Year 2027 Shubh Sanket: 1 जनवरी की सुबह दिख जाएं ये 5 चीजें, तो समझें शुभ होने वाला है पूरा साल!",
+   "link": "https://www.aajtak.in/religion/news/story/new-year-2027-first-morning-5-auspicious-signs-good-luck-kismat-badalne-ke-sanket-1-january-shubh-sanket-tviss-dskc-2735913-2026-12-31?utm_source=rss",
    "source": "India Today",
    "category": "India Today",
-   "published": "2026-12-31T14:20:09Z",
-   "summary": "Samsung's Galaxy S26 Ultra gets massive discount, here is what the deal offers. If you have been planning to buy a premium Android smartphone, the Samsung Galaxy S26 Ultra might be worth checking out. The Smartphone is currently listed at Rs 1,39,999 on Amazon against the original price of Rs 1,69,999. That’s a straight 18% discount. There is also an exchange offer if you want to upgrade from an older Samsung flagship. Exchanging your Samsung Galaxy S22 Ultra can get you an exchange value of up to Rs 10,750."
+   "published": "2026-12-31T21:15:08Z",
+   "summary": "धार्मिक मान्यताओं में मंदिर की घंटियों की आवाज को शुभ माना गया है. कहा जाता है कि घंटियों की ध्वनि से आसपास का वातावरण सकारात्मक बनता है और मन को शांति मिलती है. अगर नए साल की पहली सुबह आपको मंदिर की घंटियों की आवाज सुनाई दे या पूजा-पाठ के साथ दिन की शुरुआत हो, तो इसे शुभ संकेत माना जा सकता है. हिंदू धर्म में गाय को पूजनीय और माता का दर्जा दिया गया है. धार्मिक मान्यता है कि गाय में देवी-देवताओं का वास होता है."
   },
   {
-   "id": "c6c81606077658cc",
-   "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-31T14:18:32Z",
-   "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations"
+   "id": "ac548dd61f16a9bb",
+   "title": "न्यू ईयर ईव पर दिल्ली-NCR के कई इलाकों में भीषण ट्रैफिक जाम, रेंगती दिखीं गाड़ियां, VIDEO",
+   "link": "https://www.aajtak.in/india/delhi/story/delhi-traffic-new-year-eve-celebrations-connaught-place-india-gate-police-advisory-ntc-vdot-dskc-2735899-2026-12-31?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-31T21:15:08Z",
+   "summary": "हालांकि इंडिया गेट पर तस्वीर अलग रही. जश्न के लिए बड़ी संख्या में लोग यहां पहुंच रहे हैं. वाहनों की लगातार आवाजाही से आसपास की सड़कें भर गईं और ट्रैफिक रेंगता नजर आया. दक्षिणी दिल्ली में साकेत के मॉल्स के आसपास और मालवीय नगर में भारी जाम रहा. पश्चिमी दिल्ली में राजा गार्डन क्रॉसिंग से सुभाष नगर के पैसिफिक मॉल की ओर वाहनों की लंबी कतार लग गई. नजफगढ़ रोड और शिवाजी मार्ग पर भी ट्रैफिक का भारी दबाव रहा."
   },
   {
-   "id": "8c88ae02926cf9b4",
-   "title": "A.P. student killed at JNU was a dancer, shuttler and his family’s hope",
-   "link": "https://www.thehindu.com/news/national/andhra-pradesh/student-from-andhra-killed-at-jnu-was-a-dancer-shuttler-and-his-familys-only-support/article71876167.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-31T14:17:03Z",
-   "summary": "Ravi Teja, the JNU student from Tirupati killed in his hostel room, was a dancer and shuttler. His family in Andhra Pradesh mourns its youngest. Ravi Teja, 21, a third-year B.Tech student from Tirupati in Andhra Pradesh was found dead in his hostel room at JNU in New Delhi. | Photo Credit: Special Arrangement An eerie calm prevailed in Sivajyoti Nagar locality abutting the Tirumala hills, in Tirupati, Andhra Pradesh, on Thursday (December 31, 2026), after Ravi Teja’s family learned of the death of their youngest child."
+   "id": "e3c65642c6562d63",
+   "title": "Werwulf India Ban: फिल्म में ऐसा क्या कि A सर्टिफिकेट के लायक भी नहीं, हुई भारत में बैन",
+   "link": "https://www.aajtak.in/entertainment/hollywood/story/werwulf-india-release-trouble-cbfc-refuses-certification-over-graphic-content-tmovg-dskc-2735724-2026-12-31?utm_source=rss",
+   "source": "India Today",
+   "category": "India Today",
+   "published": "2026-12-31T21:15:08Z",
+   "summary": "रॉबर्ट एगर्स की फिल्म 'वेरवुल्फ' को भारत में थियेटर रिलीज से पहले एक रुकावट का सामना करना पड़ रहा है. खबरों के अनुसार, इस गॉथिक हॉरर फिल्म को भारत में सर्टिफिकेशन देने से इनकार कर दिया गया है. CBFC के अध्यक्ष शशि शेखर वेम्पति ने 'वैरायटी' को बताया कि जांच समिति को फिल्म में प्रमाणन दिशानिर्देशों के कई उल्लंघन मिले, इसलिए इसे सर्टिफिकेट नहीं दिया जा सकता. उनके मुताबिक, फिल्म के आवेदनकर्ता ने समिति की बात मान ली और बिना किसी बदलाव या अपील के अपना आवेदन वापस ले लिया."
   },
   {
-   "id": "137fd40f3d3eb642",
-   "title": "Protect micro enterprises in T.N. with subsidies and incentives: industry associations",
-   "link": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-31T14:16:45Z",
-   "summary": "The micro enterprises in Tamil Nadu are losing competitiveness and need government support through new policies, subsidies and incentives With just 16,77,485 micro enterprises in the manufacturing sector in Tamil Nadu and intense competition from other States through subsidies and incentives, the Recycling Textile Federation and the Tamil Nadu All Entrepreneurs Federation have called for a new industrial policy prioritising the manufacturing sector. According to the Central government’s statistics for July 2026, the State has 69,81,410 micro enterprises. Of these, 30,85,292 are informal businesses registered on the Udyam Assist Platform (UAP) and 21,72,695 are in the trading segment."
+   "id": "214d16d03af42eac",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-31T21:12:28Z",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store. Sitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel Ramírez and his friend, Alexis Otero, are exhausted from what 2026 has brought to Cuba. It has been a year which began with the island's socialist ally – and main energy partner – Venezuelan leader Nicolás Maduro being forced from power by elite US troops, sparking a year-long US oil embargo."
   },
   {
-   "id": "0cff8e00e4f9e9b1",
-   "title": "Traffic and infrastructure to be priorities in 2027 for CMC",
-   "link": "https://www.thehindu.com/news/cities/Hyderabad/traffic-and-infrastructure-to-be-priorities-in-2027-for-cmc/article71876430.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-31T14:15:27Z",
-   "summary": "Traffic congestion, road infrastructure and sanitation would be top priorities in 2027, said Cyberabad Municipal Corporation (CMC) Commissioner G. Srijana during the annual briefing on Thursday. Highlighting the need for faster service and greater accountability, she said that the division of the GHMC into three municipal corporations (GHMC, Malkajgiri and Cyberabad) helped improve civic services. “Traffic congestion caused by water-logging was addressed promptly, with the corporation setting a target of 3-4 months to address road related issues,” she said. Public spaces like parks would receive special attention to accommodate the needs of children."
-  },
-  {
-   "id": "fd2c35df9646fbe1",
-   "title": "Haryana Governor removed from office",
-   "link": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
-   "source": "The Hindu",
-   "category": "The Hindu",
-   "published": "2026-12-31T14:14:51Z",
-   "summary": "Ashim Kumar Ghosh was appointed in July 2025 and his removal is one of its kind under the BJP-led government; Gulab Chand Kataria given additional charge of the State"
-  },
-  {
-   "id": "ed3d914c93c2cbcb",
-   "title": "Gurez Avalanche LIVE Updates: Over 65 Dead In J&K Avalanche, Says MoS Jitendra Singh; 31 Bodies Recovered",
-   "link": "https://www.news18.com/india/gurez-avalanche-live-updates-jammu-kashmir-bandipora-death-toll-rescue-operation-heavy-snowfall-j-k-weather-today-latest-news-liveblog-10490493.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-31T14:14:05Z",
-   "summary": "Gurez Avalanche LIVE Updates: The avalanche buried several houses under a massive accumulation of snow, triggering a rescue operation in the affected area. Gurez Avalanche LIVE Updates: Over 60 people were killed and many others remained missing after a massive snow avalanche struck G G Sheikh village in the Gurez area of Jammu and Kashmir’s Bandipora district on Thursday. “Terrible news coming in from Gurez. The death toll caused by the avalanche in GD Sheikh village is yet to be ascertained but all indications are that it will be around 60."
-  },
-  {
-   "id": "50bdbcfe58d1ad54",
-   "title": "J&K Avalanches: PM Modi Takes Stock Of Situation, Assures CM Abdullah Of All Possible Central Assistance",
-   "link": "https://www.news18.com/india/jk-avalanches-pm-modi-takes-stock-of-situation-assures-cm-abdullah-of-all-possible-help-10490961.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-31T14:12:25Z",
-   "summary": "The Prime Minister took stock of the rescue and relief efforts and assured them of all possible assistance from the Centre, including support from central forces."
-  },
-  {
-   "id": "82d3691a529e9fb8",
-   "title": "Delimitation Commission Row: BJP vs Congress Over Who Controls India's Electoral Map | Brass Tacks",
-   "link": "https://www.news18.com/videos/brass-tacks/delimitation-commission-row-bjp-vs-congress-over-who-controls-india-s-electoral-map-brass-tacks-10490992.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-31T14:11:16Z",
-   "summary": "India's newly constituted Delimitation Commission has triggered a political confrontation between the BJP and Congress, putting the country's electoral boundaries, representation and balance of political power under the spotlight.The Centre constituted the commission under the Delimitation Act, 2026, on December 30. It is chaired by retired Supreme Court judge Justice Satish Chandra Sharma, with Chief Election Commissioner Gyanesh Kumar and the State Election Commissioners of the states concerned serving as ex-officio members. The commission has been given a two-year term to carry out the exercise. -tacks n18oc_indiaNews18 Mobile App - https://onelink.to/desc-youtube"
-  },
-  {
-   "id": "cbb173a0e067a826",
-   "title": "Delhi Breathes A Little Easier In 2026, Records Second-Best AQI In 11 Years",
-   "link": "https://www.ndtv.com/india-news/delhi-breathes-a-little-easier-in-2026-records-second-best-aqi-in-11-years-12535589#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-31T14:06:32Z",
-   "summary": "The city's annual average Air Quality Index (AQI) stood at 186.8, its second-lowest in 11 years. According to data from the Central Pollution Control Board (CPCB), Delhi's annual average AQI has fallen from 256.4 in 2016 to 186.8 in 2026. Only 2020 recorded a lower average of 185.1 during this period. That improvement came because of the pandemic. The change is not limited to the annual average. The number of days when Delhi experienced very poor or severe air quality also declined in 2026."
-  },
-  {
-   "id": "500cfa7791693554",
-   "title": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
-   "link": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-31T14:03:01Z",
-   "summary": "Jammu & Kashmir Avalanche LIVE Updates: Chief Minister Omar Abdullah's Office, in a post on X, said he is \"closely monitoring\" the situation and that coordination teams are on the ground to facilitate rescue operations."
-  },
-  {
-   "id": "59e47c9a38ce03c1",
-   "title": "Attacked With Machete, Sticks, Stones On CCTV, Activist Murdered In Karnataka",
-   "link": "https://www.ndtv.com/india-news/attacked-with-machete-sticks-stones-on-cctv-activist-murdered-in-karnataka-12535522#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-31T14:02:49Z",
-   "summary": "The victim, Naveen Siddappa, an RTI activist who had exposed several alleged irregularities involving land dealings and encroachment within the Kachohalli Gram Panchayat limits, stepped out for a walk near his house around 11:30 pm when the attackers arrived."
-  },
-  {
-   "id": "8b736367538af740",
-   "title": "AI-Driven Cyberattacks On Banks Could Spread To Critical Infrastructure, Warns Maharashtra Cyber Chief",
-   "link": "https://www.news18.com/india/ai-cyberattacks-banks-maharashtra-cyber-chief-warning-ws-l-10490944.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-31T13:59:21Z",
-   "summary": "AI-driven bank cyberattacks expose security gaps, with Maharashtra Cyber chief Yashasvi Yadav warning of threats to India's critical infrastructure and national security. Quick Answers The recent spate of cyberattacks targeting banks, including the Bank of Maharashtra and Bank of India, has exposed gaps in the banking cybersecurity infrastructure. An important concern is that these attacks are no longer dependent on conventional hacking techniques. Artificial intelligence is now enabling cybercriminals to identify vulnerabilities, infiltrate banking networks and execute fraudulent transactions at a speed that existing security systems are struggling to match."
-  },
-  {
-   "id": "19b0929519335899",
-   "title": "ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank",
-   "link": "https://www.ndtv.com/business-news/icici-bank-app-down-imobile-login-issue-net-banking-outage-ddos-attack-alert-online-transactions-12534302#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-31T13:53:38Z",
-   "summary": "ICICI Bank App Down: Some customers shared screenshots on social media showing the message \"DDoS Attack Detected from Requestor\" while trying to access the banking app."
-  },
-  {
-   "id": "6f3001c569d95025",
-   "title": "What Killed Elephant 'Pencil Kore'? Probe Points To Injury During Capture, Deterioration During Transport",
-   "link": "https://www.news18.com/india/what-killed-elephant-pencil-kore-probe-points-to-injury-during-capture-deterioration-during-transport-ws-l-10490947.html",
-   "source": "News18",
-   "category": "News18",
-   "published": "2026-12-31T13:52:10Z",
-   "summary": "Quick Answers An injured wild elephant, which died during transportation following a capture operation in Karnataka’s Hassan district, could have been stabilised and treated at the capture site before being moved, a high-level inquiry committee has observed. The committee has flagged significant concerns over the decision to transport the animal despite visible signs of a serious forelimb injury and its inability to bear weight. CNN-News18 has exclusively accessed the inquiry report into the death of the elephant, locally known as ‘Pencil Kore’, which died on December 11, 2026, while being transport ed to Ramapura Elephant Camp in Bandipur Tiger Reserve."
-  },
-  {
-   "id": "7f18f51bdf60cd5b",
-   "title": "Past confrontation, row over girlfriend led to fatal attack, claims JNU murder accused’s family",
-   "link": "https://www.hindustantimes.com/india-news/past-confrontation-row-over-girlfriend-led-to-fatal-attack-claims-jnu-murder-accused-family-101798724858941.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-31T13:51:08Z",
-   "summary": "Anitha said Delhi Police facilitated a phone call between Narendhar and his family after his arrest, during which he gave his version of events. | India News Share via Copy link Amgothu Narendhar, 20, arrested on Friday for the murder of J Ravi Teja, 20, at Jawaharlal Nehru University’s (JNU) Barak Hostel on Wednesday, told his family during a phone call from Delhi Police custody that Teja attacked him with a knife, forcing him to retaliate in self-defence, his sister claimed."
-  },
-  {
-   "id": "f97c2f3a6f2dd582",
-   "title": "Woman injured in MP car crash denies forced conversion claims against co-travellers",
-   "link": "https://www.hindustantimes.com/india-news/woman-injured-in-madhya-pradesh-car-crash-denies-forced-conversion-claims-against-cotravellers-101798724535482.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-31T13:46:36Z",
-   "summary": "The relatives of the deceased women raised questions over how they came into contact with the men. | India News Share via Copy link A 20-year-old woman injured in a car crash in Madhya Pradesh on Thursday rejected allegations linking some of her fellow travellers from another community to an alleged religious conversion conspiracy, police officers aware of the details said. The allegation was raised by the family of a deceased traveller, prompting Chief Minister Mohan Yadav to order the formation of a Special Investigation Team (SIT) to probe the matter."
-  },
-  {
-   "id": "5fff8c01a133443f",
-   "title": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+   "id": "56128c8a0af78ac2",
+   "title": "Watch Iran Warns It's Prepared for Renewed War",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-31T13:45:47Z",
+   "published": "2026-12-31T21:06:15Z",
    "summary": ""
   },
   {
-   "id": "6781abcd235064d6",
-   "title": "Olympic Games: USA among five teams confirmed for LA28 men’s cricket event",
-   "link": "https://www.cricbuzz.com/cricket-news/141486/usa-among-five-teams-confirmed-for-la28-mens-cricket-event",
-   "source": "Cricbuzz",
-   "category": "Top Stories",
-   "published": "2026-12-31T13:43:38Z",
-   "summary": "Great Britain, India, Australia and South Africa have secured their berth, with the sixth team to be decided at the ICC Men’s Olympic Qualifier The International Cricket Council (ICC) and the International Olympic Committee (IOC) confirmed five of the six men’s teams that have secured a direct qualification for the T20 event at the 2028 Los Angeles Olympics. The final berth in the six-team event will be decided at the ICC Men’s Olympic Qualifier, which is scheduled to be held in Bangladesh from February 5 to 13, 2028."
+   "id": "dec76740338d9910",
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "link": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-31T21:01:53Z",
+   "summary": ""
+  },
+  {
+   "id": "3ce531c3096aaf5e",
+   "title": "The Year Ahead in AI: More Agents, IPOs and Wake-Up Calls",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-year-ahead-in-ai-more-agents-ipos-and-wake-up-calls",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-31T21:00:01Z",
+   "summary": ""
   },
   {
    "id": "1822262ff736433f",
@@ -778,44 +652,44 @@
    "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-31T13:42:14Z",
+   "published": "2026-12-31T20:58:05Z",
    "summary": ""
   },
   {
-   "id": "75c6935d7b1436a0",
-   "title": "Uttarakhand: 120 tourists stranded in Darma valley after avalanches reach Dharchula",
-   "link": "https://www.hindustantimes.com/india-news/uttarakhand-120-tourists-stranded-in-darma-valley-after-avalanches-reach-dharchula-101798724193320.html",
-   "source": "Hindustan Times",
-   "category": "Hindustan Times",
-   "published": "2026-12-31T13:41:50Z",
-   "summary": "Around 120 tourists were stranded near the Panchachuli base camp after avalanches blocked roads in Pithoragarh's Darma valley for three days. | India News Share via Copy link Around 120 tourists stranded for three days in Uttarakhand’s Darma valley after a series of avalanches blocked roads reached Dharchula on Thursday evening after the Border Roads Organisation (BRO) restored traffic movement, officials said. Dharchula sub-divisional magistrate (SDM) Ashish Joshi said Border Roads Organisation (BRO) personnel cleared the snow-covered road and restored traffic movement at around 5.50 pm on Thursday."
+   "id": "ed3d914c93c2cbcb",
+   "title": "Gurez Avalanche Updates: Kashmir Cancels New Year Celebrations Across Valley; Toll Crosses 65",
+   "link": "https://www.news18.com/india/gurez-avalanche-live-updates-jammu-kashmir-bandipora-death-toll-rescue-operation-heavy-snowfall-j-k-weather-today-latest-news-liveblog-10490493.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-31T20:17:03Z",
+   "summary": "Gurez Avalanche Updates: The avalanche buried several houses under a massive accumulation of snow, triggering a rescue operation in the affected area. Gurez Avalanche Updates: Over 60 people were killed and many others remained missing after a massive snow avalanche struck G G Sheikh village in the Gurez area of Jammu and Kashmir’s Bandipora district on Thursday. “Terrible news coming in from Gurez. The death toll caused by the avalanche in GD Sheikh village is yet to be ascertained but all indications are that it will be around 60."
   },
   {
-   "id": "0e8c943385aed0de",
-   "title": "Gurez Avalanche: What Sends A Mountain Of Snow Crashing Down",
-   "link": "https://www.ndtv.com/india-news/gurez-avalanche-how-do-avalanches-happen-and-what-triggers-them-12535156#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-31T13:38:03Z",
-   "summary": "A massive avalanche struck Gund Gul Sheikh village in Jammu and Kashmir's Bandipora district on Thursday. Union Minister and Udhampur MP Jitendra Singh said more than 65 people had lost their lives. The avalanche hit Gund Gul Sheikh village. Rescue operations have been launched, with National Disaster Response Force (NDRF) and Army teams working to reach the affected area. An avalanche takes place when a large amount of snow suddenly slides down a mountain or steep slope. It can also carry ice, rocks and soil."
+   "id": "03f912a959d11a69",
+   "title": "'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact",
+   "link": "https://www.reuters.com/lifestyle/dune-part-three-opens-china-with-contentious-robe-inspired-by-dalai-lama-intact-2026-12-31/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-31T20:16:45Z",
+   "summary": ""
   },
   {
-   "id": "0797e43e11d6b415",
-   "title": "3 More Bodies Recovered From Blast-Hit Meghalaya Coal Mine, Death Count Now 13",
-   "link": "https://www.ndtv.com/india-news/3-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-death-count-now-13-12535231#publisher=newsstand",
-   "source": "NDTV",
-   "category": "NDTV",
-   "published": "2026-12-31T13:37:26Z",
-   "summary": "Five people, including one person from Assam, have been arrested in connection with the December 24 explosion, which happened in the Tlangmoi area. Specialised teams of the National Disaster Response Force (NDRF), SDRF and Special Rescue Team (SRT) made the recoveries on the seventh day of the rescue operation, they said. \"Three more bodies have been recovered from deep inside one of the mine shafts, taking the death toll to 13. Search operations are continuing to locate anyone who may still be trapped,\" a senior district official told PTI."
+   "id": "c3cf08da823a5ead",
+   "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+   "link": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-31T20:15:36Z",
+   "summary": ""
   },
   {
-   "id": "3107503c5639ecc0",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "id": "201de138a446744d",
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "category": "BBC",
-   "published": "2026-12-31T13:29:33Z",
-   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley. At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say. The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir, which has seen exceptionally heavy snowfall in recent days. Local police said search, rescue and relief operations were continuing despite \"extremely challenging weather\"."
+   "published": "2026-12-31T20:15:31Z",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect."
   },
   {
    "id": "4d48ad7c56c2076d",
@@ -823,90 +697,221 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
    "source": "Bloomberg",
    "category": "Bloomberg",
-   "published": "2026-12-31T13:27:21Z",
+   "published": "2026-12-31T20:11:38Z",
    "summary": ""
   },
   {
-   "id": "1a153e427bb4f6f8",
-   "title": "'More People Will Die...': Locals Seek Urgent Evacuation Of Those Trapped In Avalanche-Hit Gurez, Slam Govt",
-   "link": "https://www.news18.com/india/avalanche-hit-gurez-residents-seek-urgent-evacuation-of-those-trapped-in-more-people-will-die-ws-l-10490868.html",
+   "id": "ce0e0d63f29b3024",
+   "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show",
+   "link": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-31T20:10:27Z",
+   "summary": ""
+  },
+  {
+   "id": "c1f12d4e454cf121",
+   "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-31T20:07:32Z",
+   "summary": ""
+  },
+  {
+   "id": "a8684c74d274082e",
+   "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+   "link": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-31T20:06:10Z",
+   "summary": ""
+  },
+  {
+   "id": "2c2d3c147720b922",
+   "title": "Government Plans 200 More Trains For Delhi Region Over Next 4 Years",
+   "link": "https://www.ndtv.com/delhi-news/government-plans-200-more-trains-for-delhi-region-over-next-4-years-12536395#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-31T20:03:27Z",
+   "summary": "The review meeting with senior officials focused on the core strategy, infrastructure requirements, and key operational details for expanding passenger train operations in and around the national capital."
+  },
+  {
+   "id": "3cdfa5f49c008061",
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "link": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+   "source": "Reuters",
+   "category": "Reuters",
+   "published": "2026-12-31T20:03:15Z",
+   "summary": ""
+  },
+  {
+   "id": "f450107a09c45e41",
+   "title": "Pakistan Says 45 Militants, 23 Soldiers Killed In Two Separate Clashes",
+   "link": "https://www.ndtv.com/india-news/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes-12536366#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-31T19:52:33Z",
+   "summary": "Pakistan's military said on Thursday that 45 militants were killed in two separate clashes in its southwestern Balochistan province and northwestern Khyber Pakhtunkhwa province. The military said security forces killed 10 militants during intelligence-based operations in Noshki and surrounding areas, while another 13 militants were killed after they attacked a security post in the Ani area, north of Noshki, near the Pakistan-Afghanistan border. In a separate operation in the northwestern Khyber Pakhtunkhwa province, security forces killed 22 militants during intelligence-based operations across multiple locations, the military said."
+  },
+  {
+   "id": "16cc636c53c1d43d",
+   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+   "source": "Bloomberg",
+   "category": "Bloomberg",
+   "published": "2026-12-31T19:43:52Z",
+   "summary": ""
+  },
+  {
+   "id": "7cfebdbd8fc50712",
+   "title": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-31T19:43:44Z",
+   "summary": "Jammu and Kashmir weather live updates on december 31 2026 A man removes snow from a rooftop following heavy snowfall in Dawar village in Gurez Tehsil in Bandipora district, on December 31, 2026. | Photo Credit: Reuters A massive avalanche buried a remote village in Jammu and Kashmir’s Gurez area along the Line of Control on Thursday (December 31, 2026), killing at least 31 people whose bodies were pulled out from under the debris and trapping more than 25, officials said. A child, Suhail, was pulled out alive."
+  },
+  {
+   "id": "a50a72e1a498aacd",
+   "title": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
+   "link": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-31T19:41:11Z",
+   "summary": "Odisha screens out families promoting child marriage from Subhadra scheme as part of a zero-tolerance pledge to end child marriage by 2030. The Odisha government on Thursday (December 31, 2026) announced that women from families where child marriage is detected will be excluded from the Subhadra scheme, as part of the State’s strategy to make State child marriage-free by 2030. Subhadra is the flagship scheme under which eligible women in the age group of 21 to 60 years, receive financial assistance of ₹50,000 over a period of five years."
+  },
+  {
+   "id": "cebc8e84049c8b43",
+   "title": "Two Indian Seafarers Among 3 Missing After Liberia-Flagged Oil Tanker Attacked In Hormuz",
+   "link": "https://www.news18.com/india/two-indian-seafarers-among-3-missing-after-liberia-flagged-oil-tanker-attacked-in-hormuz-ws-l-10491157.html",
    "source": "News18",
    "category": "News18",
-   "published": "2026-12-31T13:23:59Z",
-   "summary": "Residents of Gurez protested in Srinagar following a deadly avalanche, alleging administration negligence and demanding immediate rescue operations. Quick Answers Following the deadly avalanche in Jammu and Kashmir’s Gurez area on Thursday, residents staged a protest against the UT administration, alleging negligence and demanding urgent measures to prevent further loss of lives. Residents, particularly those from the Tulail Valley in Gurez, staged a protest in Srinagar, demanding the immediate rescue of people trapped under the avalanche debris and the intensification of relief and rescue operations. So far, 31 bodies have been recovered from the affected area."
+   "published": "2026-12-31T19:35:18Z",
+   "summary": "Union Shipping Minister Sarbananda Sonowal also said firefighting and search-and-rescue operations were underway. Quick Answers Two Indian seafarers are among three crew members who went missing after a Liberia-flagged oil tanker carrying 13 Indians was attacked while sailing through the Strait of Hormuz, the Consulate General of India in Dubai said on Thursday. The consulate said search-and-rescue operations were underway and it was in touch with the concerned authorities and the ship management company to ensure the safety and well-being of the crew."
   },
   {
-   "id": "4fe9f8a0eba409b3",
-   "title": "Sugar Set for Best Year Since 2021 on El Niño-Linked Bad Weather",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/sugar-set-for-best-year-since-2021-on-el-nino-linked-bad-weather",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-31T13:14:20Z",
+   "id": "833a9998623bee57",
+   "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+   "link": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-31T19:33:34Z",
+   "summary": "P.C. Mody relinquishes Rajya Sabha Secretary General post; served since Nov 2021, with IRS background and former CBDT chairman. Rajya Sabha will have a new Secretary General after P.C. Mody relinquished charge of the post on Thursday (December 31, 2026). \"P.C. Mody (IRS retd) has relinquished the charge of the office of the Secretary General, Rajya Sabha, on the afternoon of December 31, 2026,\" an official notification from the Rajya Sabha Secretariat said. Mr. Mody was appointed to the post on November 12, 2021."
+  },
+  {
+   "id": "bc9ee2aac782bc14",
+   "title": "Manoj Muntashir slams Bollywood stars present at Rahat Fateh Ali Khan's Dubai qawwali night with Pakistan",
+   "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/manoj-muntashir-slams-bollywood-stars-present-at-rahat-fateh-ali-khans-dubai-qawwali-night-with-pakistani-artistes-asks-have-you-forgotten-pahalgam-so-soon/articleshow/137209597.cms",
+   "source": "The Times of India",
+   "category": "Top Stories",
+   "published": "2026-12-31T19:33:00Z",
    "summary": ""
   },
   {
-   "id": "1602a777553ab784",
-   "title": "Nissan Weighs Equity Raise as Wall of Debt Looms, Lenders Balk",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-31T13:07:54Z",
-   "summary": ""
+   "id": "738e4969e515b480",
+   "title": "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
+   "link": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-31T19:28:33Z",
+   "summary": "With five labourers from Jammu and Kashmir feared buried in snow after an avalanche struck the forest at Khajua panchayat in Chamba district, efforts are underway to trace them"
   },
   {
-   "id": "102d91d78f3ebdb0",
-   "title": "Man dies by suicide at Mandi House metro station in Delhi, Violet Line services disrupted",
-   "link": "https://www.hindustantimes.com/india-news/delhi-metro-services-delayed-on-violet-line-after-passenger-found-on-track-at-mandi-house-dmrc-101798721832336.html",
+   "id": "dd300948838a8623",
+   "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+   "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
+   "source": "The Hindu",
+   "category": "The Hindu",
+   "published": "2026-12-31T19:27:34Z",
+   "summary": "Chennai celebrates 2027 with massive gatherings, while police enforce extensive security measures across the city to ensure safety. Revellers gather on Kamarajar Salai to mark the arrival of 2027 at midnight. | Photo Credit: V. UMESH KUMAR Chennai ushered in 2027 with celebrations across the city, as thousands gathered along Kamarajar Salai off Marina Beach and at Elliot’s Beach. Shopping malls hosted dazzling light shows while beach resorts and hotels organised dance parties and special events."
+  },
+  {
+   "id": "e7b3df8208d99002",
+   "title": "7 Killed, Including Six-Year-Old In SUV-Dumper Collision In Arunachal",
+   "link": "https://www.ndtv.com/india-news/7-killed-including-six-year-old-in-suv-dumper-collision-in-arunachal-12536342#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-31T19:18:18Z",
+   "summary": "The incident took place near the Gacham area on the Kalaktang-Rupa road in West Kameng district while a passenger vehicle collided with another vehicle. BJP MLA of Kalaktang assembly constituency, Tseten Chombay Kee, on X wrote, \"With profound grief and a heavy heart, I am deeply saddened by the tragic road accident involving a passenger vehicle travelling from Kalaktang to Bomdila, which occurred this morning at Rupa in West Kameng District. This heartbreaking tragedy has claimed seven precious lives, leaving behind families and loved ones grappling with an irreparable loss."
+  },
+  {
+   "id": "456415d6ffcfe2b4",
+   "title": "JNU Student Murder Case: Accused Roommate Sent To 14-Day Judicial Custody",
+   "link": "https://www.ndtv.com/india-news/jnu-murder-case-court-sends-accused-to-judicial-custody-in-b-tech-student-ravi-teja-murder-case-12536325#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-31T19:06:47Z",
+   "summary": "He filed an application seeking 14 days of judicial custody for the accused.After considering the application, the court remanded Amgothu Narendhar to judicial custody. As per the allegations, the two were closely associated, but over the past month they had frequent arguments and minor scuffles, and the deceased had reportedly kept him out of the room for three to four days prior to the incident.​ The alleged accused stated that the deceased had been mentally harassing him and overpowering him, including through recent physical altercations, despite having spent a significant amount of money on him."
+  },
+  {
+   "id": "64abe42cc1cb332f",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-31T18:59:27Z",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning. The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history. The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country."
+  },
+  {
+   "id": "fdc3f54a1e6e7e20",
+   "title": "27-Year-Old Woman Found Dead With Gunshot Wound At Home: Cops",
+   "link": "https://www.ndtv.com/gurgaon-news/27-year-old-woman-found-dead-with-gunshot-wound-at-home-cops-12536316#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-31T18:52:43Z",
+   "summary": "A 27-year-old woman was found dead under suspicious circumstances after being shot in her rented house in Gurugram's Ashok Vihar area on Thursday, police said."
+  },
+  {
+   "id": "19bf3747c9913fdd",
+   "title": "India Welcomes 2027 With Fireworks, Festivities; Celebrations Light Up Cities Across Country",
+   "link": "https://www.news18.com/india/india-welcomes-2027-with-fireworks-festivities-celebrations-light-up-cities-across-country-ws-l-10491135.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-31T18:43:15Z",
+   "summary": "From Mumbai and Delhi to Jaipur, Bengaluru, Mysuru and Kerala, cities witnessed large crowds, music, fireworks and festive illuminations. Quick Answers India welcomed 2027 with grand celebrations across the country as people gathered at popular landmarks, beaches, temples and public spaces to bid farewell to 2026 and ring in the New Year. #WATCH | Delhi: People gather at India Gate and Kartavya Path on New Year’s Eve ahead of 2027 celebrations. https://t.co/zGaiscHDpB— ANI (@ANI) December 31, 2026 In Mumbai, residents and tourists gathered in large numbers at the iconic Gateway of India to welcome the New Year."
+  },
+  {
+   "id": "a52e32c4024fa1d6",
+   "title": "India rings in 2027 with fireworks and New Year celebrations across the country",
+   "link": "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
    "source": "Hindustan Times",
    "category": "Hindustan Times",
-   "published": "2026-12-31T13:06:20Z",
-   "summary": "In a post on X, DMRC said services on all other lines were running normally. | India News Share via Copy link A 26-year-old man died after he allegedly jumped in front of a moving Delhi Metro train at Mandi House Metro station on the Delhi Metro Rail Corporation's (DMRC’s) Violet Line network on Thursday evening, officials from the DMRC and Delhi Metro Police said. The incident triggered panic among passengers at the station and briefly disrupted train services on the Violet Line routes, the officials said."
+   "published": "2026-12-31T18:30:09Z",
+   "summary": "New Zealand and Australia were among the first countries to enter 2027. | India News Share via Copy link India welcomed 2027 at midnight as people across the country gathered to celebrate the New Year. Cities including Delhi, Mumbai, Bengaluru, Chennai and Kolkata saw celebrations and fireworks as people marked the occasion. New Year celebrations began in the Pacific islands. Kiritimati (Christmas Island) was among the first places to welcome 2027, followed by Samoa, Tonga and New Zealand. In Sydney, large crowds gathered to watch fireworks and music performances around the harbour."
   },
   {
-   "id": "009cdab673b08db5",
-   "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-   "link": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-31T13:03:17Z",
-   "summary": ""
+   "id": "47f570354662391d",
+   "title": "No OTP, 24 Transactions: Rs 8.13 Crore Stolen From Bandhan Bank Account In Cyberfraud",
+   "link": "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270#publisher=newsstand",
+   "source": "NDTV",
+   "category": "NDTV",
+   "published": "2026-12-31T18:12:32Z",
+   "summary": "Cybercriminals have allegedly siphoned off Rs 8.13 crore from the bank accounts of the Graphic Era Educational Society, which operates private universities and other educational institutions in Dehradun."
   },
   {
-   "id": "9aec1af80ba6ddba",
-   "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
-   "source": "Bloomberg",
-   "category": "Bloomberg",
-   "published": "2026-12-31T13:01:22Z",
-   "summary": ""
+   "id": "a840524c1721c97f",
+   "title": "Pakistan Faces Fresh Security Crisis As 27 Personnel Killed In 3 Attacks In Western Provinces",
+   "link": "https://www.news18.com/india/pakistan-faces-fresh-security-crisis-as-27-personnel-killed-in-3-attacks-in-western-provinces-ws-l-10491131.html",
+   "source": "News18",
+   "category": "News18",
+   "published": "2026-12-31T17:59:54Z",
+   "summary": "The attacks took place in Balochistan and Khyber Pakhtunkhwa. The incidents involved suspected Baloch separatist fighters and the Tehreek-e-Taliban Pakistan (TTP). Quick Answers Pakistan faced fresh security challenges on New Year eve after three separate attacks in its western regions left 27 security personnel dead and several others injured. The attacks took place in Balochistan and Khyber Pakhtunkhwa. While the attacks in Balochistan were linked to Baloch separatist groups, the assault in Khyber Pakhtunkhwa was reportedly carried out by TTP fighters, sources told CNN-News18 ."
   },
   {
-   "id": "82bfe501c7667ac9",
-   "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-   "link": "https://www.reuters.com/world/americas/new-york-increases-times-square-new-years-eve-security-amid-overseas-conflicts-2026-12-30/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-31T12:54:08Z",
-   "summary": ""
-  },
-  {
-   "id": "438e322c8b331040",
-   "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
-   "link": "https://www.reuters.com/business/environment/dozens-feared-buried-under-avalanche-indian-kashmir-official-says-2026-12-31/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-31T12:53:28Z",
-   "summary": ""
-  },
-  {
-   "id": "fd6badb6a13f3ec7",
-   "title": "Trump hits refined copper imports with 15% tariff",
-   "link": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
-   "source": "Reuters",
-   "category": "Reuters",
-   "published": "2026-12-31T12:53:24Z",
-   "summary": ""
+   "id": "3107503c5639ecc0",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "category": "BBC",
+   "published": "2026-12-31T17:53:40Z",
+   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley. At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say. The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir. Search and rescue operations were under way on Thursday evening, but heavy snowfall and poor visibility on the mountainous terrain were hampering efforts."
   }
  ],
- "skipped_sources": []
+ "skipped_sources": [
+  "RBI Press Releases (HTTPError: HTTP Error 404: Not Found)",
+  "RBI Notifications (HTTPError: HTTP Error 404: Not Found)",
+  "Business Standard Latest (ParseError: undefined entity: line 682, column 214)",
+  "RBI Press Releases (HTTPError: HTTP Error 404: Not Found)"
+ ]
 }
